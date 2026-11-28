@@ -2,7 +2,6 @@
 
 One or two italic sentences close each log reply (rules: `.claude/skills/log/reply.md`, "The glimpse"). Texture only: no plot, no plants, no names the page has not spoken, nothing a later scene must honour. Newest last, one line each, `- YYYY-MM-DD · kind · text`; keep the last 20. The site never reads this file.
 
-- 2026-11-25 · overheard · Overheard inside the lamp line: one of the watch telling another that the tall one runs like a man who has only lately been allowed to. The other says they all do, at first.
 - 2026-11-26 · house · Maelis sits with her back to the wall and her bag on her knees and checks every vial in it by touch, without looking, the way other people say grace.
 - 2026-11-26 · ledger · Wren's ledger, under the night: spears, more than she could count in the dark. She has written that down too, and it annoys her.
 - 2026-11-26 · verse · Someone by the fire is humming it, half the words gone, the rest come back on their own: whose are you, whose are you, which hearth and which door?
@@ -22,3 +21,4 @@ One or two italic sentences close each log reply (rules: `.claude/skills/log/rep
 - 2026-11-28 · overheard · Overheard, two of the company agreeing for once: the cold this side of the river is a better class of cold. Drier, they say. More honest about itself.
 - 2026-11-28 · body · The knee sits quiet under him through the long afternoon, and twice he catches himself having forgotten it, which is new.
 - 2026-11-28 · ledger · Wren's ledger, under the day: lamps along the wall, counted twice and agreed with herself. Bells, none, which she has stopped writing down.
+- 2026-11-28 · house · Ash lies across the doorway with his chin on his paws, and everyone who comes in steps over him with a word of apology, and he accepts each one.
