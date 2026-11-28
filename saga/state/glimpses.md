@@ -2,7 +2,6 @@
 
 One or two italic sentences close each log reply (rules: `.claude/skills/log/reply.md`, "The glimpse"). Texture only: no plot, no plants, no names the page has not spoken, nothing a later scene must honour. Newest last, one line each, `- YYYY-MM-DD · kind · text`; keep the last 20. The site never reads this file.
 
-- 2026-11-26 · ledger · Wren's ledger, under the night: spears, more than she could count in the dark. She has written that down too, and it annoys her.
 - 2026-11-26 · verse · Someone by the fire is humming it, half the words gone, the rest come back on their own: whose are you, whose are you, which hearth and which door?
 - 2026-11-26 · weather · Snow in the night, fine and dry, and by morning the paths between the doors are already swept and the brooms leaned back against the walls.
 - 2026-11-26 · saying · An old Lowmarch saying, and it keeps coming to mind on this side of the water: a writ is warm for a day.
@@ -22,3 +21,4 @@ One or two italic sentences close each log reply (rules: `.claude/skills/log/rep
 - 2026-11-28 · ledger · Wren's ledger, under the day: lamps along the wall, counted twice and agreed with herself. Bells, none, which she has stopped writing down.
 - 2026-11-28 · house · Ash lies across the doorway with his chin on his paws, and everyone who comes in steps over him with a word of apology, and he accepts each one.
 - 2026-11-28 · weather · Evening, and the wind comes round to the north and goes looking for every gap in the walls. It finds most of them.
+- 2026-11-28 · verse · The old counting rhyme comes back to him at the fire, unasked, the way they do: count your fingers, count your knees, count the knight who stands.
