@@ -2,65 +2,125 @@
   "_about": "GM plan and position. Never rendered. Prose for beats, quests and roads lives in saga/bible/_gm/arc.md (saga.py arc <id>); this file holds state. Edit through saga.py plan where a command exists; otherwise with Edit, keeping the canonical format (saga.py fmt).",
   "position": {
     "book": 3,
-    "chapter": 8,
-    "beat": "b3.1",
-    "next_scene": 8,
-    "stage": "choice",
+    "chapter": 9,
+    "beat": "b3.2",
+    "next_scene": 1,
+    "stage": "scene",
     "last_written": "ch08:s7",
     "rank_on_page": "Tempered"
   },
   "book_question": "What is the Grace, really? (Book II; Darrow fights on his feet but cannot run: every fight held, not chased)",
   "chapter": {
-    "number": 8,
-    "week_start": "2026-11-22",
-    "question": "What will the people across the river make of a Vaelmark captain who comes running to their door, and what must he lay down to be let in?",
+    "number": 9,
+    "week_start": "2026-11-29",
+    "question": "Who is the red-handed woman who pulled him out of the Wend, why did she do it, and what will the Vaelmark's captain give her back?",
     "slots": [
       {
         "n": 1,
-        "day": "2026-11-22",
+        "day": "2026-11-29",
         "kind": "spine",
-        "beat": "b3.1",
+        "beat": "b3.2",
         "float": false,
-        "plan": "The far bank, the first morning. Deep snow, old forest, no bells anywhere: Wren notices first. Behind them on the west bank the rider's horses stand and do not come onto the ice, and there is smoke over the reeds. The first clan thing on the page stands at the tree line: a lamp-post with its lamp cold, and a black chip on a thong tied round it, which Rae will not let Wren touch (plants: a lamp at every clan door; the burned chips, T4, first plant). Rae says her grandmother's word for this wood and stops there. She takes them in by her grandmother's way, the pass her grandmother came out by, with the cart on its frozen stream, because that is what a road is here in winter (her wrong call, set here: `rae.road`, b3.1).",
-        "turn": "Rae, nearer her grandmother's country than she has ever been, knows the first rule of it and has to decide to say so; Darrow, who led them over the ice, lets her lead off the bank.",
-        "tone": "wonder, wary",
+        "plan": "The company's first day inside as guests, and every rule of the hold broken by somebody: Hollis takes an old man's seat by the fire, Wren counts the stores aloud in the hall, Darrow offers to carry water and is stopped because a guest does not work, Maelis is shown the hold's mender's door and not let through it. Through Rae the old woman gives the company its one road off the guest's bench: in four nights, at the dark of the moon, the hold runs the night hunt, and a guest who runs it is kin (c08.4b). In the yard Darrow stops dead at a cart with high wheels and a painted rim and bedding in it: the cart he saw behind the spears at the ford (T5 plant). He says nothing. The war-leader is at the river line and back tomorrow; the hall lowers its voice to say her name, and Rae cannot catch it.",
+        "turn": "He learns there is a road off the guest's bench and it runs, the one thing his legs are glad of; and he finds the ford's own cart in the yard, and knows for certain these are the people he rode at.",
+        "tone": "comic, hospitable",
         "micro": null,
         "challenge": null,
-        "invite": null,
-        "status": "written",
-        "wrote": "ch08:s1"
+        "invite": {
+          "who": "hollis-garrow",
+          "kind": "diversion",
+          "status": "waiting",
+          "want": "the Captain to come out to the woodpile and watch him teach three clan boys to fight sitting down, because they laughed at the beech leg and he means to make them sorry",
+          "why_now": "the boys followed him to the woodpile to laugh at his leg, and he has found the one thing in the hold he can still do better than anyone",
+          "if_ignored": "Hollis teaches them alone, and tells it at the fire worse, at the Captain's expense"
+        },
+        "device_allowed": true,
+        "status": "next",
+        "wrote": null
       },
       {
         "n": 2,
-        "day": "2026-11-23",
+        "day": "2026-11-30",
         "kind": "spine",
-        "beat": "b3.1",
+        "beat": "b3.2",
         "float": false,
-        "plan": "The first full day up the stream. The trees close; a watch that does not show itself walks beside them (ski-tracks that stop; a second lamp-post, its lamp burning in daylight). On a stump under that lamp lies a round of bread on a cloth, left for whoever keeps that door. Ash eats it. Rae goes white: that was *tal*, a gift laid down before an ask, and the company has eaten somebody else's; she names the custom and says something goes down in its place before dark or they are thieves at a door. What goes on the stump is argued out loud by all five (each has something and a reason to keep it) and settled: one of the miller's wife's loaves, set down by Rae's hand. The rank beat (owed): at dusk by the watch-lamp the script comes up changed on his palms (only he can see it; style.md §3), with Wren beside him, and this time he tells her first what it says, before anyone, which pays her ledger's sum from the night before the ring. Far off, singing: a tune Hollis half knows and will not say from where. In the morning the loaf is gone and one ski-track leads away from the stump.",
-        "turn": "The company breaks a law it did not know it was under and must mend it without a word from the people it has wronged; Darrow, who would have gone and found them, lets Rae set the price, and gives Wren the look at the script he owed her.",
-        "tone": "comic, then eerie",
+        "plan": "At dusk the horn from the river, and the war-leader comes in off the ice with her riders: a woman of forty or more with hands painted red to the wrist and a scar through one eyebrow. Darrow knows her across the hall before her hood is down: the woman who hauled him out of the Wend by the collar and said look. The hall says her name and this time it carries: Ilse (`ilse_named`, the name only; her clan and her reason wait). She looks at him once over the fire, eats, and talks low with the old woman and the door-warden about the river line, where lamps went out at the far end in the night. When he gets up to go to her she says in rough Vaelish, without turning round: Sit. Tomorrow I show you.",
+        "turn": "The woman he has carried in his head since the river has a name and a hall full of her people, and she will speak to him on her terms and not his; he must sit with it one more night, the hardest thing she could ask of him.",
+        "tone": "eerie, then tense",
         "micro": null,
         "challenge": null,
         "invite": null,
-        "status": "written",
-        "wrote": "ch08:s2"
+        "device_allowed": false,
+        "status": "planned",
+        "wrote": null
       },
       {
         "n": 3,
-        "day": "2026-11-24",
+        "day": "2026-12-01",
         "kind": "spine",
-        "beat": "b3.1",
+        "beat": "b3.2",
         "float": false,
-        "plan": "The watch shows itself at dusk, and not for them: lamps running along a ridge, a horn that is no bell, and one word shouted down through the trees that Rae goes white at and turns into their tongue: run. Something is in the trees behind, slow and many: her grandmother's pass has been the dark's own road for twenty years, and she knows it as she runs (her wrong call lands). The lamp line is a mile off down the stream ice. The first run that matters (a run on the flat ice, straight; no leap, no sprint, no turning at speed: Knot IV's allows). The company runs for the lamps; Darrow can, and finds inside a hundred strides that he is ahead of all of them, with the oxen and Hollis on the cart falling behind. Ends on the small choice.",
-        "turn": "The legs give him back the old speed in the one place it can cost him his own people; he must choose where to run.",
-        "tone": "action and dread",
+        "plan": "Ilse takes him to the river line by day, and Maelis comes because she will not be left: a palisade of stakes along the Wend's east bank, lamps every ten paces, the watch asleep on their spears. Across the ice the far trees are full of grey figures standing in the snow, still, in mail, as he saw them behind the carts at the ford (T4 plant). Inside the stakes the watch holds a walker in a lamp's light since the small hours: it came over the ice and took hold of a man's arm, and at noon they will burn it where the others were burned. Ilse makes him look at the arm of the man it held. Maelis asks to look at the walker first. Ends on the small choice. Hard edge, once: the arm, or the fire.",
+        "turn": "He sees what these people stand against every night, and what the far cots he lay beside become when nobody keeps them; the clans' way and the Mender's meet over one walker, and he has to choose whose to stand behind.",
+        "tone": "terrible, grief",
+        "micro": {
+          "axis": "mercy_flint",
+          "ask": "The watch will burn the walker at noon. Maelis asks to look at him first. What does Darrow do?",
+          "options": [
+            "Ask Ilse to let Maelis look at him before the fire.",
+            "Hold his tongue: their river, their fire, their law.",
+            "Stand the watch over it himself until noon, so someone from the Vaelmark is with him at the end."
+          ],
+          "bearing": [
+            {
+              "mercy": 1
+            },
+            {
+              "flint": 1
+            },
+            null
+          ],
+          "default": 1
+        },
+        "challenge": null,
+        "invite": null,
+        "device_allowed": true,
+        "status": "planned",
+        "wrote": null
+      },
+      {
+        "n": 4,
+        "day": "2026-12-02",
+        "kind": "spine",
+        "beat": "b3.2",
+        "float": false,
+        "plan": "The small choice's answer opens it. The hold's yard: Hollis on a stump teaching three clan boys the Seated Blade by insult, and loving it. The lad with the first beard who smiled at Darrow's empty hands comes to try the Vaelmark captain in front of the yard with a practice stick. Darrow has no sword and no business turning on his feet, so he takes Hollis's stump and fights him sitting down, as the House taught him (c08.4a; a die). Across the yard Rae and Ilse talk by the byre in the clans' tongue and laugh at something, and stop when he looks.",
+        "turn": "Empty-handed and sitting, he answers the hold's first challenge some other way than the old one, and finds that being laughed at and laughing back has made him more of a guest than the sword would; and he sees Rae and Ilse share a thing he is outside of.",
+        "tone": "comic, warm",
+        "micro": null,
+        "challenge": null,
+        "invite": null,
+        "device_allowed": false,
+        "status": "planned",
+        "wrote": null
+      },
+      {
+        "n": 5,
+        "day": "2026-12-03",
+        "kind": "quest",
+        "quest": "q3.hunt",
+        "stage": 2,
+        "float": true,
+        "plan": "The night hunt at the dark of the moon: torches strung down the frozen stream, the hold's young driving a boar out of the thicket onto the ice, the guests set on the flat with borrowed spears to run it down the stream. He can run here, flat and straight, and he loves it out loud. The lad with the first beard turns the boar back toward him at the bend; it comes at him on the ice and he plants the spear and stands, as he stood at the post. The kill is his and the lad's together, and the hold wants to know whose spear it was. Ends on the small choice.",
+        "turn": "The old speed is given back to him for one night in a place where it costs no one, and the price of being kin is to say in front of the hold whose kill it was.",
+        "tone": "joy, torchlight",
         "micro": {
           "axis": "hearth_banner",
-          "ask": "He is ahead of all of them on the ice, with the lamps a mile off and the cart falling behind. What does Darrow do?",
+          "ask": "The boar is dead on the ice between his spear and the lad's, and the hold wants to know whose kill it is. What does Darrow do?",
           "options": [
-            "Drop back and run at the cart's tail, the last of them, beside Hollis.",
-            "Run on for the lamps and bring the watch back to them.",
-            "Stop on the ice with the lamp and the stick and let every one of them go past him first."
+            "Give the kill to the lad who turned it.",
+            "Take it: the hold needs to see the Vaelmark bleed for them.",
+            "Give it to Ilse."
           ],
           "bearing": [
             {
@@ -71,124 +131,75 @@
             },
             null
           ],
-          "default": 1,
-          "answer": {
-            "option": 1,
-            "by": "bearing"
-          }
+          "default": 1
         },
         "challenge": null,
         "invite": null,
-        "status": "written",
-        "wrote": "ch08:s3"
-      },
-      {
-        "n": 4,
-        "day": "2026-11-25",
-        "kind": "spine",
-        "beat": "b3.1",
-        "float": false,
-        "plan": "His answer played. The run ends inside the lamp line: the watch closes behind them with torches and long spears turned outward, not at them, and holds until the trees are quiet. Then the spears turn round. A dozen of the watch on skis, furred, laughing slowly at a Vaelmark captain out of breath with a walking stick; their leader asks one thing through Rae's few words: whose dog. Ash is looked at, fed and admired before anybody asks the company's names. Nobody says what was in the trees, and Rae does not ask: it is not named at night. Then the leader's ruling, through Rae, without heat: the loaf was well done, the dog may stay, and at first light the Vaelmark walk back to the river.",
-        "turn": "The company learns it ranks second to its own dog with the people who just saved it, and that being saved is not being let in; Darrow has to stand and be laughed at, and then hear himself sent home.",
-        "tone": "wary and comic, then cold",
-        "micro": null,
-        "challenge": null,
-        "invite": null,
-        "status": "written",
-        "wrote": "ch08:s4"
-      },
-      {
-        "n": 5,
-        "day": "2026-11-26",
-        "kind": "quest",
-        "quest": "q3.hunt",
-        "stage": 1,
-        "float": true,
-        "plan": "First light: the watch forms up to walk them back to the ice. Rae steps in front of Hob and says her grandmother's name aloud to the watch-leader, with the word for whose child's child she is (`rae.road`). The leader stops. A runner goes ahead on skis, and the column turns the other way: toward the holdfast, under guard. It buys a hearing and nothing yet beyond it. On the day's road, what the watch lets them see and does not explain: every one of them wears a black chip at the throat (the chips, second plant); a burned place in a clearing, wide as a threshing floor, passed with eyes down. Thread 5: the leader has heard of a Vaelmark knight pulled alive out of the ford, and looks at Darrow's face a moment too long.",
-        "turn": "With the company an hour from being walked out of the forest, Rae spends the one coin she has carried all her life, in front of him, without asking him first, because it is hers to spend; he has to be the one who is carried by it.",
-        "tone": "tense, then tender; eerie on the road",
-        "micro": null,
-        "challenge": null,
-        "invite": null,
-        "status": "written",
-        "wrote": "ch08:s5"
+        "device_allowed": true,
+        "status": "planned",
+        "wrote": null
       },
       {
         "n": 6,
-        "day": "2026-11-27",
+        "day": "2026-12-04",
         "kind": "spine",
-        "beat": "b3.1",
+        "beat": "b3.2",
         "float": false,
-        "plan": "The holdfast: a wall of whole trunks, a lamp at every door and one at the gate bigger than the rest, dogs, children on the wall counting the strangers (Wren counts back). The hearing is at the gate, outside it. An elder asks through Rae what they bring, since a gift comes before an ask. The company has little: the last of the millers' flour, Maelis's salt, a ledger, a sword in oilcloth, a stick. Ends on the small choice: what Darrow gives.",
-        "turn": "He must make a gift to people who owe him nothing but a grave, and what he chooses to give tells them who has come.",
-        "tone": "wary, with a people who find him funny",
-        "micro": {
-          "axis": "candor_guile",
-          "ask": "A gift comes before an ask. What does Darrow give?",
-          "options": [
-            "His name and what he is, said plainly as the first gift: the captain of the Ninth, from the ford, before they can find it out.",
-            "The company's stores, the flour and the salt, laid down by the carter's hand, and his own name left for another day.",
-            "The stick."
-          ],
-          "bearing": [
-            {
-              "candor": 1
-            },
-            {
-              "guile": 1
-            },
-            null
-          ],
-          "default": 2,
-          "answer": {
-            "option": 1,
-            "by": "darrow"
-          }
-        },
-        "challenge": null,
-        "invite": null,
-        "status": "written",
-        "wrote": "ch08:s6"
-      },
-      {
-        "n": 7,
-        "day": "2026-11-28",
-        "kind": "spine",
-        "beat": "b3.1",
-        "float": false,
-        "plan": "The gift's answer, and the guest-fire outside the gate for the night: food carried out by children who want to touch the dog; the lamps lit along the wall at dusk one by one and counted aloud by the children, and by Wren; a ford-song sung on the wall that Hollis knows the other side of (grief, once, plain and short). A woman of the hold brings Maelis a child with a hand gone white to the wrist, three nights old, and Maelis does what she did for the woman from the bridge: skin to skin, and the one word, warmer; the mother stays at the Vaelmark's fire all night to watch her do it. Warm at a fire at last, with every eye on them. Late, word comes out from inside: tomorrow the gate opens to a guest, and a guest lays down his blade at the door.",
-        "turn": "Fed and warm for the first time since the river, the company earns its first trust by Maelis's hands, not Darrow's; he learns the price of the roof a night before he is asked to pay it, and hears what each of his people would do.",
-        "tone": "warm, watched; grief once, plain and short",
+        "plan": "The morning after the hunt, his answer played. Ilse sends for him: she will tell him why she pulled him out of the river, at the fire, the night after tomorrow, if he comes to it with a gift before the ask; and he has nothing left to lay down but what he saw from the west bank. Wren argues him out of giving it before he knows her price; Maelis argues him into it; Hollis says nothing, which is worse. Late, Ilse says something to Rae in the clans' tongue that Rae will not put into Vaelish, and Rae walks out to the byre; he goes after her and finds her with Hob, and she lets him stay without telling him.",
+        "turn": "He learns the price of her telling is a telling of his own, and has two days to decide what to give; and Rae, for the first time, keeps something from him on purpose and lets him see her keep it.",
+        "tone": "tense, then tender",
         "micro": null,
         "challenge": null,
         "invite": null,
-        "status": "written",
-        "wrote": "ch08:s7"
+        "device_allowed": false,
+        "status": "planned",
+        "wrote": null
+      },
+      {
+        "n": 7,
+        "day": "2026-12-05",
+        "kind": "spine",
+        "beat": "b3.2",
+        "float": false,
+        "plan": "The night before the telling, the dark comes to the water: not the long night, a small one. The company at the river line's palisade by lamplight with Ilse; across the ice the grey figures walk out of the trees and stand at the edge of the light, and a lamp at the far end of the line goes out, and then the next, and the watch relight them under spears. Darrow stands beside Ilse at the stakes and watches the stillness he saw behind the carts at the ford come to the water and wait (T4, second plant). At dawn they draw back into the trees. Walking back, Ilse says the one thing: You looked, at the ford. The others looked at the spears.",
+        "turn": "He sees with his own eyes what stood behind the carts at Harrow Ford, at the water a mile from her hearth; and knows that whatever she tells him at the fire, he will have to carry.",
+        "tone": "dread, eerie",
+        "micro": null,
+        "challenge": null,
+        "invite": {
+          "who": "wren-ashdown",
+          "kind": "problem",
+          "status": "waiting",
+          "want": "to tell the Captain the count she kept all night at the palisade: how many lamps went out and how many came back, because the numbers do not match and it frightens her",
+          "why_now": "she counted every lamp on the line through the night and would rather say the number to him than write it in the book",
+          "if_ignored": "she writes it in the ledger and tells nobody, and it waits there"
+        },
+        "device_allowed": true,
+        "status": "planned",
+        "wrote": null
       }
     ],
     "world_moves": [
-      "The grey cloaks reach the marsh and camp on the causeway within sight of the ring; their censer smoke stands over the reeds all day, and nobody walks out on the ice to stop them looking.",
-      "The rider in the Second's colours turns her four horses south from the river bank, with a report nobody has asked her to shorten.",
-      "The millers come down to the villages below the mill with their flour and the story of the bridge, and the story walks faster than they do."
+      "The watch came back from the river line a lamp-man short, and the hold did not say his name at the fire.",
+      "Snow shut the track to the river for a day; the hold kept to its houses, and the company's welcome wore a little thinner indoors.",
+      "Ash went out to the river line with the watch's dogs in the night and came back at dawn with frost in her beard and three of them following her."
     ],
     "climax": {
-      "plan": "The holdfast door (b3.1's choice). By the tier: Triumph, the watch brings them to the door as guests of the bridge (word of the mill has crossed the river ahead of them); Hard-won, taken in under guard and fed anyway; Costly, two more days at the guest-fire before the door opens; Setback, taken in because Ash is hurt and it is the dog they want. The door-warden holds out her hands for the blade. The checks, then the choice; its Downstream sets how b3.2's telling is heard.",
-      "tone": "hospitable and watchful; a hall that fears the dark",
+      "plan": "The telling. By the hall's fire, or alone, or after a duel, or with the dark a day off (the tier decides the shape), Ilse tells him why she pulled a Vaelmark captain out of the Wend at Harrow Ford: someone from the Vaelmark had to see, and he was the one looking (thread 5 paid). The carts behind the spears, what her people were running from, told as they tell it and not yet the whole. His Eye reads her, in full if it is high enough. Then she waits for what the Vaelmark's captain gives back.",
+      "tone": "grave, by the fire",
       "checks": [
-        "resolve (standing still at the gate while a people who sing about the ford look him over)",
-        "resolve (Warden's Eye: reading the door-warden, and what a laid-down blade means here)",
-        "vigor (the night outside the wall, and the cold)"
+        "resolve (Warden's Eye: reading Ilse as she tells it, and what she leaves out)",
+        "resolve (hearing the ford told from the far bank, in a hall that sings it, and holding still)",
+        "might (if the tier asks it: the bout she makes him fight first, which he loses with grace)"
       ],
       "options": [
-        "Give up his sword at the door, laid down as a guest lays down a blade.",
-        "Keep it and stand outside the wall, owing them nothing.",
-        "Claim the hearth as kin: Rae's grandmother's name and household in his own mouth, said before Rae has decided to spend it."
+        "Give her what he saw from the west bank, now, all of it, before he knows her price.",
+        "Hold it until he knows what she wants for it.",
+        "Tell her, and swear to carry it: his seeing and hers together to the Lowmarch under his own name, a witness sworn standing."
       ],
       "default": 1
     },
-    "previous_devices": [
-      "invite"
-    ]
+    "previous_devices": []
   },
   "core_beats": {
     "b1.1": {
@@ -245,7 +256,7 @@
     },
     "b3.2": {
       "title": "Ilse of Corrach",
-      "status": "planned"
+      "status": "in_progress"
     },
     "b3.3": {
       "title": "The Hollow Tide",
@@ -416,7 +427,8 @@
     },
     "book3": {
       "chapters": [
-        8
+        8,
+        9
       ],
       "road": null,
       "override": null,

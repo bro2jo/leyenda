@@ -2,79 +2,10 @@
   "_about": "Story state, reader-safe. Claude-owned. Update after every scene and climax. Never put real-world numbers here; GM-only state (plan, flags, factions, companions to come) lives in saga/state/_gm/plan.json and approval moves only through saga.py add. covers lists the days a scene drew on; whether a day is closed lives in the Ledger, not here. The site's Now page gives each field one job, so a fact belongs in one of them: last_beat is the latest scene or Between, current_quest.on_the_page the quest, current_struggle what he is fighting (a sentence or two), location.detail where he is (a phrase); a companion's line there is their character file's last_seen_doing. tether is projected from the records: the Tether stages the page has paid, each with the block that paid it (the Wardrobe opens its pieces for the two of them by it).",
   "book": 3,
   "book_title": "The Running Dark",
-  "chapter": 8,
-  "chapter_title": "No Bells",
-  "chapter_file": "saga/chronicle/08-no-bells.md",
-  "scenes": [
-    {
-      "scene": 1,
-      "title": "The Cold Lamp",
-      "covers": [
-        "2026-11-22"
-      ],
-      "written": "2026-11-23"
-    },
-    {
-      "scene": 2,
-      "title": "Bread on a Stump",
-      "covers": [
-        "2026-11-23"
-      ],
-      "written": "2026-11-23"
-    },
-    {
-      "scene": 3,
-      "title": "Their Road",
-      "covers": [
-        "2026-11-24"
-      ],
-      "written": "2026-11-25"
-    },
-    {
-      "scene": 4,
-      "title": "Whose Dog",
-      "covers": [
-        "2026-11-25"
-      ],
-      "written": "2026-11-26"
-    },
-    {
-      "scene": 5,
-      "title": "Oddny of Haskel",
-      "covers": [
-        "2026-11-26"
-      ],
-      "written": "2026-11-27"
-    },
-    {
-      "scene": 6,
-      "title": "A Gift Before the Ask",
-      "covers": [
-        "2026-11-27"
-      ],
-      "written": "2026-11-28"
-    },
-    {
-      "scene": 7,
-      "title": "The Guest-Fire",
-      "covers": [
-        "2026-11-28"
-      ],
-      "written": "2026-11-29"
-    },
-    {
-      "scene": "climax",
-      "title": "The Door",
-      "covers": [],
-      "written": "2026-11-29"
-    },
-    {
-      "scene": "choice",
-      "title": "Patience",
-      "covers": [],
-      "written": "2026-11-29"
-    }
-  ],
+  "chapter": 9,
+  "chapter_title": "Red to the Wrist",
+  "chapter_file": "saga/chronicle/09-red-to-the-wrist.md",
+  "scenes": [],
   "location": {
     "place": "the-thornwild",
     "detail": "inside the holdfast's long hall, on the guest's bench by the door",
