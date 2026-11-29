@@ -35,13 +35,13 @@
   },
   "last_seen": {
     "chapter": "08",
-    "scene": "7",
+    "scene": "climax",
     "place": "the-thornwild",
-    "anchor": "chronicle/08-no-bells.html#scene-7"
+    "anchor": "chronicle/08-no-bells.html#climax"
   },
-  "last_seen_doing": "Let the holdfast's children scratch her belly and became theirs.",
-  "now": "At the guest-fire among the holdfast's children.",
-  "story_so_far": "Ash brought Darrow's lost stick up from the ice below the weir, kept to his heel on the walkers' road, and bit his sleeve to wake him when a straggler took his boot. She would not go near the frosted stone at the crossroads, and found the ring in the marsh first.",
+  "last_seen_doing": "Went in through the gate ahead of everyone among the holdfast's children.",
+  "now": "Somewhere inside the holdfast among its children.",
+  "story_so_far": "She ate a gift of bread at the clans' lamp and turned to face the trees before anyone; the watch named her a watcher and offered to keep her. The holdfast's children took her as their own, and she went in through its gate ahead of all of them.",
   "quote": null,
   "known_facts": [
     {
@@ -157,6 +157,12 @@
       "chapter": "08",
       "scene": "4",
       "evidence": "\"*Corr*,\" said Rae. \"The heron. They call a watcher that.\""
+    },
+    {
+      "fact": "She went into the holdfast before any of the company, with the children.",
+      "chapter": "08",
+      "scene": "climax",
+      "evidence": "and was the first of the company through the gate by a long way"
     }
   ],
   "relationships": [
@@ -356,6 +362,10 @@
     {
       "chapter": "08",
       "scene": "7"
+    },
+    {
+      "chapter": "08",
+      "scene": "climax"
     }
   ]
 }

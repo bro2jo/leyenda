@@ -35,13 +35,13 @@
   },
   "last_seen": {
     "chapter": "08",
-    "scene": "7",
+    "scene": "climax",
     "place": "the-thornwild",
-    "anchor": "chronicle/08-no-bells.html#scene-7"
+    "anchor": "chronicle/08-no-bells.html#climax"
   },
-  "last_seen_doing": "Put his name to the elder in her few words and the clans' own name for the river; carried the leader's word that a guest lays down his blade; said a kept blade is the ask refused.",
-  "now": "Lying at the guest-fire on his side of it, her back to his.",
-  "story_so_far": "Rae named the loads with him up a line of carts, put her cart across the end of the mill bridge, and followed him west on the walkers' road unasked with a lamp and a day's wood, leaving her oxen with Wren. At the second fire she showed him her hands and told him of the cage, asked why he would not kneel, and heard the whole answer. She kept what he told her until it was Hollis's, and carried the lamps out to the ring.",
+  "last_seen_doing": "Led the oxen in under guard; stopped the woman's second blow with the open palm and the word haud; thought of saying her grandmother's name again for a roof, and did not.",
+  "now": "At Hob's head in the holdfast's yard, under guard.",
+  "story_so_far": "She led the company up a frozen stream by her grandmother's way, and read in the tracks that it was the road the dark walks, and said so once. With seven words of the clans' tongue she spoke for all of them, and at first light spent the one thing she had carried all her life, Oddny of Haskel's name, without asking him, because she knew he would have walked back. In the holdfast's yard she stopped a woman's blow with an open palm and a word.",
   "quote": {
     "text": "There's a lamp for every road, they say down there. I carry for the one on this road.",
     "chapter": "06",
@@ -1169,6 +1169,18 @@
       "evidence": "\"Whatever you do with it, do it before they ask.\""
     },
     {
+      "fact": "She stopped the woman's second blow with her open palm and the clan word haud.",
+      "chapter": "08",
+      "scene": "climax",
+      "evidence": "she held out her hand to the woman, open, palm up, at the height of her heart"
+    },
+    {
+      "fact": "She did not offer her grandmother's name a second time for a roof.",
+      "chapter": "08",
+      "scene": "climax",
+      "evidence": "and saw her not say it"
+    },
+    {
       "fact": "As a girl she rode the box of her grandmother's cart on the Holloway, and was let hold the lines on the straight.",
       "chapter": "tale02",
       "scene": "p1",
@@ -1605,6 +1617,10 @@
     {
       "chapter": "08",
       "scene": "7"
+    },
+    {
+      "chapter": "08",
+      "scene": "climax"
     },
     {
       "chapter": "tale02",

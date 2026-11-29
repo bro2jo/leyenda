@@ -5,7 +5,7 @@
     "chapter": 8,
     "beat": "b3.1",
     "next_scene": 8,
-    "stage": "scene",
+    "stage": "climax",
     "last_written": "ch08:s7",
     "rank_on_page": "Tempered"
   },
@@ -605,7 +605,19 @@
       "bound": "2026-11-10"
     }
   ],
-  "open_choice": null,
+  "open_choice": {
+    "chapter": 8,
+    "scene": "climax",
+    "ask": "What does Darrow do?",
+    "options": [
+      "Give up his sword at the door, laid down as a guest lays down a blade.",
+      "Keep it, and stand outside the wall, owing them nothing.",
+      "Claim the hearth as kin: say Oddny of Haskel's name himself, and ask the roof for her granddaughter's road-company."
+    ],
+    "default": 1,
+    "opened": "2026-11-29",
+    "carries": 2
+  },
   "saga": {
     "finale_book": 6,
     "chapters_per_book": 4

@@ -35,13 +35,13 @@
   },
   "last_seen": {
     "chapter": "08",
-    "scene": "7",
+    "scene": "climax",
     "place": "the-thornwild",
-    "anchor": "chronicle/08-no-bells.html#scene-7"
+    "anchor": "chronicle/08-no-bells.html#climax"
   },
-  "last_seen_doing": "Warmed a clan child's frost-white hand against her own ribs through the night until it was warmer; told him to lay the sword down.",
-  "now": "At the guest-fire with a clan mother and her child asleep against her.",
-  "story_so_far": "Maelis set her price for his two nights west and kept the frost-held woman's wrist against her own skin every night until it came back whole. She made him sit on the cart-tail and looked at his foot before he spoke to anyone. At the ring, when he said the Grace was taken at the ford, she said yes, and held his frozen hands inside her coat.",
+  "last_seen_doing": "Stopped Hollis with his name; looked into Darrow's mouth and told him the tooth would set; watched the door-warden's frost-shortened hand.",
+  "now": "At the cart's tail in the holdfast's yard, with the clan child she warmed beside her.",
+  "story_so_far": "She checked his foot every night and his knee after the run, in front of strangers. She offered the salt she keeps for wounds at the holdfast's gate, and in the night held a clan child's frost-white hand against her own ribs until it was warmer; the mother stayed all night to watch, and in the morning spoke for the company. She would have him lay the sword down.",
   "quote": {
     "text": "The slow way, Captain. Every time. Or I'll have Wren count your steps and read me the number at every bell.",
     "chapter": "02",
@@ -793,6 +793,12 @@
       "chapter": "08",
       "scene": "7",
       "evidence": "\"Then lay it down,\" said Maelis"
+    },
+    {
+      "fact": "The mother of the child whose hand she warmed spoke for the company to the door-warden in front of the yard.",
+      "chapter": "08",
+      "scene": "climax",
+      "evidence": "her mother came with her, and said something to the door-warden at the hall's door, loud enough for the yard"
     }
   ],
   "relationships": [
@@ -1209,6 +1215,10 @@
     {
       "chapter": "08",
       "scene": "7"
+    },
+    {
+      "chapter": "08",
+      "scene": "climax"
     }
   ]
 }

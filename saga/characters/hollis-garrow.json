@@ -34,13 +34,13 @@
   },
   "last_seen": {
     "chapter": "08",
-    "scene": "7",
+    "scene": "climax",
     "place": "the-thornwild",
-    "anchor": "chronicle/08-no-bells.html#scene-7"
+    "anchor": "chronicle/08-no-bells.html#climax"
   },
-  "last_seen_doing": "Knew the clans' ford-song for the Sixth's marching tune and sang its first line under them; told the Captain not to go unarmed into a hall that sings it.",
-  "now": "Against a cart-wheel at the guest-fire.",
-  "story_so_far": "Hollis captained the forty north while Darrow went west, and on the first night looked at last at the seal on the order he had carried since the ford. Quiet for days, he laid it on his knee at the fire and asked, sober, what the Captain saw from the water, and heard all of it with the jar in the third cart at his back. He read Aldric's last letter beside the seal, and crossed the ice to the ring on a spiked leg.",
+  "last_seen_doing": "Cursed the cold and the gate through the dawn; came off the tailboard when Darrow was struck and was stopped by Maelis's voice; said only Captain at the door.",
+  "now": "On the cart in the holdfast's yard, under guard.",
+  "story_so_far": "He rode the tailboard as luggage with opinions, held a lamp behind the cart while something followed them up the stream, and shouted at the Captain to run on. On the holdfast's wall the clans sang a slow song about the ford to the tune the Sixth marched into the water singing, and he sang one line of it and grieved Orrin in another. He would not see the Captain walk unarmed into a hall that sings it.",
   "quote": {
     "text": "I'm right about most things. Nobody pays me for it.",
     "chapter": "06",
@@ -1000,6 +1000,12 @@
       "chapter": "08",
       "scene": "7",
       "evidence": "I'll not see you without one in a hall that sings that."
+    },
+    {
+      "fact": "When the woman struck Darrow, he went for her and Maelis stopped him with his name.",
+      "chapter": "08",
+      "scene": "climax",
+      "evidence": "Maelis say *Hollis* in a voice that stopped him where he was"
     }
   ],
   "relationships": [
@@ -1484,6 +1490,10 @@
     {
       "chapter": "08",
       "scene": "7"
+    },
+    {
+      "chapter": "08",
+      "scene": "climax"
     }
   ]
 }

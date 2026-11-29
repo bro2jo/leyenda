@@ -637,3 +637,86 @@ Rae was lying down on his side of the fire, close, her back to his, the way the 
 
 > ⟦ THE RECKONING ⟧
 > Ember: Bright → Blazing
+
+## Climax — The Door
+
+They waited at the gate from first light.
+
+The watch let the guest-fire burn down to a red bed and built it no higher, and the gate stayed shut, and the cold came in from the clearing as the warmth went out of the wall. The mother had gone in before dawn with her child asleep on her shoulder. Darrow stood at the gate under the big lamp, where the old woman had sat, because it seemed the place a man should stand who had given his name there, and waited to be answered.
+
+`[VIGOR · DC 11]` d20 **13** +1 vigor +1 chapter 8 Hard-won +1 Ember Blazing = **16** — *Success*
+
+The cold came for him and found less to take than it was used to. It got into his face and the two slow fingers and stopped there; under the coat he was warm through, the warmth sitting low in him like a banked fire. He stood the whole of the grey hour. Behind him Hollis cursed the gate, the cold and the dog, in that order, at intervals, and Wren told him the intervals.
+
+When the sun was a hand above the trees, the gate opened.
+
+It opened all the way this time, both leaves, and the watch came out through it in two lines with their spears, and stood the lines on either side of the company, close, with the points up; and the leader with the horn pointed in through the gate.
+
+"In," said Rae, as if anyone needed telling. "Under guard."
+
+So they went in under guard, with spears at their backs. Rae led the oxen through the gate with the cart and Hollis on it; Maelis walked at the tailboard; Wren walked as close to the cart as she could get without being under it. Ash went in ahead of all of them, among the children, who had been waiting for her inside the gate since before light, and was the first of the company through the gate by a long way, and did not look back.
+
+Inside it was a town: houses of logs under deep snow, close together, with paths swept between them and a lamp lit beside every door in broad day, and smoke going up from every roof. And people. They had come out of the houses to see, the whole hold, it seemed: men and women in furs and old people on young backs and children everywhere, standing along the swept paths in the cold, and every face turned to the tall Vaelmark walking in under the spears. They knew his name. He had given it to them.
+
+`[RESOLVE · DC 11]` d20 **16** +1 resolve +1 chapter 8 Hard-won +1 Ember Blazing = **19** — *Success*
+
+He walked through them at an ox's pace and let them look. For the length of two houses there was no sound but the oxen's breath and the bell at Rae's hip. Then a woman stepped out of the line.
+
+She was his own age, or near it, with a wide plain face red from the cold and her hair bound up under a hood, and she came straight across the path at him, and the watch let her. She said something to him in her own tongue, low and fast, every word of it meant. Then she spat in his face, and hit him in the mouth with her closed fist, as hard as she could.
+
+He heard it inside his head before he felt it: the click of his teeth meeting, and then his lip opening on them, and the hot salt taste coming. His head went round with it. He brought it back.
+
+He stood still. His hands stayed where they were, the stick in the left and the right hanging empty. He did not wipe his face. Behind him he heard Hollis come up off the tailboard with a noise like a bear getting out of a river, and the spears come down level, and Maelis say *Hollis* in a voice that stopped him where he was.
+
+The woman drew her fist back again.
+
+"*Haud*."
+
+It was Rae. She had come round Hob's head, and she held out her hand to the woman, open, palm up, at the height of her heart, and said it again, lower, from the belly. "*Haud*."
+
+The woman looked at the open hand. Then at her own fist, as if it had done something without asking her. She held it a moment longer; then she opened it, slowly, finger by finger, and let it fall, and said one more thing to Darrow, quietly, and went back into the line, and a man in the line put his arm round her and she let him.
+
+Darrow spat blood into the snow and wiped his mouth then, with the back of his good hand. A tooth on the left side moved under his tongue when he pressed it.
+
+Maelis was at his elbow. "Open." She looked into his mouth with a thumb on his chin, turning his face to the light as she had turned the lad's at the Grey Cot. "It'll set if you leave it alone. Leave it alone."
+
+"What did she say?" he said to Rae, thickly, through the lip.
+
+"I've seven words," said Rae. "None of them were those." She looked at the woman in the line, and the man holding her. "I'd guess a name."
+
+They walked on.
+
+---
+
+They were fed anyway. In the yard before the long hall, under the guard of the spears, somebody brought out a pot and bowls, and they ate standing up with the hold watching them eat: something hot with barley in it, too hot to hurry, that hurt his lip and was the best thing he had eaten since the river. He ate all of it. The child from the night before came to stand by Maelis with her right hand wrapped in fur up to the elbow, and her mother came with her, and said something to the door-warden at the hall's door, loud enough for the yard, with her hand on her daughter's head; and the yard heard it, and some of the spears came up a little, and some of the faces changed.
+
+The hall was the biggest house in the hold, long and low, with a door at its end wide enough for two, and a lamp burning beside it on an iron arm, and a woman standing in the door.
+
+She was the door-warden. He did not need telling; it was in how she stood, square in the frame with the lamp at her shoulder and the dark of the hall behind her, as a gate-ward stands who has never yet let in a man she should not have. Grey hair cropped short, a scar along the jaw, a black chip at her throat, and a long knife at her belt she did not touch. She waited until he had walked the length of the yard to her and stopped. Then she held out her hands, both of them, palm up, for the blade.
+
+`[RESOLVE · DC 20]` d20 **18** +1 resolve +4 proficiency +5 Warden's Eye V +1 chapter 8 Hard-won +1 Ember Blazing = **30** — *Success*
+
+The script came up on his palms in the cold, pale and steady, the same with his eyes shut, and read her.
+
+There was no lie in her anywhere. Her fire was her own and banked low, the fire of somebody who had stood a great many nights at a door and expected to stand a great many more. The last two fingers of her left hand were gone at the second joint, long healed, white at the stumps: frost, years ago, by the look of it. She held that hand out to him with the other, and did not hide it, and let him see her see his own two slow fingers on the stick.
+
+And what she was asking for came to him as plainly as if she had said it in Vaelish. A blade laid down at this door was not surrendered. It was held. It would hang inside on the wall with the hold's own, and it would be his again at the gate the morning he went out through it, and nobody would touch it in between; that was what the door was for. A blade kept was a man who meant to use it here.
+
+Behind him the company stood under the spears.
+
+"Captain," said Hollis, low. Only that, and he let the word carry all of it: the woman's fist, and the song on the wall, and every boy in this hold who had an uncle in the water.
+
+Wren's hand had found his sleeve and was holding on. "You could just not," she said, very fast and very quietly. "Stand outside. They fed us. We've a fire. Nobody's said we can't sleep at it."
+
+Maelis said nothing. She was looking at the door-warden's left hand.
+
+Rae was standing at Hob's head with the goad, and she was looking at him, and at the oilcloth on the cart, and at the open hands in the door; and he saw her think of her grandmother's name, said once already for a hearing, and of what it would buy if it were said again for a roof; and saw her not say it.
+
+The door-warden waited with her hands out. The lamp burned beside her in broad day.
+
+His lip had begun to swell. He could taste the blood still. He stood in the yard of a people who owed him nothing but a grave, and had been fed by them anyway, and looked at the hands.
+
+**What does Darrow do?**
+1. **Give up his sword at the door, laid down as a guest lays down a blade.** *(Maelis approves; Hollis does not.)*
+2. **Keep it, and stand outside the wall, owing them nothing.** *(Wren approves; Rae does not.)*
+3. **Claim the hearth as kin: say Oddny of Haskel's name himself, and ask the roof for her granddaughter's road-company.** *(Wren approves; Maelis does not; Rae would pay for it, and say so once.)*

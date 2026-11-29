@@ -33,13 +33,13 @@
   },
   "last_seen": {
     "chapter": "08",
-    "scene": "7",
+    "scene": "climax",
     "place": "the-thornwild",
-    "anchor": "chronicle/08-no-bells.html#scene-7"
+    "anchor": "chronicle/08-no-bells.html#climax"
   },
-  "last_seen_doing": "Counted the wall's lamps with the children; would have him keep the sword and sleep outside.",
-  "now": "At the guest-fire.",
-  "story_so_far": "Wren counted the carts over the bridge, opened a column for the Captain and closed it in front of him when he came back on the third day, and drove Rae's oxen north without knowing their word. She counted aloud that Rae had been told first twice. At the ring, unasked, at the back with a lamp, she read the last line off the fallen stone, and nobody asked her how.",
+  "last_seen_doing": "Kept the intervals of Hollis's cursing at dawn; held Darrow's sleeve at the door and urged him to keep the sword and sleep outside.",
+  "now": "In the holdfast's yard at Darrow's sleeve.",
+  "story_so_far": "She ruled off the column for bells, counted lamps instead, and counted the holdfast's children back across the top of their wall until they were counting together. She asked what was in the trees and was told not at night, and after the burned clearing stopped counting for an afternoon. At the hall's door she held his sleeve and told him to keep the sword.",
   "quote": {
     "text": "Next time you mean to be brave, tell me first. So I don't run.",
     "chapter": "02",
@@ -919,6 +919,12 @@
       "chapter": "08",
       "scene": "7",
       "evidence": "Keep it and sleep out here."
+    },
+    {
+      "fact": "At the hall door she urged him to keep the sword and stand outside.",
+      "chapter": "08",
+      "scene": "climax",
+      "evidence": "\"You could just not,\" she said"
     }
   ],
   "relationships": [
@@ -1344,6 +1350,10 @@
     {
       "chapter": "08",
       "scene": "7"
+    },
+    {
+      "chapter": "08",
+      "scene": "climax"
     }
   ]
 }

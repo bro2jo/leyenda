@@ -106,6 +106,7 @@ Anything named in the Chronicle that isn't already in `bible/` goes here the fir
 - **The burned clearing** — A clearing in the Thornwild as wide as a threshing floor, black at the middle and ringed with charred stakes, with a sleeve of mail fused in the ash and a greasy smell the frost has not got out; the watch go round it the long way with their eyes down (Ch 8 Sc 5).
 - **The holdfast at the valley's head** — A clan holdfast at the head of a valley in the Thornwild: a wall of whole trunks with the bark on, set upright and sharpened, higher than a mounted man; a lamp beside every door and a bigger one at the gate. Its old are carried out on the backs of the young (Ch 8 Sc 6).
 - **The guest-fire** — A long fire the watch lays for strangers along the foot of a holdfast wall, outside the gate, under a lamp of its own; a guest at it is fed, watched, and not yet let in (Ch 8 Sc 7).
+- **The door-warden** — The woman who keeps the long hall's door in the holdfast: grey hair cropped short, a scar along the jaw, two fingers of the left hand lost to frost; a guest lays his blade in her hands, and it is held, not taken, until he goes out at the gate (Ch 8 Climax).
 
 ## Songs and verses
 
@@ -163,3 +164,4 @@ Anything named in the Chronicle that isn't already in `bible/` goes here the fir
 - **"What climbed, you keep."** — Darrow's answer at the gate to the Prior's question, what the House is for, after a night with the four lines in his head: that's what it's for, and he is going down so it can (Ch 4 Choice).
 - **"There's a lamp for every road."** — What they say on the coast, Rae Thorne told Darrow, of the people who pay for what a road knows; she carries for the one on the mill tracks (Ch 6 Between).
 - **"A kept blade at a door is the ask refused."** — The clans' law, as Rae's grandmother taught her: a guest lays his blade down at the door (Ch 8 Sc 7).
+- **Haud** — The clans' word for hold, said with the open palm and never the fist; Rae stopped a blow with it in the holdfast's yard (Ch 8 Climax).

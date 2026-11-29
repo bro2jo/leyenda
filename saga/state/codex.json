@@ -725,6 +725,13 @@
           "sources": [
             "ch08:s7"
           ]
+        },
+        {
+          "name": "The door-warden",
+          "text": "The woman who keeps the long hall's door in the holdfast: grey hair cropped short, a scar along the jaw, two fingers of the left hand lost to frost; a guest lays his blade in her hands, and it is held, not taken, until he goes out at the gate (Ch 8 Climax).",
+          "sources": [
+            "ch08:climax"
+          ]
         }
       ],
       "intro": ""
@@ -1071,6 +1078,13 @@
           "text": "The clans' law, as Rae's grandmother taught her: a guest lays his blade down at the door (Ch 8 Sc 7).",
           "sources": [
             "ch08:s7"
+          ]
+        },
+        {
+          "name": "Haud",
+          "text": "The clans' word for hold, said with the open palm and never the fist; Rae stopped a blow with it in the holdfast's yard (Ch 8 Climax).",
+          "sources": [
+            "ch08:climax"
           ]
         }
       ],

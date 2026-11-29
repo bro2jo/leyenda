@@ -61,11 +61,17 @@
         "2026-11-28"
       ],
       "written": "2026-11-29"
+    },
+    {
+      "scene": "climax",
+      "title": "The Door",
+      "covers": [],
+      "written": "2026-11-29"
     }
   ],
   "location": {
     "place": "the-thornwild",
-    "detail": "at the guest-fire outside the holdfast gate, against the wall, at night",
+    "detail": "in the yard of the clan holdfast, before the door of its long hall",
     "_about": "place is an id from saga/state/places.json; detail is a short phrase, where in the place he is (the site prints it after the place's name). Weather is season's, events are last_beat's"
   },
   "season": "deep winter at the Wend: snow over the river ice, and old forest beyond it",
@@ -75,7 +81,7 @@
     "_about": "on_the_page is what the site shows and must be supported by the chronicle; the GM's own summary lives in saga/state/_gm/plan.json (quest_summary). One job: the quest itself (who wants what, what stands in the way, the price), not the latest scene (last_beat) or what he is fighting (current_struggle)"
   },
   "current_struggle": "A watch he cannot see, and a door he has wronged without knowing it.",
-  "last_beat": "Told that a guest lays his blade down at the door, each of the company said what he should do; Rae, lying with her back to his, said: \"Whatever you do with it, do it before they ask.\"",
+  "last_beat": "The door-warden held out her hands for his blade; he stood in the yard of a people who owed him nothing but a grave, fed by them anyway, and looked at the hands.",
   "companions": {
     "maelis": {
       "approval": 55,
@@ -400,7 +406,8 @@
     "04-old-mercy": "Old Mercy: the rope cut, the stair held from a chair, the bell rung on the last of the light, and the Thousand Steps walked down at last.",
     "05-the-thornwild-woman-s": "The list is read again at Coldmere's bell, and the company hears it from across the water; the carter who brought him home pays for the hiding in her own book, and the road out is his to choose.",
     "06-the-weir": "At the noon bell on the frozen weir, the rider's footwork met a man who would not move; she lies on the ice, and the choice is his.",
-    "07-the-far-bank": "At the ring in the frozen marsh Darrow read what the stones are for, Wren read the line he could not, and Maelis said yes."
+    "07-the-far-bank": "At the ring in the frozen marsh Darrow read what the stones are for, Wren read the line he could not, and Maelis said yes.",
+    "08-no-bells": "Across the frozen Wend into the Thornwild, the company is turned back by the clans' watch, until Rae spends her grandmother's name and Darrow gives his own at a holdfast's gate."
   },
   "last_updated": "2026-11-29"
 }
