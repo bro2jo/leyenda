@@ -2,7 +2,6 @@
 
 One or two italic sentences close each log reply (rules: `.claude/skills/log/reply.md`, "The glimpse"). Texture only: no plot, no plants, no names the page has not spoken, nothing a later scene must honour. Newest last, one line each, `- YYYY-MM-DD · kind · text`; keep the last 20. The site never reads this file.
 
-- 2026-11-27 · body · His feet are warm inside his boots for the first time in days, and he keeps them there, close to the coals, out of something like gratitude.
 - 2026-11-28 · ledger · Wren keeps a tally in the back of her book in a hand she thinks nobody reads, two columns headed owed and kept. Tonight she rules a fresh line under both and sits a while before writing anything on it.
 - 2026-11-28 · saying · Wend-cold, the old word for the worst of it. This side of the river nobody needs telling what it means; they only nod, and put another log on.
 - 2026-11-28 · weather · Morning comes in blue over new snow, every roof along the wall wearing a white cap a hand deep, and the smoke from each going straight up as a rule.
@@ -22,3 +21,4 @@ One or two italic sentences close each log reply (rules: `.claude/skills/log/rep
 - 2026-11-29 · weather · Clear and hard after the night's snow. The hall's smoke goes straight up into a sky so blue it looks thin, and the snow along the eaves is too cold even to drip.
 - 2026-11-29 · house · Hollis has the beech leg off and across his knees at the door end, working oil into the strap with his thumb, and has been for some time, the way other men whittle.
 - 2026-11-29 · overheard · From somewhere down the benches, two women in a long and serious argument about what a dog is called, which the dog, asleep across both their feet, has no intention of settling.
+- 2026-11-29 · ledger · Wren's margin for the day: snow, one hand deep; words of the clan tongue learned, 11; words learned that turned out to mean something else, 4; children who have asked to hold her pen, every one.
