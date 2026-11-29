@@ -2,7 +2,6 @@
 
 One or two italic sentences close each log reply (rules: `.claude/skills/log/reply.md`, "The glimpse"). Texture only: no plot, no plants, no names the page has not spoken, nothing a later scene must honour. Newest last, one line each, `- YYYY-MM-DD · kind · text`; keep the last 20. The site never reads this file.
 
-- 2026-11-27 · ledger · Wren's ledger, under the evening: firewood, enough. Patience, the company's, somewhat less than firewood.
 - 2026-11-27 · weather · Full dark, and the snow the sky held all day finally comes down, straight and slow, with no wind anywhere to move it.
 - 2026-11-27 · body · His feet are warm inside his boots for the first time in days, and he keeps them there, close to the coals, out of something like gratitude.
 - 2026-11-28 · ledger · Wren keeps a tally in the back of her book in a hand she thinks nobody reads, two columns headed owed and kept. Tonight she rules a fresh line under both and sits a while before writing anything on it.
@@ -22,3 +21,4 @@ One or two italic sentences close each log reply (rules: `.claude/skills/log/rep
 - 2026-11-29 · ledger · Wren's tally of the hold, kept on the back of a spoiled writ: doors 9, lamps 31, dogs 14 (Ash disputes two), people who have stared at the company: all of them, twice.
 - 2026-11-29 · body · Getting up off the guest's bench, he notices the knee is no longer the first thing he thinks of in a morning. It is the third now, after the cold and whether Hollis is awake yet.
 - 2026-11-29 · weather · Clear and hard after the night's snow. The hall's smoke goes straight up into a sky so blue it looks thin, and the snow along the eaves is too cold even to drip.
+- 2026-11-29 · house · Hollis has the beech leg off and across his knees at the door end, working oil into the strap with his thumb, and has been for some time, the way other men whittle.

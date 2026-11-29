@@ -36,5 +36,5 @@ ARTS · The Seated Blade II · Hammerfall I · Stillwater Stance III · The Long
 SEALED (practice banked) · Thunderstep (Knot V) · The Turning Blade (Knot VI) · The Quiet Under (its first)
 ```
 
-**Chapter 9, so far (on what's logged):** Costly
+**Chapter 9, so far (on what's logged):** Hard-won
 <!-- engine:end -->
