@@ -2,7 +2,6 @@
 
 One or two italic sentences close each log reply (rules: `.claude/skills/log/reply.md`, "The glimpse"). Texture only: no plot, no plants, no names the page has not spoken, nothing a later scene must honour. Newest last, one line each, `- YYYY-MM-DD · kind · text`; keep the last 20. The site never reads this file.
 
-- 2026-11-27 · weather · The sky comes down low and white by midday and stays there, a sky with more snow in it and in no hurry at all to let it go.
 - 2026-11-27 · house · Hollis has a knife to a length of pale wood and is making, he says, a spoon. It has looked like a fish for an hour now, and nobody has told him.
 - 2026-11-27 · overheard · Overheard from the next fire: a long argument over whether snow this early means a long winter or a short one, settled by nobody and enjoyed by all.
 - 2026-11-27 · ledger · Wren's ledger, under the evening: firewood, enough. Patience, the company's, somewhat less than firewood.
@@ -22,3 +21,4 @@ One or two italic sentences close each log reply (rules: `.claude/skills/log/rep
 - 2026-11-29 · weather · Snow came in the night, quiet as the clans like everything. By first light it has drifted in under the leather curtain at the door end, and the guest's bench wears a white sill nobody has had the heart to sweep.
 - 2026-11-29 · house · Ash has decided the hold's dogs are hers now. She lies at the hearth's warm end with her chin on the biggest of them, who allows it, and watches the door end where her own people sit as if they were the strangers.
 - 2026-11-29 · overheard · From the far end of the hall, a grandmother teaching a child to count the clan way, on the fingers and then the knuckles; the child gets to twenty, decides that is everything there is, and goes to sleep on it.
+- 2026-11-29 · ledger · Wren's tally of the hold, kept on the back of a spoiled writ: doors 9, lamps 31, dogs 14 (Ash disputes two), people who have stared at the company: all of them, twice.
