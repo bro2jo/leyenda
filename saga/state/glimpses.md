@@ -2,7 +2,6 @@
 
 One or two italic sentences close each log reply (rules: `.claude/skills/log/reply.md`, "The glimpse"). Texture only: no plot, no plants, no names the page has not spoken, nothing a later scene must honour. Newest last, one line each, `- YYYY-MM-DD · kind · text`; keep the last 20. The site never reads this file.
 
-- 2026-11-27 · body · Cold air in the lungs this morning and it doesn't catch. He breathes it all the way down, twice, just to see.
 - 2026-11-27 · overheard · Overheard at a doorway, a child to her mother, not quietly enough: the dog is the polite one.
 - 2026-11-27 · weather · The sky comes down low and white by midday and stays there, a sky with more snow in it and in no hurry at all to let it go.
 - 2026-11-27 · house · Hollis has a knife to a length of pale wood and is making, he says, a spoon. It has looked like a fish for an hour now, and nobody has told him.
@@ -22,3 +21,4 @@ One or two italic sentences close each log reply (rules: `.claude/skills/log/rep
 - 2026-11-28 · overheard · Overheard, late, from somewhere along the wall: two voices arguing over whose turn it is to sing, and losing, the pair of them, to a third who simply starts.
 - 2026-11-28 · body · Late, and he is warm all through for once, too warm to sleep yet and too comfortable to move. He lets the fire decide.
 - 2026-11-29 · weather · Snow came in the night, quiet as the clans like everything. By first light it has drifted in under the leather curtain at the door end, and the guest's bench wears a white sill nobody has had the heart to sweep.
+- 2026-11-29 · house · Ash has decided the hold's dogs are hers now. She lies at the hearth's warm end with her chin on the biggest of them, who allows it, and watches the door end where her own people sit as if they were the strangers.
