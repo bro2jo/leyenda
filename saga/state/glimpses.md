@@ -2,7 +2,6 @@
 
 One or two italic sentences close each log reply (rules: `.claude/skills/log/reply.md`, "The glimpse"). Texture only: no plot, no plants, no names the page has not spoken, nothing a later scene must honour. Newest last, one line each, `- YYYY-MM-DD · kind · text`; keep the last 20. The site never reads this file.
 
-- 2026-11-27 · overheard · Overheard from the next fire: a long argument over whether snow this early means a long winter or a short one, settled by nobody and enjoyed by all.
 - 2026-11-27 · ledger · Wren's ledger, under the evening: firewood, enough. Patience, the company's, somewhat less than firewood.
 - 2026-11-27 · weather · Full dark, and the snow the sky held all day finally comes down, straight and slow, with no wind anywhere to move it.
 - 2026-11-27 · body · His feet are warm inside his boots for the first time in days, and he keeps them there, close to the coals, out of something like gratitude.
@@ -22,3 +21,4 @@ One or two italic sentences close each log reply (rules: `.claude/skills/log/rep
 - 2026-11-29 · overheard · From the far end of the hall, a grandmother teaching a child to count the clan way, on the fingers and then the knuckles; the child gets to twenty, decides that is everything there is, and goes to sleep on it.
 - 2026-11-29 · ledger · Wren's tally of the hold, kept on the back of a spoiled writ: doors 9, lamps 31, dogs 14 (Ash disputes two), people who have stared at the company: all of them, twice.
 - 2026-11-29 · body · Getting up off the guest's bench, he notices the knee is no longer the first thing he thinks of in a morning. It is the third now, after the cold and whether Hollis is awake yet.
+- 2026-11-29 · weather · Clear and hard after the night's snow. The hall's smoke goes straight up into a sky so blue it looks thin, and the snow along the eaves is too cold even to drip.
