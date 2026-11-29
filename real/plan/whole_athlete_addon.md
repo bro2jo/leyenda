@@ -21,6 +21,8 @@ The **design** of everything around the knee: upper body, the right leg, conditi
 
 - 11/19 (Cody, PT 16, patient-reported): kneeling on the left is cleared to comfort, never pushed: rule 3 and §6 follow; the trainer's all-fours hold and half-kneeling either side are in
 
+- 11/29 (repo, his call, after the week's review): the merged upper session runs as written (~80 min at his measured pace) in three tiers he tailors to the day: must, recommended, less critical (rule 10; §2). The 45-minute cap is gone. Rule 9: a week counts toward the deload only if an upper session ran in it
+
 **Source priority:** latest PT/surgeon instruction → rehab plan → Recovery State → **this file** → logs.
 This file never changes a left-knee item. Anything here that touches the left knee and isn't in the rehab plan goes to the PT first (section 7).
 
@@ -45,8 +47,8 @@ This file never changes a left-knee item. Anything here that touches the left kn
    - **Pre-check fails (yellow):** the knee session shrinks per the Working Rules; upper body runs as written.
    - **Plan red light** (new swelling, extension loss, giving way): contact the PT first. Seated upper work is still available after that.
    - **Post-op red flags** (fever, calf pain or swelling, chest pain, shortness of breath, wound changes): no training of any kind; call the surgical team.
-9. **Three weeks up, one down** on upper volume. Deload = sets −30–40%, loads held.
-10. **Short on time — cut in this order** (the merged session, from 11/19): the finisher's ankle items → the power item → the trainer's block down to 2 sets → the anchors down to 3 sets → the whole upper session → the accessory day. The Copenhagen stays (the week's only adductor work, about 2 minutes). Never the morning check, the knee session's minimum, the clinic visit or a due walk-jog.
+9. **Three weeks up, one down** on upper volume. Deload = sets −30–40%, loads held. **A week counts as up only if an upper session ran in it** (his call, 11/29): a week without one is already a rest, so the count waits for the training.
+10. **Three tiers, tailored to the day** (the merged session as written, ~80 min at his measured pace; his call, 11/29; the doses in the Recovery State §7). **Must, every time:** the posture warm-up, the two anchor lifts at 3 sets, the Copenhagen (the week's only adductor work). **Recommended:** the anchors' fourth set; the trainer's block at 2 sets (Upper B: its own accessories until the trainer gives one). **Less critical:** the third sets of the trainer's block, the power item, the ankle items. A short day cuts from the bottom up: the ankle items → the power item → the trainer's third sets → the anchors' fourth set → the rest of the trainer's block → the whole upper session → the accessory day. Never the morning check, the knee session's minimum, the clinic visit or a due walk-jog.
 
 ---
 
@@ -54,11 +56,11 @@ This file never changes a left-knee item. Anything here that touches the left kn
 
 | Day | Add-on |
 |---|---|
-| High days (the clinic days; the home knee session's day, optional) | The upper session, the next in the A/B rotation, after the clinic or the knee work and any walk-jog. Merged with the trainer's exercises and capped (Recovery State §7) |
+| High days (the clinic days; the home knee session's day, optional) | The upper session, the next in the A/B rotation, after the clinic or the knee work and any walk-jog. Merged with the trainer's exercises, in tiers (rule 10; Recovery State §7) |
 | Low days | Easy conditioning (zone 2) · disc throwing (section 3) |
 | Sunday | Rest by default. The optional accessory day or power & mobility can go on a low day |
 
-The knee rhythm is in the Working Rules. A merged upper session runs about 45 minutes (warm-up ~4, anchors ~15, the trainer's block ~18, the Copenhagen ~4). The Upper A and B cores in section 3 are the pool its anchors and accessories come from. (Until 11/19: Mon and Thu on their own days, bike → upper core → finisher, ~90–95 minutes with the bike and throwing.)
+The knee rhythm is in the Working Rules. A merged upper session runs about 80 minutes as written at his measured pace (Upper B's core and finisher: 65 and 73 min on 11/2 and 11/9, for about as many sets), and he tailors it to the day by its tiers (rule 10): the must-do tier ~30, with the recommended ~60. The Upper A and B cores in section 3 are the pool its anchors and accessories come from. (Until 11/19: Mon and Thu on their own days, bike → upper core → finisher, ~90–95 minutes with the bike and throwing.)
 
 ---
 

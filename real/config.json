@@ -606,16 +606,21 @@
         "cond",
         "sport"
       ],
-      "source": "the trainer's week, 11/19 (patient-reported): real/visits/2026-11-19_trainer_instruction.md; his plan of 11/19 (State §6); the visits from his appointment list, Wed 11/4",
-      "why": "Low day: zone 2 and throwing"
+      "cond_min": 50,
+      "source": "his plan of 11/22 (zone 2 Tue and Wed for 50 min, intervals Fri), carried into the week of 11/29 at the checkpoint (State §6); the trainer's week, 11/19 (real/visits/2026-11-19_trainer_instruction.md); the visits from his appointment list, Wed 11/4",
+      "why": "Low day: zone 2 for 50 min (his plan) and the short throw"
     },
     {
       "date": "2026-12-02",
+      "drop": [
+        "sport"
+      ],
       "add": [
         "cond"
       ],
-      "source": "the trainer's week, 11/19 (patient-reported): real/visits/2026-11-19_trainer_instruction.md; his plan of 11/19 (State §6); the visits from his appointment list, Wed 11/4",
-      "why": "Low day: zone 2 and throwing"
+      "cond_min": 50,
+      "source": "his plan of 11/22 (zone 2 Tue and Wed for 50 min, intervals Fri), carried into the week of 11/29 at the checkpoint (State §6); the trainer's week, 11/19 (real/visits/2026-11-19_trainer_instruction.md); the visits from his appointment list, Wed 11/4",
+      "why": "Low day: zone 2 for 50 min (his plan); no throwing (State §6); a candidate pool day"
     },
     {
       "date": "2026-12-03",
@@ -637,8 +642,8 @@
         "cond",
         "sport"
       ],
-      "source": "the trainer's week, 11/19 (patient-reported): real/visits/2026-11-19_trainer_instruction.md; his plan of 11/19 (State §6); the visits from his appointment list, Wed 11/4",
-      "why": "Low day: zone 2 and throwing"
+      "source": "his plan of 11/22 (zone 2 Tue and Wed for 50 min, intervals Fri), carried into the week of 11/29 at the checkpoint (State §6); the trainer's week, 11/19 (real/visits/2026-11-19_trainer_instruction.md); the visits from his appointment list, Wed 11/4",
+      "why": "Low day: the trainer's aerobic power intervals 4 x 3 min (paced by his Morpheus strap's green zone) and the long throw"
     },
     {
       "date": "2026-12-05",

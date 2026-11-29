@@ -5,6 +5,7 @@ How the rehab runs: definitions, load and pain rules, clearance, red flags, chec
 **This file holds no dates, doses, counts, or statuses.** Current facts live in the Recovery State; `real/README.md` says where each fact lives. This file changes only when a rule changes.
 
 **Revision history:**
+- 11/29 (repo, his call): the high day's upper session is tailored to the day by the Add-On's tiers (its rule 10), no longer capped
 - 11/23 (repo, his call): **the ring's sleep comes in by itself and waits for his word**: RingConn writes each night to Health Connect, and the repo files it as pending (`real/inbox.json`); it becomes `sleep_min` only when he confirms it, and his own number wins when he gives another. The number is the minutes asleep (light, deep and REM), not the time in bed; a night goes to the day he woke; naps are left out
 - 11/19 (repo, his call with the trainer; Phase 5): the weekly rhythm is high days and low days. High days hold the clinic visit or the home knee session, the walk-jog when one is due, and the upper session (the trainer moved the uppers onto the PT days); low days hold easy conditioning and the throwing. Runs go on high days only. Conditioning's text follows Phase 5
 - 11/18 (repo, his call): **sleep joins the morning check**: from 11/19 the check is the swelling grade and last night's minutes of sleep together; a morning with the grade and no minutes is not a check yet. The log column is `sleep_min` (it was `sleep_h`, never used). His targets, 480 minutes a night and 3,360 a week, live in `config.json → sleep_targets`
@@ -113,7 +114,7 @@ How the rehab runs: definitions, load and pain rules, clearance, red flags, chec
 
 | Day | What it holds |
 |---|---|
-| **High day** | A clinic visit or the home knee session (the next in the A/B rotation) → the walk-jog when one is due (Phase 5) → the upper session (the next in the A/B rotation), capped (Recovery State §7) |
+| **High day** | A clinic visit or the home knee session (the next in the A/B rotation) → the walk-jog when one is due (Phase 5) → the upper session (the next in the A/B rotation), tailored to the day by its tiers (Add-On rule 10; Recovery State §7) |
 | **Low day** | Easy conditioning (zone 2) · throwing |
 | **Rest day** | Sunday: the full check and the checkpoint |
 
