@@ -2567,6 +2567,40 @@
         "Run on for the lamps and bring the watch back to them.",
         "Stop on the ice with the lamp and the stick and let every one of them go past him first."
       ]
+    },
+    {
+      "id": "c08.3",
+      "made": {
+        "chapter": 8,
+        "scene": "6",
+        "date": "2026-11-28"
+      },
+      "chose": "At the holdfast gate, gave his name and what he is as the gift before the ask, said plainly before they could find it out: the captain of the Ninth, from the ford.",
+      "now": {
+        "approval": {
+          "maelis": 3,
+          "rae": 3,
+          "wren": -3
+        },
+        "bearing": {
+          "candor": 1
+        }
+      },
+      "due": [
+        {
+          "id": "c08.3a",
+          "when": "next",
+          "at": "ch08:s7",
+          "weight": "scene",
+          "what": "The next scene opens on his answer, played: at the gate he names himself to the old woman, plainly, captain of the Ninth at the ford, and the holdfast hears it.",
+          "status": "fired@ch08:s7",
+          "evidence": "I'm Darrow of Edgemoor. I was captain of the Ninth Lance."
+        }
+      ],
+      "declined": [
+        "The company's stores, the flour and the salt, laid down by the carter's hand, and his own name left for another day.",
+        "The stick."
+      ]
     }
   ],
   "rules": [

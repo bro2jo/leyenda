@@ -379,6 +379,7 @@ date,kind,deed,xp,might,vigor,finesse,resolve,note
 2026-11-28,daily,Morning weigh-in,10,0,0,0,0,
 2026-11-28,daily,Calorie target reached,20,0,0,0,0,
 2026-11-28,daily,Protein target reached,20,0,0,0,0,
+2026-11-28,daily,Day closed,5,0,0,0,0,
 2026-10-10,weekly,3+ weigh-ins this week,25,0,0,0,0,
 2026-10-17,weekly,3+ weigh-ins this week,25,0,0,0,0,
 2026-10-17,weekly,Chapter tier: Triumph,60,0,0,0,0,frozen by chapter-close (score 88)
@@ -393,3 +394,6 @@ date,kind,deed,xp,might,vigor,finesse,resolve,note
 2026-11-21,weekly,Floor minimum every day of the week,40,0,0,0,2,
 2026-11-21,weekly,3+ weigh-ins this week,25,0,0,0,0,
 2026-11-21,weekly,Chapter tier: Triumph,60,0,0,0,0,frozen by chapter-close (score 85)
+2026-11-28,weekly,Floor minimum every day of the week,40,0,0,0,2,
+2026-11-28,weekly,3+ weigh-ins this week,25,0,0,0,0,
+2026-11-28,weekly,Chapter tier: Hard-won,30,0,0,0,0,week score 81

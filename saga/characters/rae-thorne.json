@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "08",
-    "scene": "6",
+    "scene": "7",
     "place": "the-thornwild",
-    "anchor": "chronicle/08-no-bells.html#scene-6"
+    "anchor": "chronicle/08-no-bells.html#scene-7"
   },
-  "last_seen_doing": "Carried the elder's question; taught him to say tal from the belly; told him this gift was his to give.",
-  "now": "Outside the holdfast gate with the company, under the old woman's eye.",
+  "last_seen_doing": "Put his name to the elder in her few words and the clans' own name for the river; carried the leader's word that a guest lays down his blade; said a kept blade is the ask refused.",
+  "now": "Lying at the guest-fire on his side of it, her back to his.",
   "story_so_far": "Rae named the loads with him up a line of carts, put her cart across the end of the mill bridge, and followed him west on the walkers' road unasked with a lamp and a day's wood, leaving her oxen with Wren. At the second fire she showed him her hands and told him of the cage, asked why he would not kneel, and heard the whole answer. She kept what he told her until it was Hollis's, and carried the lamps out to the ring.",
   "quote": {
     "text": "There's a lamp for every road, they say down there. I carry for the one on this road.",
@@ -1157,6 +1157,18 @@
       "evidence": "\"I've given mine. This one's yours.\""
     },
     {
+      "fact": "She knows the clans' own name for the river, and used it once.",
+      "chapter": "08",
+      "scene": "7",
+      "evidence": "a word for the river that was not *Wend*, low, from the belly, that she did not say twice"
+    },
+    {
+      "fact": "She told him a kept blade at a door is the ask refused, as her grandmother said, and to do whatever he does with it before they ask.",
+      "chapter": "08",
+      "scene": "7",
+      "evidence": "\"Whatever you do with it, do it before they ask.\""
+    },
+    {
       "fact": "As a girl she rode the box of her grandmother's cart on the Holloway, and was let hold the lines on the straight.",
       "chapter": "tale02",
       "scene": "p1",
@@ -1589,6 +1601,10 @@
     {
       "chapter": "08",
       "scene": "6"
+    },
+    {
+      "chapter": "08",
+      "scene": "7"
     },
     {
       "chapter": "tale02",

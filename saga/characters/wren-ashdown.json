@@ -33,12 +33,12 @@
   },
   "last_seen": {
     "chapter": "08",
-    "scene": "6",
+    "scene": "7",
     "place": "the-thornwild",
-    "anchor": "chronicle/08-no-bells.html#scene-6"
+    "anchor": "chronicle/08-no-bells.html#scene-7"
   },
-  "last_seen_doing": "Counted the children on the wall back, Vaelish against clan; hid her ledger in her coat; warned Darrow that the clans sing about the ford.",
-  "now": "At Darrow's elbow outside the holdfast gate.",
+  "last_seen_doing": "Counted the wall's lamps with the children; would have him keep the sword and sleep outside.",
+  "now": "At the guest-fire.",
   "story_so_far": "Wren counted the carts over the bridge, opened a column for the Captain and closed it in front of him when he came back on the third day, and drove Rae's oxen north without knowing their word. She counted aloud that Rae had been told first twice. At the ring, unasked, at the back with a lamp, she read the last line off the fallen stone, and nobody asked her how.",
   "quote": {
     "text": "Next time you mean to be brave, tell me first. So I don't run.",
@@ -913,6 +913,12 @@
       "chapter": "08",
       "scene": "6",
       "evidence": "They sing about the ford. Hollis knows half the song."
+    },
+    {
+      "fact": "She would have him keep his sword and sleep outside the wall.",
+      "chapter": "08",
+      "scene": "7",
+      "evidence": "Keep it and sleep out here."
     }
   ],
   "relationships": [
@@ -1334,6 +1340,10 @@
     {
       "chapter": "08",
       "scene": "6"
+    },
+    {
+      "chapter": "08",
+      "scene": "7"
     }
   ]
 }

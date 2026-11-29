@@ -105,6 +105,7 @@ Anything named in the Chronicle that isn't already in `bible/` goes here the fir
 - **The chips at the throat** — Every one of the clans' watch wears a black glassy chip no bigger than a thumbnail on a thong at the throat, like the one on the cold lamp at the river; their leader wears two (Ch 8 Sc 5).
 - **The burned clearing** — A clearing in the Thornwild as wide as a threshing floor, black at the middle and ringed with charred stakes, with a sleeve of mail fused in the ash and a greasy smell the frost has not got out; the watch go round it the long way with their eyes down (Ch 8 Sc 5).
 - **The holdfast at the valley's head** — A clan holdfast at the head of a valley in the Thornwild: a wall of whole trunks with the bark on, set upright and sharpened, higher than a mounted man; a lamp beside every door and a bigger one at the gate. Its old are carried out on the backs of the young (Ch 8 Sc 6).
+- **The guest-fire** — A long fire the watch lays for strangers along the foot of a holdfast wall, outside the gate, under a lamp of its own; a guest at it is fed, watched, and not yet let in (Ch 8 Sc 7).
 
 ## Songs and verses
 
@@ -115,6 +116,7 @@ Anything named in the Chronicle that isn't already in `bible/` goes here the fir
 - **Sixty and a Mule** — The Sixth's marching song, sung by Hollis low and very badly at the Captain's cot: *Sixty men and a mule went down to the river, / sixty men and a mule, and the mule was the giver, / for the mule had the sense that the captain had not, / and the mule's at the inn and the captain is shot.* He says there are forty more, and they get worse (Ch 4 Between).
 - **Whose Are You** — Coldmere's rope rhyme, from the trough and the green: two turn the rope and sing the question, and the one jumping has to shout back her house, her hearth and her bell before the rope comes round, then jump the rest faster; trip, or fail to answer, and she is out. *Whose are you, whose are you, / which hearth and which door? / Which bell do you sleep by, / and who are you for? / Mill bell, inn bell, bell on the tarn, / one for the fair and two for the barn, / three for the carter who's never in bed, / and out goes the one with the fog in her head!* (Rae Thorne, on the box of her cart, Ch 5 Between)
 - **Salt Goes Up** — The carters' song of the Holloway, sung to the ox-bell in fog so the cart is heard before it is met. Rae sings it at an ox's pace; she says every carter has a tune of their own for it, and that its first line was a saying before anybody sang it. *Salt goes up and the letters come down, / stone after stone out of Calden town, / and the road gives way to a cart with a bell, / and a cart with none has a tale to tell. / Salt goes up and the letters come down, / and the farms hear the bell before I come round, / and they come to the gate with their hands in their shawls, / and it's only salt, and that's all, that's all.* (Rae Thorne, on the box of her cart, Ch 5 Between)
+- **The clans' ford-song** — Sung slow along the holdfast wall at dusk, with a turn in the middle that goes down where the ear expects it to go up. It is about the ford, Rae says, and there is red in it, over and over. Its tune is the Sixth's marching song, which the Sixth sings fast (Ch 8 Sc 7).
 
 ## Histories
 
@@ -160,3 +162,4 @@ Anything named in the Chronicle that isn't already in `bible/` goes here the fir
 - **"Fight from where you're put."** — Hollis, naming the Seated Blade in the cloister after his chair went over and he held it up with his sword (Ch 4 Sc 6).
 - **"What climbed, you keep."** — Darrow's answer at the gate to the Prior's question, what the House is for, after a night with the four lines in his head: that's what it's for, and he is going down so it can (Ch 4 Choice).
 - **"There's a lamp for every road."** — What they say on the coast, Rae Thorne told Darrow, of the people who pay for what a road knows; she carries for the one on the mill tracks (Ch 6 Between).
+- **"A kept blade at a door is the ask refused."** — The clans' law, as Rae's grandmother taught her: a guest lays his blade down at the door (Ch 8 Sc 7).

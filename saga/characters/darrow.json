@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "08",
-    "scene": "6",
+    "scene": "7",
     "place": "the-thornwild",
-    "anchor": "chronicle/08-no-bells.html#scene-6"
+    "anchor": "chronicle/08-no-bells.html#scene-7"
   },
-  "last_seen_doing": "Said tal to the holdfast's elder, from the nose and then from the belly; took stock of the little the company had; remembered a clan boy he killed at another ford; asked Rae what her grandmother would have laid down.",
-  "now": "Outside the holdfast gate at night by the watch's coals, with the elder waiting for the gift that must come before the ask.",
+  "last_seen_doing": "Gave his name at the holdfast gate, captain of the Ninth who rode into the Wend at Harrow Ford, before they could find it out; waited two nights and a day at the guest-fire outside the wall; offered his coat to a clan mother and was passed by; heard the price of the roof.",
+  "now": "At the guest-fire outside the holdfast gate, warm, knowing that a guest lays his blade down at the door in the morning.",
   "story_so_far": "Darrow held the mill bridge with a stick crosswise until the miller's fire stopped the walkers, said why first, and went two nights west on their trodden road, where Rae came after him unasked. At a crossroads stone white with frost he turned back with half a day in hand, and at the second fire told Rae why he will not kneel. Back with the column he told Hollis all of what he saw from the water, opened Elinor's letter on the road north, and read the ring in the marsh by lamplight with his bare hands until he understood the ford.",
   "quote": {
     "text": "I was never much good at it anyway.",
@@ -2560,6 +2560,12 @@
       "evidence": "These people owed him nothing. A grave, perhaps."
     },
     {
+      "fact": "He told the holdfast plainly that he was captain of the Ninth and rode into the Wend at Harrow Ford at their people.",
+      "chapter": "08",
+      "scene": "7",
+      "evidence": "At midsummer I rode into the Wend at Harrow Ford, at your people."
+    },
+    {
       "fact": "As a boy of eleven he had walked at a horse's head since before he could argue, the way a horse-breeder's son is raised in the Edgemoor hills.",
       "chapter": "tale01",
       "scene": "p1",
@@ -3246,6 +3252,10 @@
     {
       "chapter": "08",
       "scene": "6"
+    },
+    {
+      "chapter": "08",
+      "scene": "7"
     },
     {
       "chapter": "tale01",

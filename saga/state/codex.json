@@ -718,6 +718,13 @@
           "sources": [
             "ch08:s6"
           ]
+        },
+        {
+          "name": "The guest-fire",
+          "text": "A long fire the watch lays for strangers along the foot of a holdfast wall, outside the gate, under a lamp of its own; a guest at it is fed, watched, and not yet let in (Ch 8 Sc 7).",
+          "sources": [
+            "ch08:s7"
+          ]
         }
       ],
       "intro": ""
@@ -765,6 +772,13 @@
           "text": "The carters' song of the Holloway, sung to the ox-bell in fog so the cart is heard before it is met. Rae sings it at an ox's pace; she says every carter has a tune of their own for it, and that its first line was a saying before anybody sang it. *Salt goes up and the letters come down, / stone after stone out of Calden town, / and the road gives way to a cart with a bell, / and a cart with none has a tale to tell. / Salt goes up and the letters come down, / and the farms hear the bell before I come round, / and they come to the gate with their hands in their shawls, / and it's only salt, and that's all, that's all.* (Rae Thorne, on the box of her cart, Ch 5 Between)",
           "sources": [
             "ch05:between-5"
+          ]
+        },
+        {
+          "name": "The clans' ford-song",
+          "text": "Sung slow along the holdfast wall at dusk, with a turn in the middle that goes down where the ear expects it to go up. It is about the ford, Rae says, and there is red in it, over and over. Its tune is the Sixth's marching song, which the Sixth sings fast (Ch 8 Sc 7).",
+          "sources": [
+            "ch08:s7"
           ]
         }
       ],
@@ -1050,6 +1064,13 @@
           "text": "What they say on the coast, Rae Thorne told Darrow, of the people who pay for what a road knows; she carries for the one on the mill tracks (Ch 6 Between).",
           "sources": [
             "ch06:between-4"
+          ]
+        },
+        {
+          "name": "\"A kept blade at a door is the ask refused.\"",
+          "text": "The clans' law, as Rae's grandmother taught her: a guest lays his blade down at the door (Ch 8 Sc 7).",
+          "sources": [
+            "ch08:s7"
           ]
         }
       ],

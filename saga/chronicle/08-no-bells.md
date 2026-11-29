@@ -542,3 +542,98 @@ The old woman on the stool folded her hands in her lap and waited, with every fa
 1. **Give his name and what he is, said plainly before they can find it out: the captain of the Ninth, from the ford.**
 2. **Have Rae lay down the company's stores, the flour and the salt, and keep his own name for another day.**
 3. **Give the stick.**
+
+### Scene 7 — The Guest-Fire
+
+He stepped up to the coals at the holdfast gate, where the old woman on her stool could see all of him, and said it.
+
+"I'm Darrow of Edgemoor. I was captain of the Ninth Lance." He kept it plain; plain was all he had. "At midsummer I rode into the Wend at Harrow Ford, at your people. I'd have you have that from me, before you have it from anybody else."
+
+Rae put it into what words she had. He heard his own name in her mouth, and the Ninth, and then a word for the river that was not *Wend*, low, from the belly, that she did not say twice.
+
+The wall went quiet.
+
+It went quiet from the gate outward, the way a field goes quiet when a hawk comes over it. The children stopped counting and simply hung there. The watch stood with their spears. The young man behind the old woman's stool had put his hand on her shoulder. The cold came up through Darrow's boots out of the trodden snow and he let it come, and stood, and was looked at, and the snow came down between him and the wall and took its time.
+
+The old woman said something to the leader with the horn. He answered her with one word, and she nodded, as if he had told her what she had expected to hear.
+
+Then she spoke to Rae, slowly, and at some length.
+
+"She knows who you are," said Rae. "Since noon. The runner had it." A breath. "She said *tal*, and looked at you. Near as I have it, it was well given." Another. "And the guest-fire's ours tonight. Out here. The rest she'll think on."
+
+The young man lifted the old woman onto his back, and she put her arms round his neck, and he carried her in, and the gate shut.
+
+---
+
+They slept at the guest-fire, against the wall, outside the gate.
+
+The watch built it for them with their own wood, a long fire laid along the foot of the trunks so that the wall gave back its heat, under a lamp on a post of its own; and in the morning, when the gate stayed shut, they built it up again. All the next day the company sat in its warmth and waited, and was watched. Faces came and went along the top of the wall. Only those with a reason came out.
+
+The children had reasons. They brought food out at noon and again at dusk, three or four of them at a time with a pot between them and flat bread hot from a stone wrapped in a cloth, and set it down at the edge of the firelight, and stayed. What they wanted was the dog. Ash lay by the fire and let them come at her an inch at a time, the smallest of them in front, until one put out a hand and touched the wiry grey of her shoulder and pulled it back as if the dog were hot. Ash yawned. After that she was theirs, and they were hers, and she lay on her back in the snow with four of them scratching her belly and her splinted leg in the air, and looked at Darrow upside down, entirely without shame.
+
+At dusk the lamps along the wall were lit, one at a time, by a man going along the top with a taper, and the children on the wall counted them aloud as he went. Wren counted with them this time, in Vaelish, under their voices and not against them. They got to the end together. One of the children leaned down and said something to her, and Wren said, "Yes, all right, you win," and the child, who had no Vaelish, looked very pleased.
+
+Then somebody on the wall began to sing.
+
+It was the tune from the stream, slow, with the turn in the middle that went down where you expected it to go up, and other voices came in under it, men and women, until the whole length of the wall was singing it into the dark over their heads. Rae listened with her head on one side.
+
+"It's about the ford," she said. "There's red in it. Over and over."
+
+Hollis was sitting up against a cart-wheel with his leg out to the fire. He had gone still at the first line, as he had at the stream. Now he opened his mouth and sang under them, very low, in Vaelish, to the same tune.
+
+"*Sixty men and a mule went down to the river.*"
+
+He stopped there.
+
+"We marched to it," he said. "The Sixth. That's our song, that is. We sing it fast, and it's filthy, and there's forty verses." He looked up at the wall, at the lamps and the singing. "We sang it going into the water. That morning. I didn't know it had any other words."
+
+Up on the wall they sang it through to the end, slow, the way it had been made, and Hollis listened to all of it, and at the end he wiped his face with the heel of his hand, once, and said, "Orrin knew every verse."
+
+---
+
+The woman came out of the gate after dark, alone, carrying a child.
+
+She passed Darrow by. She stood at the edge of the firelight and looked along the company until she found Maelis, and went to her, and knelt down in the snow in front of her, and held the child out.
+
+It was a girl of four or five, wrapped in fur to the eyes. Her right hand lay outside the fur, and it was white to the wrist: not pale, white, the white of a candle, with the nails gone a dark bruised colour at the tips. The child did not cry. She looked at the hand as if it belonged to somebody else.
+
+Maelis took the hand and held it to the firelight, and turned it over, and pressed the ball of the thumb. Nothing came back into the white. She looked at the mother.
+
+"How long?"
+
+The mother held up three fingers.
+
+Maelis nodded. Then she unbuttoned her coat, and her shirt under it, and put the child's hand inside against her own bare ribs, under her arm, and closed her arm down on it, and pulled the coat round the both of them, and sat like that.
+
+Darrow had half got up. He had his own coat off his shoulders to give, and the mother's eyes were on Maelis's face. He put the coat back on and sat down again.
+
+It took a long time. The singing on the wall stopped. The fire settled. Maelis sat with her eyes shut and the child against her, still as a post, and the mother knelt in the snow and watched her keep still, and at the fire they spoke in murmurs. Somewhere along the wall a man of the watch came down with a fur over his arm and put it round Maelis's shoulders without a word, and went back up.
+
+At last Maelis opened her eyes.
+
+"Warmer," she said, to the mother, in Vaelish, and the mother had no Vaelish at all and understood it anyway, and put her face in her hands.
+
+She stayed at the Vaelmark's fire all night with her child asleep against the Mender's side, and watched the Mender's face, and Darrow, who could not sleep for being warm, watched the faces along the wall watching her stay.
+
+---
+
+Late, the leader with the horn came out of the gate and stood at the fire.
+
+He spoke to Rae, and Rae caught what she could, and then he showed her the rest. He pointed at the gate, and then at the sky where the dawn would be. He drew the long knife from his belt, and stooped, and laid it down on the snow at the foot of the gate, and straightened, and looked at the cart, where the oilcloth lay along the boards under the flour sack. Then he picked the knife up again and put it away, and went in.
+
+"Tomorrow the gate opens to a guest," said Rae. "And a guest lays his blade down at the door."
+
+Everybody looked at the oilcloth.
+
+"Then lay it down," said Maelis, without opening her eyes. "You don't carry a blade into a sickroom, and that's a sickroom in there, if I'm any judge."
+
+"Bells take that." Hollis was still at his wheel. "You told them who you are, Captain. Captain of the Ninth, at the ford, and they've sung us the song about it. And now you'll walk in among them with your hands empty and your back to every boy in there who had an uncle in that water?" He shook his head. "I've seen you with a sword in three fingers. I'll not see you without one in a hall that sings that."
+
+"Keep it, then," said Wren. "Keep it and sleep out here. They've given us a fire. A fire's not a door, but you can count it." She looked at the wall. "And a man who keeps his sword wakes up."
+
+Rae was lying down on his side of the fire, close, her back to his, the way the cold made people lie. She spoke without turning over.
+
+"A kept blade at a door is the ask refused," she said. "Gran said. They'd take it so." She was quiet a while. "Whatever you do with it, do it before they ask."
+
+> ⟦ THE RECKONING ⟧
+> Ember: Bright → Blazing

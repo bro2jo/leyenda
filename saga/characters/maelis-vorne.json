@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "08",
-    "scene": "6",
+    "scene": "7",
     "place": "the-thornwild",
-    "anchor": "chronicle/08-no-bells.html#scene-6"
+    "anchor": "chronicle/08-no-bells.html#scene-7"
   },
-  "last_seen_doing": "Untied the salt she keeps for wounds and offered it as the gift.",
-  "now": "By the coals outside the holdfast gate.",
+  "last_seen_doing": "Warmed a clan child's frost-white hand against her own ribs through the night until it was warmer; told him to lay the sword down.",
+  "now": "At the guest-fire with a clan mother and her child asleep against her.",
   "story_so_far": "Maelis set her price for his two nights west and kept the frost-held woman's wrist against her own skin every night until it came back whole. She made him sit on the cart-tail and looked at his foot before he spoke to anyone. At the ring, when he said the Grace was taken at the ford, she said yes, and held his frozen hands inside her coat.",
   "quote": {
     "text": "The slow way, Captain. Every time. Or I'll have Wren count your steps and read me the number at every bell.",
@@ -781,6 +781,18 @@
       "chapter": "08",
       "scene": "6",
       "evidence": "\"They'll have wounds,\" she said."
+    },
+    {
+      "fact": "She brought the warmth back into a clan child's hand, white to the wrist three nights, by holding it against her bare ribs.",
+      "chapter": "08",
+      "scene": "7",
+      "evidence": "\"Warmer,\" she said, to the mother"
+    },
+    {
+      "fact": "She would have him lay the sword down at the door.",
+      "chapter": "08",
+      "scene": "7",
+      "evidence": "\"Then lay it down,\" said Maelis"
     }
   ],
   "relationships": [
@@ -1193,6 +1205,10 @@
     {
       "chapter": "08",
       "scene": "6"
+    },
+    {
+      "chapter": "08",
+      "scene": "7"
     }
   ]
 }

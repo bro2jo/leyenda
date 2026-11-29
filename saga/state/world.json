@@ -53,11 +53,19 @@
         "2026-11-27"
       ],
       "written": "2026-11-28"
+    },
+    {
+      "scene": 7,
+      "title": "The Guest-Fire",
+      "covers": [
+        "2026-11-28"
+      ],
+      "written": "2026-11-29"
     }
   ],
   "location": {
     "place": "the-thornwild",
-    "detail": "outside the gate of a clan holdfast at night, by a basket of coals under the gate lamp",
+    "detail": "at the guest-fire outside the holdfast gate, against the wall, at night",
     "_about": "place is an id from saga/state/places.json; detail is a short phrase, where in the place he is (the site prints it after the place's name). Weather is season's, events are last_beat's"
   },
   "season": "deep winter at the Wend: snow over the river ice, and old forest beyond it",
@@ -67,10 +75,10 @@
     "_about": "on_the_page is what the site shows and must be supported by the chronicle; the GM's own summary lives in saga/state/_gm/plan.json (quest_summary). One job: the quest itself (who wants what, what stands in the way, the price), not the latest scene (last_beat) or what he is fighting (current_struggle)"
   },
   "current_struggle": "A watch he cannot see, and a door he has wronged without knowing it.",
-  "last_beat": "Rae told him the gift was his to give; the old woman on her stool folded her hands and waited, with every face on the wall waiting with her.",
+  "last_beat": "Told that a guest lays his blade down at the door, each of the company said what he should do; Rae, lying with her back to his, said: \"Whatever you do with it, do it before they ask.\"",
   "companions": {
     "maelis": {
-      "approval": 52,
+      "approval": 55,
       "present": true,
       "note": "has told him what she dared, and not where she learned it; the Confessor's eyes found her at the gate; she approved his name at the bars in her own coin"
     },
@@ -80,12 +88,12 @@
       "note": "second on the list, read at the bars; dry, and has told Darrow so; saw him move at his name, and called him Captain when he gave it"
     },
     "wren": {
-      "approval": 18,
+      "approval": 15,
       "present": true,
       "note": "afraid; hides it with numbers; ran for the bell on his word; made him promise to tell her first next time"
     },
     "rae": {
-      "approval": 59,
+      "approval": 62,
       "present": true,
       "note": "the carter of the last cart; came up the Steps with his letter in her shirt and calls him Darrow, not Ser, not Captain; her stake sits beside his on NOBODY in the kitchen's book, and he owes her an aye; goes down to her oxen at the winch-house and comes up when she is owing"
     },
@@ -301,6 +309,16 @@
       "date": "2026-11-26",
       "ledger": "c08.2",
       "by": "bearing"
+    },
+    {
+      "chapter": 8,
+      "scene": "6",
+      "kind": "micro",
+      "option": 1,
+      "text": "His name and what he is, said plainly as the first gift: the captain of the Ninth, from the ford, before they can find it out.",
+      "date": "2026-11-29",
+      "ledger": "c08.3",
+      "by": "darrow"
     }
   ],
   "inventory": [
@@ -384,5 +402,5 @@
     "06-the-weir": "At the noon bell on the frozen weir, the rider's footwork met a man who would not move; she lies on the ice, and the choice is his.",
     "07-the-far-bank": "At the ring in the frozen marsh Darrow read what the stones are for, Wren read the line he could not, and Maelis said yes."
   },
-  "last_updated": "2026-11-28"
+  "last_updated": "2026-11-29"
 }

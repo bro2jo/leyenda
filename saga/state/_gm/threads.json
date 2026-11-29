@@ -102,11 +102,12 @@
       "feeds": "Ilse, T5",
       "status": "open",
       "who_knows": "Darrow; the reader. He does not know her name. The watch's leader has heard of a Vaelmark knight hauled alive out of the ford by the collar, and mimed it at Darrow on the road (08:s5).",
-      "note": "he doesn't know her name",
+      "note": "08:s7: the holdfast's elder knew his name and the ford since noon; the clans' ford-song has red in it, over and over (Rae).",
       "on_page": [
         "00:I",
         "07:s1",
-        "08:s5"
+        "08:s5",
+        "08:s7"
       ]
     },
     {

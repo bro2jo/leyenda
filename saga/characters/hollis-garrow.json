@@ -34,12 +34,12 @@
   },
   "last_seen": {
     "chapter": "08",
-    "scene": "6",
+    "scene": "7",
     "place": "the-thornwild",
-    "anchor": "chronicle/08-no-bells.html#scene-6"
+    "anchor": "chronicle/08-no-bells.html#scene-7"
   },
-  "last_seen_doing": "Was counted as half a man by a child on the wall, and was delighted; told Darrow not to give the sword.",
-  "now": "On the tailboard outside the holdfast gate, gone still.",
+  "last_seen_doing": "Knew the clans' ford-song for the Sixth's marching tune and sang its first line under them; told the Captain not to go unarmed into a hall that sings it.",
+  "now": "Against a cart-wheel at the guest-fire.",
   "story_so_far": "Hollis captained the forty north while Darrow went west, and on the first night looked at last at the seal on the order he had carried since the ford. Quiet for days, he laid it on his knee at the fire and asked, sober, what the Captain saw from the water, and heard all of it with the jar in the third cart at his back. He read Aldric's last letter beside the seal, and crossed the ice to the ring on a spiked leg.",
   "quote": {
     "text": "I'm right about most things. Nobody pays me for it.",
@@ -982,6 +982,24 @@
       "chapter": "08",
       "scene": "6",
       "evidence": "\"Not the sword,\" Hollis said. \"Not here. Not to them.\""
+    },
+    {
+      "fact": "The clans' ford-song is sung to the Sixth's marching tune, which the Sixth sings fast.",
+      "chapter": "08",
+      "scene": "7",
+      "evidence": "\"We marched to it,\" he said. \"The Sixth. That's our song, that is."
+    },
+    {
+      "fact": "The Sixth sang it going into the water at Harrow Ford.",
+      "chapter": "08",
+      "scene": "7",
+      "evidence": "We sang it going into the water. That morning."
+    },
+    {
+      "fact": "He will not see the Captain go without a sword into a hall that sings about the ford.",
+      "chapter": "08",
+      "scene": "7",
+      "evidence": "I'll not see you without one in a hall that sings that."
     }
   ],
   "relationships": [
@@ -1462,6 +1480,10 @@
     {
       "chapter": "08",
       "scene": "6"
+    },
+    {
+      "chapter": "08",
+      "scene": "7"
     }
   ]
 }
