@@ -107,6 +107,7 @@ Anything named in the Chronicle that isn't already in `bible/` goes here the fir
 - **The holdfast at the valley's head** — A clan holdfast at the head of a valley in the Thornwild: a wall of whole trunks with the bark on, set upright and sharpened, higher than a mounted man; a lamp beside every door and a bigger one at the gate. Its old are carried out on the backs of the young (Ch 8 Sc 6).
 - **The guest-fire** — A long fire the watch lays for strangers along the foot of a holdfast wall, outside the gate, under a lamp of its own; a guest at it is fed, watched, and not yet let in (Ch 8 Sc 7).
 - **The door-warden** — The woman who keeps the long hall's door in the holdfast: grey hair cropped short, a scar along the jaw, two fingers of the left hand lost to frost; a guest lays his blade in her hands, and it is held, not taken, until he goes out at the gate (Ch 8 Climax).
+- **The long hall** — The biggest house in the holdfast: long and low, a fire down the middle on a hearth of flat stones, benches along both walls, a smoke-hole to the sky; the door-warden hangs a guest's blade on the wall inside its door among the hold's own, and the guest's place is the bench at the door end, in the draught (Ch 8 Choice).
 
 ## Songs and verses
 

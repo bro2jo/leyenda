@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "08",
-    "scene": "climax",
+    "scene": "choice",
     "place": "the-thornwild",
-    "anchor": "chronicle/08-no-bells.html#climax"
+    "anchor": "chronicle/08-no-bells.html#choice"
   },
-  "last_seen_doing": "Went in through the gate ahead of everyone among the holdfast's children.",
-  "now": "Somewhere inside the holdfast among its children.",
+  "last_seen_doing": "Lay at the hall's hearth among the hold's dogs and children.",
+  "now": "On her back at the hearth of the long hall among the children.",
   "story_so_far": "She ate a gift of bread at the clans' lamp and turned to face the trees before anyone; the watch named her a watcher and offered to keep her. The holdfast's children took her as their own, and she went in through its gate ahead of all of them.",
   "quote": null,
   "known_facts": [
@@ -366,6 +366,10 @@
     {
       "chapter": "08",
       "scene": "climax"
+    },
+    {
+      "chapter": "08",
+      "scene": "choice"
     }
   ]
 }

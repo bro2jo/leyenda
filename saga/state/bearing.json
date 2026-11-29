@@ -47,11 +47,11 @@
       }
     },
     "sworn_unsworn": {
-      "value": -3,
+      "value": -5,
       "left": "Sworn",
       "right": "Unsworn",
       "moved": {
-        "left": 5,
+        "left": 7,
         "right": 2
       },
       "rungs": {
@@ -281,6 +281,12 @@
       "date": "2026-11-29",
       "axis": "candor_guile",
       "delta": 0
+    },
+    {
+      "why": "c08.4",
+      "date": "2026-11-29",
+      "axis": "sworn_unsworn",
+      "delta": -2
     }
   ],
   "ladder": {

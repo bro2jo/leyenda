@@ -33,12 +33,12 @@
   },
   "last_seen": {
     "chapter": "08",
-    "scene": "climax",
+    "scene": "choice",
     "place": "the-thornwild",
-    "anchor": "chronicle/08-no-bells.html#climax"
+    "anchor": "chronicle/08-no-bells.html#choice"
   },
-  "last_seen_doing": "Kept the intervals of Hollis's cursing at dawn; held Darrow's sleeve at the door and urged him to keep the sword and sleep outside.",
-  "now": "In the holdfast's yard at Darrow's sleeve.",
+  "last_seen_doing": "Said the sword was the one thing they had that the hold feared, and that she would hold him to having it back at the gate.",
+  "now": "In the holdfast's long hall.",
   "story_so_far": "She ruled off the column for bells, counted lamps instead, and counted the holdfast's children back across the top of their wall until they were counting together. She asked what was in the trees and was told not at night, and after the burned clearing stopped counting for an afternoon. At the hall's door she held his sleeve and told him to keep the sword.",
   "quote": {
     "text": "Next time you mean to be brave, tell me first. So I don't run.",
@@ -925,6 +925,12 @@
       "chapter": "08",
       "scene": "climax",
       "evidence": "\"You could just not,\" she said"
+    },
+    {
+      "fact": "She will hold him to getting the sword back at the gate.",
+      "chapter": "08",
+      "scene": "choice",
+      "evidence": "\"Then I'll hold you to her,\" said Wren"
     }
   ],
   "relationships": [
@@ -1354,6 +1360,10 @@
     {
       "chapter": "08",
       "scene": "climax"
+    },
+    {
+      "chapter": "08",
+      "scene": "choice"
     }
   ]
 }

@@ -34,12 +34,12 @@
   },
   "last_seen": {
     "chapter": "08",
-    "scene": "climax",
+    "scene": "choice",
     "place": "the-thornwild",
-    "anchor": "chronicle/08-no-bells.html#climax"
+    "anchor": "chronicle/08-no-bells.html#choice"
   },
-  "last_seen_doing": "Cursed the cold and the gate through the dawn; came off the tailboard when Darrow was struck and was stopped by Maelis's voice; said only Captain at the door.",
-  "now": "On the cart in the holdfast's yard, under guard.",
+  "last_seen_doing": "Got down by himself, looked at the sword on the wall, swore that their word had better be worth it, and went in; sat beside the Captain at the door end.",
+  "now": "On the guest's bench beside Darrow, by the door.",
   "story_so_far": "He rode the tailboard as luggage with opinions, held a lamp behind the cart while something followed them up the stream, and shouted at the Captain to run on. On the holdfast's wall the clans sang a slow song about the ford to the tune the Sixth marched into the water singing, and he sang one line of it and grieved Orrin in another. He would not see the Captain walk unarmed into a hall that sings it.",
   "quote": {
     "text": "I'm right about most things. Nobody pays me for it.",
@@ -1006,6 +1006,12 @@
       "chapter": "08",
       "scene": "climax",
       "evidence": "Maelis say *Hollis* in a voice that stopped him where he was"
+    },
+    {
+      "fact": "He did not approve of the sword being laid down, and said so.",
+      "chapter": "08",
+      "scene": "choice",
+      "evidence": "\"Their word,\" he said, \"had better be worth a fucking sword, Captain.\""
     }
   ],
   "relationships": [
@@ -1494,6 +1500,10 @@
     {
       "chapter": "08",
       "scene": "climax"
+    },
+    {
+      "chapter": "08",
+      "scene": "choice"
     }
   ]
 }

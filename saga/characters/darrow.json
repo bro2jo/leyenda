@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "08",
-    "scene": "climax",
+    "scene": "choice",
     "place": "the-thornwild",
-    "anchor": "chronicle/08-no-bells.html#climax"
+    "anchor": "chronicle/08-no-bells.html#choice"
   },
-  "last_seen_doing": "Stood the dawn cold at the gate; walked into the holdfast under guard and let the hold look at him; took a woman's fist in the mouth and stood still; read the door-warden; was fed in the yard; stood before the hall door with the warden's hands held out for his sword.",
-  "now": "In the holdfast's yard before the long hall, under guard, with a split lip and a loose tooth, the door-warden's hands held out for his blade.",
+  "last_seen_doing": "Unwrapped Patience and laid it in the door-warden's hands as a guest; went into the long hall and sat in the guest's place by the door.",
+  "now": "On the guest's bench by the door of the holdfast's long hall, empty-handed, his sword on the wall inside the door.",
   "story_so_far": "Over the Wend and into a forest with no bells, he let Rae choose the road and then found it was the dark's own. He ran for the first time in earnest, found himself ahead of everyone, and dropped back to run last beside Hollis. Turned back by the clans' watch and carried instead by Rae's grandmother's name, he gave the holdfast his own at its gate: captain of the Ninth, from the ford. He was struck in the mouth for it, stood still, was fed anyway, and stands now before the hall's door with the door-warden's hands held out for his sword.",
   "quote": {
     "text": "I was never much good at it anyway.",
@@ -2578,6 +2578,18 @@
       "evidence": "A blade laid down at this door was not surrendered. It was held."
     },
     {
+      "fact": "He laid his sword Patience in the door-warden's hands at the holdfast door, and she hung it on the wall inside among the hold's own.",
+      "chapter": "08",
+      "scene": "choice",
+      "evidence": "and turned and hung it on the wall inside the door, on two pegs, among the hold's own"
+    },
+    {
+      "fact": "A clan youth in the hall looked at his empty hands and at the sword on the wall, and smiled.",
+      "chapter": "08",
+      "scene": "choice",
+      "evidence": "and smiled, which Darrow did not like at all"
+    },
+    {
       "fact": "As a boy of eleven he had walked at a horse's head since before he could argue, the way a horse-breeder's son is raised in the Edgemoor hills.",
       "chapter": "tale01",
       "scene": "p1",
@@ -3272,6 +3284,10 @@
     {
       "chapter": "08",
       "scene": "climax"
+    },
+    {
+      "chapter": "08",
+      "scene": "choice"
     },
     {
       "chapter": "tale01",

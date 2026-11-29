@@ -720,3 +720,57 @@ His lip had begun to swell. He could taste the blood still. He stood in the yard
 1. **Give up his sword at the door, laid down as a guest lays down a blade.** *(Maelis approves; Hollis does not.)*
 2. **Keep it, and stand outside the wall, owing them nothing.** *(Wren approves; Rae does not.)*
 3. **Claim the hearth as kin: say Oddny of Haskel's name himself, and ask the roof for her granddaughter's road-company.** *(Wren approves; Maelis does not; Rae would pay for it, and say so once.)*
+
+### Choice — Patience
+
+He unwrapped it himself.
+
+Rae brought it off the cart from under the flour sack, where it had ridden since the river, and put it in his hands still in its oilcloth, and stepped back. He had the cloth off it in the yard with the whole hold watching: the plain old blade, dull, and near the hilt the one word cut in the steel that he had laughed at on the mountain, the first time Maelis put it in his hands. *Patience.* It had stopped being funny somewhere on the road.
+
+He took it by the blade below the guard, in his good hand, and held the hilt out to her.
+
+The door-warden took it in both of hers, the whole one and the short one. She looked at the blade, and at the word, which meant nothing to her, and then at him over it for the length of a breath. Then she said something to the yard, not loud, and turned and hung it on the wall inside the door, on two pegs, among the hold's own: boar spears, long knives, a felling axe, a bow without its string. The lamp beside the door lit it there. She stood aside out of the frame.
+
+Around the company the spears came up together, points to the sky, and the watch stepped back from them a pace.
+
+"Good," said Maelis.
+
+That was all of it; but she said it looking at him and not at the knee, and he could not remember the last time she had.
+
+Hollis got down off the tailboard by himself, the slow way, onto the beech leg and its spike, and came past him toward the door, and stopped there under the lamp and looked up at the sword on the wall a long while.
+
+"Their word," he said, "had better be worth a fucking sword, Captain."
+
+He did not wait for an answer. He went in.
+
+Wren had let go of his sleeve. She stood with her ledger shut against her chest and her mouth tight, and she did not write anything.
+
+"That was the one thing we had," she said, "that any of them were frightened of." She looked at him. "You weren't wrong. I counted it, and it's gone, and I'll want it back."
+
+"At the gate," said Darrow. "The morning we go out."
+
+"You read that off her."
+
+"I did."
+
+"Then I'll hold you to her," said Wren, and went in after Hollis.
+
+Rae came last. She put her hand flat between his shoulders as she passed, palm open, the way she had laid it on the loaf at the second lamp, and kept it there for a step, and took it away, and went in.
+
+---
+
+The hall was warm.
+
+It hit him in the doorway like a hand: a long fire down the middle of the floor on a hearth of flat stones, and the smoke going up through a hole in the roof into the day, and benches along both walls, and the smell of woodsmoke and wet fur and a pot on the fire. Dogs lay along the hearth. Ash lay among them, on her back, with three children leaning on her, and lifted her head to see who had come in, and saw, and put her head down again.
+
+The old woman sat on a bench at the hearth's far end with a fur over her knees. She lifted one hand, palm up, toward the company, and said a word, and the people along the benches moved up without being asked and made room.
+
+The room they made was at the door end, where the draught came in under the leather curtain, as far from the fire as the hall went. Rae looked at it and then at Darrow, and he understood it was the guest's place: the one you are given before any other.
+
+He sat down in it.
+
+Across the hearth, among the young men on the far bench, one of them was looking at his hands. A lad of seventeen or so, with the fuzz of a first beard and a long knife at his belt, who looked at Darrow's empty hands on his knees, and then up at the wall by the door where the sword hung, and then back again; and smiled, which Darrow did not like at all.
+
+Hollis lowered himself onto the bench beside him with a grunt, and set the beech leg out straight toward a fire he could not feel from here, and looked down the length of the hall to the hearth, where the dog lay in the warm among the children with her legs in the air.
+
+"Second to the dog," he said. "Still."

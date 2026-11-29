@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "08",
-    "scene": "climax",
+    "scene": "choice",
     "place": "the-thornwild",
-    "anchor": "chronicle/08-no-bells.html#climax"
+    "anchor": "chronicle/08-no-bells.html#choice"
   },
-  "last_seen_doing": "Stopped Hollis with his name; looked into Darrow's mouth and told him the tooth would set; watched the door-warden's frost-shortened hand.",
-  "now": "At the cart's tail in the holdfast's yard, with the clan child she warmed beside her.",
+  "last_seen_doing": "Said good when he laid the sword down, looking at him and not the knee.",
+  "now": "In the holdfast's long hall.",
   "story_so_far": "She checked his foot every night and his knee after the run, in front of strangers. She offered the salt she keeps for wounds at the holdfast's gate, and in the night held a clan child's frost-white hand against her own ribs until it was warmer; the mother stayed all night to watch, and in the morning spoke for the company. She would have him lay the sword down.",
   "quote": {
     "text": "The slow way, Captain. Every time. Or I'll have Wren count your steps and read me the number at every bell.",
@@ -799,6 +799,12 @@
       "chapter": "08",
       "scene": "climax",
       "evidence": "her mother came with her, and said something to the door-warden at the hall's door, loud enough for the yard"
+    },
+    {
+      "fact": "She approved his laying the sword down, and said so looking at him.",
+      "chapter": "08",
+      "scene": "choice",
+      "evidence": "\"Good,\" said Maelis."
     }
   ],
   "relationships": [
@@ -1219,6 +1225,10 @@
     {
       "chapter": "08",
       "scene": "climax"
+    },
+    {
+      "chapter": "08",
+      "scene": "choice"
     }
   ]
 }

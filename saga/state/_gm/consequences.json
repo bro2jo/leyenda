@@ -2601,6 +2601,57 @@
         "The company's stores, the flour and the salt, laid down by the carter's hand, and his own name left for another day.",
         "The stick."
       ]
+    },
+    {
+      "id": "c08.4",
+      "made": {
+        "chapter": 8,
+        "scene": "climax",
+        "date": "2026-11-29"
+      },
+      "chose": "At the holdfast door, laid his sword in the door-warden's hands as a guest lays down a blade, his name already given, his lip still bleeding from a woman of the hold.",
+      "now": {
+        "approval": {
+          "maelis": 10,
+          "rae": 5,
+          "hollis": -6,
+          "wren": -5
+        },
+        "bearing": {
+          "sworn": 2
+        },
+        "flags": {
+          "sword_yielded": true
+        }
+      },
+      "due": [
+        {
+          "id": "c08.4a",
+          "when": "later",
+          "at": "later",
+          "weight": "scene",
+          "what": "Inside the hold he is what they say he is, with empty hands: the first clan youth who wants to try the Vaelmark captain finds him without a blade, and he must answer it some other way.",
+          "fits": "flags.sword_yielded",
+          "priority": 3,
+          "status": "pending",
+          "offered": 1,
+          "offered_at": [
+            "ch08:choice"
+          ]
+        },
+        {
+          "id": "c08.4b",
+          "when": "ch09",
+          "at": "ch09",
+          "weight": "scene",
+          "what": "Downstream of `sword_yielded` (b3.1): open what follows the way the arc's Downstream line for this choice says (`saga.py arc b3.1`); fire where it is honoured, void with a reason if the story made it moot",
+          "status": "pending"
+        }
+      ],
+      "declined": [
+        "Keep it, and stand outside the wall, owing them nothing.",
+        "Claim the hearth as kin: say Oddny of Haskel's name himself, and ask the roof for her granddaughter's road-company."
+      ]
     }
   ],
   "rules": [
