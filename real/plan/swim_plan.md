@@ -50,7 +50,7 @@ The default order, with his own targets. The session that is actually due is alw
 
 **Three times a week** (his call, 11/28; his notes said five), handled like the morning check: `today` lists it under *Still open* until the week (Sunday to Saturday) has its three, and a fourth is fine and pays nothing more. It is his notes' routine made to follow the ladder like the pool session does: **the drills of the milestones that are ready** (a drill several of them share is done once; up to three), then picturing a calm float and a calm resurfacing for two minutes. The day before a pool visit, read the session. The routine for now: `python3 engine/darrow.py swim home`, or §12 below. **The video is off for now** (his call, 11/27).
 
-- **Stage 1 at home is one drill in the bath: the calm float and the sink.** Lie back into a float with the ears under, a few slow breaths, then hum and let the whole face go under, a count longer each round. It trains going under without the hands, the slow nose exhale, coming up calm, ears in the water and the feel of the float at once, and it trains them face up, where water runs into the nose most easily. It is his own change of the notes' "reserve full submersion for the pool" (11/27): he is already at ease face under in the tub. No bath that day: the shower, face into the spray, humming.
+- **Stage 1 at home is one drill in the bath: the sink with the hum, then the calm float.** It starts face down, which is less frightening (his way, 11/29): hum and lower the whole face under, a count longer each round. Once 6 counts face down is easy on two days running, it moves to his back: lie back into a float with the ears under, a few slow breaths, then hum and let the whole face go under. It trains going under without the hands, the slow nose exhale, coming up calm, ears in the water and the feel of the float at once, and on his back it trains them face up, where water runs into the nose most easily: the position a back float needs. It is his own change of the notes' "reserve full submersion for the pool" (11/27): he is already at ease face under in the tub. No bath that day: the shower, face into the spray, humming.
 - Then the floor and the bed carry stage 2's shapes (the way up, the float's balance, the roll, the kick); stage 3 is sculling and breathing pace; stage 4 is picturing it.
 - On a short day, the first drill is the routine.
 - Logged as one row a day (`session=home`, `skill=breath`). It is practice, not a test: milestones are judged in the pool.
@@ -148,7 +148,7 @@ Stop on a good one. A milestone is recorded the day it happens: tell me what you
 ### The home routine now
 
 Home routine · about 8 minutes, 3 times a week · log it as one row (`session=home`, `skill=breath`)
-1. The calm float and the sink (bath), 6 min (toward: Submerge my head without pinching my nose; Exhale gently through my nose underwater; Feel comfortable with my ears underwater; Float on my back with assistance): Lie back in a full tub until your ears are under and the water takes the weight of your head: arms loose, hands resting on your belly, eyes on the ceiling. Take three slow breaths there, in fully so you feel your chest lift, then half out so you feel yourself settle. That is the float. Then start the hum and let your head sink until your nose and your whole face are under. Count 3, come up slowly, let the water run off, and only then breathe in. 6 to 8 rounds, a count longer each round, toward 6. Face up is where water runs into the nose most easily, which is why the hum starts before your nose goes under and keeps going until it is out. Every second under is a breath out, never a hold: stop the round the moment the air runs low, and stop for the day if you feel light-headed. No bath that day: the shower, face straight into the spray with your hands down, humming, for 3 minutes.
+1. The sink with the hum, then the calm float (bath), 6 min (toward: Submerge my head without pinching my nose; Exhale gently through my nose underwater; Feel comfortable with my ears underwater; Float on my back with assistance): Start face down, which is less frightening (his way, 11/29): kneel or sit and lean forward, or lie on your front, hands resting on the tub floor, never on your nose. Take one normal breath in through the mouth, start the hum, and lower your face until your nose and whole face are under. Count 3, come up slowly still humming until your nose is out, let the water run off, and only then breathe in. 6 to 8 rounds, a count longer each round, toward 6. Once 6 counts face down is easy on two days running, move to your back: lie back in a full tub until your ears are under and the water takes the weight of your head, hands on your belly, three slow breaths (in fully so your chest lifts, half out so you settle: that is the float), then the same rounds, sinking face up. Face up is where water runs into the nose most easily, which is why the hum starts before your nose goes under; it is the position a back float needs. Every second under is a breath out, never a hold: stop the round the moment the air runs low, and stop for the day if you feel light-headed. Kneeling on the left: to comfort, never pushed (PT 16). No bath that day: the shower, face straight into the spray with your hands down, humming, for 3 minutes.
 2. Picture it, 2 min: a calm float and a calm resurfacing, as clearly as you can.
 The day before a pool visit, read the session (`swim next`).
 
@@ -163,7 +163,7 @@ The day before a pool visit, read the session (`swim next`).
 - Work 3. Eyes in, goggles on: hum, lower until the goggles are under, look at your own hands for a slow count of 3, come up. 5 times.
 - Work 4. All the way: hum, sink until the top of your head is wet, count 3, stand. Three in a row with your hands on your thighs is the milestone.
 - If stuck: Water up the nose means the breath out stopped or the chin tipped back: tuck the chin a little, hum louder, and come up before the air runs out, never after. A nose clip for a visit or two is a fair bridge for every other block; take it off for this one.
-- At home: The calm float and the sink (bath) (below)
+- At home: The sink with the hum, then the calm float (bath) (below)
 
 **[ ] Exhale gently through my nose underwater** · `nose_exhale` · ready
 - Judged: a slow, steady stream of bubbles through the nose for about five seconds, three times in one visit (no forceful humming).
@@ -171,7 +171,7 @@ The day before a pool visit, read the session (`swim next`).
 - Work 2. One long 'mmmm' under water on one breath. If the bubbles come out in a burst, you pushed: start again, quieter.
 - Work 3. Bobs: under with bubbles, up for one easy breath in through the mouth, straight back under. 5 in a row, then 10. This rhythm is the one that will look after you in deep water.
 - If stuck: Running out of air in two seconds means you are blowing, not leaking. Add one second to the stream each visit. The shower is where this gets easy: the same hum with the spray on your face.
-- At home: The calm float and the sink (bath) (below)
+- At home: The sink with the hum, then the calm float (bath) (below)
 
 **[ ] Resurface calmly** · `calm_surface` · after: Submerge my head without pinching my nose
 - Judged: up from a full submersion with no gasp, no grab for the wall and no rush to wipe the face, three times in one visit.
@@ -179,7 +179,7 @@ The day before a pool visit, read the session (`swim next`).
 - Work 2. Finish the breath out as your mouth clears the surface, so that the first thing you do in the air is breathe in.
 - Work 3. Say one calm word out loud after each one before you do anything else. Three in a row is the milestone.
 - If stuck: Coming up with a gasp means you stayed down too long: cut the time under to a count of 2 and build back up. Coming up calm matters more than staying down long.
-- At home: The calm float and the sink (bath) (below)
+- At home: The sink with the hum, then the calm float (bath) (below)
 
 **[ ] Feel comfortable with my ears underwater** · `ears_under` · ready
 - Judged: ears under for about 30 seconds while breathing normally (a supported back float counts), and his own word that it felt fine.
@@ -187,7 +187,7 @@ The day before a pool visit, read the session (`swim next`).
 - Work 2. The cradle: your buddy stands behind you with a hand under the back of your head. Lean back until your ears are under, eyes on the ceiling, feet still on the bottom. 3 times, 10 seconds each.
 - Work 3. The same with the hand between your shoulder blades and your feet off the bottom. Work up to 30 seconds of ordinary breathing.
 - If stuck: If the feeling of water in your ears is the whole problem, wear earplugs and move on. A tight neck means you are holding your head up: let the water take its weight.
-- At home: The calm float and the sink (bath) (below)
+- At home: The sink with the hum, then the calm float (bath) (below)
 
 
 #### Stage 2 — Floating and swimming
@@ -198,7 +198,7 @@ The day before a pool visit, read the session (`swim next`).
 - Work 2. Breathe low and slow. A full breath lifts you; let half of it out, feel yourself settle, fill again. 15 seconds with the hand there is the milestone.
 - Work 3. Then the hand becomes two fingers, then hovers under you without touching. Ask not to be told when it lets go.
 - If stuck: Legs that drop are normal for lean, muscular legs: let them hang, or add a small slow kick from the hips. A float with the legs low and the face dry is a float. With no buddy that day, a noodle under your knees or a kickboard hugged to your chest stands in.
-- At home: The calm float and the sink (bath) (below)
+- At home: The sink with the hum, then the calm float (bath) (below)
 
 **[ ] Recover from floating to standing** · `float_to_stand` · after: Submerge my head without pinching my nose
 - Judged: from a back float and from a front float, feet back under him and standing with no help, three times each.
@@ -345,7 +345,7 @@ The day before a pool visit, read the session (`swim next`).
 
 #### The home drills
 
-- **The calm float and the sink (bath)**, 6 min: Lie back in a full tub until your ears are under and the water takes the weight of your head: arms loose, hands resting on your belly, eyes on the ceiling. Take three slow breaths there, in fully so you feel your chest lift, then half out so you feel yourself settle. That is the float. Then start the hum and let your head sink until your nose and your whole face are under. Count 3, come up slowly, let the water run off, and only then breathe in. 6 to 8 rounds, a count longer each round, toward 6. Face up is where water runs into the nose most easily, which is why the hum starts before your nose goes under and keeps going until it is out. Every second under is a breath out, never a hold: stop the round the moment the air runs low, and stop for the day if you feel light-headed. No bath that day: the shower, face straight into the spray with your hands down, humming, for 3 minutes.
+- **The sink with the hum, then the calm float (bath)**, 6 min: Start face down, which is less frightening (his way, 11/29): kneel or sit and lean forward, or lie on your front, hands resting on the tub floor, never on your nose. Take one normal breath in through the mouth, start the hum, and lower your face until your nose and whole face are under. Count 3, come up slowly still humming until your nose is out, let the water run off, and only then breathe in. 6 to 8 rounds, a count longer each round, toward 6. Once 6 counts face down is easy on two days running, move to your back: lie back in a full tub until your ears are under and the water takes the weight of your head, hands on your belly, three slow breaths (in fully so your chest lifts, half out so you settle: that is the float), then the same rounds, sinking face up. Face up is where water runs into the nose most easily, which is why the hum starts before your nose goes under; it is the position a back float needs. Every second under is a breath out, never a hold: stop the round the moment the air runs low, and stop for the day if you feel light-headed. Kneeling on the left: to comfort, never pushed (PT 16). No bath that day: the shower, face straight into the spray with your hands down, humming, for 3 minutes.
 - **The way up from a float (floor)**, 2 min: On your back on the floor or the bed: knees to your chest, chin down, both hands scoop forward, roll up to sitting. 5 slow ones. Then face down: knees under you, hands press, head up last. 5 more.
 - **The float's balance (floor)**, 2 min: Lie in the float shape (arms wide, palms up, chin a little up, neck loose). Sweep your arms overhead and back to your sides and feel where your weight goes; finish with small sculling circles of the hands by your hips. In the bath, the same shape after the float rounds.
 - **The roll (bed or carpet)**, 2 min: Log rolls from your front to your back, head kept in line with your shoulders, eyes following the shoulder, chin up last. 5 each way.
