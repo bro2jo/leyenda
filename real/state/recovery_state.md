@@ -5,7 +5,7 @@
 - **Program set:** Thu 2026-11-19, a mid-week rewrite on his request, after **Knot IV (Mon 11/16: the surgeon and the PT cleared the running gate, PT 15)** and the trainer's new week (11/19). **Phase 5, Return to Running:** the walk-jog progression on the high days · the knee sessions at the master plan's running-phase doses · the upper sessions merged with the trainer's exercises and moved onto the high days · zone 2 and throwing on the low days.
 - **What this rewrite moved:** §1 (calendar, the trainer) · §3 (the Phase 5 exit is the gate) · §5 (PT 15; the trainer's part) · §6 (the week's shape, next week, the calendar, running, Session A's Phase 5 doses, conditioning) · §7 (placement, the merged upper sessions) · §9–10. The checks were simplified on 11/16 and 11/17 (Working Rules): the morning check is the swelling grade, the full check on Sundays.
 - **Supersedes:** `real/state/archive/recovery_state_2026-10-18.md` (Phase 4: its gate tables, its week-by-week revisions).
-- **Last reviewed:** Sun 11/22 checkpoint (`real/checkpoints/2026-11-22.md`): the program stands; §6's week is his plan of 11/22 (the clinic days high with the uppers, zone 2 Tue and Thu, intervals Fri, Session B Sat, an hour's walk or ride Sun); Monday's upper is A (Thursday's was not logged); the sport stage is Phase 5 (§7).
+- **Last reviewed:** Sun 11/29 checkpoint (`real/checkpoints/2026-11-29.md`): the program stands; §6's week is the calendar's week of 11/29 (Mon PTA and Thu PT with the walk-jog and the uppers, zone 2 Tue and Wed, intervals Fri, the home knee session Sat); last week's Session B and both uppers were not logged, so Saturday is B unless 11/28's ran, and Monday's upper is A unless 11/23's ran; the swim program starts 11/29; the sport stage is Phase 5 (§7).
 - **Next:** the Sun 11/29 checkpoint (the sport plan's month check is still owed).
 - **Source priority:** latest PT/surgeon instruction (`pt_notes.md`) → rehab master plan → this file and the Working Rules → Whole-Athlete Add-On → sport plan → logs → general ACL knowledge.
 
@@ -54,12 +54,12 @@
 
 | Criterion | Status | Evidence / next step |
 |---|---|---|
-| Running progression well tolerated | **Starting** | Session 1 Thu 11/19; ten sessions, then continuous easy running (§6, Running) |
-| No pain or effusion after running | — | Each run is judged by the next morning |
+| Running progression well tolerated | **In progress** | Three clinic runs (11/19, 11/23, 11/25), each next morning 0; the home walk-jog held at session 1 while the clinic jogs him; ten sessions, then continuous easy running (§6, Running) |
+| No pain or effusion after running | **Clean so far (3 of 3)** | Each run is judged by the next morning |
 | Full ROM maintained | **Holding** | Extension matches the right, flexion 149° (11/10); the Sunday check watches it |
 | Quad LSI ~≥85% | **Met on the last number: 90.4% (10/17)** | The formal retest's date is open (§5); ask for a body-weight-normalized number too (the right is 7.8% under its own pre-op) |
-| Basic hop and landing work tolerated | **In progress** | Home: box drop-down, single-leg pogos, short decels from Sat 11/21 (§6, Impact) |
-| Good single-leg control | **Watched** | The Sunday squat test (10 of 10 on 11/8; the left's ascent not yet smooth); the hip drop on the step-down |
+| Basic hop and landing work tolerated | **In progress: tolerated at the clinic** | The clinic now runs it twice a week (PT 17–18: 12" box jumps 2 × 10, 12" single-leg decel drops, a 6" single-leg drop on the left, Bulgarian split-squat jumps 2 × 10, big pogos), every next morning 0; the home impact block (§6, Impact) has not started (Session B not run since 10/30) |
+| Good single-leg control | **Watched; improving with feedback** | PT 18 (11/25): squat and jump symmetry improved with cues on the force plates (no numbers); the Sunday squat test (10 of 10 on 11/8; the left's ascent not yet smooth); the hip drop on the step-down |
 
 **Also for Knot V (`config.json → knot_gates`):** running tolerated · quad ~≥85% · hop ~≥85% (unmeasured: a clinic hop test) · no meaningful effusion · good landing and single-leg force absorption. By the plan's calendar Phase 6 is months 4–6, about Thu 12/24 at the earliest; the criteria decide.
 
@@ -131,6 +131,7 @@
 15. **The trainer's all-fours hold: answered Thu 11/19 (Cody): OK.** Still open from it: which kinds of the trainer's exercises should come to the clinic first as his program grows (crawling, lunging, jumping, rotation on a planted foot).
 16. **The stiff landing on the left with jogging (PT 16, 11/19):** what to change (a cue, a drill, cadence, the surface), and what "normal" looks like before the walk-jog moves past session 1.
 17. **The pool: answered Fri 11/27 (relayed): "anything in water is okay"** (`pt_notes.md`, 2026-11-27). Every kick, push-offs and deep-water entries; the plan keeps its own care for the deck and the first visits (`doc swim 6`).
+18. **The home knee session (added 11/29, for Nick 12/3):** Session B has not run on a Saturday since 10/30 (four times), while the clinic now runs the impact work twice a week (12" box jumps, single-leg decel drops, split-squat jumps). Does the home session still need its full impact block, or should it be the strength parts (the RDL, the hip thrust, the calf, the curl, the isometrics) on a day that holds? And **the force-plate numbers** from 11/23 and 11/25.
 
 ---
 
@@ -145,30 +146,28 @@
 - **Upper A and B alternate regardless of day, at least 2 days apart.** On the home knee session's day the upper session is optional and comes later in the day, after the knee work.
 - **A long high day is cut from the upper session first** (§7, the cut order); the clinic, the knee session's minimum and a due walk-jog are never the cut.
 
-### This week (Sun 11/22 → Sat 11/28) · Block 1 repeats · his plan of Sun 11/22
+### This week (Sun 11/29 → Sat 12/5) · Block 1 repeats · the calendar's week
 
-Last week in one line: high days 2 of 3 (Mon PT 15, Thu PT 16; Sat Session B not run, the third time since 10/30); mornings 0 all seven days; floor 7/7; the run was the clinic's jog Thu 11/19 (stiff landing on the left); upper 0 logged (Thu's merged A not logged); conditioning 3 of 3, 100 min (Tue 40 · Wed 45 · Sat the trainer's intervals, 3 × 3 min on / 2 off, ~15 min, moved from Fri); throwing 1 of 2 (Wed); weight 163.1 avg, +0.4 (`real/checkpoints/2026-11-22.md`).
+Last week in one line: high days 2 of 3 logged (Mon PT 17, Wed PT 18; **Sat Session B not logged**, the fourth Saturday since 10/30); mornings 0 all seven days; floor 7/7; both runs were the clinic's (Mon the cord run 3 × 50 ft, Wed 6 laps of ~50 m); upper 0 of 2 logged; conditioning 1 of 4 (Fri the trainer's intervals, 24 min); throwing 0 of 2; weight 165.2 avg, +2.2, in a holiday week (`real/checkpoints/2026-11-29.md`).
 
 | Day | Plan |
 |---|---|
-| Sun 11/22 | **Low:** walking or the bike for an hour, with breath holds (his plan) · the full check, the weigh-in, the squat test → checkpoint |
-| Mon 11/23 | **High: PTA** → **walk-jog session 1** (walk 5 / jog 1 × 5), after the clinic and if the mornings since Friday are clean; the left's landing is the thing to watch (PT 16); if the clinic jogs him, that is the day's run → **Upper A** (§7, the merged session: A, because Thursday's A was not logged; if it ran, this is B) |
-| Tue 11/24 | **Low: zone 2, 50 min** · throwing, short (carried over from the earlier plan; his to cut) |
-| Wed 11/25 | **High: PTA** → **walk-jog session 2** (session 1 repeated in its dose), if Tuesday's morning was clean and Monday's landing looked normal → **Upper B** (§7) |
-| Thu 11/26 | **Low (Thanksgiving): zone 2, 50 min** |
-| Fri 11/27 | **Low: the trainer's aerobic power intervals, 4 × 3 min** (last week 3 × 3 on / 2 off) · throwing, the long session (moved from Saturday, now a high day; his to cut) |
-| Sat 11/28 | **High:** breath holds → **Session B** (§6, its doses and the impact block: box drop-down 12" × 2 × 8, single-leg pogos, the short decels; ~95 min) — **B, not A:** B has not run since 10/30, and the sessions alternate regardless of day (Working Rules); A at its Phase 5 doses comes next |
+| Sun 11/29 | **Rest** · the full check, the weigh-in, the squat test (filmed) → checkpoint · **the swim program starts:** the home routine (`swim home`), three times this week |
+| Mon 11/30 | **High: PTA (Cody)** → **walk-jog session 1** (walk 5 / jog 1 × 5) after the clinic, if Sunday's morning is clean and the clinic does not jog him (if it does, that is the day's run) → **Upper A** (§7; B if Mon 11/23's A ran and was not logged) |
+| Tue 12/1 | **Low: zone 2, 50 min** · throwing, short (his to cut) |
+| Wed 12/2 | **Low: zone 2, 50 min** · a candidate day for the first pool visit (low days and Sundays only) |
+| Thu 12/3 | **High: PT (Nick)** → **walk-jog** (session 2 if Monday's ran and Tuesday's morning was clean; again, the clinic's jog counts) → **the next upper** in the rotation · the questions for Nick (§5: items 16, 18, the force-plate numbers) |
+| Fri 12/4 | **Low: the trainer's aerobic power intervals, 4 × 3 min** · throwing, the long session (his to cut) |
+| Sat 12/5 | **High:** **Session B** if it did not run 11/28 (its doses and the impact block, ~95 min); **Session A** if it did (A and B alternate regardless of day) |
 
-- **High days: three** (Mon, Wed, Sat), never back to back; the uppers sit on the two clinic days (his plan: it keeps those days high and the others low).
-- **Runs: two** (Mon, Wed), each waiting on a clean morning after the one before. No run with Saturday's Session B (it carries the impact block).
-- **Conditioning on the low days:** Sun an hour's walk or ride · Tue and Thu zone 2, 50 min · Fri intervals 4 × 3 min. Friday's intervals come the day before Session B: if Saturday's morning is not clean, B's impact block waits.
-- **Breath holds (Sun, Sat):** his addition of 11/22; the dose is his (not written here yet).
-- **Throwing:** Tue short, Fri long, the Phase 5 throwing (§7; sport plan §3): the first session back (Wed 11/18) held the Phase 4 footwork, so the pivots and the max-intent throws may start this week, one dial at a time. Whether the pivot foot matters is still §5 item 4. Throwing was not in his plan of 11/22: both are carried over and are his to cut.
-- **The week is judged by:** high days 3 · morning grades 7 · conditioning 6 (two runs, the Sunday hour, two zone 2 rides, the intervals) · upper 2 · throwing 2.
+- **High days: three** (Mon, Thu, Sat), never back to back. **Runs** on the clinic days only this week, each waiting on a clean morning; none with Saturday's session.
+- **The pool:** one visit a week of 45–60 min on a low day or Sunday, never a high day; the day is his to name (Tue, Wed or Fri; Wed has no throwing). The first visit is a new load: its next morning gets the usual check.
+- **Throwing:** Tue short, Fri long, the Phase 5 throwing (§7), one dial for the week; both are his to cut. The week 4 month check is still owed.
+- **The week is judged by:** high days 3 · morning grades 7 · conditioning 4 (two zone 2 rides, the intervals, and the runs) · upper 2 · throwing 2 · swim home 3 · the pool 1 if he names the day.
 
-### Next week (Sun 11/29 → Sat 12/5)
+### Next week (Sun 12/6 → Sat 12/12)
 
-The calendar below; the 11/29 checkpoint writes it out.
+The 12/6 checkpoint writes it out; the visits after Thu 12/3 are not on his list yet.
 
 ### The calendar to Sat 12/5 (the visits from his appointment list; the shape from 11/19)
 
@@ -178,7 +177,7 @@ Visits: **PTA (Cody) Mon 11/23, Wed 11/25, Mon 11/30** · **PT (Nick) Thu 12/3**
 |---|---|---|---|---|---|---|---|
 | 11/15 · week 13 · Phase 5 from Mon | Rest · checkpoint | **PTA** (PT 15: running cleared) | Aerobic only (the trainer): bike 40 | Zone 2, bike 45 (the trainer) · throwing | **PTA** · walk-jog 1 · **Upper A** (merged) | Low: bike · throwing | **Session B** |
 | 11/22 · Block 1 repeats · his plan of 11/22 | Walk or bike 60 with breath holds · full check + squat test · checkpoint | **PTA** · walk-jog · **Upper A** | Zone 2, 50 · throwing | **PTA** · walk-jog · **Upper B** | Zone 2, 50 | Intervals 4 × 3 min · throwing | Breath holds · **Session B** |
-| 11/29 | Rest · full check + squat test · checkpoint | **PTA** · walk-jog · **upper** (next in the rotation) | Zone 2 · throwing | Zone 2 · throwing | **PT, Nick** · walk-jog · **upper** | Zone 2 · throwing | **Session A** (after B on 11/28) |
+| 11/29 | Rest · full check + squat test · checkpoint · swim home starts | **PTA** · walk-jog · **Upper A** (B if 11/23's ran) | Zone 2 · short throw | Zone 2 (a pool day, if his) | **PT, Nick** · walk-jog · **upper** | Intervals 4 × 3 min · long throw | **Session B** (A if B ran 11/28) |
 
 - **High days are never back to back.** The home knee session runs once a week while the visits run twice: B Sat 11/28 (not run 11/21) → A Sat 12/5 (A and B alternate regardless of day).
 - **Upper:** A Mon 11/23 (Thu 11/19's was not logged) → B Wed 11/25 → the next in the rotation Mon 11/30 and Thu 12/3. At least 2 days apart; on the clinic days (his plan of 11/22).
@@ -385,14 +384,14 @@ Swelling **graded** and not up vs the previous morning · nothing reported off (
 
 | | |
 |---|---|
-| **Placement** | **From Thu 11/19 (the trainer): Upper A and B on the high days** (the clinic days; optional on the home knee session's day, later in the day), A → B alternating regardless of day, at least 2 days apart, after the clinic and any walk-jog. Thu 11/19's merged A was not logged, so: Mon 11/23 A → Wed 11/25 B (his plan of 11/22: the uppers on the two clinic days). History: the weeks of 10/11, 10/18 and 10/25 ran 2 of 2; 11/1 and 11/8 1 of 2 (A lost both); Tue 11/17's A dropped by the trainer |
+| **Placement** | **From Thu 11/19 (the trainer): Upper A and B on the high days** (the clinic days; optional on the home knee session's day, later in the day), A → B alternating regardless of day, at least 2 days apart, after the clinic and any walk-jog. Thu 11/19's merged A was not logged, so: Mon 11/23 A → Wed 11/25 B (his plan of 11/22: the uppers on the two clinic days). **Neither was logged:** Mon 11/30 A (B if 11/23's ran) → Thu 12/3 the next. History: the weeks of 10/11, 10/18 and 10/25 ran 2 of 2; 11/1 and 11/8 1 of 2 (A lost both); Tue 11/17's A dropped by the trainer |
 | **Time** | **Capped at about 45 min on a high day** (the clinic ~60 and a walk-jog ~30 come first). Measured: Upper B's full core + finisher ran 65 and 73 min for ~20 sets (11/2, 11/9); the merged session is ~16 sets |
 | **Sessions run** | 8 since 9/20: A 10/9, B 10/12, A 10/17, B 10/19, A 10/22 (vacation gym, substitutes), B 10/27 and A 10/31 (Block 1's first week: 2 of 2), **B 11/2 (session 8; A lost that week)**, **B 11/9 (session 9: incline 95 × 2 × 8 instead of 90 for reps, pulldown 110 × 4 × 6, row 35s, press 30s, Copenhagen 2 × 30; 73 min; A lost that week)**. Weeks of 10/11, 10/18 and 10/25: 2 of 2; weeks of 11/1 and 11/8: 1 of 2 |
-| **Block** | **Block 1 repeats from Sun 11/22, on the anchor lifts** (below): main lifts 4 × 6–8 at RPE 7–8; the speed bench 5 × 3 at 45–55%; the incline 2 × 8–10. The week of 11/15 was its deload. A block advances on two weeks of 2 of 2 (Add-On §4); load goes up when every rep is clean with 2+ in reserve: +5 lb on the bar, one DB step, one cable plate |
+| **Block** | **Block 1 repeats from Sun 11/22, and again from Sun 11/29** (the week of 11/22: 0 of 2 logged), **on the anchor lifts** (below): main lifts 4 × 6–8 at RPE 7–8; the speed bench 5 × 3 at 45–55%; the incline 2 × 8–10. The week of 11/15 was its deload. A block advances on two weeks of 2 of 2 (Add-On §4); load goes up when every rep is clean with 2+ in reserve: +5 lb on the bar, one DB step, one cable plate |
 | **Unlocks** | Standing options and the chest pass: unlocked (session 3); the Pallof press runs standing (or half-kneeling, right knee down). **Saturday power & mobility:** not yet run (10/24 away; 10/31 carried Upper A); **first run Sat 11/7** (optional; seated throws still need the PT).** The suitcase carry replaces the accessory day's seated DB hold; the first one is judged by the next morning |
 | **Optional items** | Accessory day (no slot left this week) and the Saturday session. **They no longer depend on the daily minimum** (Add-On rule 1's penalty dropped 10/21): `config.json → optional_from` has the accessory day from 10/21 and power & mobility from 10/24 |
 | **Copenhagen** | Both sides, short lever (Nick 10/17). **The week's only adductor work** since the 10/21 knee review, so it stays when the rest of the finisher is cut. Ladder: +5 s per hold after a clean morning, 2 × 20 → 3 × 30 s. Last: **2 × 25 s/side, Sat 10/31** (the step owed since 10/22) → **2 × 30 s next (Mon 11/2)**, after a clean morning. The long lever on the left waits for Phase 6 |
-| **Disc throwing** | **Last full session Thu 10/22** (140 throws in 30 min, RPE 3; slight pivots, **pivot foot: left**; trace the next morning). Since then only short sets after knee sessions (Wed 10/28 ~17 FH; Fri 10/30 ~20, FH and BH); Saturday's didn't run. **Week of 11/1: 0 of 3.** **Week of 11/15: 1 of 2 (Wed 11/18, the long session; Fri's short one not logged).** **On the low days, never on a high day (from 11/19):** short sessions (~20 min) and one long one (~25–30 min) a week, with the zone 2 ride; one dial for the week, count or intensity, not both. **Phase 5 opens, by the sport plan §3:** game-tempo pivots and shimmies in planned sequences, and max-intent long throws (up to 8–10 a session, one such session a week to start, on dry ground); throwing after movement waits for the PT's OK per drill. The first session back holds the Phase 4 footwork (feet planted or slight pivots on the left): no step up after three weeks without a full session. The sport plan's week 5 (same throw, different arrival; the dominant hammer; hucks with different arrival shapes); the week 4 month check is owed. Limits: Add-On §3. Whether the pivot foot matters is on the PT list (§5) |
+| **Disc throwing** | **Last full session Thu 10/22** (140 throws in 30 min, RPE 3; slight pivots, **pivot foot: left**; trace the next morning). Since then only short sets after knee sessions (Wed 10/28 ~17 FH; Fri 10/30 ~20, FH and BH); Saturday's didn't run. **Week of 11/1: 0 of 3.** **Week of 11/15: 1 of 2 (Wed 11/18, the long session; Fri's short one not logged).** **Week of 11/22: 0 of 2 logged.** **On the low days, never on a high day (from 11/19):** short sessions (~20 min) and one long one (~25–30 min) a week, with the zone 2 ride; one dial for the week, count or intensity, not both. **Phase 5 opens, by the sport plan §3:** game-tempo pivots and shimmies in planned sequences, and max-intent long throws (up to 8–10 a session, one such session a week to start, on dry ground); throwing after movement waits for the PT's OK per drill. The first session back holds the Phase 4 footwork (feet planted or slight pivots on the left): no step up after three weeks without a full session. The sport plan's week 5 (same throw, different arrival; the dominant hammer; hucks with different arrival shapes); the week 4 month check is owed. Limits: Add-On §3. Whether the pivot foot matters is on the PT list (§5) |
 | **Leg up between upper sets** | Optional since 10/21 (extension restored 10/18) |
 
 **The merged upper sessions (from Thu 11/19; his call with the trainer).** Each session: the posture warm-up → the power item when time allows → **two anchor lifts** on the block's doses (the lifts with a progression history; the bench and the pull-up are two of his own standards) → **the trainer's exercises** → the Copenhagen. About 45 min.
