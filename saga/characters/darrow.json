@@ -34,13 +34,13 @@
     "anchor": "chronicle/00-prologue-the-three-heartbeats.html#part-i"
   },
   "last_seen": {
-    "chapter": "08",
-    "scene": "choice",
+    "chapter": "09",
+    "scene": "1",
     "place": "the-thornwild",
-    "anchor": "chronicle/08-no-bells.html#choice"
+    "anchor": "chronicle/09-red-to-the-wrist.html#scene-1"
   },
-  "last_seen_doing": "Unwrapped Patience and laid it in the door-warden's hands as a guest; went into the long hall and sat in the guest's place by the door.",
-  "now": "On the guest's bench by the door of the holdfast's long hall, empty-handed, his sword on the wall inside the door.",
+  "last_seen_doing": "Sat the cold guest's bench; tried to carry a girl's buckets at the well and had them taken back; found in the yard a high-wheeled cart with bedding and a goat like the one behind the spears at the ford, and said nothing; told the old woman he would run the night hunt.",
+  "now": "A guest on the cold bench at the door end of the long hall, waiting four nights for the night hunt, which would make him household.",
   "story_so_far": "Over the Wend and into a forest with no bells, he let Rae choose the road and then found it was the dark's own. He ran for the first time in earnest, found himself ahead of everyone, and dropped back to run last beside Hollis. Turned back by the clans' watch and carried instead by Rae's grandmother's name, he gave the holdfast his own at its gate: captain of the Ninth, from the ford. He was struck in the mouth for it, stood still, was fed anyway, and stands now before the hall's door with the door-warden's hands held out for his sword.",
   "quote": {
     "text": "I was never much good at it anyway.",
@@ -2590,6 +2590,18 @@
       "evidence": "and smiled, which Darrow did not like at all"
     },
     {
+      "fact": "In the hold's yard he saw a high-wheeled cart with bedding and a goat like the one he saw behind the clan spears at the ford, and could not tell if it was the same.",
+      "chapter": "09",
+      "scene": "1",
+      "evidence": "He did not know that it was the same cart."
+    },
+    {
+      "fact": "He told the old woman he would run the night hunt.",
+      "chapter": "09",
+      "scene": "1",
+      "evidence": "\"Tell her I'll run it,\" he said."
+    },
+    {
       "fact": "As a boy of eleven he had walked at a horse's head since before he could argue, the way a horse-breeder's son is raised in the Edgemoor hills.",
       "chapter": "tale01",
       "scene": "p1",
@@ -3288,6 +3300,10 @@
     {
       "chapter": "08",
       "scene": "choice"
+    },
+    {
+      "chapter": "09",
+      "scene": "1"
     },
     {
       "chapter": "tale01",

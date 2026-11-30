@@ -108,6 +108,7 @@ Anything named in the Chronicle that isn't already in `bible/` goes here the fir
 - **The guest-fire** — A long fire the watch lays for strangers along the foot of a holdfast wall, outside the gate, under a lamp of its own; a guest at it is fed, watched, and not yet let in (Ch 8 Sc 7).
 - **The door-warden** — The woman who keeps the long hall's door in the holdfast: grey hair cropped short, a scar along the jaw, two fingers of the left hand lost to frost; a guest lays his blade in her hands, and it is held, not taken, until he goes out at the gate (Ch 8 Climax).
 - **The long hall** — The biggest house in the holdfast: long and low, a fire down the middle on a hearth of flat stones, benches along both walls, a smoke-hole to the sky; the door-warden hangs a guest's blade on the wall inside its door among the hold's own, and the guest's place is the bench at the door end, in the draught (Ch 8 Choice).
+- **The night hunt** — A boar run by the hold at the dark of the moon; a guest who runs it becomes household (Ch 9 Sc 1).
 
 ## Songs and verses
 
@@ -166,3 +167,4 @@ Anything named in the Chronicle that isn't already in `bible/` goes here the fir
 - **"There's a lamp for every road."** — What they say on the coast, Rae Thorne told Darrow, of the people who pay for what a road knows; she carries for the one on the mill tracks (Ch 6 Between).
 - **"A kept blade at a door is the ask refused."** — The clans' law, as Rae's grandmother taught her: a guest lays his blade down at the door (Ch 8 Sc 7).
 - **Haud** — The clans' word for hold, said with the open palm and never the fist; Rae stopped a blow with it in the holdfast's yard (Ch 8 Climax).
+- **Brann** — The clans' word for the hearth-fire, and so for the house that keeps it: a guest who runs the night hunt is brann, household, and no longer a guest (Ch 9 Sc 1).

@@ -5,10 +5,19 @@
   "chapter": 9,
   "chapter_title": "Red to the Wrist",
   "chapter_file": "saga/chronicle/09-red-to-the-wrist.md",
-  "scenes": [],
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "The Guest's Bench",
+      "covers": [
+        "2026-11-29"
+      ],
+      "written": "2026-11-30"
+    }
+  ],
   "location": {
     "place": "the-thornwild",
-    "detail": "inside the holdfast's long hall, on the guest's bench by the door",
+    "detail": "the holdfast's long hall and its yard; at night on the guest's bench at the door end",
     "_about": "place is an id from saga/state/places.json; detail is a short phrase, where in the place he is (the site prints it after the place's name). Weather is season's, events are last_beat's"
   },
   "season": "deep winter at the Wend: snow over the river ice, and old forest beyond it",
@@ -18,7 +27,7 @@
     "_about": "on_the_page is what the site shows and must be supported by the chronicle; the GM's own summary lives in saga/state/_gm/plan.json (quest_summary). One job: the quest itself (who wants what, what stands in the way, the price), not the latest scene (last_beat) or what he is fighting (current_struggle)"
   },
   "current_struggle": "A watch he cannot see, and a door he has wronged without knowing it.",
-  "last_beat": "Given the guest's place by the door, with a clan youth eyeing his empty hands, he sat; Hollis, beside him, looked down the hall at the dog in the warm among the children: \"Second to the dog. Still.\"",
+  "last_beat": "Lying on the guest's bench, he asked what the hall called the war-leader who was back tomorrow; Rae was a long time answering: \"I can't catch it. They say it too quiet.\"",
   "companions": {
     "maelis": {
       "approval": 65,
@@ -356,5 +365,5 @@
     "07-the-far-bank": "At the ring in the frozen marsh Darrow read what the stones are for, Wren read the line he could not, and Maelis said yes.",
     "08-no-bells": "Across the frozen Wend into the Thornwild, the company is turned back by the clans' watch, until Rae spends her grandmother's name and Darrow gives his own at a holdfast's gate."
   },
-  "last_updated": "2026-11-29"
+  "last_updated": "2026-11-30"
 }

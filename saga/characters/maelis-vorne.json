@@ -34,13 +34,13 @@
     "anchor": "chronicle/00-prologue-the-three-heartbeats.html#part-ii"
   },
   "last_seen": {
-    "chapter": "08",
-    "scene": "choice",
+    "chapter": "09",
+    "scene": "1",
     "place": "the-thornwild",
-    "anchor": "chronicle/08-no-bells.html#choice"
+    "anchor": "chronicle/09-red-to-the-wrist.html#scene-1"
   },
-  "last_seen_doing": "Said good when he laid the sword down, looking at him and not the knee.",
-  "now": "In the holdfast's long hall.",
+  "last_seen_doing": "Was looked at and shut out by the hold's mender; sat up late at the door end mending a glove.",
+  "now": "On the guest's bench at the door end.",
   "story_so_far": "She checked his foot every night and his knee after the run, in front of strangers. She offered the salt she keeps for wounds at the holdfast's gate, and in the night held a clan child's frost-white hand against her own ribs until it was warmer; the mother stayed all night to watch, and in the morning spoke for the company. She would have him lay the sword down.",
   "quote": {
     "text": "The slow way, Captain. Every time. Or I'll have Wren count your steps and read me the number at every bell.",
@@ -805,6 +805,12 @@
       "chapter": "08",
       "scene": "choice",
       "evidence": "\"Good,\" said Maelis."
+    },
+    {
+      "fact": "The hold's mender looked at her hands and shut the door on her.",
+      "chapter": "09",
+      "scene": "1",
+      "evidence": "and shut the door"
     }
   ],
   "relationships": [
@@ -1229,6 +1235,10 @@
     {
       "chapter": "08",
       "scene": "choice"
+    },
+    {
+      "chapter": "09",
+      "scene": "1"
     }
   ]
 }

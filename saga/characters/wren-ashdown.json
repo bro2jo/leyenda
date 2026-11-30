@@ -32,13 +32,13 @@
     "anchor": "chronicle/00-prologue-the-three-heartbeats.html#part-ii"
   },
   "last_seen": {
-    "chapter": "08",
-    "scene": "choice",
+    "chapter": "09",
+    "scene": "1",
     "place": "the-thornwild",
-    "anchor": "chronicle/08-no-bells.html#choice"
+    "anchor": "chronicle/09-red-to-the-wrist.html#scene-1"
   },
-  "last_seen_doing": "Said the sword was the one thing they had that the hold feared, and that she would hold him to having it back at the gate.",
-  "now": "In the holdfast's long hall.",
+  "last_seen_doing": "Counted the hold's stores aloud in the store-room door until Rae walked her out.",
+  "now": "On the guest's bench, keeping a list of the rules broken.",
   "story_so_far": "She ruled off the column for bells, counted lamps instead, and counted the holdfast's children back across the top of their wall until they were counting together. She asked what was in the trees and was told not at night, and after the burned clearing stopped counting for an afternoon. At the hall's door she held his sleeve and told him to keep the sword.",
   "quote": {
     "text": "Next time you mean to be brave, tell me first. So I don't run.",
@@ -931,6 +931,12 @@
       "chapter": "08",
       "scene": "choice",
       "evidence": "\"Then I'll hold you to her,\" said Wren"
+    },
+    {
+      "fact": "She was taken out of the store-room for counting a host's stores, which asks what they have to spare.",
+      "chapter": "09",
+      "scene": "1",
+      "evidence": "\"You don't count a host's stores,\" said Rae"
     }
   ],
   "relationships": [
@@ -1364,6 +1370,10 @@
     {
       "chapter": "08",
       "scene": "choice"
+    },
+    {
+      "chapter": "09",
+      "scene": "1"
     }
   ]
 }

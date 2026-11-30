@@ -2634,9 +2634,10 @@
           "fits": "flags.sword_yielded",
           "priority": 3,
           "status": "pending",
-          "offered": 1,
+          "offered": 2,
           "offered_at": [
-            "ch08:choice"
+            "ch08:choice",
+            "ch09:s1"
           ]
         },
         {
@@ -2645,7 +2646,8 @@
           "at": "ch09",
           "weight": "scene",
           "what": "Downstream of `sword_yielded` (b3.1): open what follows the way the arc's Downstream line for this choice says (`saga.py arc b3.1`); fire where it is honoured, void with a reason if the story made it moot",
-          "status": "pending"
+          "status": "fired@ch09:s1",
+          "evidence": "A guest who runs it is *brann*. Household. Not a guest any more."
         }
       ],
       "declined": [

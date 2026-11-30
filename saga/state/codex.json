@@ -739,6 +739,13 @@
           "sources": [
             "ch08:choice"
           ]
+        },
+        {
+          "name": "The night hunt",
+          "text": "A boar run by the hold at the dark of the moon; a guest who runs it becomes household (Ch 9 Sc 1).",
+          "sources": [
+            "ch09:s1"
+          ]
         }
       ],
       "intro": ""
@@ -1092,6 +1099,13 @@
           "text": "The clans' word for hold, said with the open palm and never the fist; Rae stopped a blow with it in the holdfast's yard (Ch 8 Climax).",
           "sources": [
             "ch08:climax"
+          ]
+        },
+        {
+          "name": "Brann",
+          "text": "The clans' word for the hearth-fire, and so for the house that keeps it: a guest who runs the night hunt is brann, household, and no longer a guest (Ch 9 Sc 1).",
+          "sources": [
+            "ch09:s1"
           ]
         }
       ],

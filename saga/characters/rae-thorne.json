@@ -34,13 +34,13 @@
     "anchor": "chronicle/00-prologue-the-three-heartbeats.html#part-ii"
   },
   "last_seen": {
-    "chapter": "08",
-    "scene": "choice",
+    "chapter": "09",
+    "scene": "1",
     "place": "the-thornwild",
-    "anchor": "chronicle/08-no-bells.html#choice"
+    "anchor": "chronicle/09-red-to-the-wrist.html#scene-1"
   },
-  "last_seen_doing": "Brought the sword off the cart, and going in laid her open hand between his shoulders for a step.",
-  "now": "In the holdfast's long hall.",
+  "last_seen_doing": "Walked Wren out of the stores and Darrow back from the well; put brann into Vaelish for him; could not catch the war-leader's name.",
+  "now": "On the guest's bench beyond Hollis.",
   "story_so_far": "She led the company up a frozen stream by her grandmother's way, and read in the tracks that it was the road the dark walks, and said so once. With seven words of the clans' tongue she spoke for all of them, and at first light spent the one thing she had carried all her life, Oddny of Haskel's name, without asking him, because she knew he would have walked back. In the holdfast's yard she stopped a woman's blow with an open palm and a word.",
   "quote": {
     "text": "There's a lamp for every road, they say down there. I carry for the one on this road.",
@@ -1187,6 +1187,12 @@
       "evidence": "She put her hand flat between his shoulders as she passed, palm open"
     },
     {
+      "fact": "She knows the clans' word brann: the hearth, and the household that keeps it.",
+      "chapter": "09",
+      "scene": "1",
+      "evidence": "\"The hearth,\" she said. \"The fire. And the house that keeps it, all of them.\""
+    },
+    {
       "fact": "As a girl she rode the box of her grandmother's cart on the Holloway, and was let hold the lines on the straight.",
       "chapter": "tale02",
       "scene": "p1",
@@ -1631,6 +1637,10 @@
     {
       "chapter": "08",
       "scene": "choice"
+    },
+    {
+      "chapter": "09",
+      "scene": "1"
     },
     {
       "chapter": "tale02",

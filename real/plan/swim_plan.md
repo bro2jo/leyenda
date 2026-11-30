@@ -108,7 +108,7 @@ A group adult learn-to-swim course (the Red Cross's, a Y's, a Masters club's) co
 ## 12. Where he stands, the next session and the ladder
 
 <!-- engine:start -->
-_Printed from `real/swim.json` by `sync` · as of Sun 2026-11-29 · never edited by hand_
+_Printed from `real/swim.json` by `sync` · as of Mon 2026-11-30 · never edited by hand_
 
 ### Where you stand
 

@@ -33,13 +33,13 @@
     "anchor": "chronicle/00-prologue-the-three-heartbeats.html#part-i"
   },
   "last_seen": {
-    "chapter": "08",
-    "scene": "choice",
+    "chapter": "09",
+    "scene": "1",
     "place": "the-thornwild",
-    "anchor": "chronicle/08-no-bells.html#choice"
+    "anchor": "chronicle/09-red-to-the-wrist.html#scene-1"
   },
-  "last_seen_doing": "Got down by himself, looked at the sword on the wall, swore that their word had better be worth it, and went in; sat beside the Captain at the door end.",
-  "now": "On the guest's bench beside Darrow, by the door.",
+  "last_seen_doing": "Took the old men's chair at the hearth and was given an ancient clansman to hold on his lap, and kept him.",
+  "now": "Sharing the hearth chair with an old man of the hold.",
   "story_so_far": "He rode the tailboard as luggage with opinions, held a lamp behind the cart while something followed them up the stream, and shouted at the Captain to run on. On the holdfast's wall the clans sang a slow song about the ford to the tune the Sixth marched into the water singing, and he sang one line of it and grieved Orrin in another. He would not see the Captain walk unarmed into a hall that sings it.",
   "quote": {
     "text": "I'm right about most things. Nobody pays me for it.",
@@ -1012,6 +1012,12 @@
       "chapter": "08",
       "scene": "choice",
       "evidence": "\"Their word,\" he said, \"had better be worth a fucking sword, Captain.\""
+    },
+    {
+      "fact": "He shared the hearth chair with an old clansman who sat in his lap and told him a long story.",
+      "chapter": "09",
+      "scene": "1",
+      "evidence": "The grandson set him down in Hollis's lap."
     }
   ],
   "relationships": [
@@ -1504,6 +1510,10 @@
     {
       "chapter": "08",
       "scene": "choice"
+    },
+    {
+      "chapter": "09",
+      "scene": "1"
     }
   ]
 }
