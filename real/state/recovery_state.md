@@ -55,12 +55,12 @@
 
 | Criterion | Status | Evidence / next step |
 |---|---|---|
-| Running progression well tolerated | **In progress** | Three clinic runs (11/19, 11/23, 11/25), each next morning 0; the home walk-jog held at session 1 while the clinic jogs him; ten sessions, then continuous easy running (§6, Running) |
-| No pain or effusion after running | **Clean so far (3 of 3)** | Each run is judged by the next morning |
+| Running progression well tolerated | **In progress** | Four clinic runs (11/19, 11/23, 11/25, 11/30's decel run on the cord), each next morning 0 so far; the home walk-jog held at session 1 while the clinic runs him; the step rule is the master plan's (Cody 11/30); ten sessions, then continuous easy running (§6, Running) |
+| No pain or effusion after running | **Clean so far (3 of 3; 11/30's judged Tue 12/1)** | Each run is judged by the next morning |
 | Full ROM maintained | **Holding** | Extension matches the right, flexion 149° (11/10); the Sunday check watches it |
 | Quad LSI ~≥85% | **Met on the last number: 90.4% (10/17)** | The formal retest's date is open (§5); ask for a body-weight-normalized number too (the right is 7.8% under its own pre-op) |
 | Basic hop and landing work tolerated | **In progress: tolerated at the clinic** | The clinic now runs it twice a week (PT 17–18: 12" box jumps 2 × 10, 12" single-leg decel drops, a 6" single-leg drop on the left, Bulgarian split-squat jumps 2 × 10, big pogos), every next morning 0; the home impact block (§6, Impact) has not started (Session B not run since 10/30) |
-| Good single-leg control | **Watched; improving with feedback** | PT 18 (11/25): squat and jump symmetry improved with cues on the force plates (no numbers); the Sunday squat test (10 of 10 on 11/8; the left's ascent not yet smooth); the hip drop on the step-down |
+| Good single-leg control | **Watched; improving with feedback** | PT 18 (11/25): squat and jump symmetry improved with cues on the force plates (no numbers); the Sunday squat test (10 of 10 on 11/8; the left's ascent not yet smooth); the hip drop on the step-down; PT 19 (11/30): the hip shifted onto the right on the landings, evened out through the sets with a mirror |
 
 **Also for Knot V (`config.json → knot_gates`):** running tolerated · quad ~≥85% · hop ~≥85% (unmeasured: a clinic hop test) · no meaningful effusion · good landing and single-leg force absorption. By the plan's calendar Phase 6 is months 4–6, about Thu 12/24 at the earliest; the criteria decide.
 
@@ -74,6 +74,7 @@
 
 ## 5. PT and surgeon instructions in force
 
+- **PT 19, Mon 11/30 (Cody; `pt_notes.md`, with his account):** **the walk-jog's step rule is the master plan's** while the knee recovers well and shows no overuse pain · **the home doses for the short decels and box drop-downs are the master plan's, as much as knee pain allows** (inside the pain rule) · **single-leg pogos at home assisted**, double-leg unassisted · the stiff landing: keep working on it · no force-plate numbers (the clinic can't give them) · pain about 2 on the jumps is an okay range · new at the clinic: 12" sprinter jumps off the left 2 × 8, decel runs on the cord 2 × 10 (the day's run), a mirror as feedback on the 12" drop decels 2 × 10 and drop jumps 2 × 5.
 - **PT 18, Wed 11/25 (PTA; `pt_notes.md`):** jumping and squatting symmetry improved with repetition and cues (the force plates as live feedback; no numbers) · new at the clinic: 12" box jumps 2 × 10, 12" single-leg decel drops 2 × 5, a TRX squat with the left driving, Bulgarian split-squat jumps 2 × 10 · the clinic's jog (6 laps of ~50 m) was the day's run.
 - **PT 17, Mon 11/23 (PTA; `pt_notes.md`):** the first force-plate work (a 12" landing × 5, a 12" drop jump × 5; no numbers) · the cord run, 3 × 50 ft, was the day's run · new: big pogos 3 × 3, a single-leg drop from 6" on the left 3 × 8, retro walks on the cord, the knee extension machine up with both and down with the left, 15 lb 2 × 10 · **single-leg pogos held on the cord, 3 × 8.**
 - **The pool (relayed Fri 11/27; `pt_notes.md`):** "anything in water is okay" (§6, Swim program).
@@ -107,9 +108,10 @@
 | 11/19 | 12" drop decel 2 × 10 · double-leg pogos without the cord · a quiet jump to a single-leg landing from 6", 2 × 5 each · Bulgarian split-squat jump 2 × 5 |
 | 11/23 | Force plates (12" landing, 12" drop jump) · big pogos 3 × 3 · single-leg drop from 6", left, 3 × 8 · retro walks on the cord · knee extension machine, both up / left down, 15 lb 2 × 10 |
 | 11/25 | Force-plate squats 3 × 5 with live feedback · 12" box jumps 2 × 10 · 12" single-leg decel drops 2 × 5 · TRX squat, the left driving · Bulgarian split-squat jumps 2 × 10 |
+| 11/30 | 12" sprinter jumps, left, 2 × 8 · decel runs on the cord 2 × 10 · a mirror as feedback on the drop decels and drop jumps · for home: single-leg pogos assisted, double-leg unassisted |
 
 **Still through the PT / clinic:**
-- running: **cleared 11/16**; the walk-jog's symptom rule and the home doses for the decels and drop-downs are not given (the master plan's running rules and the clinic's 11/16 dose stand meanwhile); the form drills are not named; single-leg pogos have run only on the cord at the clinic (unassisted at home: asked 11/30)
+- running: **cleared 11/16**; the step rule and the home doses for the decels and drop-downs are the master plan's (Cody 11/30); what a normal landing looks like is still open (Cody: keep working on it); the form drills are not named
 - the trainer's knee-touching exercises: **kneeling on the left and the all-fours hold answered 11/19 (to comfort)**; anything else of his that crawls, lunges, jumps or rotates on a planted foot still goes to the clinic first
 - the glute strength test and the formal quad retest (the clinic's equipment); the hamstring test is done (11/10, 100%)
 - step-out throws, throwing on the move, marking
@@ -119,25 +121,18 @@
 
 ### For the next visits
 
-**Mon 11/30, Cody (PTA):**
-- **The force-plate numbers** from 11/23 and 11/25 (the 12" landing and drop jump, the squat symmetry): numbers go to `measurements.csv`.
-- **The stiff landing on the left with jogging (PT 16, 11/19):** what to change (a cue, a drill, cadence, the surface), what "normal" looks like before the walk-jog moves past session 1, and how he judges it when he runs at home.
-- **The walk-jog's symptom rule:** what governs each step (during, after, the next morning); published protocols give almost none.
-- **The home doses for the short decels and box drop-downs (PT 15):** box height, how many, which days. At home meanwhile: the clinic's 12" × 2 × 8 and the master plan's Level 1 decel, 2 × 5 (§6).
-- **Single-leg pogos at home (added 11/29):** the clinic has run them only on the cord (3 × 8: 11/16, 11/19, 11/23). May Session B run them unassisted (2 × 5 each leg), or with a hand on a rail?
-- **The trainer's exercises:** which kinds should come to the clinic first as his program grows (crawling, lunging, jumping, rotation on a planted foot).
-- **The glute test and the formal quad retest: when.** For the quad: the same device and knee angle as 10/17 (the written note from 10/17 is not on record), and a body-weight-normalized number (Nm/kg) beside the symmetry, since the right is 7.8% under its own pre-op number and flatters the LSI. A hop test's date (Knot V).
-
 **Thu 12/3, Nick (PT):**
 - **The home knee session (added 11/29):** Session B has not run on a Saturday since 10/30 (four times), while the clinic runs the impact work twice a week (12" box jumps, single-leg decel drops, split-squat jumps). Does the home session still need its full impact block, or should it be the strength parts (the RDL, the hip thrust, the calf, the curl, the isometrics) on a day that holds?
 - **Throwing:** does the pivot foot matter (right-handed: the conventional pivot is the left, the surgical knee; on 11/18 he planted the right and stepped with the left), and are step-out throws OK yet?
 - **The left knee extension's one-plate cap:** tied to the graft's window through ~11/16; does it lift now, or stay until he says?
 - **Front-of-knee (graft-site) pain after impact days:** record it separately in the morning check? What next-day response means hold, and what means a rung back.
-- Anything Monday left open.
+- **What a normal landing looks like** before the walk-jog moves past session 1 (PT 16: stiff on the left; Cody 11/30: keep working on it), and how he judges it when he runs at home.
+- **The glute test and the formal quad retest: when.** For the quad: the same device and knee angle as 10/17 (the written note from 10/17 is not on record), and a body-weight-normalized number (Nm/kg) beside the symmetry, since the right is 7.8% under its own pre-op number and flatters the LSI. A hop test's date (Knot V).
+- **The trainer's exercises:** which kinds should come to the clinic first as his program grows (crawling, lunging, jumping, rotation on a planted foot).
 
 **When it fits:** the running-form drills for home (approved 11/10, never named) · the tidal-tank items at home: what to hold instead (a DB, the med ball) · BFR, the Spanish squat, seated rotational med-ball throws (not in the plan; if wanted) · the right knee's hyperextension measured on a heel prop (the extension target until the clinic measures it) · who treated 10/1.
 
-**Answered (each in `pt_notes.md`):** the running gate (11/16, PT 15) · kneeling on the left, to comfort, and the trainer's all-fours hold (11/19, PT 16) · impact on the clinic days: the clinic runs it now (PT 17–18) · the pool: "anything in water is okay" (11/27) · the drop vertical jump film, read as good (11/10) · four loaded days a week: back to three from 11/15.
+**Answered (each in `pt_notes.md`):** Cody 11/30 (PT 19): the walk-jog's step rule and the home decel and drop-down doses are the master plan's; single-leg pogos at home assisted; no force-plate numbers to be had · the running gate (11/16, PT 15) · kneeling on the left, to comfort, and the trainer's all-fours hold (11/19, PT 16) · impact on the clinic days: the clinic runs it now (PT 17–18) · the pool: "anything in water is okay" (11/27) · the drop vertical jump film, read as good (11/10) · four loaded days a week: back to three from 11/15.
 
 ---
 
@@ -162,9 +157,9 @@ Last week in one line: high days 2 of 3 logged (Mon PT 17, Wed PT 18; **Sat Sess
 | Mon 11/30 | **High: PTA (Cody)** → **walk-jog session 1** (walk 5 / jog 1 × 5) after the clinic, if the morning's pre-session check is clean and the clinic does not jog him (if it does, that is the day's run) → **Upper A** (§7, by its tiers; the rotation shifts if an upper ran last week and was not logged) |
 | Tue 12/1 | **Low: zone 2, 50 min** · throwing, short (his to cut) |
 | Wed 12/2 | **Low: zone 2, 50 min** · a candidate day for the first pool visit (low days and Sundays only) |
-| Thu 12/3 | **High: PT (Nick)** → **walk-jog** (session 2 only if Monday's session 1 ran, Tuesday's morning was clean and the left's landing looked normal, which needs the clinic's word on the stiff landing; else session 1 again; the clinic's jog counts) → **Upper B** (§7, by its tiers) · the questions for Nick (§5) |
+| Thu 12/3 | **High: PT (Nick)** → **walk-jog session 1** (Monday's run was the clinic's decel run, PT 19), if the morning is clean and the clinic does not run him (if it does, that is the day's run) → **Upper B** (§7, by its tiers) · the questions for Nick (§5) |
 | Fri 12/4 | **Low: the trainer's aerobic power intervals, 4 × 3 min** · throwing, the long session (his to cut) |
-| Sat 12/5 | **High:** **Session B** (11/28's was not logged: its doses and the impact block, ~95 min; the single-leg pogos are asked of the clinic Monday, §5); **Session A** if 11/28's B ran and was not logged (A and B alternate regardless of day) |
+| Sat 12/5 | **High:** **Session B** (11/28's was not logged: its doses and the impact block, ~95 min; the single-leg pogos assisted, a hand on the rack: Cody 11/30); **Session A** if 11/28's B ran and was not logged (A and B alternate regardless of day) |
 
 - **High days: three** (Mon, Thu, Sat), never back to back. **Runs** on the clinic days only this week, each waiting on a clean morning; none with Saturday's session.
 - **The uppers run as written, ~80 min at his pace, cut to the day by their tiers (§7):** a clinic day in full is about 3 h (the clinic ~60, untimed; a walk-jog ~35–40; the upper ~80); with the upper's must-do tier only, about 2 h 15.
@@ -205,8 +200,8 @@ The plan: `real/plan/swim_plan.md` (`doc swim`); the ladder and the next session
 
 | Session | Main work | Status |
 |---|---|---|
-| 1 | Walk 5 min / jog 1 min × 5 | **Not yet run at home:** the clinic jogged him on 11/19 (50 ft and back × 5; the note: stiff landing on the left), 11/23 (the cord run, 3 × 50 ft) and 11/25 (6 laps of ~50 m), each the day's run, every next morning 0. **Next: Mon 11/30 after the clinic**, unless the clinic jogs him |
-| 2 | Walk 5 / jog 1 × 5 | After session 1 with a clean next morning **and the left landing normally** (stiff at PT 16; asked of the clinic 11/30); else session 1 repeats |
+| 1 | Walk 5 min / jog 1 min × 5 | **Not yet run at home:** the clinic ran him on 11/19 (50 ft and back × 5; the note: stiff landing on the left), 11/23 (the cord run, 3 × 50 ft), 11/25 (6 laps of ~50 m) and 11/30 (decel runs on the cord, 2 × 10), each the day's run. **Next: Thu 12/3 after the clinic**, unless the clinic runs him |
+| 2 | Walk 5 / jog 1 × 5 | After session 1 with a clean next morning **and the left landing normally** (stiff at PT 16; Cody 11/30: keep working on it; what normal looks like is Nick's question, §5); else session 1 repeats |
 | 3–4 | Walk 4 / jog 2 × 5 | — |
 | 5–6 | Walk 3 / jog 3 × 5 | — |
 | 7–8 | Walk 2 / jog 4 × 5 | — |
@@ -216,7 +211,7 @@ The plan: `real/plan/swim_plan.md` (`doc swim`); the ladder and the next session
 - **Where:** high days only, after the clinic visit; with a home knee session only when a checkpoint places it. Never on consecutive days.
 - **The plan's rules:** a walking warm-up and cool-down · forgiving surfaces when practical · non-impact conditioning on off days · duration before pace · never two variables at once · weekly volume up gradually (≤10% as a conservative rule) · no progress after a pain or swelling flare.
 - **A session moves on only when** the next morning shows no increased swelling, no meaningful pain increase, no loss of extension and no next-day deterioration, and the running looked normal. Otherwise the same session repeats; a flare holds the progression, and the impact block steps back first (load rule 5).
-- **The clinic's symptom rule:** not given yet (§5, for Monday).
+- **The clinic's symptom rule (Cody 11/30):** as much as the master plan says while the knee recovers well and shows no overuse pain: the plan's rules above govern each step.
 - **Logged:** `conditioning_type` walk-jog with its minutes, and an exercise row (`block` run): the session number, the walk and jog minutes × rounds as run, the surface, pain during and after, RPE, the average heart rate when he has it.
 
 ### PT items mapped into the home sessions
@@ -292,8 +287,8 @@ Full text: Working Rules, load rules 3–7.
 | 2 | + Snap-down (the second exercise; the plan's cap is two) | 2 × 5 (10/30) → 3 × 5 (11/1) → 3 × 8 | Stays the second exercise until the drop vertical jump takes its place |
 | 3 | Low vertical jump and landing (in the pogo's place, 11/1) | 2 × 5 → 3 × 5 → 3 × 8 | One session with landings quiet and even and a clean morning after opens rung 4 |
 | 4 | **Drop vertical jump** (in the snap-down's place) | A filmed check, not a ladder: step off the **8" box**, land on both feet and jump straight up, **2 × 4**, filmed from the front; 12" (about the standard test height) once the 8" looks right. The plan's list: symmetrical loading, controlled knee and hip flexion, no major valgus collapse, stable trunk, quiet landing, no pain or swelling afterward | **Cleared by Nick (10/28)** once rung 3 has run cleanly. **Ran Sun 11/8; the film read as good by Nick (11/10): passed.** Saturday 11/14 holds it (Monday's morning slightly up) |
-| 5 | **Single-leg pogo**, each leg, small | 2 × 5 (hop, land, reset) → 3 × 5 → 3 × 8 repeated (continuous, quiet) | The run gate's item; **the clinic ran 3 × 8 each leg, assisted (11/16), and cleared the gate**. It has stayed on the cord there since (11/19, 11/23). At home it starts at 2 × 5 at the next Session B and climbs one variable at a time, left control first; unassisted at home is asked of the clinic Mon 11/30 (§5) |
-| PT | **Box drop-down** (PT 15) | 12" × 2 × 8: step off, land on both feet and stick (the clinic's dose 11/16) | Landings quiet and even, knees over the feet (the plan's landing checklist); the box height is a question for the clinic (§5) |
+| 5 | **Single-leg pogo**, each leg, small | 2 × 5 (hop, land, reset) → 3 × 5 → 3 × 8 repeated (continuous, quiet) | The run gate's item; **the clinic ran 3 × 8 each leg, assisted (11/16), and cleared the gate**. It has stayed on the cord there since (11/19, 11/23). At home it starts at 2 × 5 at the next Session B and climbs one variable at a time, left control first; **at home it runs assisted, a hand on the rack** (Cody 11/30; double-leg pogos unassisted) |
+| PT | **Box drop-down** (PT 15) | 12" × 2 × 8: step off, land on both feet and stick (the clinic's dose 11/16) | Landings quiet and even, knees over the feet (the plan's landing checklist); the home dose is the master plan's, as much as knee pain allows (Cody 11/30) |
 | PT | **Short decel** (PT 15; the master plan's deceleration Level 1) | 2 × 5: a few easy jogging steps, then stop over 4–5 steps, hips dropped | Level 2 (a moderate run, a controlled 3-step stop) once Level 1 is easy with clean mornings; one variable at a time. Not a jump, so it sits outside the two-jump cap |
 
 - **Plan's dose:** 2 exercises · 2–3 sets · 5–8 contacts a set.
@@ -313,7 +308,7 @@ Baseline = 10/18, then 10/23, then 10/30 (each clean the next morning). One majo
 
 | # | Exercise | Last (Fri 10/30) | Next (Sat 12/5) | Ladder [plan Phase 4 target] |
 |---|---|---|---|---|
-| WU | Bike · BOSU SL balance + ball toss (L) · impact | Bike 8 (2.13 mi) · ball toss 3 × 45 s · pogos 3 × 15 · snap-down 2 × 5 · single-leg hops L 2 × 5 (ahead of the ladder) | Bike 8 · ball toss 3 × 45 s · **box drop-down 12" × 2 × 8 + single-leg pogos 2 × 5 each leg, unassisted (the clinic keeps them on the cord: asked 11/30, §5) + short decels 2 × 5 (Level 1)** (PT 15, 11/16; the drop-down in the low vertical jump's place), if the mornings since the last knee day are clean | Ball toss + perturbation · impact per its ladder (above) |
+| WU | Bike · BOSU SL balance + ball toss (L) · impact | Bike 8 (2.13 mi) · ball toss 3 × 45 s · pogos 3 × 15 · snap-down 2 × 5 · single-leg hops L 2 × 5 (ahead of the ladder) | Bike 8 · ball toss 3 × 45 s · **box drop-down 12" × 2 × 8 + single-leg pogos 2 × 5 each leg, assisted: a hand on the rack (Cody 11/30) + short decels 2 × 5 (Level 1)** (PT 15, 11/16; the drop-down in the low vertical jump's place), if the mornings since the last knee day are clean | Ball toss + perturbation · impact per its ladder (above) |
 | 1 | Forward step-down, 6.5", **left only** — pair with 8 | L 3 × 10 (R too); challenging; the left's last half-inch less smooth | **L 6.5" 3 × 10** (hold); each set ends at the first hip drop | 7.5" → 8" once 3 × 10 is level [3 × 8–12] |
 | 2 | SL sit-to-stand | 18" × 3 × 12 each leg; the left very tough | **18" × 3 × 12** (hold) | → DB in hand [SL leg press 3 × 8–10] |
 | 3 | RDL — pair with 6 | DBs 52.5 × 3 × 8 (their top), effort 4/10 | **Barbell 105 × 3 × 8** (bar + 30 a side: the DBs' total, so the switch to the bar is the one change; corrected 11/15 from 115, which added load on the first barbell exposure) | 110 next, then +5 lb steps [3–4 × 6–10] |
@@ -456,7 +451,7 @@ Swelling **graded** and not up vs the previous morning · nothing reported off (
 3. **Extension is done:** it matched the right at the clinic (11/10); the heel prop, the photo, the SLR lag and the heel slide retired 11/16, each back if a morning shows its problem.
 4. **The home days are the ones lost; the clinic days hold.** Every planned visit of the last three weeks ran, while Session B has not run since 10/30 (four Saturdays), no upper has run since 11/9, throwing ran 1 of 7 since 11/8, and conditioning 1 of 4 last week. Session length is part of it: a clinic day in full is about 3 h (§7). The tools are the upper's tiers (§7) and the knee sessions' minimums (§6); the home session's shape is Nick's question on 12/3 (§5).
 5. **More when it feels good.** Loads go past the plan when a set feels easy: the 10/21 recalibration; impact past the dose 10/30; the back squat's first day at 45/65/75 past the empty bar (11/8); the incline at 95 for 90 (11/9). The knee tolerated all of it; the one-variable rule and the next-morning verdict carry the progression.
-6. **Single-leg control is the soft spot:** the slight left hip drop at the bottom of the step-down; the left very tough on the 18" sit-to-stand (10/30); the squat test 10 of 10 (11/8) with the left's ascent not yet smooth; PT 18 saw symmetry improve with cues. The impact ladder and the Sunday squat test watch it.
+6. **Single-leg control is the soft spot:** the slight left hip drop at the bottom of the step-down; the left very tough on the 18" sit-to-stand (10/30); the squat test 10 of 10 (11/8) with the left's ascent not yet smooth; PT 18 saw symmetry improve with cues; PT 19 (11/30): the hip shifted onto the right on the landings, evened out with a mirror. The impact ladder and the Sunday squat test watch it.
 7. **Disc throwing:** pivots load the planted knee in rotation. On 10/22 the pivot was the left; on 11/18 he planted the right and stepped with the left. Whether it matters is Nick's question (§5). Elbow and wrist volume build gradually: one dial a week.
 8. **Past the graft's weakest window (through ~11/16), the gates still govern.** Running, impact and pivoting at speed move on the plan's criteria and the clinic's word, not on a quiet knee.
 9. **Nutrition:** protein lands (157 g last week); sodium, fat and sugar run high on table days (the holiday week: sodium 4,822 mg, fat 175 g); carbs land under the range; fish is rare (omega-3 in range 0 of 7 last week). The weight rule: NOW (Flags).
@@ -470,9 +465,9 @@ Swelling **graded** and not up vs the previous morning · nothing reported off (
 ## 10. Next milestones
 
 - [x] **Phase 4 complete; Knot IV tied Mon 11/16** (the surgeon and the PT cleared the running gate)
-- [ ] **Mon 11/30, Cody:** walk-jog session 1 at home after the clinic (unless the clinic jogs him) · the stiff landing, the force-plate numbers, the home impact doses, the single-leg pogos (§5) · the first merged Upper A, timed
-- [ ] **Thu 12/3, Nick:** the home knee session's shape · the pivot foot · the knee extension's cap · the dates of the quad retest, the glute test and a hop test (§5) · Upper B
-- [ ] **Sat 12/5:** Session B (the barbell RDL 105, the hip thrust, the seated calf; the box drop-down, the short decels; the single-leg pogos as asked of the clinic)
+- [x] **Mon 11/30, Cody (PT 19):** the decel run on the cord was the day's run · the step rule and the home impact doses are the master plan's; single-leg pogos at home assisted; no force-plate numbers to be had · [ ] the first merged Upper A, timed
+- [ ] **Thu 12/3, Nick:** walk-jog session 1 at home after the clinic (unless the clinic runs him) · the home knee session's shape · the pivot foot · the knee extension's cap · what a normal landing looks like · the dates of the quad retest, the glute test and a hop test (§5) · Upper B
+- [ ] **Sat 12/5:** Session B (the barbell RDL 105, the hip thrust, the seated calf; the box drop-down, the short decels; single-leg pogos assisted)
 - [ ] **Upper:** Block 1's weeks from 11/29 → the deload the week of 12/20 at the earliest → Block 2 once two of its weeks run 2 of 2
 - [ ] The walk-jog progression through session 10, then continuous easy running
 - [ ] Single-leg pogos to 3 × 8 repeated; short decels to Level 2

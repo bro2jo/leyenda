@@ -933,16 +933,34 @@ Therapeutic Exercise:
 
 ### Patient's account of the same visit
 
-None relayed yet.
+Relayed by him the same day.
+
+```text
+Minutes were 45 minutes, and difficulty was a 9/10 I'd say. Pain on jumps, maybe a 2 on pain level, but more discomfort than anything and Cody confirmed that's an okay range.
+
+Landings looked decent but my hip shifted to my good leg, so I tried to even that out throughout.
+
+The sprinter jump was driving off the left off a box, off a 12 inch box.
+
+And Cody doesn't have a way to get me force plate numbers, but the stiff landings he said to keep working on, and walk-jog symptom rule is basically if my knee is recovering well and doesn't seem to be hurting from overuse than I can do as much as master plan says, and then home doses are just what master plan says, and I can do as much as my knee pain allows, and then assisted pogos single leg are recommended and then two legs unassisted.
+```
 
 Reading:
 - **The decel run on the cord (GJC), 2 × 10, is the day's run** (State §6: if the clinic jogs him, that is the day's run): the home walk-jog comes off the day and the progression holds at session 1, now for a fourth clinic visit.
-- **New: "12" sprinter jumps", 2 × 8, the left alone.** The note does not describe the movement (likely a jump driven off the 12" box by the left, the right knee driving up as a sprinter's); his account can correct it. A single-leg plyometric on the left at the clinic.
+- **New: "12" sprinter jumps", 2 × 8, the left alone:** driving off the left foot on a 12" box into a jump (his account). A single-leg plyometric on the left at the clinic.
 - **A mirror as feedback** on the 12" drop decels (2 × 10, 11/19's dose) and the 12" drop jumps (2 × 5; 11/23 ran × 5 on the force plates): landing symmetry by sight, as the force-plate graph was used on 11/25. No force plates today.
 - **Held:** the bike at level 8 · band walks (50 ft and back, 1 each; 11/25: 25 ft × 2) · sprinter knee drives 2 × 10 · Shuttle kickbacks 2 × 12. **Not run today:** single-leg pogos (assisted or not), box jumps, the single-leg decel drops, the split-squat jumps.
 - About 46 landings (16 single-leg on the left, 20 drop decels, 10 drop jumps) plus 20 decel runs: **Tuesday's morning judges it.**
 - Abbreviations as before: LFUC the clinic's upright bike (seat 16, level 8); GJC the cord system; 3c three cords; B both legs; LE lower extremity.
 
-What it answers from the list (State §5, for Monday): nothing in the note. Not answered or not relayed: the force-plate numbers · the stiff landing (what to change, what normal looks like) · the walk-jog's symptom rule · the home doses for the decels and drop-downs · single-leg pogos at home, assisted or not · the trainer's exercises · the glute and quad tests.
+- **His account:** 45 min, RPE 9 · pain about 2 on the jumps, "more discomfort than anything", which Cody called an okay range (the pain rule's 0–2) · **the landings looked decent, but the hip shifted onto the right (the good leg)**; he evened it out through the sets. A shift onto the right is a mechanics cue the Working Rules use to end a set (load rule 5), and single-leg control is a Phase 5 exit item.
 
-What it changes: the clinic's decel run is the day's run, so no home walk-jog today; the walk-jog holds at session 1. Nothing else in the program; no measurements.
+**Cody's answers (patient-reported; PT priority), from the list (State §5):**
+- **The force-plate numbers:** none available; the clinic has no way to give them.
+- **The stiff landing:** keep working on it (no cue or drill named; what "normal" looks like is still open).
+- **The walk-jog's symptom rule:** while the knee is recovering well and shows no overuse pain, as much as the master plan says. Read as: the master plan's running rules govern each step (the next morning with no increased swelling, no meaningful pain increase, no loss of extension, and the running looking normal).
+- **The home doses for the short decels and box drop-downs:** the master plan's, as much as knee pain allows. Read as: the State's interim doses (the clinic's 12" × 2 × 8 drop-down, the plan's Level 1 decel 2 × 5) stand and climb by the plan's ladder, inside the pain rule (0–2 fine, 3–4 hold, ≥5 reduce or stop).
+- **Single-leg pogos at home: assisted** (recommended), and double-leg pogos unassisted.
+- Not asked or not relayed: the trainer's exercises · the glute and quad tests.
+
+What it changes: the clinic's decel run is the day's run, so no home walk-jog today; the walk-jog holds at session 1. **Saturday's single-leg pogos run assisted** (a hand on the rack). The walk-jog's step rule and the decel and drop-down doses are the master plan's. No measurements.
