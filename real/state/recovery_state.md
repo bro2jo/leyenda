@@ -404,8 +404,8 @@ Swelling **graded** and not up vs the previous morning · nothing reported off (
 | Tier | Item | Dose | Rest | Last done |
 |---|---|---|---|---|
 | **Must** · ~30 min | Posture warm-up | Thoracic extension 45 s · doorway pec sequence, 1 round · face pull 50 lb × 2 × 15 | — | 11/9 (in B) |
-| | Bench press, alternated with the pull-up | **115 × 3 × 7–8**, feet flat, no leg drive (+5 once all four sets reach 8 with 2 left) | ~90 s after each | 11/30: 115 × 7, 6, 6 (3 sets; reps left not given) · 10/31: 6, 7, 7, 7 |
-| | Band-assisted pull-up | Same band, **3 × 6**; step down to a box, no dropping (→ 4 × 8, then a lighter band) | ~90 s after each | 11/30: 6, 5, 5 (3 sets) · 10/31: 5, 6, 5, 5 |
+| | Bench press, alternated with the pull-up | **115 × 3 × 7–8**, feet flat, no leg drive (+5 once all four sets reach 8 with 2 left) | ~90 s after each | 11/30: 115 × 7, 6, 6 (3 sets, ~2 left) · 10/31: 6, 7, 7, 7 |
+| | Band-assisted pull-up | Same band, **3 × 6**; step down to a box, no dropping (→ 4 × 8, then a lighter band) | ~90 s after each | 11/30: 6, 5, 5 (3 sets, 0 left: to failure). **Next: stop each set with ~2 left, whatever the count**; the reps build back to 6 on the same band · 10/31: 5, 6, 5, 5 |
 | | Copenhagen plank, short lever | **3 × 30 s/side** (the ladder's top) | ~20–30 s | 11/30: 3 × 30 s/side (the ladder's top: it holds) |
 | **Recommended** · to ~60 | The anchors' fourth set | Bench 115 × 7–8 · pull-up × 6 | ~90 s | — |
 | | The trainer's block, 2 sets each | Standing landmine press 25 + bar × 2 × 6/side, the left first · short seated pulldown 2 × 6 · ½-kneel cable lift 30 × 2 × 6/side (either knee down, to comfort, padded) · all-fours hold 2 × 20 s | ~60 s after each | Never run (given 11/19); the landmine 10/31: 25 + bar × 3 × 8/side |
