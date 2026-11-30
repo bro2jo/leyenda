@@ -595,10 +595,11 @@
         "cond"
       ],
       "add": [
-        "pt"
+        "pt",
+        "swim"
       ],
       "source": "the trainer's week, 11/19 (patient-reported): real/visits/2026-11-19_trainer_instruction.md; his plan of 11/19 (State §6); the visits from his appointment list, Wed 11/4",
-      "why": "High day: PTA, the walk-jog (cond), the upper session next in the rotation. 11/30 (PT 19): the clinic's decel run on the cord was the day's run (State §6: if the clinic jogs him, that is the day's run), so the home walk-jog comes off the day"
+      "why": "High day: PTA, the walk-jog (cond), the upper session next in the rotation. 11/30 (PT 19): the clinic's decel run on the cord was the day's run (State §6: if the clinic jogs him, that is the day's run), so the home walk-jog comes off the day. The first pool visit, his call (11/30): today, a high day, with a buddy and the lifeguard; the swim plan places the pool on a low day or Sunday"
     },
     {
       "date": "2026-12-01",
