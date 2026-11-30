@@ -2,7 +2,6 @@
 
 One or two italic sentences close each log reply (rules: `.claude/skills/log/reply.md`, "The glimpse"). Texture only: no plot, no plants, no names the page has not spoken, nothing a later scene must honour. Newest last, one line each, `- YYYY-MM-DD · kind · text`; keep the last 20. The site never reads this file.
 
-- 2026-11-29 · house · Ash has decided the hold's dogs are hers now. She lies at the hearth's warm end with her chin on the biggest of them, who allows it, and watches the door end where her own people sit as if they were the strangers.
 - 2026-11-29 · overheard · From the far end of the hall, a grandmother teaching a child to count the clan way, on the fingers and then the knuckles; the child gets to twenty, decides that is everything there is, and goes to sleep on it.
 - 2026-11-29 · ledger · Wren's tally of the hold, kept on the back of a spoiled writ: doors 9, lamps 31, dogs 14 (Ash disputes two), people who have stared at the company: all of them, twice.
 - 2026-11-29 · body · Getting up off the guest's bench, he notices the knee is no longer the first thing he thinks of in a morning. It is the third now, after the cold and whether Hollis is awake yet.
@@ -22,3 +21,4 @@ One or two italic sentences close each log reply (rules: `.claude/skills/log/rep
 - 2026-11-30 · ledger · Wren's count for the morning, chalked on the end of the bench where she thinks nobody reads it: snowballs thrown at her, 23; returned, 1; children who have since declared her their sister, 3.
 - 2026-11-30 · verse · Someone has taught the clan boys "Sixty and a Mule," and they have kept only the last line, which they sing at every door they pass: "and the mule's at the inn and the captain is shot."
 - 2026-11-30 · house · Maelis has begun learning the hold's dogs by name and is up to eleven, though she suspects two of them are the same dog arriving by different doors.
+- 2026-11-30 · overheard · Overheard at the hearth: an old man telling a younger one that the cold this winter is nothing, nothing at all, and then moving closer to the fire to say it again.
