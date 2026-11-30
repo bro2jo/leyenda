@@ -2634,10 +2634,11 @@
           "fits": "flags.sword_yielded",
           "priority": 3,
           "status": "pending",
-          "offered": 2,
+          "offered": 3,
           "offered_at": [
             "ch08:choice",
-            "ch09:s1"
+            "ch09:s1",
+            "ch09:between-1"
           ]
         },
         {
@@ -2654,6 +2655,21 @@
         "Keep it, and stand outside the wall, owing them nothing.",
         "Claim the hearth as kin: say Oddny of Haskel's name himself, and ask the roof for her granddaughter's road-company."
       ]
+    },
+    {
+      "id": "c09.1",
+      "made": {
+        "chapter": 9,
+        "scene": "between-1",
+        "date": "2026-11-30"
+      },
+      "chose": "Went out to the woodpile at Hollis's asking, watched him teach the clan boys from the chopping block, and named it: Hollis's anger at the door was never about the sword.",
+      "now": {
+        "approval": {
+          "hollis": 2
+        }
+      },
+      "due": []
     }
   ],
   "rules": [

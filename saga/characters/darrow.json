@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "09",
-    "scene": "1",
+    "scene": "between-1",
     "place": "the-thornwild",
-    "anchor": "chronicle/09-red-to-the-wrist.html#scene-1"
+    "anchor": "chronicle/09-red-to-the-wrist.html#between-1"
   },
-  "last_seen_doing": "Sat the cold guest's bench; tried to carry a girl's buckets at the well and had them taken back; found in the yard a high-wheeled cart with bedding and a goat like the one behind the spears at the ford, and said nothing; told the old woman he would run the night hunt.",
-  "now": "A guest on the cold bench at the door end of the long hall, waiting four nights for the night hunt, which would make him household.",
+  "last_seen_doing": "Answered Hollis's asking and watched him teach; named what Hollis's anger at the door had been.",
+  "now": "At the woodpile, with Hollis's birch held out to him.",
   "story_so_far": "Over the Wend and into a forest with no bells, he let Rae choose the road and then found it was the dark's own. He ran for the first time in earnest, found himself ahead of everyone, and dropped back to run last beside Hollis. Turned back by the clans' watch and carried instead by Rae's grandmother's name, he gave the holdfast his own at its gate: captain of the Ninth, from the ford. He was struck in the mouth for it, stood still, was fed anyway, and stands now before the hall's door with the door-warden's hands held out for his sword.",
   "quote": {
     "text": "I was never much good at it anyway.",
@@ -3304,6 +3304,10 @@
     {
       "chapter": "09",
       "scene": "1"
+    },
+    {
+      "chapter": "09",
+      "scene": "between-1"
     },
     {
       "chapter": "tale01",

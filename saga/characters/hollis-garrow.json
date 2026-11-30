@@ -34,12 +34,12 @@
   },
   "last_seen": {
     "chapter": "09",
-    "scene": "1",
+    "scene": "between-1",
     "place": "the-thornwild",
-    "anchor": "chronicle/09-red-to-the-wrist.html#scene-1"
+    "anchor": "chronicle/09-red-to-the-wrist.html#between-1"
   },
-  "last_seen_doing": "Took the old men's chair at the hearth and was given an ancient clansman to hold on his lap, and kept him.",
-  "now": "Sharing the hearth chair with an old man of the hold.",
+  "last_seen_doing": "Taught three clan boys to fight a seated man from the chopping block, by insult, until the youngest got under his guard; told Darrow they were the brothers of the lad who smiled at his empty hands.",
+  "now": "At the woodpile behind the byre with a stick of birch kindling.",
   "story_so_far": "He rode the tailboard as luggage with opinions, held a lamp behind the cart while something followed them up the stream, and shouted at the Captain to run on. On the holdfast's wall the clans sang a slow song about the ford to the tune the Sixth marched into the water singing, and he sang one line of it and grieved Orrin in another. He would not see the Captain walk unarmed into a hall that sings it.",
   "quote": {
     "text": "I'm right about most things. Nobody pays me for it.",
@@ -1018,6 +1018,18 @@
       "chapter": "09",
       "scene": "1",
       "evidence": "The grandson set him down in Hollis's lap."
+    },
+    {
+      "fact": "He is teaching the younger brothers of the lad who smiled at Darrow's empty hands, so the lad hears what a seated man can do.",
+      "chapter": "09",
+      "scene": "between-1",
+      "evidence": "Thought I'd teach the little ones first."
+    },
+    {
+      "fact": "He was never angry at the sword being given up, only afraid for the Captain without it.",
+      "chapter": "09",
+      "scene": "between-1",
+      "evidence": "\"You weren't angry at the sword.\""
     }
   ],
   "relationships": [
@@ -1514,6 +1526,10 @@
     {
       "chapter": "09",
       "scene": "1"
+    },
+    {
+      "chapter": "09",
+      "scene": "between-1"
     }
   ]
 }

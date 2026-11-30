@@ -29,7 +29,7 @@
         "invite": {
           "who": "hollis-garrow",
           "kind": "diversion",
-          "status": "waiting",
+          "status": "taken",
           "want": "the Captain to come out to the woodpile and watch him teach three clan boys to fight sitting down, because they laughed at the beech leg and he means to make them sorry",
           "why_now": "the boys followed him to the woodpile to laugh at his leg, and he has found the one thing in the hold he can still do better than anyone",
           "if_ignored": "Hollis teaches them alone, and tells it at the fire worse, at the Captain's expense"

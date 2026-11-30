@@ -13,11 +13,18 @@
         "2026-11-29"
       ],
       "written": "2026-11-30"
+    },
+    {
+      "scene": "between-1",
+      "title": "Sitting Down",
+      "after": "1",
+      "covers": [],
+      "written": "2026-11-30"
     }
   ],
   "location": {
     "place": "the-thornwild",
-    "detail": "the holdfast's long hall and its yard; at night on the guest's bench at the door end",
+    "detail": "the woodpile behind the holdfast's byre",
     "_about": "place is an id from saga/state/places.json; detail is a short phrase, where in the place he is (the site prints it after the place's name). Weather is season's, events are last_beat's"
   },
   "season": "deep winter at the Wend: snow over the river ice, and old forest beyond it",
@@ -27,7 +34,7 @@
     "_about": "on_the_page is what the site shows and must be supported by the chronicle; the GM's own summary lives in saga/state/_gm/plan.json (quest_summary). One job: the quest itself (who wants what, what stands in the way, the price), not the latest scene (last_beat) or what he is fighting (current_struggle)"
   },
   "current_struggle": "A watch he cannot see, and a door he has wronged without knowing it.",
-  "last_beat": "Lying on the guest's bench, he asked what the hall called the war-leader who was back tomorrow; Rae was a long time answering: \"I can't catch it. They say it too quiet.\"",
+  "last_beat": "Hollis held out the birch kindling hilt first: \"One of these mornings you sit here. Bring the lip. It frightens the children.\"",
   "companions": {
     "maelis": {
       "approval": 65,
@@ -35,7 +42,7 @@
       "note": "has told him what she dared, and not where she learned it; the Confessor's eyes found her at the gate; she approved his name at the bars in her own coin"
     },
     "hollis": {
-      "approval": 68,
+      "approval": 70,
       "present": true,
       "note": "second on the list, read at the bars; dry, and has told Darrow so; saw him move at his name, and called him Captain when he gave it"
     },

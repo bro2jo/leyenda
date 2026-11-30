@@ -99,3 +99,51 @@ They went back to the door end. Late, when the fire had sunk and the hall had se
 Rae was lying on the bench beyond Hollis. She was a long time answering.
 
 "I can't catch it," she said. "They say it too quiet."
+
+### Between — Sitting Down
+
+"There he is," said Hollis. "Sit on the wood, Captain, and watch three warriors of the Thornwild learn humility."
+
+He was on the chopping block behind the byre in the grey of the morning, with his beech leg out in front of him in the snow and a split of birch kindling across his knees for a sword. In front of him stood three boys of the hold, the eldest perhaps twelve, each with a stick and a face of grave murder. Behind them the woodpile went up higher than the byre's eaves, and somebody's axe stood in a round of it where it had been left.
+
+Darrow sat on the wood.
+
+The first boy came in at Hollis from the front, stick high, the way every boy in the world comes in. Hollis did not get up. He did not lean back. He moved the birch a hand's breadth, and the boy's stick slid off it and went past his shoulder into nothing, and the birch came round and rapped the boy across the knuckles, not hard, and the boy yelped and dropped it.
+
+"That," Hollis told him, in Vaelish, at a sergeant's volume, "is what comes of holding a sword like you're strangling a goose."
+
+The boy had no Vaelish at all. He knew exactly what had been said to him. He picked up his stick and went red and came again, and got the same knuckles, and the other two laughed at him until it was their turn.
+
+They went at Hollis for most of an hour. They came from the front and the side and both at once, and once all three, and he sat on his block and moved his kindling a hand's breadth here and there and rapped knuckles and wrists and once, when the eldest got too clever, the top of a fur hood, and never once got up off the wood. He called them pups and goose-stranglers and his little Grace-fed horrors, and they called him something in their own tongue that made a woman passing with a bucket laugh out loud. By the end they had stopped coming at him like boys and started coming like him, a hand's breadth at a time, watching his shoulders.
+
+Then the youngest, who could not have been nine, came in low while his brothers took the old man's eye, and laid his stick flat across Hollis's good knee.
+
+Hollis looked down at it. The boy froze, sure he was about to die.
+
+"*Stone and Crown*," said Hollis, delighted, and roared, and seized the boy by the back of the hood and shook him like a puppy. "That's it! That's the one! Did you see that, Captain? Under my guard like a rat under a door!" He let the boy go, and the boy stood there with his stick in both hands and his face on fire, and from up on the woodpile a little girl Darrow had not noticed said "*Stone and Crown*," very carefully, and then again, louder, pleased with it.
+
+The boys went off in a pack toward the hall, the youngest in the middle being thumped on the back.
+
+Darrow watched them go. "You've a gift for it."
+
+"I've a gift for sitting on my arse," said Hollis. "They've a gift for running at it." He turned the kindling over in his hands. "Know whose brothers those are?"
+
+"Should I?"
+
+"The pup with the bum-fluff. The one who smiled at your hands." Hollis did not look up from the birch. "I watched him clip their ears at the porridge. Thought I'd teach the little ones first. When he comes at you, and he will, Captain, he'll have heard from his own brothers at his own fire what a man can do with his arse on a log." He tapped the block under him with the kindling. "You've no blade. I've no leg. That leaves this."
+
+Darrow looked at him a while: the red face, the white beard, the stick in the thick hands that were steady because they had something to hold.
+
+"You were angry at the door," he said. "About the sword."
+
+"I was angry at the door."
+
+"You weren't angry at the sword."
+
+Hollis looked at the birch for a long moment. Then he looked at the Captain, and his face was the face he had worn at the fire the night he showed them the seal: a man who could shout down a river, with nothing whatever to say.
+
+"Your lip's an ugly colour," he said instead. "Somebody ought to tell you."
+
+"Maelis called it interesting."
+
+"Maelis would call a man's head coming off interesting, if it came off clean." Hollis held out the birch, hilt first, as you hand a sword to a man you trust. "One of these mornings you sit here. Bring the lip. It frightens the children."
