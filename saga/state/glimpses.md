@@ -2,7 +2,6 @@
 
 One or two italic sentences close each log reply (rules: `.claude/skills/log/reply.md`, "The glimpse"). Texture only: no plot, no plants, no names the page has not spoken, nothing a later scene must honour. Newest last, one line each, `- YYYY-MM-DD · kind · text`; keep the last 20. The site never reads this file.
 
-- 2026-11-28 · overheard · Overheard, two of the company agreeing for once: the cold this side of the river is a better class of cold. Drier, they say. More honest about itself.
 - 2026-11-28 · body · The knee sits quiet under him through the long afternoon, and twice he catches himself having forgotten it, which is new.
 - 2026-11-28 · ledger · Wren's ledger, under the day: lamps along the wall, counted twice and agreed with herself. Bells, none, which she has stopped writing down.
 - 2026-11-28 · house · Ash lies across the doorway with his chin on his paws, and everyone who comes in steps over him with a word of apology, and he accepts each one.
@@ -22,3 +21,4 @@ One or two italic sentences close each log reply (rules: `.claude/skills/log/rep
 - 2026-11-29 · house · Maelis is the last awake at the door end, mending a glove by what little light reaches it, and holding the work closer to her eyes each time the fire sinks.
 - 2026-11-30 · weather · Morning comes in grey and low over the hold, the night's snow already trodden into paths across the yard by people and dogs who all, it seems, had somewhere to be before light.
 - 2026-11-30 · body · He lets the leg take its own time off the guest's bench now, the first stiff steps waited out like a dog that must sniff every post, and by the door it has mostly stopped arguing.
+- 2026-11-30 · overheard · At the woodpile one clan boy tells another, not quietly enough, that the guest with the bad leg walked the whole fence line before porridge, and the dogs gave up following him halfway.

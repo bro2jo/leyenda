@@ -910,3 +910,39 @@ THE POOL
 
 Reading: **the pool is cleared**: water walking, floating, every kick (flutter, bicycle, the frog or whip kick, the eggbeater), push-offs, and entries into deep water. It answers the pool questions added to the next-visit list on 11/27 (State §5 item 17). Recorded in the engine as the pool's clearance (`real/swim.json → cleared`), so a visit and a milestone pay from today. Still the plan's, not the PT's: the deck (wet tile, a twist) and the first visits judged by the next morning like any new load (`doc swim 6`). Never a jump into water he can stand in: that is a landing on the pool's floor, and outside "in water".
 
+
+---
+
+## 2026-11-30 (POD 98) — Visit 19 — PTA (the note names no one; Cody on the calendar)
+
+Pasted by him the same day.
+
+### Progress note
+
+```text
+Therapeutic Exercise: 
+1: LFUC 16 L8 x6' for LE function and endurance
+2: Side to Side / Monster walks 50ft <> x1 each
+3: Sprinter knee drive w/ grn band at feet 2x10 B
+4: Shuttle kick backs 3c 2x12 B
+5: 12" sprinter jumps 2x8 left LE
+6: GJC decel run 2x10
+7: 12" drop decel w/ mirror 2x10
+8: 12" drop jumps w/ mirror 2x5
+```
+
+### Patient's account of the same visit
+
+None relayed yet.
+
+Reading:
+- **The decel run on the cord (GJC), 2 × 10, is the day's run** (State §6: if the clinic jogs him, that is the day's run): the home walk-jog comes off the day and the progression holds at session 1, now for a fourth clinic visit.
+- **New: "12" sprinter jumps", 2 × 8, the left alone.** The note does not describe the movement (likely a jump driven off the 12" box by the left, the right knee driving up as a sprinter's); his account can correct it. A single-leg plyometric on the left at the clinic.
+- **A mirror as feedback** on the 12" drop decels (2 × 10, 11/19's dose) and the 12" drop jumps (2 × 5; 11/23 ran × 5 on the force plates): landing symmetry by sight, as the force-plate graph was used on 11/25. No force plates today.
+- **Held:** the bike at level 8 · band walks (50 ft and back, 1 each; 11/25: 25 ft × 2) · sprinter knee drives 2 × 10 · Shuttle kickbacks 2 × 12. **Not run today:** single-leg pogos (assisted or not), box jumps, the single-leg decel drops, the split-squat jumps.
+- About 46 landings (16 single-leg on the left, 20 drop decels, 10 drop jumps) plus 20 decel runs: **Tuesday's morning judges it.**
+- Abbreviations as before: LFUC the clinic's upright bike (seat 16, level 8); GJC the cord system; 3c three cords; B both legs; LE lower extremity.
+
+What it answers from the list (State §5, for Monday): nothing in the note. Not answered or not relayed: the force-plate numbers · the stiff landing (what to change, what normal looks like) · the walk-jog's symptom rule · the home doses for the decels and drop-downs · single-leg pogos at home, assisted or not · the trainer's exercises · the glute and quad tests.
+
+What it changes: the clinic's decel run is the day's run, so no home walk-jog today; the walk-jog holds at session 1. Nothing else in the program; no measurements.
