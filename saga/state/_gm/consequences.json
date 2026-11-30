@@ -2634,11 +2634,12 @@
           "fits": "flags.sword_yielded",
           "priority": 3,
           "status": "pending",
-          "offered": 3,
+          "offered": 4,
           "offered_at": [
             "ch08:choice",
             "ch09:s1",
-            "ch09:between-1"
+            "ch09:between-1",
+            "ch09:between-2"
           ]
         },
         {
@@ -2670,6 +2671,36 @@
         }
       },
       "due": []
+    },
+    {
+      "id": "c09.2",
+      "made": {
+        "chapter": 9,
+        "scene": "between-2",
+        "date": "2026-11-30"
+      },
+      "chose": "Asked Rae in the byre to teach him a word properly; she let him work an ox's foot where nobody saw, and taught him haud from the belly, palm to palm.",
+      "now": {
+        "approval": {
+          "rae": 2
+        }
+      },
+      "due": [
+        {
+          "id": "c09.2a",
+          "when": "later",
+          "at": "later",
+          "weight": "scene",
+          "what": "He promised Rae he would say haud right, from the belly, when it matters, in front of the hold: the moment it matters, he says it so, and she hears it.",
+          "fits": "present.rae",
+          "priority": 2,
+          "status": "pending",
+          "offered": 1,
+          "offered_at": [
+            "ch09:between-2"
+          ]
+        }
+      ]
     }
   ],
   "rules": [

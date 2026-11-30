@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "09",
-    "scene": "1",
+    "scene": "between-2",
     "place": "the-thornwild",
-    "anchor": "chronicle/09-red-to-the-wrist.html#scene-1"
+    "anchor": "chronicle/09-red-to-the-wrist.html#between-2"
   },
-  "last_seen_doing": "Walked Wren out of the stores and Darrow back from the well; put brann into Vaelish for him; could not catch the war-leader's name.",
-  "now": "On the guest's bench beyond Hollis.",
+  "last_seen_doing": "Let him work the snow out of Hob's hoof where nobody could see; taught him haud from the belly, her hand over his; held her palm up to his.",
+  "now": "In the byre with her oxen.",
   "story_so_far": "She led the company up a frozen stream by her grandmother's way, and read in the tracks that it was the road the dark walks, and said so once. With seven words of the clans' tongue she spoke for all of them, and at first light spent the one thing she had carried all her life, Oddny of Haskel's name, without asking him, because she knew he would have walked back. In the holdfast's yard she stopped a woman's blow with an open palm and a word.",
   "quote": {
     "text": "There's a lamp for every road, they say down there. I carry for the one on this road.",
@@ -1193,6 +1193,18 @@
       "evidence": "\"The hearth,\" she said. \"The fire. And the house that keeps it, all of them.\""
     },
     {
+      "fact": "She saw him shamed at the well, and let him work in the byre where nobody was looking.",
+      "chapter": "09",
+      "scene": "between-2",
+      "evidence": "that she had seen him at the well"
+    },
+    {
+      "fact": "Her grandmother taught her haud is said from the belly, to a frightened beast, a man with his fist up, and a child at the edge of the ice.",
+      "chapter": "09",
+      "scene": "between-2",
+      "evidence": "Gran said you say it to a frightened beast, and a man with his fist up, and a child at the edge of the ice."
+    },
+    {
       "fact": "As a girl she rode the box of her grandmother's cart on the Holloway, and was let hold the lines on the straight.",
       "chapter": "tale02",
       "scene": "p1",
@@ -1641,6 +1653,10 @@
     {
       "chapter": "09",
       "scene": "1"
+    },
+    {
+      "chapter": "09",
+      "scene": "between-2"
     },
     {
       "chapter": "tale02",

@@ -147,3 +147,51 @@ Hollis looked at the birch for a long moment. Then he looked at the Captain, and
 "Maelis called it interesting."
 
 "Maelis would call a man's head coming off interesting, if it came off clean." Hollis held out the birch, hilt first, as you hand a sword to a man you trust. "One of these mornings you sit here. Bring the lip. It frightens the children."
+
+### Between — From the Belly
+
+The byre was the warmest place in the hold with nobody in it, and Rae was in it, with Hob.
+
+She had the ox's off fore up between her knees and was picking the packed snow out of the cleft of his hoof with a bent nail, and talking to him while she did it, low and steady, in whole sentences he could not hear the words of from the door. Dun stood in the next stall with his nose in the hold's hay and the air of an ox who has been told that it is free and does not trust it. It smelled of beasts and dung and dry grass. After the hall it smelled like somewhere nobody was watching.
+
+"Teach me a word," Darrow said. "Properly. So I stop saying them like a man asking for butter."
+
+Rae did not look up. "Which?"
+
+"The one you said in the yard. To her fist."
+
+The nail stopped. Then it went on. She set Hob's hoof down, and patted the ox's shoulder twice, and straightened, and looked at Darrow in the door with the cold behind him.
+
+"Shut that," she said, "and come and hold his foot. Nobody's looking."
+
+He shut it. He went down the byre the slow way, past Dun, who swung his head to see what kind of fool this was, and Rae put the nail in his hand and lifted Hob's near fore and set it between his knees, and showed him once where the snow packed up hard against the frog, and stood back with her arms folded.
+
+He worked the snow out of the ox's foot with a bent nail in his three good fingers and his face close to the hoof. It was the first useful thing he had done with his hands in two days. Hob bore it with the patience of a beast who has had worse done to his feet by better men. Rae watched him a while without saying anything, and he saw, a little late, that she had seen him at the well.
+
+"*Haud*," she said.
+
+He tried it. It came out of his throat, sharp, like an order on a drill-ground.
+
+"That's a fist," said Rae. "Again."
+
+He tried it lower. It was better, and it was still wrong, and Hob shifted his weight onto the foot Darrow was holding, so that for a moment Darrow was holding up a quarter of an ox and had no breath for anything.
+
+Rae laughed. She covered it with the back of her wrist, too late.
+
+"Put him down." She waited while he did. Then she took his right hand, the slow fingers and all, and laid it flat against his own belly, under the coat, below the ribs, and held it there with hers over it.
+
+"There," she said. "Not the throat. That's where you say what you want. This is where you say what you'll do." She was very close in the dark of the stall. Her hand was cold from the ox's hoof and his was warm from the work, and neither of them moved them. "Gran said you say it to a frightened beast, and a man with his fist up, and a child at the edge of the ice. You say it so it reaches them before your hands do."
+
+He said it from there, with her hand on his.
+
+It came out of him low and whole, as the ox-word had come out of her on the stream, and Hob turned his great head in the stall and looked at him.
+
+"Aye," said Rae, after a moment. "That's it."
+
+She took her hand back. Then, as if it were part of the lesson, she turned her palm up between them, open, at the height of her heart, as she had held it out to the woman in the yard, and waited. He laid his own against it, palm to palm, and that was all, and it was not nothing. The byre was quiet except for Dun eating.
+
+"You'll say it right," she said, "when it matters. In front of them. Not like butter."
+
+"I'll say it right."
+
+"Good." She took the nail out of his other hand and put it back on its peg. "Now go and sit on your bench before somebody sees you've been working, and shames the both of us."

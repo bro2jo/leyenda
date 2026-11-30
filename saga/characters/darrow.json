@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "09",
-    "scene": "between-1",
+    "scene": "between-2",
     "place": "the-thornwild",
-    "anchor": "chronicle/09-red-to-the-wrist.html#between-1"
+    "anchor": "chronicle/09-red-to-the-wrist.html#between-2"
   },
-  "last_seen_doing": "Answered Hollis's asking and watched him teach; named what Hollis's anger at the door had been.",
-  "now": "At the woodpile, with Hollis's birch held out to him.",
+  "last_seen_doing": "Asked Rae to teach him a word properly; picked an ox's hoof in the byre; learned haud from the belly, and laid his palm to hers.",
+  "now": "Going back to the guest's bench from the byre, with a word said right once and a promise to say it right again.",
   "story_so_far": "Over the Wend and into a forest with no bells, he let Rae choose the road and then found it was the dark's own. He ran for the first time in earnest, found himself ahead of everyone, and dropped back to run last beside Hollis. Turned back by the clans' watch and carried instead by Rae's grandmother's name, he gave the holdfast his own at its gate: captain of the Ninth, from the ford. He was struck in the mouth for it, stood still, was fed anyway, and stands now before the hall's door with the door-warden's hands held out for his sword.",
   "quote": {
     "text": "I was never much good at it anyway.",
@@ -2602,6 +2602,12 @@
       "evidence": "\"Tell her I'll run it,\" he said."
     },
     {
+      "fact": "He promised Rae to say haud right, from the belly, in front of the hold when it matters.",
+      "chapter": "09",
+      "scene": "between-2",
+      "evidence": "\"I'll say it right.\""
+    },
+    {
       "fact": "As a boy of eleven he had walked at a horse's head since before he could argue, the way a horse-breeder's son is raised in the Edgemoor hills.",
       "chapter": "tale01",
       "scene": "p1",
@@ -3308,6 +3314,10 @@
     {
       "chapter": "09",
       "scene": "between-1"
+    },
+    {
+      "chapter": "09",
+      "scene": "between-2"
     },
     {
       "chapter": "tale01",
