@@ -4,7 +4,7 @@
   "level": 10,
   "rank": "Tempered",
   "level_reached": "2026-11-23",
-  "xp": 5130,
+  "xp": 5155,
   "xp_this_level": 4500,
   "xp_next_level": 5500,
   "proficiency": 4,
@@ -15,7 +15,7 @@
       "raw": 13,
       "cap": null,
       "mod": 1,
-      "temper": 68,
+      "temper": 70,
       "next_at": 75,
       "fell": 15,
       "banked": false
@@ -73,7 +73,7 @@
       "tree": "Blade",
       "rank": 2,
       "banked_rank": 0,
-      "practice": 9,
+      "practice": 10,
       "next_at": 15,
       "sealed_until_knot": null,
       "sealed_by_first": false,
@@ -591,7 +591,7 @@
   "chapter_now": {
     "week_start": "2026-11-29",
     "through": "2026-11-30",
-    "tier_so_far": "Hard-won",
+    "tier_so_far": "Triumph",
     "chapter": 9
   },
   "fell": {

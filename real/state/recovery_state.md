@@ -387,9 +387,9 @@ Swelling **graded** and not up vs the previous morning · nothing reported off (
 
 | | |
 |---|---|
-| **Placement** | **From Thu 11/19 (the trainer): Upper A and B on the high days** (the clinic days; optional on the home knee session's day, later in the day), A → B alternating regardless of day, at least 2 days apart, after the clinic and any walk-jog. **None has run since B 11/9 (A since 10/31):** Mon 11/30 A → Thu 12/3 B. Weeks of 10/11, 10/18 and 10/25: 2 of 2; 11/1 and 11/8: 1 of 2; 11/15 (the deload) and 11/22: none logged |
+| **Placement** | **From Thu 11/19 (the trainer): Upper A and B on the high days** (the clinic days; optional on the home knee session's day, later in the day), A → B alternating regardless of day, at least 2 days apart, after the clinic and any walk-jog. **A ran Mon 11/30** (the must-do tier, 31 min, after PT 19 and the pool) → **Thu 12/3 B**. Weeks of 10/11, 10/18 and 10/25: 2 of 2; 11/1 and 11/8: 1 of 2; 11/15 (the deload) and 11/22: none logged |
 | **Time** | **As written, about 80 min at his measured pace, in three tiers he tailors to the day** (his call, 11/29; Add-On rule 10): the must-do tier ~30, with the recommended ~60 (below). Measured: Upper B's core and finisher 65 and 73 min (11/2, 11/9). A clinic day in full: the clinic ~60 (untimed) + a walk-jog ~35–40 + the upper ~80, about 3 h |
-| **Sessions run** | 9 since 9/20: A 10/9, B 10/12, A 10/17, B 10/19, A 10/22 (vacation gym, substitutes), B 10/27, **A 10/31 (session 7, the last A)**, B 11/2 (session 8), **B 11/9 (session 9, the last: incline 95 × 2 × 8, pulldown 110 × 4 × 6, row 35s, press 30s, Copenhagen 2 × 30; 73 min)** |
+| **Sessions run** | 9 since 9/20: A 10/9, B 10/12, A 10/17, B 10/19, A 10/22 (vacation gym, substitutes), B 10/27, **A 10/31 (session 7, the last A)**, B 11/2 (session 8), **B 11/9 (session 9: incline 95 × 2 × 8, pulldown 110 × 4 × 6, row 35s, press 30s, Copenhagen 2 × 30; 73 min)**, **A 11/30 (session 10, the must-do tier: bench 115 × 7, 6, 6, pull-up 6, 5, 5, Copenhagen 3 × 30; 31 min, RPE 7)** |
 | **Block** | **Block 1 repeats from Sun 11/29** on the anchor lifts: main lifts 4 × 6–8 at RPE 7–8; the speed bench 5 × 3 at 45–55%; the incline 2 × 8–10. It advances once two of its weeks run 2 of 2 (Add-On §4). **The deload: three weeks up, one down, counting only weeks with an upper session** (Add-On rule 9, his call 11/29). The last was the week of 11/15; the week of 11/29 is week 1, so **the next is the week of 12/20 at the earliest**, and Block 2 can start 12/27 if two of the three weeks run 2 of 2. Load goes up when every rep is clean with 2+ in reserve: +5 lb on the bar, one DB step, one cable plate |
 | **Unlocks** | Standing options and the chest pass: unlocked (session 3); the Pallof press runs standing (or half-kneeling, right knee down). **Power & mobility:** unlocked, never run (optional, below). Seated throws still need the PT. The suitcase carry replaces the accessory day's seated DB hold; the first one is judged by the next morning |
 | **Optional items** | Accessory day (no slot left this week) and the Saturday session. **They no longer depend on the daily minimum** (Add-On rule 1's penalty dropped 10/21): `config.json → optional_from` has the accessory day from 10/21 and power & mobility from 10/24 |
@@ -399,14 +399,14 @@ Swelling **graded** and not up vs the previous morning · nothing reported off (
 
 **The merged upper sessions (from Thu 11/19, his call with the trainer; in tiers from 11/29, his call).** As written: the posture warm-up → the power item → **two anchor lifts**, alternated, on the block's doses (the lifts with a progression history; the bench and the pull-up are two of his own standards) → **the trainer's block** (Upper B: its own accessories until the trainer gives one) → the Copenhagen → the ankle items. **About 80 minutes at his measured pace** (Upper B's core and finisher ran 65 and 73 min on 11/2 and 11/9 for about as many sets). **He tailors each day by three tiers** (Add-On rule 10): the must-do tier every time, then the recommended, then the less critical. A short day cuts from the bottom up: the ankle items → the power item → the third sets of the trainer's block → the anchors' fourth set → the rest of the trainer's block. Whatever is cut, the order stays as written.
 
-**Upper A** · next Mon 11/30
+**Upper A** · ran Mon 11/30 (the must-do tier) · next: the Monday after Thursday's B
 
 | Tier | Item | Dose | Rest | Last done |
 |---|---|---|---|---|
 | **Must** · ~30 min | Posture warm-up | Thoracic extension 45 s · doorway pec sequence, 1 round · face pull 50 lb × 2 × 15 | — | 11/9 (in B) |
-| | Bench press, alternated with the pull-up | **115 × 3 × 7–8**, feet flat, no leg drive (+5 once all four sets reach 8 with 2 left) | ~90 s after each | 10/31: 115 × 6, 7, 7, 7 |
-| | Band-assisted pull-up | Same band, **3 × 6**; step down to a box, no dropping (→ 4 × 8, then a lighter band) | ~90 s after each | 10/31: 5, 6, 5, 5 |
-| | Copenhagen plank, short lever | **3 × 30 s/side** (the ladder's top) | ~20–30 s | 11/9: 2 × 30 s/side |
+| | Bench press, alternated with the pull-up | **115 × 3 × 7–8**, feet flat, no leg drive (+5 once all four sets reach 8 with 2 left) | ~90 s after each | 11/30: 115 × 7, 6, 6 (3 sets; reps left not given) · 10/31: 6, 7, 7, 7 |
+| | Band-assisted pull-up | Same band, **3 × 6**; step down to a box, no dropping (→ 4 × 8, then a lighter band) | ~90 s after each | 11/30: 6, 5, 5 (3 sets) · 10/31: 5, 6, 5, 5 |
+| | Copenhagen plank, short lever | **3 × 30 s/side** (the ladder's top) | ~20–30 s | 11/30: 3 × 30 s/side (the ladder's top: it holds) |
 | **Recommended** · to ~60 | The anchors' fourth set | Bench 115 × 7–8 · pull-up × 6 | ~90 s | — |
 | | The trainer's block, 2 sets each | Standing landmine press 25 + bar × 2 × 6/side, the left first · short seated pulldown 2 × 6 · ½-kneel cable lift 30 × 2 × 6/side (either knee down, to comfort, padded) · all-fours hold 2 × 20 s | ~60 s after each | Never run (given 11/19); the landmine 10/31: 25 + bar × 3 × 8/side |
 | **Less critical** · to ~80 | The trainer's third sets | One more set of each of the four | ~60 s | — |

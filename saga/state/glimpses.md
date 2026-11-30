@@ -2,7 +2,6 @@
 
 One or two italic sentences close each log reply (rules: `.claude/skills/log/reply.md`, "The glimpse"). Texture only: no plot, no plants, no names the page has not spoken, nothing a later scene must honour. Newest last, one line each, `- YYYY-MM-DD · kind · text`; keep the last 20. The site never reads this file.
 
-- 2026-11-28 · body · Late, and he is warm all through for once, too warm to sleep yet and too comfortable to move. He lets the fire decide.
 - 2026-11-29 · weather · Snow came in the night, quiet as the clans like everything. By first light it has drifted in under the leather curtain at the door end, and the guest's bench wears a white sill nobody has had the heart to sweep.
 - 2026-11-29 · house · Ash has decided the hold's dogs are hers now. She lies at the hearth's warm end with her chin on the biggest of them, who allows it, and watches the door end where her own people sit as if they were the strangers.
 - 2026-11-29 · overheard · From the far end of the hall, a grandmother teaching a child to count the clan way, on the fingers and then the knuckles; the child gets to twenty, decides that is everything there is, and goes to sleep on it.
@@ -22,3 +21,4 @@ One or two italic sentences close each log reply (rules: `.claude/skills/log/rep
 - 2026-11-30 · weather · The thaw never quite arrives: by noon the eaves drip, and by dusk the drips are icicles again, longer than they were at dawn, as if the hold grows teeth a little more each day.
 - 2026-11-30 · body · His hands have learned the cold here: at the door he tucks them under his arms the way the clan men do, and nobody laughs at it anymore, which he takes as a kind of welcome.
 - 2026-11-30 · ledger · Wren's count for the morning, chalked on the end of the bench where she thinks nobody reads it: snowballs thrown at her, 23; returned, 1; children who have since declared her their sister, 3.
+- 2026-11-30 · verse · Someone has taught the clan boys "Sixty and a Mule," and they have kept only the last line, which they sing at every door they pass: "and the mule's at the inn and the captain is shot."
