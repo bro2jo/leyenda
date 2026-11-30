@@ -68,9 +68,7 @@ def main():
     check(code == 0 and "none" in out, "every projection is fresh against the records", out)
     live_plan = jload(ROOT / "saga/state/_gm/plan.json")
     live_stage = live_plan["position"].get("stage")
-    # 31,000 (30,000 until 11/27): the companions' GM notes grew past it in ordinary upkeep (30,419 on main that day, before
-    # any engine change); `check` already asks for the prune (`saga.py notes`), and the limit goes back to 30,000 with it
-    modes = [(["--between", "--with", "hollis-garrow"], 31000), (["--chapter"], 24000)]
+    modes = [(["--between", "--with", "hollis-garrow"], 30000), (["--chapter"], 24000)]
     if live_stage == "scene" and any(s.get("status") in ("planned", "next") for s in live_plan["chapter"].get("slots", [])):
         modes.insert(0, ([], 36000))
     if live_stage in ("scene", "climax"):
@@ -960,7 +958,8 @@ def main():
                   "the first session is built from what is ready; a block with nothing ready says what it waits for", out[-600:])
             code, out = run(darrow + ["swim", "home"], tmp)
             check("swim home routine" not in run(darrow + ["today", "--date", d0], tmp)[1], "logged, it leaves Still open")
-            check(code == 0 and "1. The calm float and the sink (bath)" in out and out.count("The calm float and the sink") == 1 and "Picture it" in out,
+            bath = jload(tmp / "real/swim.json")["home"]["drills"]["bath_float"]["title"]  # its title is his to reword
+            check(code == 0 and f"1. {bath}" in out and out.count(bath) == 1 and "Picture it" in out,
                   "the home routine is built from the milestones that are ready, a shared drill counted once", out[-400:])
             run(darrow + ["swim", "pass", "no_pinch"], tmp, expect=1)
             run(darrow + ["swim", "pass", "no_pinch", "--date", ahead, "--evidence", "x"], tmp, expect=1)

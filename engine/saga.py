@@ -4857,9 +4857,11 @@ def person_brief(cid, c, world, cast, thr_rows=None, facts_n=2, others=None, dep
         lines.append(f"  fact ({f.get('scene')}): {short(f.get('fact'), 160)}")
     if past:  # the tales' facts never crowd the present out: one line, the latest, and where the rest are
         lines.append(f"  the past, from the tales ({len(past)} fact{'s' if len(past) != 1 else ''}; `history --person {cid}`): {short(past[-1].get('fact'), 140)}")
-    for t in thr_rows or []:
-        if name.split()[-1].lower() in str(t.get("who_knows") or "").lower() or name.split()[0].lower() in str(t.get("who_knows") or "").lower():
-            lines.append(f"  knows (thread {t['id']}): {short(t.get('who_knows'), 160)}")
+    # the threads they are in, by number: each thread's own `who knows` is printed once, in the brief's threads section
+    known = [str(t["id"]) for t in thr_rows or []
+             if name.split()[-1].lower() in str(t.get("who_knows") or "").lower() or name.split()[0].lower() in str(t.get("who_knows") or "").lower()]
+    if known:
+        lines.append(f"  knows: thread{'s' if len(known) > 1 else ''} {', '.join(known)} (who knows what: the threads below)")
     return lines
 
 
