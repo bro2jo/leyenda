@@ -2,7 +2,6 @@
 
 One or two italic sentences close each log reply (rules: `.claude/skills/log/reply.md`, "The glimpse"). Texture only: no plot, no plants, no names the page has not spoken, nothing a later scene must honour. Newest last, one line each, `- YYYY-MM-DD · kind · text`; keep the last 20. The site never reads this file.
 
-- 2026-11-28 · ledger · Wren's ledger, under the day: lamps along the wall, counted twice and agreed with herself. Bells, none, which she has stopped writing down.
 - 2026-11-28 · house · Ash lies across the doorway with his chin on his paws, and everyone who comes in steps over him with a word of apology, and he accepts each one.
 - 2026-11-28 · weather · Evening, and the wind comes round to the north and goes looking for every gap in the walls. It finds most of them.
 - 2026-11-28 · verse · The old counting rhyme comes back to him at the fire, unasked, the way they do: count your fingers, count your knees, count the knight who stands.
@@ -22,3 +21,4 @@ One or two italic sentences close each log reply (rules: `.claude/skills/log/rep
 - 2026-11-30 · body · He lets the leg take its own time off the guest's bench now, the first stiff steps waited out like a dog that must sniff every post, and by the door it has mostly stopped arguing.
 - 2026-11-30 · overheard · At the woodpile one clan boy tells another, not quietly enough, that the guest with the bad leg walked the whole fence line before porridge, and the dogs gave up following him halfway.
 - 2026-11-30 · saying · "Stone and Crown," he mutters when the axe sticks in a knot of birch, and a clan girl repeats it back to him the rest of the morning, delighted, as if it were the best joke a southerner ever brought north.
+- 2026-11-30 · overheard · Overheard in the yard: a woman calling a child in out of the snow by its whole name, three names long, and the child, from somewhere out of sight, answering with only the first.
