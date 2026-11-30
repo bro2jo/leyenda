@@ -2,7 +2,6 @@
 
 One or two italic sentences close each log reply (rules: `.claude/skills/log/reply.md`, "The glimpse"). Texture only: no plot, no plants, no names the page has not spoken, nothing a later scene must honour. Newest last, one line each, `- YYYY-MM-DD · kind · text`; keep the last 20. The site never reads this file.
 
-- 2026-11-28 · verse · The old counting rhyme comes back to him at the fire, unasked, the way they do: count your fingers, count your knees, count the knight who stands.
 - 2026-11-28 · overheard · Overheard, late, from somewhere along the wall: two voices arguing over whose turn it is to sing, and losing, the pair of them, to a third who simply starts.
 - 2026-11-28 · body · Late, and he is warm all through for once, too warm to sleep yet and too comfortable to move. He lets the fire decide.
 - 2026-11-29 · weather · Snow came in the night, quiet as the clans like everything. By first light it has drifted in under the leather curtain at the door end, and the guest's bench wears a white sill nobody has had the heart to sweep.
@@ -22,3 +21,4 @@ One or two italic sentences close each log reply (rules: `.claude/skills/log/rep
 - 2026-11-30 · overheard · Overheard in the yard: a woman calling a child in out of the snow by its whole name, three names long, and the child, from somewhere out of sight, answering with only the first.
 - 2026-11-30 · house · Wren has been given a job by the hold's children, which is to stand in the yard and be the thing they throw snow at, and she is doing it badly, and on purpose.
 - 2026-11-30 · weather · The thaw never quite arrives: by noon the eaves drip, and by dusk the drips are icicles again, longer than they were at dawn, as if the hold grows teeth a little more each day.
+- 2026-11-30 · body · His hands have learned the cold here: at the door he tucks them under his arms the way the clan men do, and nobody laughs at it anymore, which he takes as a kind of welcome.
