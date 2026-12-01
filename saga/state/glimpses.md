@@ -2,7 +2,6 @@
 
 One or two italic sentences close each log reply (rules: `.claude/skills/log/reply.md`, "The glimpse"). Texture only: no plot, no plants, no names the page has not spoken, nothing a later scene must honour. Newest last, one line each, `- YYYY-MM-DD · kind · text`; keep the last 20. The site never reads this file.
 
-- 2026-11-29 · weather · Clear and hard after the night's snow. The hall's smoke goes straight up into a sky so blue it looks thin, and the snow along the eaves is too cold even to drip.
 - 2026-11-29 · house · Hollis has the beech leg off and across his knees at the door end, working oil into the strap with his thumb, and has been for some time, the way other men whittle.
 - 2026-11-29 · overheard · From somewhere down the benches, two women in a long and serious argument about what a dog is called, which the dog, asleep across both their feet, has no intention of settling.
 - 2026-11-29 · ledger · Wren's margin for the day: snow, one hand deep; words of the clan tongue learned, 11; words learned that turned out to mean something else, 4; children who have asked to hold her pen, every one.
@@ -22,3 +21,4 @@ One or two italic sentences close each log reply (rules: `.claude/skills/log/rep
 - 2026-11-30 · weather · The wind drops toward evening and the cold settles in its place, the kind that makes the snow squeak underfoot, and the lamps come on along the doors one after another down the yard.
 - 2026-11-30 · body · Late, warm through, he notices he has stopped counting the steps from the guest's bench to the fire. The leg goes there the way it goes anywhere now, without being asked twice.
 - 2026-11-30 · saying · "Road's the road," says Rae, when Wren asks her how long a guest stays a guest, and goes back to greasing her own cart's axle as though that settled it.
+- 2026-11-30 · verse · When the curtain at the door end is tied down for the night, Maelis says the Menders' dusk verse under her breath, out of old habit: Day's done and the door's shut, the blade stays below.
