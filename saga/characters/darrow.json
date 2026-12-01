@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "09",
-    "scene": "between-2",
+    "scene": "2",
     "place": "the-thornwild",
-    "anchor": "chronicle/09-red-to-the-wrist.html#between-2"
+    "anchor": "chronicle/09-red-to-the-wrist.html#scene-2"
   },
-  "last_seen_doing": "Asked Rae to teach him a word properly; picked an ox's hoof in the byre; learned haud from the belly, and laid his palm to hers.",
-  "now": "Going back to the guest's bench from the byre, with a word said right once and a promise to say it right again.",
+  "last_seen_doing": "Knew the woman who pulled him out of the Wend by her red hands the moment she came in; went up the hall at her and was told to sit.",
+  "now": "Halfway up the long hall, stopped by her word, to wait until tomorrow.",
   "story_so_far": "Over the Wend and into a forest with no bells, he let Rae choose the road and then found it was the dark's own. He ran for the first time in earnest, found himself ahead of everyone, and dropped back to run last beside Hollis. Turned back by the clans' watch and carried instead by Rae's grandmother's name, he gave the holdfast his own at its gate: captain of the Ninth, from the ford. He was struck in the mouth for it, stood still, was fed anyway, and stands now before the hall's door with the door-warden's hands held out for his sword.",
   "quote": {
     "text": "I was never much good at it anyway.",
@@ -2608,6 +2608,12 @@
       "evidence": "\"I'll say it right.\""
     },
     {
+      "fact": "He knew the war-leader for the woman who pulled him out of the Wend, by her red hands.",
+      "chapter": "09",
+      "scene": "2",
+      "evidence": "He saw her hands first. He would have known them anywhere."
+    },
+    {
       "fact": "As a boy of eleven he had walked at a horse's head since before he could argue, the way a horse-breeder's son is raised in the Edgemoor hills.",
       "chapter": "tale01",
       "scene": "p1",
@@ -3318,6 +3324,10 @@
     {
       "chapter": "09",
       "scene": "between-2"
+    },
+    {
+      "chapter": "09",
+      "scene": "2"
     },
     {
       "chapter": "tale01",

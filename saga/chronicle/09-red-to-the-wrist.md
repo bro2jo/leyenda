@@ -195,3 +195,55 @@ She took her hand back. Then, as if it were part of the lesson, she turned her p
 "I'll say it right."
 
 "Good." She took the nail out of his other hand and put it back on its peg. "Now go and sit on your bench before somebody sees you've been working, and shames the both of us."
+
+### Scene 2 — Red to the Wrist
+
+The river horn sounded at dusk, two notes, the second lower and longer, and the hall stopped what it was doing.
+
+The women at the hearth went on with the pot and the children went on with the dog, and the old men on the benches went on mending what they were mending, but all of it went slower, and every head in the long hall had turned a little toward the gate without seeming to. Darrow, on the guest's bench at the door end with his back to the cold, felt the change go through the room the way it goes through a camp when the scouts come in.
+
+"Riders," said Wren, who was at the curtain with her eye to the gap. "Seven. Eight. Nine horses, and one with nobody on it." She let the curtain fall. "They've ice on them to the knee."
+
+They came in a quarter of an hour later, through the door by the hall's end, stamping, with the cold coming off them in a breath you could feel across the floor: nine of the clans in furs gone stiff with frost, spears left at the door with the door-warden, faces burned dark by wind. They went to the fire without a word and stood with their hands out to it. The hall made room for them as it had made room for nobody else.
+
+The last of them came in alone, a little after, pulling off her gloves.
+
+He saw her hands first. He would have known them anywhere. They were painted red to the wrist, a dull dark red, worn at the knuckles where the gloves rubbed, and they had been round his collar in the shallows of the Wend at midsummer with the river coming in at his mouth.
+
+Then the rest of her, as she pushed back her hood by the fire: a weathered face, freckled, high in the cheekbones, with a strong nose and a scar through one eyebrow; dark hair gone grey at the temples, bound back in one long braid with a leather thong; a small iron ring in one ear. Older than he had thought, across the water. Older than she had looked standing over him on the gravel. She had the face she had worn then, the patient, furious face of a woman who had been right about something for a long time, and it was tireder.
+
+He was on his feet before he knew it. Beside him Hollis put a hand on his sleeve.
+
+"That's her," said Darrow.
+
+Hollis looked at the woman at the fire, and at the red hands, and at the Captain. He had heard all of the ford at the fire, the night of the seal; he did not need to be told which part this was.
+
+"Well," he said, low. "She's got a grip on her."
+
+The children had seen her. Half a dozen of them ran down the hall at her, shouting her name, and this time the name carried, the whole length of the hall to the door end, as plain as a bell.
+
+"*Ilse!*"
+
+She caught the smallest of them under the arms and swung him up without looking, and set him on her hip, and went on warming her other hand at the fire.
+
+"Ilse," said Rae, quietly, at his other side, as if she were trying the weight of it.
+
+Darrow sat down again, because Hollis's hand on his sleeve had not let go, and because his knee had told him that he had stood up too fast.
+
+She ate at the hearth with the old woman, and the door-warden came and sat with them, and they talked low for a long time. He could hear none of the words. He could see what they were saying: the door-warden asking, the old woman listening with her eyes shut, Ilse answering with one red hand flat on her knee and the other making a line in the air, the river line, and then stopping, and her fingers closing one at a time at the far end of it, like lamps going out. The old woman opened her eyes at that. The hearth was quiet a while.
+
+Ash had found the child who dropped the most at supper and was sitting against him with her chin on his knee.
+
+Ilse did not look at the door end. Not once, through the whole of the meal. He watched her not look, and knew she knew exactly where he sat.
+
+When she put down her bowl he got up.
+
+He had not decided to. He was halfway up the hall before he heard Hollis say *Captain* behind him, and he kept going, past the benches and the dogs and the faces turning, the old want carrying him straight at the thing, the shortest line: to stand in front of her and ask why, now, tonight, before another night went by with the question in him.
+
+She did not turn round. She was looking into the fire, with the red hands loose on her knees.
+
+"Sit," said Ilse, in rough Vaelish.
+
+He stopped.
+
+"Tomorrow," she said, "I show you."

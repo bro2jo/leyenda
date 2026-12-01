@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "09",
-    "scene": "1",
+    "scene": "2",
     "place": "the-thornwild",
-    "anchor": "chronicle/09-red-to-the-wrist.html#scene-1"
+    "anchor": "chronicle/09-red-to-the-wrist.html#scene-2"
   },
-  "last_seen_doing": "Slept across the feet of two women of the hold arguing over her name.",
-  "now": "Asleep among the hold's women at the hearth.",
+  "last_seen_doing": "Sat with her chin on the knee of the child who dropped the most at supper.",
+  "now": "At the hearth with the hold's children.",
   "story_so_far": "She ate a gift of bread at the clans' lamp and turned to face the trees before anyone; the watch named her a watcher and offered to keep her. The holdfast's children took her as their own, and she went in through its gate ahead of all of them.",
   "quote": null,
   "known_facts": [
@@ -374,6 +374,10 @@
     {
       "chapter": "09",
       "scene": "1"
+    },
+    {
+      "chapter": "09",
+      "scene": "2"
     }
   ]
 }

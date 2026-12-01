@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "09",
-    "scene": "between-2",
+    "scene": "2",
     "place": "the-thornwild",
-    "anchor": "chronicle/09-red-to-the-wrist.html#between-2"
+    "anchor": "chronicle/09-red-to-the-wrist.html#scene-2"
   },
-  "last_seen_doing": "Let him work the snow out of Hob's hoof where nobody could see; taught him haud from the belly, her hand over his; held her palm up to his.",
-  "now": "In the byre with her oxen.",
+  "last_seen_doing": "Said Ilse's name quietly at his side, as if trying its weight.",
+  "now": "On the guest's bench at the door end.",
   "story_so_far": "She led the company up a frozen stream by her grandmother's way, and read in the tracks that it was the road the dark walks, and said so once. With seven words of the clans' tongue she spoke for all of them, and at first light spent the one thing she had carried all her life, Oddny of Haskel's name, without asking him, because she knew he would have walked back. In the holdfast's yard she stopped a woman's blow with an open palm and a word.",
   "quote": {
     "text": "There's a lamp for every road, they say down there. I carry for the one on this road.",
@@ -1657,6 +1657,10 @@
     {
       "chapter": "09",
       "scene": "between-2"
+    },
+    {
+      "chapter": "09",
+      "scene": "2"
     },
     {
       "chapter": "tale02",

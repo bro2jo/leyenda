@@ -1,9 +1,10 @@
 {
   "id": "red-handed-woman",
-  "name": "The red-handed woman",
+  "name": "Ilse",
   "aliases": [
     "the red-handed woman",
-    "the woman with red hands"
+    "the woman with red hands",
+    "the war-leader"
   ],
   "epithet": "The woman at the front of the clan line at Harrow Ford",
   "tier": "minor",
@@ -23,13 +24,13 @@
     "anchor": "chronicle/00-prologue-the-three-heartbeats.html#part-i"
   },
   "last_seen": {
-    "chapter": "00",
-    "scene": "I",
-    "place": "harrow-ford",
-    "anchor": "chronicle/00-prologue-the-three-heartbeats.html#part-i"
+    "chapter": "09",
+    "scene": "2",
+    "place": "the-thornwild",
+    "anchor": "chronicle/09-red-to-the-wrist.html#scene-2"
   },
-  "last_seen_doing": "Standing waist-deep in the water over Darrow on the gravel of the far bank, her hand on his jaw, turning his head toward the Wend and telling him to look and remember.",
-  "now": "Gone from the far bank of the Wend between one look and the next. Darrow turned back from the river and she was not there, and he has not seen her since.",
+  "last_seen_doing": "Came in from the river line at dusk behind her riders; was hailed as Ilse by the hold's children; talked low at the hearth with the old woman and the door-warden about lamps going out at the far end of the river line; told Darrow to sit, and that she would show him tomorrow.",
+  "now": "At the long hall's hearth, back from the river line, with Darrow's question waiting until tomorrow.",
   "story_so_far": "She stood at the front of the clan line at Harrow Ford, knee-deep in the shallows with her hands painted red, and looked at Darrow and no one else before calling something across the water in her own tongue that the river took. Darrow read the line she stood in as drawn up wrong, carts and old people and children where reserves should have been, warriors looking over their shoulders into the trees, and believed the clans were not coming at the lances but through them. When the Grace went out of the Ninth midstream and the knee went, a hand closed in Darrow's collar and hauled him east, away from his own bank, onto the gravel among the standing stones; it was her. She turned his head toward the river and told him in rough Vaelish to look and remember, and when he turned back from what he had seen, she was gone.",
   "quote": {
     "text": "Look at it. Look. Remember it.",
@@ -63,6 +64,24 @@
       "fact": "What she turned his head toward: the Wend carrying knights downstream, the Second Lance sitting its horses untouched on the west bank, and a line of still grey figures in armor under the trees of the Thornwild.",
       "chapter": "00",
       "scene": "I"
+    },
+    {
+      "fact": "The hold calls her Ilse.",
+      "chapter": "09",
+      "scene": "2",
+      "evidence": "shouting her name, and this time the name carried"
+    },
+    {
+      "fact": "She told the old woman and the door-warden that lamps went out at the far end of the river line.",
+      "chapter": "09",
+      "scene": "2",
+      "evidence": "her fingers closing one at a time at the far end of it, like lamps going out"
+    },
+    {
+      "fact": "She told Darrow to sit, and that she would show him something tomorrow.",
+      "chapter": "09",
+      "scene": "2",
+      "evidence": "\"Tomorrow,\" she said, \"I show you.\""
     }
   ],
   "relationships": [
@@ -98,6 +117,10 @@
     {
       "chapter": "00",
       "scene": "I"
+    },
+    {
+      "chapter": "09",
+      "scene": "2"
     }
   ]
 }

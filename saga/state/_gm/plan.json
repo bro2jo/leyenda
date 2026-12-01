@@ -4,9 +4,9 @@
     "book": 3,
     "chapter": 9,
     "beat": "b3.2",
-    "next_scene": 2,
+    "next_scene": 3,
     "stage": "scene",
-    "last_written": "ch09:s1",
+    "last_written": "ch09:s2",
     "rank_on_page": "Tempered"
   },
   "book_question": "What is the Grace, really? (Book II; Darrow fights on his feet but cannot run: every fight held, not chased)",
@@ -51,8 +51,8 @@
         "challenge": null,
         "invite": null,
         "device_allowed": false,
-        "status": "next",
-        "wrote": null
+        "status": "written",
+        "wrote": "ch09:s2"
       },
       {
         "n": 3,
@@ -85,7 +85,7 @@
         "challenge": null,
         "invite": null,
         "device_allowed": true,
-        "status": "planned",
+        "status": "next",
         "wrote": null
       },
       {
@@ -457,7 +457,7 @@
     "vane_answered": true,
     "sanctuary_writ": false,
     "elinor_letter": true,
-    "ilse_named": false,
+    "ilse_named": true,
     "elspeth_named": false,
     "hollis_fell": false,
     "vane_spared": false,

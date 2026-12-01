@@ -27,11 +27,19 @@
       "after": "1",
       "covers": [],
       "written": "2026-11-30"
+    },
+    {
+      "scene": 2,
+      "title": "Red to the Wrist",
+      "covers": [
+        "2026-11-30"
+      ],
+      "written": "2026-11-30"
     }
   ],
   "location": {
     "place": "the-thornwild",
-    "detail": "the holdfast's byre, with Hob and Dun",
+    "detail": "the holdfast's long hall at night, halfway up it from the door end",
     "_about": "place is an id from saga/state/places.json; detail is a short phrase, where in the place he is (the site prints it after the place's name). Weather is season's, events are last_beat's"
   },
   "season": "deep winter at the Wend: snow over the river ice, and old forest beyond it",
@@ -41,7 +49,7 @@
     "_about": "on_the_page is what the site shows and must be supported by the chronicle; the GM's own summary lives in saga/state/_gm/plan.json (quest_summary). One job: the quest itself (who wants what, what stands in the way, the price), not the latest scene (last_beat) or what he is fighting (current_struggle)"
   },
   "current_struggle": "A watch he cannot see, and a door he has wronged without knowing it.",
-  "last_beat": "Palm to palm in the byre after the lesson, Rae sent him back to the guest's bench: \"Now go and sit on your bench before somebody sees you've been working, and shames the both of us.\"",
+  "last_beat": "He got up and went straight up the hall at her; without turning round, Ilse said in rough Vaelish: \"Sit.\" He stopped. \"Tomorrow,\" she said, \"I show you.\"",
   "companions": {
     "maelis": {
       "approval": 65,

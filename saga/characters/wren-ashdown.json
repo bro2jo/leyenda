@@ -33,12 +33,12 @@
   },
   "last_seen": {
     "chapter": "09",
-    "scene": "1",
+    "scene": "2",
     "place": "the-thornwild",
-    "anchor": "chronicle/09-red-to-the-wrist.html#scene-1"
+    "anchor": "chronicle/09-red-to-the-wrist.html#scene-2"
   },
-  "last_seen_doing": "Counted the hold's stores aloud in the store-room door until Rae walked her out.",
-  "now": "On the guest's bench, keeping a list of the rules broken.",
+  "last_seen_doing": "Counted the riders through the curtain: nine horses, one with nobody on it.",
+  "now": "At the door end of the long hall.",
   "story_so_far": "She ruled off the column for bells, counted lamps instead, and counted the holdfast's children back across the top of their wall until they were counting together. She asked what was in the trees and was told not at night, and after the burned clearing stopped counting for an afternoon. At the hall's door she held his sleeve and told him to keep the sword.",
   "quote": {
     "text": "Next time you mean to be brave, tell me first. So I don't run.",
@@ -937,6 +937,12 @@
       "chapter": "09",
       "scene": "1",
       "evidence": "\"You don't count a host's stores,\" said Rae"
+    },
+    {
+      "fact": "She counted nine horses coming in from the river line, one of them riderless.",
+      "chapter": "09",
+      "scene": "2",
+      "evidence": "Nine horses, and one with nobody on it."
     }
   ],
   "relationships": [
@@ -1374,6 +1380,10 @@
     {
       "chapter": "09",
       "scene": "1"
+    },
+    {
+      "chapter": "09",
+      "scene": "2"
     }
   ]
 }

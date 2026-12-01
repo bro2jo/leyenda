@@ -34,12 +34,12 @@
   },
   "last_seen": {
     "chapter": "09",
-    "scene": "between-1",
+    "scene": "2",
     "place": "the-thornwild",
-    "anchor": "chronicle/09-red-to-the-wrist.html#between-1"
+    "anchor": "chronicle/09-red-to-the-wrist.html#scene-2"
   },
-  "last_seen_doing": "Taught three clan boys to fight a seated man from the chopping block, by insult, until the youngest got under his guard; told Darrow they were the brothers of the lad who smiled at his empty hands.",
-  "now": "At the woodpile behind the byre with a stick of birch kindling.",
+  "last_seen_doing": "Held the Captain's sleeve and knew her from his telling of the ford.",
+  "now": "On the guest's bench at the door end.",
   "story_so_far": "He rode the tailboard as luggage with opinions, held a lamp behind the cart while something followed them up the stream, and shouted at the Captain to run on. On the holdfast's wall the clans sang a slow song about the ford to the tune the Sixth marched into the water singing, and he sang one line of it and grieved Orrin in another. He would not see the Captain walk unarmed into a hall that sings it.",
   "quote": {
     "text": "I'm right about most things. Nobody pays me for it.",
@@ -1030,6 +1030,12 @@
       "chapter": "09",
       "scene": "between-1",
       "evidence": "\"You weren't angry at the sword.\""
+    },
+    {
+      "fact": "He knew Ilse for the woman in Darrow's telling of the ford.",
+      "chapter": "09",
+      "scene": "2",
+      "evidence": "He had heard all of the ford at the fire, the night of the seal"
     }
   ],
   "relationships": [
@@ -1530,6 +1536,10 @@
     {
       "chapter": "09",
       "scene": "between-1"
+    },
+    {
+      "chapter": "09",
+      "scene": "2"
     }
   ]
 }
