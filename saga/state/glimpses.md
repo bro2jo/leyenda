@@ -2,7 +2,6 @@
 
 One or two italic sentences close each log reply (rules: `.claude/skills/log/reply.md`, "The glimpse"). Texture only: no plot, no plants, no names the page has not spoken, nothing a later scene must honour. Newest last, one line each, `- YYYY-MM-DD · kind · text`; keep the last 20. The site never reads this file.
 
-- 2026-11-29 · house · Maelis is the last awake at the door end, mending a glove by what little light reaches it, and holding the work closer to her eyes each time the fire sinks.
 - 2026-11-30 · weather · Morning comes in grey and low over the hold, the night's snow already trodden into paths across the yard by people and dogs who all, it seems, had somewhere to be before light.
 - 2026-11-30 · body · He lets the leg take its own time off the guest's bench now, the first stiff steps waited out like a dog that must sniff every post, and by the door it has mostly stopped arguing.
 - 2026-11-30 · overheard · At the woodpile one clan boy tells another, not quietly enough, that the guest with the bad leg walked the whole fence line before porridge, and the dogs gave up following him halfway.
@@ -22,3 +21,4 @@ One or two italic sentences close each log reply (rules: `.claude/skills/log/rep
 - 2026-11-30 · house · Ash has worked out which of the hold's children drops the most at supper, and sits beside that one at the fire with the air of a dog who has always belonged to them.
 - 2026-12-01 · weather · Before light the cold is the dry, cracking kind: the logs in the hall's long fire pop like knuckles, and somebody's dog answers every one of them.
 - 2026-12-01 · overheard · Overheard at the hearth before light: an argument conducted entirely in whispers so as not to wake anybody, which wakes everybody.
+- 2026-12-01 · ledger · Wren's tally of the hold's snow shovels: 6. Of people who will lend her one: none. Of people who have lent Hollis one, unasked, and then done the shovelling for him: four.
