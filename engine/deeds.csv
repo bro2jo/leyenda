@@ -392,7 +392,7 @@ date,kind,deed,xp,might,vigor,finesse,resolve,note
 2026-11-30,daily,Upper-body session,25,2,0,0,0,upperA
 2026-11-30,daily,Pool visit,25,0,1,0,0,20 min
 2026-11-30,daily,Morning weigh-in,10,0,0,0,0,
-2026-11-30,daily,Protein within 10% of target,10,0,0,0,0,
+2026-11-30,daily,Protein target reached,20,0,0,0,0,
 2026-10-10,weekly,3+ weigh-ins this week,25,0,0,0,0,
 2026-10-17,weekly,3+ weigh-ins this week,25,0,0,0,0,
 2026-10-17,weekly,Chapter tier: Triumph,60,0,0,0,0,frozen by chapter-close (score 88)

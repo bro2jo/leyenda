@@ -2,7 +2,6 @@
 
 One or two italic sentences close each log reply (rules: `.claude/skills/log/reply.md`, "The glimpse"). Texture only: no plot, no plants, no names the page has not spoken, nothing a later scene must honour. Newest last, one line each, `- YYYY-MM-DD · kind · text`; keep the last 20. The site never reads this file.
 
-- 2026-11-29 · ledger · Wren's tally of the hold, kept on the back of a spoiled writ: doors 9, lamps 31, dogs 14 (Ash disputes two), people who have stared at the company: all of them, twice.
 - 2026-11-29 · body · Getting up off the guest's bench, he notices the knee is no longer the first thing he thinks of in a morning. It is the third now, after the cold and whether Hollis is awake yet.
 - 2026-11-29 · weather · Clear and hard after the night's snow. The hall's smoke goes straight up into a sky so blue it looks thin, and the snow along the eaves is too cold even to drip.
 - 2026-11-29 · house · Hollis has the beech leg off and across his knees at the door end, working oil into the strap with his thumb, and has been for some time, the way other men whittle.
@@ -22,3 +21,4 @@ One or two italic sentences close each log reply (rules: `.claude/skills/log/rep
 - 2026-11-30 · house · Maelis has begun learning the hold's dogs by name and is up to eleven, though she suspects two of them are the same dog arriving by different doors.
 - 2026-11-30 · overheard · Overheard at the hearth: an old man telling a younger one that the cold this winter is nothing, nothing at all, and then moving closer to the fire to say it again.
 - 2026-11-30 · weather · The wind drops toward evening and the cold settles in its place, the kind that makes the snow squeak underfoot, and the lamps come on along the doors one after another down the yard.
+- 2026-11-30 · body · Late, warm through, he notices he has stopped counting the steps from the guest's bench to the fire. The leg goes there the way it goes anywhere now, without being asked twice.
