@@ -538,3 +538,6 @@ id,date,time,meal,item,qty,kcal,protein_g,carbs_g,fat_g,fiber_g,sat_fat_g,sugar_
 2026-12-02#3,2026-12-02,,breakfast,"Honey Stinger Energy Waffle, Salted Caramel (gluten-free)",1 waffle (30 g),130,1,19,6,0,3,9,160,30,0,0.1,4,0.1,0,0,0,library,his words: honey stinger; the gluten-free one assumed
 2026-12-02#4,2026-12-02,,breakfast,Vitafusion Men's Multi gummies,2 gummies,15,0,4,0,0,0,3,5,0,0,0,0,3.8,33,25,0,library,his words: two gummy vitamins
 2026-12-02#5,2026-12-02,,lunch,"Chicken, rice, spinach, cheddar and spicy mayo bowl",1 bowl (the usual),1000,70,70,45,2,14,6,1350,1000,350,5.5,120,6,15,1,20,library,his words: lunch was normal chicken spinach
+2026-12-02#6,2026-12-02,,snack,Chobani 20g Protein Greek yogurt,1 container (190 g),140,20,9,3,0.5,2,7,115,282,195,0.4,20,1,0,0,0,library,"his words: 20g protein yogurt; flavor not given, library row (cherry berry)"
+2026-12-02#7,2026-12-02,,snack,"Honey Stinger Energy Waffle, Salted Caramel (gluten-free)",1 waffle (30 g),130,1,19,6,0,3,9,160,30,0,0.1,4,0.1,0,0,0,library,his words: another honey stinger; the gluten-free one assumed
+2026-12-02#8,2026-12-02,,snack,Milk chocolate,"1 piece (assumed one bar square, ~10 g)",54,0.8,6,3,0.3,1.8,5.2,8,37,19,0.2,6,0.2,0,0,0,estimate,his words: a piece of milk chocolate; size assumed

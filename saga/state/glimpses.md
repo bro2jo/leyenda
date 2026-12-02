@@ -2,7 +2,6 @@
 
 One or two italic sentences close each log reply (rules: `.claude/skills/log/reply.md`, "The glimpse"). Texture only: no plot, no plants, no names the page has not spoken, nothing a later scene must honour. Newest last, one line each, `- YYYY-MM-DD · kind · text`; keep the last 20. The site never reads this file.
 
-- 2026-11-30 · overheard · Overheard in the yard: a woman calling a child in out of the snow by its whole name, three names long, and the child, from somewhere out of sight, answering with only the first.
 - 2026-11-30 · house · Wren has been given a job by the hold's children, which is to stand in the yard and be the thing they throw snow at, and she is doing it badly, and on purpose.
 - 2026-11-30 · weather · The thaw never quite arrives: by noon the eaves drip, and by dusk the drips are icicles again, longer than they were at dawn, as if the hold grows teeth a little more each day.
 - 2026-11-30 · body · His hands have learned the cold here: at the door he tucks them under his arms the way the clan men do, and nobody laughs at it anymore, which he takes as a kind of welcome.
@@ -22,3 +21,4 @@ One or two italic sentences close each log reply (rules: `.claude/skills/log/rep
 - 2026-12-02 · house · Hollis has declared the hall's fire the first honest one he has sat at since the mountain, and to prove it has his one boot off, and is being asked, politely, by three separate people, to put it back on.
 - 2026-12-02 · weather · A clear, hard night: the stars over the yard so thick the lamps look shy of them, and every breath at the door hangs long enough to read.
 - 2026-12-02 · overheard · Overheard from the yard: a man explaining to an ox, at length and very reasonably, why it cannot come into the hall, and the ox, by the sound of it, not persuaded.
+- 2026-12-02 · body · Out in the yard he is warm enough to forget his coat hangs open, until a grandmother on her way past does it up for him and tells him off for it in two languages.
