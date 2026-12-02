@@ -2634,13 +2634,14 @@
           "fits": "flags.sword_yielded",
           "priority": 3,
           "status": "pending",
-          "offered": 5,
+          "offered": 6,
           "offered_at": [
             "ch08:choice",
             "ch09:s1",
             "ch09:between-1",
             "ch09:between-2",
-            "ch09:s2"
+            "ch09:s2",
+            "ch09:s3"
           ]
         },
         {

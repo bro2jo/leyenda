@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "09",
-    "scene": "1",
+    "scene": "3",
     "place": "the-thornwild",
-    "anchor": "chronicle/09-red-to-the-wrist.html#scene-1"
+    "anchor": "chronicle/09-red-to-the-wrist.html#scene-3"
   },
-  "last_seen_doing": "Was looked at and shut out by the hold's mender; sat up late at the door end mending a glove.",
-  "now": "On the guest's bench at the door end.",
+  "last_seen_doing": "Read the watchman's frozen arm and said it must come off at the elbow today; asked to look at the walker before the fire.",
+  "now": "At the river line by the walker in the lamps, waiting on her asking.",
   "story_so_far": "She checked his foot every night and his knee after the run, in front of strangers. She offered the salt she keeps for wounds at the holdfast's gate, and in the night held a clan child's frost-white hand against her own ribs until it was warmer; the mother stayed all night to watch, and in the morning spoke for the company. She would have him lay the sword down.",
   "quote": {
     "text": "The slow way, Captain. Every time. Or I'll have Wren count your steps and read me the number at every bell.",
@@ -811,6 +811,18 @@
       "chapter": "09",
       "scene": "1",
       "evidence": "and shut the door"
+    },
+    {
+      "fact": "She said the watchman's frozen arm must come off at the elbow, and soon.",
+      "chapter": "09",
+      "scene": "3",
+      "evidence": "Somebody will have to take it off at the elbow, and soon"
+    },
+    {
+      "fact": "She kept a whole row of the Hollowed for thirty years, and none of them ever woke or walked.",
+      "chapter": "09",
+      "scene": "3",
+      "evidence": "none of them ever woke, and none of them ever walked"
     }
   ],
   "relationships": [
@@ -1239,6 +1251,10 @@
     {
       "chapter": "09",
       "scene": "1"
+    },
+    {
+      "chapter": "09",
+      "scene": "3"
     }
   ]
 }

@@ -35,11 +35,19 @@
         "2026-11-30"
       ],
       "written": "2026-11-30"
+    },
+    {
+      "scene": 3,
+      "title": "The River Line",
+      "covers": [
+        "2026-12-01"
+      ],
+      "written": "2026-12-02"
     }
   ],
   "location": {
     "place": "the-thornwild",
-    "detail": "the holdfast's long hall at night, halfway up it from the door end",
+    "detail": "the clans' river line on the east bank of the Wend, inside the palisade by the ring of lamps",
     "_about": "place is an id from saga/state/places.json; detail is a short phrase, where in the place he is (the site prints it after the place's name). Weather is season's, events are last_beat's"
   },
   "season": "deep winter at the Wend: snow over the river ice, and old forest beyond it",
@@ -49,7 +57,7 @@
     "_about": "on_the_page is what the site shows and must be supported by the chronicle; the GM's own summary lives in saga/state/_gm/plan.json (quest_summary). One job: the quest itself (who wants what, what stands in the way, the price), not the latest scene (last_beat) or what he is fighting (current_struggle)"
   },
   "current_struggle": "A watch he cannot see, and a door he has wronged without knowing it.",
-  "last_beat": "He got up and went straight up the hall at her; without turning round, Ilse said in rough Vaelish: \"Sit.\" He stopped. \"Tomorrow,\" she said, \"I show you.\"",
+  "last_beat": "Maelis asked to look at the walker before the clans' fire; Ilse turned from her to Darrow, and behind them the watchman trimmed the wick while the knight stared into the light.",
   "companions": {
     "maelis": {
       "approval": 65,
@@ -387,5 +395,5 @@
     "07-the-far-bank": "At the ring in the frozen marsh Darrow read what the stones are for, Wren read the line he could not, and Maelis said yes.",
     "08-no-bells": "Across the frozen Wend into the Thornwild, the company is turned back by the clans' watch, until Rae spends her grandmother's name and Darrow gives his own at a holdfast's gate."
   },
-  "last_updated": "2026-11-30"
+  "last_updated": "2026-12-02"
 }

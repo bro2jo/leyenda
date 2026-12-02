@@ -109,6 +109,7 @@ Anything named in the Chronicle that isn't already in `bible/` goes here the fir
 - **The door-warden** — The woman who keeps the long hall's door in the holdfast: grey hair cropped short, a scar along the jaw, two fingers of the left hand lost to frost; a guest lays his blade in her hands, and it is held, not taken, until he goes out at the gate (Ch 8 Climax).
 - **The long hall** — The biggest house in the holdfast: long and low, a fire down the middle on a hearth of flat stones, benches along both walls, a smoke-hole to the sky; the door-warden hangs a guest's blade on the wall inside its door among the hold's own, and the guest's place is the bench at the door end, in the draught (Ch 8 Choice).
 - **The night hunt** — A boar run by the hold at the dark of the moon; a guest who runs it becomes household (Ch 9 Sc 1).
+- **The river line** — A palisade of sharpened stakes along the east bank of the Wend, with a lamp on a post every ten paces burning day and night, and the clans' watch asleep on their spears beneath them, one in three awake. By day, across the ice, the grey figures stand in the far trees (Ch 9 Sc 3).
 
 ## Songs and verses
 

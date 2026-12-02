@@ -25,12 +25,12 @@
   },
   "last_seen": {
     "chapter": "09",
-    "scene": "2",
+    "scene": "3",
     "place": "the-thornwild",
-    "anchor": "chronicle/09-red-to-the-wrist.html#scene-2"
+    "anchor": "chronicle/09-red-to-the-wrist.html#scene-3"
   },
-  "last_seen_doing": "Came in from the river line at dusk behind her riders; was hailed as Ilse by the hold's children; talked low at the hearth with the old woman and the door-warden about lamps going out at the far end of the river line; told Darrow to sit, and that she would show him tomorrow.",
-  "now": "At the long hall's hearth, back from the river line, with Darrow's question waiting until tomorrow.",
+  "last_seen_doing": "Took Darrow and Maelis down to the river line; made him look at a watchman's frozen arm and at the walker held in the lamps; said the walkers were all the Vaelmark's and would be burned at noon.",
+  "now": "At the river line, with the walker to be burned at noon and Maelis's asking unanswered.",
   "story_so_far": "She stood at the front of the clan line at Harrow Ford, knee-deep in the shallows with her hands painted red, and looked at Darrow and no one else before calling something across the water in her own tongue that the river took. Darrow read the line she stood in as drawn up wrong, carts and old people and children where reserves should have been, warriors looking over their shoulders into the trees, and believed the clans were not coming at the lances but through them. When the Grace went out of the Ninth midstream and the knee went, a hand closed in Darrow's collar and hauled him east, away from his own bank, onto the gravel among the standing stones; it was her. She turned his head toward the river and told him in rough Vaelish to look and remember, and when he turned back from what he had seen, she was gone.",
   "quote": {
     "text": "Look at it. Look. Remember it.",
@@ -82,6 +82,24 @@
       "chapter": "09",
       "scene": "2",
       "evidence": "\"Tomorrow,\" she said, \"I show you.\""
+    },
+    {
+      "fact": "She says that by day the walkers stand in the trees, and by night they come.",
+      "chapter": "09",
+      "scene": "3",
+      "evidence": "\"By day,\" said Ilse, beside him, \"they stand.\""
+    },
+    {
+      "fact": "She says the walkers are all the Vaelmark's.",
+      "chapter": "09",
+      "scene": "3",
+      "evidence": "\"Yours. They are all yours.\""
+    },
+    {
+      "fact": "Her people burn the walkers they catch; she says the fire is the only thing that ends it.",
+      "chapter": "09",
+      "scene": "3",
+      "evidence": "The fire is the only thing that ends it."
     }
   ],
   "relationships": [
@@ -121,6 +139,10 @@
     {
       "chapter": "09",
       "scene": "2"
+    },
+    {
+      "chapter": "09",
+      "scene": "3"
     }
   ]
 }

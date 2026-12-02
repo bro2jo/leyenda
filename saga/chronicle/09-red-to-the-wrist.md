@@ -247,3 +247,56 @@ She did not turn round. She was looking into the fire, with the red hands loose 
 He stopped.
 
 "Tomorrow," she said, "I show you."
+
+### Scene 3 — The River Line
+
+Ilse came for him at first light, as she had said, and Maelis came too, because she had heard it said and would not be left.
+
+They went down the valley on foot for an hour, Ilse ahead on the packed track with her spear over her shoulder and her red hands bare, saying nothing, and Maelis behind with her roll under her arm, saying less. The track went down out of the trees at last onto the flat, and there was the river line.
+
+It was a palisade of stakes along the east bank of the Wend, as far as he could see in both directions, the height of a man and sharpened, with a walk behind it of beaten snow. Every ten paces a lamp stood on a post above the stakes, lit, in full day. Under the lamps the watch slept sitting up, wrapped in furs with their spears across their knees, one in three awake. Beyond the stakes the Wend lay white and flat to the far bank, and on the far bank the trees began.
+
+The trees were full of them.
+
+He missed them at first, because they were still, and the eye goes to what moves. Then he did. Grey shapes standing in the snow between the trunks, a long way back, singly and in twos and threes, in mail gone dull, with their arms at their sides and their faces toward the river. Some had snow on their shoulders. One had a bird on his. They stood as he had seen them stand behind the carts at the ford, while the river screamed and they did not turn their heads; there were more of them now than there had been then, and they were nearer.
+
+"By day," said Ilse, beside him, "they stand." She lifted her chin at the lamps. "By night, they come."
+
+His hands were warm. He noticed it the way you notice a noise that has stopped: no fire anywhere near, and his fingers warm in the cold, all of them, even the two slow ones. He flexed them twice. Then Ilse took him by the elbow and walked him down the palisade to where the watch had a man lying on a hide by a brazier, and made him look.
+
+The man was perhaps thirty, a clansman with a broad face gone grey with holding still. His right arm lay outside the furs, bare to the shoulder, and from the fingers to the elbow it was white: not pale, white as tallow, hard to look at in the daylight. On the forearm, whiter still, was the print of a hand where something had taken hold of him in the night and not let go: four fingers and a thumb, each one plain, frozen into the skin like a seal into wax. The fingers below it had gone dark at the tips. He was awake. He was looking at the sky, and his teeth were shut.
+
+Maelis knelt down by him in the snow without being asked and took the hand, and turned it, and pressed the ball of the thumb as she had pressed the child's, and nothing came back. She pressed the arm above the elbow, and the man made a sound through his teeth, and she nodded once, as if he had answered her.
+
+"Above the elbow it'll live," she said to Darrow, flat. "Below it, no. Somebody will have to take it off at the elbow, and soon, or it'll take him with it." She looked at Ilse. "Have they a knife for it?"
+
+Ilse looked at her a long moment. "We have," she said. "We have done it before."
+
+"Then do it today."
+
+Ilse said something to the watch, and one of them went off up the palisade at a run.
+
+Then she took Darrow by the elbow again, and walked him twenty paces further, to the thing the man had been holding off.
+
+They had it in a ring of lamps inside the stakes, where it had come over the ice in the small hours and been caught: a knight in mail, standing, with his arms at his sides and his face lifted to the nearest lamp. A man of the watch sat on a stool beside it with a pair of trimming shears in his lap and his eyes on the flame, and whenever the wick began to smoke he trimmed it, so that the light in the knight's face never once went down. The knight did not blink. Frost lay white in his beard and his eyebrows and along the rings of his mail, and stayed there in the lamp's heat. Over the mail he wore a surcoat, Vaelmark-cut, a Lance's, washed by weather to no colour at all, and on the breast, where a badge should be, only the holes of the stitching where one had been.
+
+Darrow had last seen a face like that on a cot in the infirmary hall, with frost on its mouth, twelve paces from a fire.
+
+"Who was he?"
+
+"Nobody, now," said Ilse. Then, because he was still looking: "Yours. They are all yours." She lifted the red hand at the far trees, the whole long grey patience of them. "Every one."
+
+"What will you do with him?"
+
+"Noon," said Ilse. "We burn." She said it without heat and without any doubt. "Where we burn the others. The fire is the only thing that ends it."
+
+Maelis had come up behind them. She was not looking at Ilse, or at Darrow. She was looking at the knight's hands, hanging at his sides in their mail gloves, as she had looked at every pair of hands he had ever seen her meet.
+
+"I kept these," she said. "A whole row of them. Thirty years." Her voice was perfectly level. "I kept them warm, and turned them, and fed them, and none of them ever woke, and none of them ever walked." She looked at the frost in the knight's beard. "I want to look at him. Before your fire. I want to know if there's anything left in him that I'd have kept."
+
+Ilse turned from her to Darrow: the Vaelmark's captain, the man she had brought down here to see. Behind them the watchman trimmed the wick, and the knight stared into the light, and across the ice the grey shapes stood in the trees and waited for the dark.
+
+**What does Darrow do?**
+1. **Ask Ilse to let Maelis look at him before the fire.**
+2. **Hold his tongue: their river, their fire, their law.**
+3. **Stand watch over him until noon, so someone from the Vaelmark is with him at the end.**
