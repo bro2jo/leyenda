@@ -2,7 +2,6 @@
 
 One or two italic sentences close each log reply (rules: `.claude/skills/log/reply.md`, "The glimpse"). Texture only: no plot, no plants, no names the page has not spoken, nothing a later scene must honour. Newest last, one line each, `- YYYY-MM-DD · kind · text`; keep the last 20. The site never reads this file.
 
-- 2026-11-30 · overheard · At the woodpile one clan boy tells another, not quietly enough, that the guest with the bad leg walked the whole fence line before porridge, and the dogs gave up following him halfway.
 - 2026-11-30 · saying · "Stone and Crown," he mutters when the axe sticks in a knot of birch, and a clan girl repeats it back to him the rest of the morning, delighted, as if it were the best joke a southerner ever brought north.
 - 2026-11-30 · overheard · Overheard in the yard: a woman calling a child in out of the snow by its whole name, three names long, and the child, from somewhere out of sight, answering with only the first.
 - 2026-11-30 · house · Wren has been given a job by the hold's children, which is to stand in the yard and be the thing they throw snow at, and she is doing it badly, and on purpose.
@@ -22,3 +21,4 @@ One or two italic sentences close each log reply (rules: `.claude/skills/log/rep
 - 2026-12-01 · ledger · Wren's tally of the hold's snow shovels: 6. Of people who will lend her one: none. Of people who have lent Hollis one, unasked, and then done the shovelling for him: four.
 - 2026-12-01 · body · Midmorning, and his hands are warm without the fire for once. He notices it the way you notice a noise that has stopped, and flexes them twice to be sure.
 - 2026-12-02 · house · Hollis has declared the hall's fire the first honest one he has sat at since the mountain, and to prove it has his one boot off, and is being asked, politely, by three separate people, to put it back on.
+- 2026-12-02 · weather · A clear, hard night: the stars over the yard so thick the lamps look shy of them, and every breath at the door hangs long enough to read.

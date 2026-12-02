@@ -4,7 +4,7 @@
   "level": 10,
   "rank": "Tempered",
   "level_reached": "2026-11-23",
-  "xp": 5260,
+  "xp": 5270,
   "xp_this_level": 4500,
   "xp_next_level": 5500,
   "proficiency": 4,
@@ -25,7 +25,7 @@
       "raw": 12,
       "cap": 18,
       "mod": 1,
-      "temper": 40,
+      "temper": 42,
       "next_at": 50,
       "fell": 15,
       "banked": false
@@ -149,7 +149,7 @@
       "tree": "Breath",
       "rank": 2,
       "banked_rank": 0,
-      "practice": 13,
+      "practice": 14,
       "next_at": 15,
       "sealed_until_knot": null,
       "sealed_by_first": false,
@@ -591,7 +591,7 @@
   "chapter_now": {
     "week_start": "2026-11-29",
     "through": "2026-12-02",
-    "tier_so_far": "Costly",
+    "tier_so_far": "Hard-won",
     "chapter": 9
   },
   "fell": {
