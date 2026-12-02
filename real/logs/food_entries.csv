@@ -533,3 +533,8 @@ id,date,time,meal,item,qty,kcal,protein_g,carbs_g,fat_g,fiber_g,sat_fat_g,sugar_
 2026-12-01#6,2026-12-01,,dinner,Welch's Mixed Fruit fruit snacks,1 pack (3.75 oz / 106 g),333,4,79,0,0,0,46,63,0,0,0,0,0,375,0,0,estimate,"his words: 3.75 oz pack of welchs mixed fruit gummies; the 0.9 oz pouch label (80 kcal, vit C 100% DV) scaled by weight; no label photo"
 2026-12-01#7,2026-12-01,,snack,Popcorn with butter,"1 bowl (assumed ~4 cups popped, ~1 tbsp butter)",240,4,25,15,4.5,7.5,0.3,300,100,6,1,45,1.1,0,0,0,estimate,his words: a bowl of popcorn with butter; amount and butter assumed
 2026-12-01#8,2026-12-01,,snack,"Honey Stinger Energy Waffle, Salted Caramel (gluten-free)",1 waffle (30 g),130,1,19,6,0,3,9,160,30,0,0.1,4,0.1,0,0,0,library,his words: a honey stinger; the gluten-free one assumed
+2026-12-02#1,2026-12-02,,breakfast,"Premier Protein shake, Cafe Latte",1 bottle (11 fl oz),160,30,5,3,1,1,1,220,260,650,1.8,85,2.8,23,6,0,library,his words: cafe latte
+2026-12-02#2,2026-12-02,,breakfast,Kirkland chewy protein bar,1 bar (40 g),190,10,16,11,6,3,6,125,150,40,1.4,35,0.8,0,0,0,library,"his words: chewy granola bar; the Kirkland chewy protein bar (as 11/30, 12/1)"
+2026-12-02#3,2026-12-02,,breakfast,"Honey Stinger Energy Waffle, Salted Caramel (gluten-free)",1 waffle (30 g),130,1,19,6,0,3,9,160,30,0,0.1,4,0.1,0,0,0,library,his words: honey stinger; the gluten-free one assumed
+2026-12-02#4,2026-12-02,,breakfast,Vitafusion Men's Multi gummies,2 gummies,15,0,4,0,0,0,3,5,0,0,0,0,3.8,33,25,0,library,his words: two gummy vitamins
+2026-12-02#5,2026-12-02,,lunch,"Chicken, rice, spinach, cheddar and spicy mayo bowl",1 bowl (the usual),1000,70,70,45,2,14,6,1350,1000,350,5.5,120,6,15,1,20,library,his words: lunch was normal chicken spinach

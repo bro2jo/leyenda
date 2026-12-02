@@ -4,7 +4,7 @@
   "level": 10,
   "rank": "Tempered",
   "level_reached": "2026-11-23",
-  "xp": 5275,
+  "xp": 5285,
   "xp_this_level": 4500,
   "xp_next_level": 5500,
   "proficiency": 4,
@@ -45,7 +45,7 @@
       "raw": 12,
       "cap": null,
       "mod": 1,
-      "temper": 74,
+      "temper": 75,
       "next_at": 100,
       "fell": 12,
       "banked": false
@@ -168,7 +168,7 @@
       "tree": "Binding",
       "rank": 5,
       "banked_rank": 0,
-      "practice": 51,
+      "practice": 52,
       "next_at": 70,
       "sealed_until_knot": null,
       "sealed_by_first": false,
@@ -187,7 +187,7 @@
       "tree": "Insight",
       "rank": 5,
       "banked_rank": 0,
-      "practice": 58,
+      "practice": 59,
       "next_at": 70,
       "sealed_until_knot": null,
       "sealed_by_first": false,
@@ -591,7 +591,7 @@
   "chapter_now": {
     "week_start": "2026-11-29",
     "through": "2026-12-02",
-    "tier_so_far": "Hard-won",
+    "tier_so_far": "Triumph",
     "chapter": 9
   },
   "fell": {
