@@ -133,24 +133,89 @@ if (box) {
   });
   apply();
 }
-/* picture zoom: a link with data-zoom opens its picture in a full-screen dialog (without this file the link opens the picture) */
+/* less motion, less data: what the reader's settings ask for (the zoom's moving pictures, the map, the folds' scrolling) */
+var lessMotion = function(){ return !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches); };
+var lessData = function(){ return !!(navigator.connection && navigator.connection.saveData); };
+/* picture zoom: a link with data-zoom opens its picture in a full-screen dialog (without this file the link opens the
+   picture). The picture already on the page shows at once, drawn at the size it will have; then the copy the screen needs
+   takes its place (data-zoom-set, the build's copies; never drawn larger than the picture itself, data-zoom-size). A
+   picture that moves (data-anim) opens as a still, and its moving file (the link's href) loads only to play: at once,
+   unless the reader asks for less motion or less data, then on Play. Stop holds it still again. */
 var zoomLinks = document.querySelectorAll("a[data-zoom]");
 if (zoomLinks.length && typeof HTMLDialogElement === "function") {
   var dlg = document.createElement("dialog");
   dlg.className = "zoom";
-  dlg.innerHTML = '<button class="x" type="button" aria-label="Close">×</button><img alt="">';
+  dlg.innerHTML = '<button class="x" type="button" aria-label="Close">×</button><img alt="">' +
+    '<button class="zoom-play" type="button" aria-pressed="false" hidden><svg class="sg-i" viewBox="0 0 16 16" aria-hidden="true">' +
+    '<path class="sg-play" d="M4 2.2v11.6L13.4 8z"/><path class="sg-pause" d="M3.5 3.5h9v9h-9z"/></svg><span>Play</span></button>';
   document.body.appendChild(dlg);
-  var big = dlg.querySelector("img");
+  var big = dlg.querySelector("img"), play = dlg.querySelector(".zoom-play"), playWord = play.querySelector("span");
+  var zoomFrom = null, fit = null, stillSrc = "", stillTurn = 0, animTurn = 0, playing = false;
+  var fitBig = function(){  /* the picture's size on this screen: as large as fits, never larger than the picture */
+    if (!fit) { big.style.width = big.style.height = ""; return 0; }
+    var w = Math.min(window.innerWidth, window.innerHeight * fit.r, fit.w);
+    big.style.width = Math.round(w) + "px"; big.style.height = Math.round(w / fit.r) + "px";
+    return w;
+  };
+  var fetchPic = function(srcset, sizes, src, done){
+    var im = new Image();
+    im.onload = function(){ done(im.currentSrc || im.src); };
+    if (sizes) { im.sizes = sizes; }
+    if (srcset) { im.srcset = srcset; }
+    if (src) { im.src = src; }
+  };
+  var paintPlay = function(word, on){
+    playWord.textContent = word;
+    play.setAttribute("aria-pressed", String(!!on));
+    play.classList.toggle("on", !!on);
+  };
+  var startPlay = function(){
+    var turn = ++animTurn, from = zoomFrom;
+    paintPlay("Loading", true);
+    play.setAttribute("aria-busy", "true");
+    fetchPic(null, null, from.getAttribute("href"), function(src){
+      if (turn !== animTurn || zoomFrom !== from || !dlg.open) { return; }
+      play.removeAttribute("aria-busy");
+      big.src = src; playing = true; paintPlay("Stop", true);
+    });
+  };
+  var stopPlay = function(){
+    animTurn += 1; playing = false;
+    play.removeAttribute("aria-busy");
+    if (stillSrc) { big.src = stillSrc; }
+    paintPlay("Play", false);
+  };
+  play.addEventListener("click", function(e){
+    e.stopPropagation();
+    if (play.getAttribute("aria-pressed") === "true") { stopPlay(); } else { startPlay(); }
+  });
   dlg.addEventListener("click", function(){ dlg.close(); });
-  dlg.addEventListener("close", function(){ big.removeAttribute("src"); });
+  dlg.addEventListener("close", function(){
+    stillTurn += 1; animTurn += 1; playing = false; zoomFrom = null; fit = null;
+    big.removeAttribute("src");
+  });
+  window.addEventListener("resize", function(){ if (dlg.open) { fitBig(); } });
   Array.prototype.forEach.call(zoomLinks, function(a){
     a.addEventListener("click", function(e){
       if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) { return; }
       e.preventDefault();
-      var img = a.querySelector("img");
-      big.src = a.getAttribute("href");
+      var img = a.querySelector("img"), set = a.getAttribute("data-zoom-set"), turn = ++stillTurn;
+      var sz = (a.getAttribute("data-zoom-size") || "").split("x").map(Number);
+      zoomFrom = a; animTurn += 1; playing = false;
+      fit = sz[0] > 0 && sz[1] > 0 ? {w: sz[0], r: sz[0] / sz[1]} : null;
+      var w = fitBig();
+      stillSrc = img ? (img.currentSrc || img.src) : "";
+      if (stillSrc) { big.src = stillSrc; } else { big.removeAttribute("src"); }
       big.alt = img ? img.alt : "";
+      var better = function(src){ if (turn === stillTurn) { stillSrc = src; if (!playing) { big.src = src; } } };
+      if (set && w) { fetchPic(set, Math.ceil(w) + "px", null, better); }
+      else if (!set) { fetchPic(null, null, a.getAttribute("href"), better); }
+      var anim = a.hasAttribute("data-anim");
+      play.hidden = !anim;
+      play.removeAttribute("aria-busy");
+      paintPlay("Play", false);
       dlg.showModal();
+      if (anim && !lessMotion() && !lessData()) { startPlay(); }
     });
   });
 }
@@ -172,10 +237,149 @@ Array.prototype.forEach.call(document.querySelectorAll("figure[data-pf]"), funct
     var b = e.target.closest("button[data-pf-i]");
     if (!b) { return; }
     var i = +b.getAttribute("data-pf-i"), x = i * strip.clientWidth;
-    var still = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
-    if (strip.scrollTo) { strip.scrollTo({left: x, behavior: still ? "auto" : "smooth"}); } else { strip.scrollLeft = x; }
+    if (strip.scrollTo) { strip.scrollTo({left: x, behavior: lessMotion() ? "auto" : "smooth"}); } else { strip.scrollLeft = x; }
     mark(i);
   });
+});
+/* a character's facts by chapter: one chapter open at a time (the folds share a name; this closes the others where a browser
+   does not), and the row tapped stays in sight, whether the chapter above it folded away or its own long list did */
+var fchs = document.querySelectorAll("details.fch");
+if (fchs.length) {
+  var fchTapped = null;
+  Array.prototype.forEach.call(fchs, function(d){
+    var s = d.querySelector(":scope > summary");
+    s.addEventListener("click", function(){ fchTapped = d; });
+    d.addEventListener("toggle", function(){
+      if (d.open) { Array.prototype.forEach.call(fchs, function(x){ if (x !== d && x.open) { x.open = false; } }); }
+      if (fchTapped !== d) { return; }
+      fchTapped = null;
+      var edge = mast && !root.classList.contains("mast-away") ? Math.max(0, mast.getBoundingClientRect().bottom) : 0;
+      var top = s.getBoundingClientRect().top;
+      if (top < edge - 1 || top > window.innerHeight - s.offsetHeight) { hold(); s.scrollIntoView({block: "start", behavior: "instant"}); }
+    });
+  });
+}
+/* the map, closer: two fingers pinch it, the buttons in its corner step closer and farther and show the whole country
+   again, a drag moves it while it is close, and on a wide screen a pinch of the trackpad (or ctrl and the wheel) does
+   what the fingers do. The svg's viewBox does the work, so the painted country, the roads, the route, the names and
+   Darrow's marker move as one and stay sharp. At the whole map a drag is the page's scroll (site.css: touch-action);
+   a drag never follows the place it started on; a place reached with Tab comes into view. The closest it goes puts the
+   names about 30px tall, and never less than twice the whole. Without this file the map is the whole country. */
+Array.prototype.forEach.call(document.querySelectorAll(".map-view"), function(view){
+  var svg = view.querySelector("svg.map");
+  if (!svg || !window.PointerEvent) { return; }
+  var W = 400, H = 300, LABEL = 10.5, vb = {x: 0, y: 0, s: 1}, glide = 0;
+  var ctl = document.createElement("div");
+  ctl.className = "map-ctl";
+  ctl.innerHTML = '<button type="button" data-z="out" aria-label="Farther" title="Farther">−</button>' +
+    '<button type="button" data-z="in" aria-label="Closer" title="Closer">+</button>' +
+    '<button type="button" data-z="all" aria-label="The whole map" title="The whole map"><svg viewBox="0 0 16 16" aria-hidden="true">' +
+    '<path d="M1.5 5.5v-4h4M10.5 1.5h4v4M14.5 10.5v4h-4M5.5 14.5h-4v-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>';
+  view.appendChild(ctl);
+  var bOut = ctl.querySelector("[data-z=out]"), bIn = ctl.querySelector("[data-z=in]"), bAll = ctl.querySelector("[data-z=all]");
+  var maxS = function(){ return Math.max(2, Math.min(4, 30 / (LABEL * svg.getBoundingClientRect().width / W))); };
+  var clamp = function(){
+    vb.s = Math.min(maxS(), Math.max(1, vb.s));
+    vb.x = Math.min(W - W / vb.s, Math.max(0, vb.x)); vb.y = Math.min(H - H / vb.s, Math.max(0, vb.y));
+  };
+  var paint = function(){
+    clamp();
+    var r = function(v){ return Math.round(v * 100) / 100; };
+    svg.setAttribute("viewBox", [r(vb.x), r(vb.y), r(W / vb.s), r(H / vb.s)].join(" "));
+    var close = vb.s > 1.001;
+    view.classList.toggle("close", close);
+    bOut.disabled = bAll.disabled = !close;
+    bIn.disabled = vb.s >= maxS() - 0.001;
+  };
+  var toMap = function(cx, cy){  /* a point on the screen, in the map's units */
+    var b = svg.getBoundingClientRect();
+    return {x: vb.x + (cx - b.left) / b.width * W / vb.s, y: vb.y + (cy - b.top) / b.height * H / vb.s};
+  };
+  var zoomAt = function(s, m){  /* to scale s, the map point m staying where it is on the screen */
+    var k = vb.s / s;
+    vb.x = m.x - (m.x - vb.x) * k; vb.y = m.y - (m.y - vb.y) * k; vb.s = s;
+    paint();
+  };
+  var stepTo = function(s, m){  /* the buttons: a short glide, or a step when the reader asks for less motion */
+    var turn = ++glide, s0 = vb.s, t0 = 0;
+    s = Math.min(maxS(), Math.max(1, s));
+    if (lessMotion() || !window.requestAnimationFrame) { zoomAt(s, m); return; }
+    var frame = function(t){
+      if (turn !== glide) { return; }
+      if (!t0) { t0 = t; }
+      var p = Math.min(1, (t - t0) / 180), e = 1 - Math.pow(1 - p, 3);
+      zoomAt(s0 * Math.pow(s / s0, e), m);
+      if (p < 1) { window.requestAnimationFrame(frame); }
+    };
+    window.requestAnimationFrame(frame);
+  };
+  var middle = function(){ return {x: vb.x + W / vb.s / 2, y: vb.y + H / vb.s / 2}; };
+  bIn.addEventListener("click", function(){ stepTo(vb.s * 1.6, middle()); });
+  bOut.addEventListener("click", function(){ stepTo(vb.s / 1.6, middle()); });
+  bAll.addEventListener("click", function(){ stepTo(1, middle()); });
+  /* fingers and a held mouse: one moves the map while it is close, two pinch it, about the point between them */
+  var pts = {}, start = null, dragged = false;
+  var held = function(){ return Object.keys(pts).map(function(k){ return pts[k]; }); };
+  var begin = function(){  /* the gesture starts again from here each time a finger lands or lifts */
+    var h = held(), a = h[0], b = h[1];
+    if (!a) { start = null; return; }
+    var c = b ? {x: (a.x + b.x) / 2, y: (a.y + b.y) / 2} : {x: a.x, y: a.y};
+    start = {s: vb.s, m: toMap(c.x, c.y), d: b ? Math.hypot(a.x - b.x, a.y - b.y) : 0};
+  };
+  svg.addEventListener("pointerdown", function(e){
+    if (e.pointerType === "mouse" && e.button !== 0) { return; }
+    glide += 1;
+    if (!held().length) { dragged = false; }
+    pts[e.pointerId] = {x: e.clientX, y: e.clientY, x0: e.clientX, y0: e.clientY, mouse: e.pointerType === "mouse"};
+    begin();
+  });
+  svg.addEventListener("pointermove", function(e){
+    var p = pts[e.pointerId];
+    if (!p || !start) { return; }
+    p.x = e.clientX; p.y = e.clientY;
+    var h = held();
+    if (!dragged && (h.length > 1 || Math.hypot(p.x - p.x0, p.y - p.y0) > 6)) {
+      dragged = true;
+      view.classList.add("dragging");
+      if (p.mouse && svg.setPointerCapture) { try { svg.setPointerCapture(e.pointerId); } catch (err) { /* the mouse is already gone */ } }
+    }
+    if (!dragged || (h.length === 1 && vb.s <= 1.001)) { return; }  /* the whole map: a drag is the page's */
+    var a = h[0], b = h[1], b2 = svg.getBoundingClientRect();
+    var c = b ? {x: (a.x + b.x) / 2, y: (a.y + b.y) / 2} : {x: a.x, y: a.y};
+    var s = b && start.d ? start.s * Math.hypot(a.x - b.x, a.y - b.y) / start.d : vb.s;
+    vb.s = Math.min(maxS(), Math.max(1, s));
+    vb.x = start.m.x - (c.x - b2.left) / b2.width * W / vb.s;
+    vb.y = start.m.y - (c.y - b2.top) / b2.height * H / vb.s;
+    paint();
+    if (h.length === 1 && vb.s <= 1.001) { begin(); }
+    e.preventDefault();
+  });
+  var lift = function(e){
+    if (!pts[e.pointerId]) { return; }
+    delete pts[e.pointerId];
+    if (!held().length) { view.classList.remove("dragging"); }
+    begin();
+  };
+  ["pointerup", "pointercancel"].forEach(function(t){ svg.addEventListener(t, lift); });
+  svg.addEventListener("click", function(e){ if (dragged) { e.preventDefault(); e.stopPropagation(); dragged = false; } }, true);
+  svg.addEventListener("dragstart", function(e){ e.preventDefault(); });  /* a held mouse moves the map, not the link */
+  svg.addEventListener("wheel", function(e){
+    if (!e.ctrlKey && !e.metaKey) { return; }  /* a plain wheel scrolls the page */
+    e.preventDefault();
+    glide += 1;
+    zoomAt(Math.min(maxS(), Math.max(1, vb.s * Math.exp(-e.deltaY / 150))), toMap(e.clientX, e.clientY));
+  }, {passive: false});
+  view.addEventListener("focusin", function(e){  /* a place reached with Tab, while the map is close: into view (on the frame:
+     a focus listener on the svg itself would put the svg in the Tab order) */
+    var a = e.target.closest && e.target.closest("a");
+    if (!a || vb.s <= 1.001 || !a.getBBox) { return; }
+    var bb = a.getBBox(), w = W / vb.s, h = H / vb.s;
+    if (bb.x >= vb.x && bb.y >= vb.y && bb.x + bb.width <= vb.x + w && bb.y + bb.height <= vb.y + h) { return; }
+    vb.x = bb.x + bb.width / 2 - w / 2; vb.y = bb.y + bb.height / 2 - h / 2;
+    paint();
+  });
+  window.addEventListener("resize", paint);
+  paint();
 });
 /* name previews: a linked name in the story (data-pv-t) shows a small card with its picture, if it has one, and one
    line. Hover or keyboard focus on a desktop; on a touch screen the first tap shows the card and the second (or Open)

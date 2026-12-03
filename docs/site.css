@@ -6,16 +6,34 @@
   --t1:#EADBA6; --t2:#D9AE5F; --t3:#A86B3C; --t4:#7A4D86; --t5:#4062A3; --t6:#8BB2D3;
   --metal:var(--brass); --metal-dim:var(--brass-dim); --metal-hi:#EBCF96;
   --stage:radial-gradient(ellipse at 50% 42%,#3d2e25 0%,#211f21 50%,#13171c 100%);
-  --display:"Grenze Gotisch","UnifrakturMaguntia",Georgia,serif;
-  --body:"Alegreya Sans","Gill Sans","Segoe UI",system-ui,sans-serif;
-  --label:"Alegreya Sans SC","Alegreya Sans","Segoe UI",system-ui,sans-serif;
+  --display:"Grenze Gotisch","Grenze Gotisch fb","Grenze Gotisch fa","UnifrakturMaguntia",Georgia,serif;
+  --body:"Alegreya Sans","Alegreya Sans fb","Alegreya Sans fa","Gill Sans","Segoe UI",system-ui,sans-serif;
+  --label:"Alegreya Sans SC","Alegreya Sans SC fb","Alegreya Sans SC fa","Alegreya Sans","Segoe UI",system-ui,sans-serif;
   --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
   color-scheme:dark;
 }
+/* the stand-ins: until the web fonts arrive (they load without holding the page, display=swap) the words stand in a
+   common font scaled to the web font's widths (size-adjust) and set on its baseline (ascent and descent), so the swap moves
+   no line. fb: Arial's widths (Arial, Helvetica, Liberation Sans) and Times New Roman's (Liberation Serif); fa: Android's
+   Roboto and Noto Serif. Measured on the site's own words, each face weighted by how much text it carries. */
+@font-face{font-family:"Alegreya Sans fb";font-weight:400 500;src:local("Arial"),local("ArialMT"),local("Helvetica"),local("Liberation Sans"),local("LiberationSans");size-adjust:85.8%;ascent-override:93.2%;descent-override:23.3%;line-gap-override:0%}
+@font-face{font-family:"Alegreya Sans fb";font-weight:400 500;font-style:italic;src:local("Arial Italic"),local("Arial-ItalicMT"),local("Helvetica Oblique"),local("Liberation Sans Italic"),local("LiberationSans-Italic");size-adjust:78.0%;ascent-override:102.6%;descent-override:25.6%;line-gap-override:0%}
+@font-face{font-family:"Alegreya Sans fb";font-weight:600 700;src:local("Arial Bold"),local("Arial-BoldMT"),local("Helvetica Bold"),local("Liberation Sans Bold"),local("LiberationSans-Bold");size-adjust:82.3%;ascent-override:97.2%;descent-override:24.3%;line-gap-override:0%}
+@font-face{font-family:"Alegreya Sans fa";font-weight:400 500;src:local("Roboto"),local("Roboto Regular"),local("Roboto-Regular");size-adjust:86.4%;ascent-override:92.6%;descent-override:23.1%;line-gap-override:0%}
+@font-face{font-family:"Alegreya Sans fa";font-weight:400 500;font-style:italic;src:local("Roboto Italic"),local("Roboto-Italic");size-adjust:78.5%;ascent-override:101.9%;descent-override:25.5%;line-gap-override:0%}
+@font-face{font-family:"Alegreya Sans fa";font-weight:600 700;src:local("Roboto Bold"),local("Roboto-Bold");size-adjust:87.6%;ascent-override:91.3%;descent-override:22.8%;line-gap-override:0%}
+@font-face{font-family:"Alegreya Sans SC fb";font-weight:400 500;src:local("Arial"),local("ArialMT"),local("Helvetica"),local("Liberation Sans"),local("LiberationSans");size-adjust:92.1%;ascent-override:86.9%;descent-override:21.7%;line-gap-override:0%}
+@font-face{font-family:"Alegreya Sans SC fb";font-weight:600 700;src:local("Arial Bold"),local("Arial-BoldMT"),local("Helvetica Bold"),local("Liberation Sans Bold"),local("LiberationSans-Bold");size-adjust:88.3%;ascent-override:90.6%;descent-override:22.7%;line-gap-override:0%}
+@font-face{font-family:"Alegreya Sans SC fa";font-weight:400 500;src:local("Roboto"),local("Roboto Regular"),local("Roboto-Regular");size-adjust:94.7%;ascent-override:84.5%;descent-override:21.1%;line-gap-override:0%}
+@font-face{font-family:"Alegreya Sans SC fa";font-weight:600 700;src:local("Roboto Bold"),local("Roboto-Bold");size-adjust:92.8%;ascent-override:86.2%;descent-override:21.6%;line-gap-override:0%}
+@font-face{font-family:"Grenze Gotisch fb";font-weight:400 500;src:local("Times New Roman"),local("TimesNewRomanPSMT"),local("Liberation Serif"),local("LiberationSerif");size-adjust:85.0%;ascent-override:129.4%;descent-override:44.7%;line-gap-override:0%}
+@font-face{font-family:"Grenze Gotisch fb";font-weight:600 700;src:local("Times New Roman Bold"),local("TimesNewRomanPS-BoldMT"),local("Liberation Serif Bold"),local("LiberationSerif-Bold");size-adjust:86.8%;ascent-override:126.7%;descent-override:43.8%;line-gap-override:0%}
+@font-face{font-family:"Grenze Gotisch fa";font-weight:400 500;src:local("Noto Serif"),local("Noto Serif Regular"),local("NotoSerif-Regular"),local("NotoSerif");size-adjust:76.2%;ascent-override:144.4%;descent-override:49.9%;line-gap-override:0%}
+@font-face{font-family:"Grenze Gotisch fa";font-weight:600 700;src:local("Noto Serif Bold"),local("NotoSerif-Bold");size-adjust:74.7%;ascent-override:147.3%;descent-override:50.9%;line-gap-override:0%}
 *,*::before,*::after{box-sizing:border-box}
-html{background:var(--night);scroll-padding-top:calc(var(--mast-h,104px) + 12px)}
+html{background:var(--night);scroll-padding-top:calc(var(--mast-h,93px) + 12px)}
 html:focus-within{scroll-behavior:smooth}  /* smooth for a link followed on the page, never for the jump a page opens with */
-@media (min-width:560px){html{--mast-h:58px}}
+@media (min-width:560px){html{--mast-h:59px}}
 html.mast-away{scroll-padding-top:16px}
 body{margin:0;background:var(--night);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.45;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img,svg{max-width:100%}
@@ -40,15 +58,24 @@ a:hover{text-decoration:underline;text-underline-offset:2px}
 /* masthead and navigation */
 .mast{border-bottom:1px solid var(--rule);background:var(--night);position:sticky;top:0;z-index:5;transition:transform .25s ease}
 html.mast-away .mast{transform:translateY(-100%)}
-.mast-in{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-block:10px}
-.brand{font-family:var(--display);font-weight:700;font-size:1.5rem;letter-spacing:.01em;color:var(--brass)}
+/* the name and every link take a tap a thumb's height (44px) and as wide; the links abut, so a tap between two words
+   still lands on one, and the row reaches out past the column's edge by their padding, so the words keep their place.
+   On a phone the links' row sits on the masthead's rule; on a wide screen the name and the links share one row. */
+.mast-in{display:flex;align-items:center;justify-content:space-between;gap:0 12px;flex-wrap:wrap;padding-block:4px 0}
+@media (min-width:560px){.mast-in{padding-block:7px}}
+.brand{display:inline-flex;align-items:center;min-height:44px;font-family:var(--display);font-weight:700;font-size:1.5rem;letter-spacing:.01em;color:var(--brass)}
 .brand:hover{text-decoration:none}
-.nav{display:flex;gap:4px 14px;flex-wrap:wrap}
-.nav a{font-family:var(--label);font-size:.85rem;letter-spacing:.08em;color:var(--dim);padding:4px 0;border-bottom:2px solid transparent}
+.nav{display:flex;flex-wrap:wrap;margin-inline:-7px}
+.nav a{position:relative;display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:0 7px;
+  font-family:var(--label);font-size:.85rem;letter-spacing:.08em;color:var(--dim)}
+.nav a::after{content:"";position:absolute;left:7px;right:7px;bottom:7px;height:2px}  /* the mark under the page you are on */
+.nav a:hover{text-decoration:none;color:var(--ink)}
+.nav a:focus-visible{outline-offset:-2px;border-radius:6px}  /* inside its own box: nothing around it can cut the ring */
 /* on a phone the six links keep to one line */
-@media (max-width:480px){.nav{gap:4px 10px}.nav a{font-size:.8rem;letter-spacing:.03em}}
+@media (max-width:480px){.nav{margin-inline:-5px}.nav a{padding-inline:5px;font-size:.8rem;letter-spacing:.03em}.nav a::after{left:5px;right:5px}}
 @media (max-width:370px){.nav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.nav::-webkit-scrollbar{display:none}.nav a{flex:none}}
-.nav a[aria-current=page]{color:var(--brass);border-bottom-color:var(--brass)}
+.nav a[aria-current=page]{color:var(--brass)}
+.nav a[aria-current=page]::after{background:var(--brass)}
 /* text size, on a chapter or a tale: the AA at the masthead's right end (on a phone, beside the name, above the links) opens
    a panel under the masthead. site.js sets --rs on the reader (one step down, two up, nothing kept); every size of text in
    the reader is its default times --rs, so the boxes keep their shape and only the words grow. */
@@ -57,16 +84,19 @@ html.mast-away .mast{transform:translateY(-100%)}
 .reader-page .nav{order:1}
 .ts{order:2;display:flex}
 @media (max-width:639px){.ts{order:1}.reader-page .nav{order:2}}
-.ts-btn{display:inline-flex;align-items:center;justify-content:center;width:38px;height:34px;padding:0;border:1px solid var(--rule);border-radius:6px;background:transparent;color:var(--dim);font-family:var(--body);font-weight:700;line-height:1;cursor:pointer}
+.ts-btn{position:relative;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;border:0;background:transparent;color:var(--dim);font-family:var(--body);font-weight:700;line-height:1;cursor:pointer}
+.ts-btn::before{content:"";position:absolute;inset:5px 3px;border:1px solid var(--rule);border-radius:6px}  /* the box drawn, 38 by 34, inside the tap */
 .ts-btn .s{font-size:12px;margin-right:1px} .ts-btn .b{font-size:18px}
-.ts-btn:hover,.ts-btn[aria-expanded=true]{color:var(--brass);border-color:var(--brass-dim)}
-.ts-btn:focus-visible,.ts-row button:focus-visible{outline:2px solid var(--brass);outline-offset:2px}
+.ts-btn:hover,.ts-btn[aria-expanded=true]{color:var(--brass)}
+.ts-btn:hover::before,.ts-btn[aria-expanded=true]::before{border-color:var(--brass-dim)}
+.ts-btn:focus-visible{outline:2px solid var(--brass);outline-offset:-2px;border-radius:8px}
+.ts-row button:focus-visible{outline:2px solid var(--brass);outline-offset:2px}
 .ts-panel{position:absolute;top:calc(100% + 8px);right:16px;display:grid;gap:10px;padding:10px 12px 12px;background:var(--plate-hi);border:1px solid var(--brass-dim);border-radius:8px;box-shadow:0 12px 32px rgba(0,0,0,.6)}
 .ts-panel[hidden]{display:none}
 .ts-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
 .ts-name{font-family:var(--label);font-size:.8rem;letter-spacing:.06em;color:var(--brass)}
 .ts-row{display:flex;align-items:center;gap:14px}
-.ts-row button{display:inline-flex;align-items:center;justify-content:center;width:46px;height:40px;padding:0;border:1px solid var(--rule);border-radius:6px;background:var(--plate);color:var(--ink);font-family:var(--body);font-weight:700;font-size:15px;line-height:1;cursor:pointer}
+.ts-row button{display:inline-flex;align-items:center;justify-content:center;width:46px;height:44px;padding:0;border:1px solid var(--rule);border-radius:6px;background:var(--plate);color:var(--ink);font-family:var(--body);font-weight:700;font-size:15px;line-height:1;cursor:pointer}
 .ts-row button.big{font-size:23px}
 .ts-row button:hover{border-color:var(--brass-dim);color:var(--brass)}
 .ts-row button[aria-disabled=true]{opacity:.35;cursor:default;border-color:var(--rule);color:var(--ink)}
@@ -94,7 +124,7 @@ html.mast-away .mast{transform:translateY(-100%)}
 .kv dt{font-family:var(--label);font-size:.8rem;letter-spacing:.08em;color:var(--dim)}
 .kv dd{margin:0}
 .beat{display:grid;gap:3px;color:var(--dim);border-left:2px solid var(--brass-dim);padding-left:10px;font-size:.95rem;line-height:1.5}
-.btn{display:inline-block;font-family:var(--label);font-weight:700;letter-spacing:.06em;line-height:1.3;white-space:nowrap;border:1px solid var(--brass);border-radius:4px;padding:7px 14px;color:var(--night);background:var(--brass)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;font-family:var(--label);font-weight:700;letter-spacing:.06em;line-height:1.3;white-space:nowrap;border:1px solid var(--brass);border-radius:4px;padding:7px 16px;color:var(--night);background:var(--brass)}
 .btn:hover{text-decoration:none;filter:brightness(1.08)}
 .btn-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}
 .btn-row+.btn-row{margin-top:10px}
@@ -156,6 +186,14 @@ html.mast-away .mast{transform:translateY(-100%)}
 a.chip:hover{text-decoration:none;border-color:var(--brass)}
 button.chip{cursor:pointer;font:inherit;font-family:var(--label);font-size:.78rem}
 button.chip[aria-pressed=true]{background:var(--brass);color:var(--night);border-color:var(--brass)}
+/* a thumb's reach: a chip, tab or small button that does something takes a tap 44px tall and at least 44px wide. The pill
+   drawn stays small; the rest of its reach is an invisible band above and below it (::after), and rows of them stand
+   12px apart, so two reaches never overlap. */
+a.chip,button.chip{position:relative;display:inline-flex;align-items:center;justify-content:center;min-height:32px;min-width:44px;padding:4px 12px}
+.pchip,.portrait .pf-tabs button{position:relative;justify-content:center;min-height:32px;min-width:44px}
+a.chip::after,button.chip::after,.pchip::after,.portrait .pf-tabs button::after,.song::after{content:"";position:absolute;left:0;right:0;top:calc(50% - 22px);bottom:calc(50% - 22px)}
+.chips:has(>a.chip,>button.chip){row-gap:12px}  /* the other rows of them: .fgrp, .filters, .pk-chips, .pf-tabs */
+.chips:has(>a.chip,>button.chip)>span.chip{display:inline-flex;align-items:center;min-height:32px;padding:4px 12px}  /* a plain chip beside them keeps the row even */
 .state{display:inline-block;font-family:var(--label);font-size:calc(.78rem*var(--rs,1));letter-spacing:.08em;padding:1px 8px;border-radius:3px;border:1px solid currentColor;line-height:1.4;white-space:nowrap}
 .state.good{color:var(--good)} .state.warn{color:var(--warn)} .state.bad{color:var(--bad)} .state.dim{color:var(--dim)} .state.sealed{color:var(--t4-text)}
 .bar-row{display:grid;gap:5px}
@@ -282,8 +320,10 @@ details[open]>summary::after{content:"\2212"}
 .portrait .pf-frame{position:relative}
 .portrait .pf-strip{display:flex;aspect-ratio:1/1;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;border:1px solid var(--metal-dim);border-radius:6px;background:var(--plate);box-shadow:0 0 0 4px rgba(207,166,95,.06)}
 .portrait .pf-strip::-webkit-scrollbar{display:none}
+.portrait .pf-strip:has(a:focus-visible){outline:2px solid var(--brass);outline-offset:2px}  /* the strip clips its slides: the ring goes on it */
+.portrait .pf-strip:has(a:focus-visible) a{outline:none}
 .portrait .pf-strip a{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;border:0;border-radius:0;box-shadow:none}
-.portrait .pf-tabs{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:4px;margin-top:14px}
+.portrait .pf-tabs{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:12px 4px;margin-top:14px}
 .portrait .pf-tabs[hidden]{display:none}
 .portrait .pf-tabs button{font:inherit;font-size:.78rem;line-height:1.25;padding:7px 12px;border:1px solid var(--rule);border-radius:999px;background:transparent;color:var(--faint);cursor:pointer}
 .portrait .pf-tabs button[aria-pressed="true"]{color:var(--brass);border-color:var(--brass-dim)}
@@ -293,7 +333,16 @@ dialog.zoom{padding:0;border:0;margin:0;inset:0;background:transparent;width:100
 dialog.zoom[open]{display:flex;align-items:center;justify-content:center}
 dialog.zoom::backdrop{background:rgba(6,8,11,.92)}
 dialog.zoom img{max-width:100vw;max-height:100vh;max-height:100dvh;width:auto;height:auto;object-fit:contain;cursor:zoom-out}
-dialog.zoom .x{position:fixed;top:10px;right:12px;width:40px;height:40px;border-radius:50%;border:1px solid var(--rule);background:rgba(15,18,23,.75);color:var(--ink);font-size:1.5rem;line-height:1;cursor:pointer}
+dialog.zoom .x{position:fixed;top:10px;right:12px;width:44px;height:44px;border-radius:50%;border:1px solid var(--rule);background:rgba(15,18,23,.75);color:var(--ink);font-size:1.5rem;line-height:1;cursor:pointer}
+/* a picture that moves opens still: Play loads and plays it, Stop holds it still (site.js) */
+dialog.zoom .zoom-play{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px 0 16px;
+  border:1px solid var(--brass-dim);border-radius:999px;background:rgba(15,18,23,.85);color:var(--brass);font-family:var(--label);font-size:.9rem;letter-spacing:.06em;cursor:pointer}
+dialog.zoom .zoom-play[hidden]{display:none}
+dialog.zoom .zoom-play:hover,dialog.zoom .zoom-play.on{border-color:var(--brass)}
+dialog.zoom .zoom-play[aria-busy=true]{color:var(--dim)}
+.zoom-play .sg-i{width:12px;height:12px;fill:currentColor;flex:none}
+.zoom-play .sg-pause,.zoom-play.on .sg-play{display:none}
+.zoom-play.on .sg-pause{display:inline}
 .fac{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:start}
 
 /* sealed */
@@ -450,7 +499,21 @@ a.art-pic{cursor:zoom-in}
 .mp-pt.current .mp-lbl{fill:var(--brass);font-weight:700;font-size:11px}
 .mp-a{cursor:pointer}
 .mp-hit{fill:transparent}
-.map-places{margin-top:6px} .map-places .chip{padding:7px 12px}
+.map-places{margin-top:6px}
+/* the map, closer (site.js): its buttons in the bottom corner. At the whole map a drag scrolls the page and two fingers
+   pinch the map; close up, a drag moves it. A place reached with Tab rings its marker. */
+.map-view{position:relative}
+.map-view .map{touch-action:pan-y;-webkit-user-select:none;user-select:none}
+.map-view.close .map{touch-action:none;cursor:grab}
+.map-view.dragging .map{cursor:grabbing}
+.map-ctl{position:absolute;right:8px;bottom:8px;display:flex;border:1px solid var(--rule);border-radius:8px;background:rgba(15,18,23,.84);box-shadow:0 4px 14px rgba(0,0,0,.45)}
+.map-ctl button{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;border:0;background:transparent;color:var(--ink);font-family:var(--body);font-size:1.4rem;line-height:1;cursor:pointer}
+.map-ctl button+button{border-left:1px solid var(--rule)}
+.map-ctl button svg{width:15px;height:15px}
+.map-ctl button:disabled{color:var(--faint);opacity:.6;cursor:default}
+@media (hover:hover){.map-ctl button:not(:disabled):hover{color:var(--brass)}}
+.map-ctl button:focus-visible{outline:2px solid var(--brass);outline-offset:-4px;border-radius:8px}
+.mp-a:focus-visible .mp-hit{stroke:var(--brass);stroke-width:1.5}
 .mp-a:hover .mp-lbl,.mp-a:focus-visible .mp-lbl{fill:var(--brass)}
 .mp-a:focus-visible{outline:none}
 .mp-a:focus-visible .mp-lbl{text-decoration:underline}
@@ -524,8 +587,8 @@ a.art-pic{cursor:zoom-in}
 .knots-brief .m{font-size:.86rem;color:var(--dim)}
 
 /* roster */
-.filters{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}
-.fgrp{display:inline-flex;flex-wrap:wrap;gap:6px;align-items:center}
+.filters{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}
+.fgrp{display:inline-flex;flex-wrap:wrap;gap:12px 6px;align-items:center}
 .filters .lbl{margin-right:2px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:10px}
 .card{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:start;padding:10px;border:1px solid var(--rule);border-radius:6px;color:var(--ink);position:relative;overflow:hidden}
@@ -551,9 +614,30 @@ a.art-pic{cursor:zoom-in}
 .rel-top b{flex:0 0 auto} .rel-top .lbl{margin-left:auto;text-align:right}
 .seen{font-size:.92rem;color:var(--dim)} .seen .lbl{margin-right:6px}
 .rel p{font-size:.92rem}
-.facts{list-style:none;margin:0;padding:0;display:grid;gap:6px}
-.facts li{display:grid;gap:2px;font-size:.95rem;border-bottom:1px dotted var(--rule);padding-bottom:5px}
-.facts .src{font-size:.8rem;color:var(--faint)}
+.facts{list-style:none;margin:0;padding:0;display:grid}
+.facts li{font-size:.95rem;line-height:1.5;padding-block:7px;border-bottom:1px dotted var(--rule)}
+.facts li:last-child{border-bottom:0}
+/* a character's facts by chapter (facts_html): a fold per chapter in the story's order, its Book's colour down its edge and
+   its count on the closed row; inside, the facts under the scene that showed them. The open chapter's row stays at the top
+   of the screen (below the masthead while it shows) as its facts go by; a tap on it folds the chapter away. */
+.fchs{display:grid;border-top:1px solid var(--rule)}
+details.fch{border-top:0;padding:0;border-bottom:1px solid var(--rule);border-left:2px solid var(--book,var(--brass-dim))}
+details.fch>summary{min-height:48px;padding:7px 4px 7px 12px;gap:12px;color:var(--ink);font-family:var(--body);font-size:1rem;letter-spacing:0;background:var(--fch-bg,var(--night))}
+details.fch>summary::after{content:"";flex:none;width:8px;height:8px;margin:0 6px 4px 0;border-right:1.5px solid var(--brass);border-bottom:1.5px solid var(--brass);transform:rotate(45deg)}
+details.fch[open]>summary::after{content:"";transform:rotate(-135deg);margin:4px 6px 0 0}
+.fch-t{flex:1;min-width:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px;font-family:var(--body);font-weight:500;font-size:1rem;line-height:1.3}
+.fch-l{font-family:var(--label);font-weight:500;font-size:.78rem;letter-spacing:.08em;color:var(--dim)}
+.fch-n{flex:none;font-family:var(--label);font-size:.82rem;letter-spacing:.04em;color:var(--dim);text-align:right}
+@media (hover:hover){details.fch>summary:hover .fch-t{color:var(--brass)}}
+details.fch[open]>summary{position:sticky;top:var(--mast-h,93px);z-index:2;box-shadow:0 1px 0 var(--rule)}
+html.mast-away details.fch[open]>summary{top:0}
+details.fch[open]>summary .fch-t,details.fch[open]>summary .fch-n{color:var(--brass)}
+details.fch>summary:focus-visible{outline-offset:-3px}
+.fch-body{padding:0 2px 12px 14px}
+.fsc{margin-top:6px;font-family:var(--label);font-weight:500;font-size:.8rem;letter-spacing:.06em;line-height:1.3}
+.fsc a{display:inline-flex;align-items:center;min-height:44px;color:var(--dim)}
+.fsc a:hover{color:var(--brass);text-decoration:none}
+.panel details.fch>summary{--fch-bg:var(--plate)}
 .rk-card{border:1px solid var(--brass-dim);border-radius:6px;padding:12px 14px;display:grid;gap:8px;background:linear-gradient(180deg,rgba(207,166,95,.06),transparent)}
 /* a Reckoning the Eye has read: framed in the rank's metal, with the plate's rivets */
 .rk-card.framed{border-color:var(--metal-dim);padding:14px 16px;background:
@@ -702,7 +786,7 @@ ol.choice li s{color:var(--faint)}
 .pager a.next{text-align:right}
 .pager .lbl{font-size:.75rem}
 /* songs: a small play button where the story sings (site.js plays it in place), the browser's player in the Codex */
-.song{display:inline-flex;align-items:center;gap:6px;vertical-align:.1em;min-height:26px;padding:3px 11px 3px 8px;border:1px solid var(--brass-dim);border-radius:999px;
+.song{position:relative;display:inline-flex;align-items:center;gap:6px;vertical-align:.1em;min-height:26px;padding:3px 11px 3px 8px;border:1px solid var(--brass-dim);border-radius:999px;
   font-family:var(--label);font-style:normal;font-size:calc(.8rem*var(--rs,1));letter-spacing:.06em;line-height:1;color:var(--brass);white-space:nowrap;
   background:linear-gradient(90deg,rgba(207,166,95,.22) var(--p,0%),transparent var(--p,0%))}
 .song:hover{text-decoration:none;border-color:var(--brass)}
@@ -711,31 +795,25 @@ ol.choice li s{color:var(--faint)}
 .song.on .sg-pause{display:inline}
 .song.on{border-color:var(--brass)}
 .song.compact{width:26px;height:26px;padding:0;justify-content:center;margin-left:4px}
+.song.compact::after{left:-4px;right:-14px}
 .reader blockquote p.song-cue{font-size:inherit}
 .song-dock{position:fixed;right:12px;bottom:12px;z-index:30;display:flex;align-items:center;gap:8px;max-width:calc(100vw - 24px);padding:6px 6px 6px 8px;
   background:var(--plate-hi);border:1px solid var(--brass-dim);border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.5);font-family:var(--label);font-size:.82rem;letter-spacing:.06em;color:var(--ink)}
 .song-dock[hidden]{display:none}
 .song-dock .song{min-height:30px}
-.song-dock .x{width:28px;height:28px;border:0;border-radius:50%;background:transparent;color:var(--dim);font-size:1.2rem;line-height:1;cursor:pointer}
+.song-dock .x{width:44px;height:44px;margin:-8px -6px -8px -8px;border:0;border-radius:50%;background:transparent;color:var(--dim);font-size:1.2rem;line-height:1;cursor:pointer}
 .song-dock .x:hover{color:var(--ink)}
 .codex-song{margin:2px 0 6px;display:grid;gap:6px}
 .codex-song figcaption{font-family:var(--label);letter-spacing:.06em;font-size:.85rem;color:var(--brass)}
 .codex-song audio{width:100%;max-width:440px;height:40px}
 .archive summary .song-tag{flex:none;color:var(--brass);margin-right:8px;font-size:1rem;line-height:1}
 
-@media (prefers-reduced-motion:reduce){
-  html,html:focus-within{scroll-behavior:auto}
-  .rp-knot.on{animation:none}
-  .mp-ring{animation:none;opacity:.6}
-  .flame.blazing,.lvl-news::after,.chron li.now::after,.col-rail li.cur::after{animation:none}
-  .lvl-news::after{display:none}
-  .bar>i{transition:none}
-  .mast,.panel>summary::after{transition:none}
-}
 /* the Wardrobe (render_wardrobe, forge.js): the stage and its pieces, the lookbook, the Forge's pickers, the prompt and its references */
 .wardrobe-plate .chips{margin:-2px 0 4px}
 .forge-stage{position:relative;margin:0 auto;width:min(100%,calc(64vh * 2 / 3));aspect-ratio:2/3;border:1px solid var(--metal-dim);border-radius:6px;overflow:hidden;background:var(--stage);display:grid}
 .forge-stage>*{grid-area:1/1}
+.forge-stage:has(>a:focus-visible){outline:2px solid var(--brass);outline-offset:2px}  /* the stage clips the picture: the ring goes on it */
+.forge-stage:has(>a:focus-visible)>a{outline:none}
 .forge-stage a{display:block;cursor:zoom-in} .forge-stage img{display:block;width:100%;height:100%;object-fit:contain}
 .forge-empty{display:grid;place-content:center;justify-items:center;gap:6px;text-align:center;padding:24px;color:var(--dim)}
 .forge-empty .glyph{font-size:2.6rem;line-height:1;color:var(--brass)} .forge-empty b{font-family:var(--display);font-size:1.6rem;color:var(--ink)}
@@ -812,7 +890,7 @@ i.new{display:inline-block;margin-right:6px;padding:0 5px;border-radius:3px;back
 .pk-info.sm .r{margin-left:.3em}
 .wardrobe-page .pk-info[hidden]{display:none}  /* the reason under chips waits for a tap: .pk-info.sm's display must not show it */
 .pk-grid>.pk-info{grid-column:1/-1}
-.pk-chips{display:flex;flex-wrap:wrap;gap:6px}
+.pk-chips{display:flex;flex-wrap:wrap;gap:12px 6px}
 .pchip{display:inline-flex;align-items:center;padding:6px 11px;border:1px solid var(--raw);border-radius:999px;background:var(--night);color:var(--ink);font:inherit;font-size:.9rem;line-height:1.25;cursor:pointer}
 .pchip:hover{border-color:var(--brass-dim)}
 .pchip[aria-checked=true]{border-color:var(--brass);box-shadow:inset 0 0 0 1px var(--brass)}
@@ -883,3 +961,15 @@ button.btn{font-size:1rem;cursor:pointer}
 .ward-news .glyph{font-size:1.8rem;line-height:1;color:var(--brass);flex:none}
 .ward-news b{display:block;font-family:var(--display);font-size:1.25rem;line-height:1.15}
 .ward-news .m{display:block;color:var(--dim);font-size:.92rem}
+
+/* less motion, when the reader's settings ask for it: nothing pulses, flickers, slides or glides (site.js and forge.js
+   keep their jumps instant and the zoom's moving pictures still). Last in the file, so it outranks every rule above. */
+@media (prefers-reduced-motion:reduce){
+  html,html:focus-within{scroll-behavior:auto}
+  .rp-knot.on{animation:none}
+  .mp-ring{animation:none;opacity:.6}
+  .flame.blazing,.lvl-news::after,.chron li.now::after,.col-rail li.cur::after{animation:none}
+  .lvl-news::after{display:none}
+  .bar>i{transition:none}
+  .mast,.panel>summary::after,.bearing-bar>i,.chev{transition:none}
+}
