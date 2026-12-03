@@ -1729,6 +1729,9 @@ class Site:
                     "href": f"{self.page_dir(ch)}{ch['slug']}.html#{s['anchor']}", "chapter": ch, "scene": s,
                     "label": (f"{ch['label']} · {s['label']}" if s["label"] else ch["label"]) + (f" — {s['title']}" if s["title"] else "")}
         self.chapter_by_number = {ch["number"]: ch for ch in self.chapters}
+        # where each block sits in the Chronicle's order: a link on a chapter page waits for the block its card was born in
+        self.scene_pos = {(ch["code"], s["key"]): (ci, si) for ci, ch in enumerate(self.chapters) for si, s in enumerate(ch["scenes"])}
+        self.link_at = None
         self.tale_by_code = {t["code"]: t for t in self.tales}
         self.bearing = self.load_bearing()
         self.check_world()
@@ -2324,11 +2327,31 @@ class Site:
                 out.append((key, bucket, e, f"codex-{slug(e['name'])}"))
         return out
 
+    def pos_of(self, chapter, scene):
+        """A block's place in the Chronicle's order, from a chapter and a scene key ('04', '2' / 's2' / 'between-1'), or None."""
+        code = str(chapter or "").zfill(2)
+        key = str(scene or "")
+        key = key[1:] if re.fullmatch(r"s\d+", key) else key
+        return self.scene_pos.get((code, key))
+
+    def source_pos(self, sources):
+        """The earliest block among a Codex entry's sources ('ch04:between-2'); None when one of them is older than the records."""
+        pos = []
+        for src in sources or []:
+            m = re.fullmatch(r"ch(\d+):(.+)", str(src))
+            p = self.pos_of(m.group(1), m.group(2)) if m else None
+            if p is None:
+                return None
+            pos.append(p)
+        return min(pos) if pos else None
+
     def build_linkers(self):
         """Every name the Chronicle links, longest first: a character (to their page), a place or faction on the page, or a
         codex thing (to its Codex entry). Each target carries a preview: its picture if it has one, a title, one line."""
         pats = []
         self.link_targets = {}
+        self.link_first = {}  # key -> the block a place or a Codex thing was born in: never linked on a page before it
+        self.bare_words = set()  # one-word names of Codex things ('First', 'Small'): linked mid-sentence only, never as a sentence's first word
 
         def article_variants(nm):
             v = {nm}
@@ -2366,6 +2389,9 @@ class Site:
             if not p.get("on_page"):
                 continue
             key = "p:" + p["id"]
+            fs = p.get("first_seen") or {}
+            if self.pos_of(fs.get("chapter"), fs.get("scene")) is not None:
+                self.link_first[key] = self.pos_of(fs.get("chapter"), fs.get("scene"))
             self.link_targets[key] = {"href": f"codex/index.html#place-{p['id']}", "t": p["name"], "s": p.get("subtitle") or "A place",
                                       "x": excerpt(p.get("description")), "i": p.get("_image_md"), "k": "wide", "f": focus_of(p.get("_image_focus"))}
             for nm in [p["name"], p.get("label")] + list(p.get("aliases") or []):
@@ -2385,6 +2411,8 @@ class Site:
         for _sec, _bucket, e, anchor in self.codex_things():
             key = "t:" + anchor
             nm = e["name"]
+            if self.source_pos(e.get("sources")) is not None:
+                self.link_first[key] = self.source_pos(e.get("sources"))
             self.link_targets[key] = {"href": f"codex/index.html#{anchor}", "t": nm, "s": "From the Codex", "x": excerpt(e["text"]),
                                       "i": e.get("_image_md"), "k": "wide", "f": focus_of(e.get("_image_focus"))}
             names = set(article_variants(nm))
@@ -2399,6 +2427,8 @@ class Site:
                     names.add(n[:-1])  # "field-stone", "Emberwarden"
             for v in names:
                 pats.append((v, key))
+                if rest and len(rest.split()) == 1 and v in (rest, rest[:-1]):
+                    self.bare_words.add(esc(v))  # cut from 'The First': a word in its own right at a sentence's start
         pats.sort(key=lambda t: -len(t[0]))  # stable: for the same words, a character beats a place beats a faction beats a thing
         self.alias_to_id = {}
         for ptn, key in pats:
@@ -2445,6 +2475,13 @@ class Site:
                 key = self.alias_to_id.get(m.group(1))
                 if not key or key == exclude or key in seen:
                     return m.group(1)
+                first = self.link_first.get(key)
+                if self.link_at is not None and first is not None and first > self.link_at:
+                    return m.group(1)  # its card was born later in the Chronicle: a link here would spoil it
+                if m.group(1) in self.bare_words:
+                    before = re.sub(r"(&[#\w]+;|[\s\"'\u201c\u2018*_(\[])+$", "", m.string[:m.start()])
+                    if not before or before[-1] in ".!?:;\u2014\u2013":
+                        return m.group(1)  # 'First light', 'Small, for what it weighed': the word, not the thing
                 seen.add(key)
                 song = self.songs.get(key[2:]) if key.startswith("t:") else None
                 if song and "song:" + key not in seen:
@@ -2608,7 +2645,9 @@ class Site:
             lab = f'<span class="scene-n">{glyph(self.scene_kind(s), 16)}{esc(s["label"])}</span>' if s["label"] else ""
             title = esc(s["title"]) if s["title"] else ""
             cls = "scene between" if s.get("between") else "scene"
+            self.link_at = self.scene_pos.get((ch["code"], s["key"]))
             blocks = self.render_blocks(ch, s, rel, seen)
+            self.link_at = None
             if lab or title:
                 inner = (f'<details class="fold"{" open" if i in open_ix else ""}><summary><h2 class="scene-h">{lab}{title}</h2></summary>'
                          f'<div class="scene-body">{blocks}</div></details>')
@@ -2619,7 +2658,7 @@ class Site:
         cast_html = ""
         if cast:
             cast_html = '<div class="cast"><span class="lbl">On the page in this chapter</span><div class="chips">' + "".join(
-                f'<a class="chip brass" href="{rel}{self.char_href(c["id"])}">{esc(c["name"])}</a>' for c in cast) + "</div></div>"
+                f'<a class="chip brass" href="{rel}{self.char_href(c["id"])}">{esc(self.chip_name(c, ch))}</a>' for c in cast) + "</div></div>"
         nav = '<nav class="pager" aria-label="Chapters">'
         nav += f'<a href="{rel}chronicle/{prev_ch["slug"]}.html"><span class="lbl">Previous</span>{esc(prev_ch["label"] + " — " + prev_ch["title"])}</a>' if prev_ch else '<span></span>'
         nav += f'<a class="next" href="{rel}chronicle/{next_ch["slug"]}.html"><span class="lbl">Next</span>{esc(next_ch["label"] + " — " + next_ch["title"])}</a>' if next_ch else f'<a class="next" href="{rel}index.html"><span class="lbl">The story continues</span>Back to Now</a>'
@@ -2628,6 +2667,25 @@ class Site:
         opening = excerpt(next((b[1] for sc in ch["scenes"] for b in sc["blocks"] if b[0] == "p"), ""), 140)
         self.page(f"chronicle/{ch['slug']}.html", f"{ch['label']} — {ch['title']}", page, rel, "Chronicle", "reader-page",
                                                            desc=f"{ch['label']} of The Unkneeling: {ch['title']}. {opening}".strip())
+
+    def chip_name(self, c, ch):
+        """What a chapter's cast chip calls someone: their name once the page has spoken it (by this chapter's end), before
+        that what this chapter called them ('The red-handed woman'), else their epithet."""
+        if not hasattr(self, "_spoken"):
+            self._spoken, self._ch_text = {}, {}
+            for x in self.chapters:
+                self._ch_text[x["code"]] = " ".join(b[1] if isinstance(b[1], str) else " ".join(map(str, b[1])) for s in x["scenes"]
+                                                     for b in s["blocks"] if b[0] in ("p", "quote", "h"))
+        if c["id"] not in self._spoken:
+            toks = [t for t in re.split(r"[\s-]+", c["name"]) if len(t) > 2 and t not in ("Ser", "Brother", "Sister", "Mother", "Confessor", "The")]
+            self._spoken[c["id"]] = next((i for i, x in enumerate(self.chapters) if any(
+                re.search(r"(?<![\w-])" + re.escape(t) + r"(?![\w-])", self._ch_text[x["code"]]) for t in toks)), None)
+        at = self._spoken[c["id"]]
+        if at is not None and at <= self.chapters.index(ch):
+            return c["name"]
+        text = self._ch_text.get(ch["code"], "").lower()
+        alias = next((a for a in c.get("aliases") or [] if a.lower() in text), None)
+        return (alias[:1].upper() + alias[1:]) if alias else (c.get("epithet") or c["name"])
 
     @property
     def current_chapter(self):
