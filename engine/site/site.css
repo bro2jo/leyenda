@@ -775,15 +775,6 @@ ol.choice li s{color:var(--faint)}
 .codex-song audio{width:100%;max-width:440px;height:40px}
 .archive summary .song-tag{flex:none;color:var(--brass);margin-right:8px;font-size:1rem;line-height:1}
 
-@media (prefers-reduced-motion:reduce){
-  html,html:focus-within{scroll-behavior:auto}
-  .rp-knot.on{animation:none}
-  .mp-ring{animation:none;opacity:.6}
-  .flame.blazing,.lvl-news::after,.chron li.now::after,.col-rail li.cur::after{animation:none}
-  .lvl-news::after{display:none}
-  .bar>i{transition:none}
-  .mast,.panel>summary::after{transition:none}
-}
 /* the Wardrobe (render_wardrobe, forge.js): the stage and its pieces, the lookbook, the Forge's pickers, the prompt and its references */
 .wardrobe-plate .chips{margin:-2px 0 4px}
 .forge-stage{position:relative;margin:0 auto;width:min(100%,calc(64vh * 2 / 3));aspect-ratio:2/3;border:1px solid var(--metal-dim);border-radius:6px;overflow:hidden;background:var(--stage);display:grid}
@@ -937,3 +928,15 @@ button.btn{font-size:1rem;cursor:pointer}
 .ward-news .glyph{font-size:1.8rem;line-height:1;color:var(--brass);flex:none}
 .ward-news b{display:block;font-family:var(--display);font-size:1.25rem;line-height:1.15}
 .ward-news .m{display:block;color:var(--dim);font-size:.92rem}
+
+/* less motion, when the reader's settings ask for it: nothing pulses, flickers, slides or glides (site.js and forge.js
+   keep their jumps instant and the zoom's moving pictures still). Last in the file, so it outranks every rule above. */
+@media (prefers-reduced-motion:reduce){
+  html,html:focus-within{scroll-behavior:auto}
+  .rp-knot.on{animation:none}
+  .mp-ring{animation:none;opacity:.6}
+  .flame.blazing,.lvl-news::after,.chron li.now::after,.col-rail li.cur::after{animation:none}
+  .lvl-news::after{display:none}
+  .bar>i{transition:none}
+  .mast,.panel>summary::after,.bearing-bar>i,.chev{transition:none}
+}

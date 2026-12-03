@@ -13,6 +13,8 @@ var dataEl = document.getElementById("forge-data");
 if (!dataEl) { return; }
 var D = JSON.parse(dataEl.textContent), SAVE = "unkneeling-forge", state = {}, peek = {}, refsNow = [], base;
 var $ = function(id){ return document.getElementById(id); };
+/* a jump on the page glides, unless the reader asks for less motion */
+var glide = function(){ return window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"; };
 var each = function(list, fn){ Array.prototype.forEach.call(list, fn); };
 var esc = function(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]; }); };
 var pieces = {}, clash = {}, at = {};
@@ -86,7 +88,7 @@ var tray = function(pk, open){
 };
 var reveal = function(pk){  /* keep an opened tray in sight: the one above it may just have closed */
   var top = pk.getBoundingClientRect().top;
-  if (top < 0 || top > window.innerHeight * 0.6) { pk.scrollIntoView({block: "start", behavior: "smooth"}); }
+  if (top < 0 || top > window.innerHeight * 0.6) { pk.scrollIntoView({block: "start", behavior: glide()}); }
 };
 var toggle = function(pk){
   var open = pk.querySelector(".pk-row").getAttribute("aria-expanded") !== "true";
@@ -118,7 +120,7 @@ var goTo = function(cat, id){  /* open a picker on a piece: from the stage's lis
   if (pk.querySelector(".pk-row")) { each(pks, function(x){ tray(x, x === pk); }); }
   render();
   var card = id && $("piece-" + cat + "-" + id), shown = card && !card.hidden && card.offsetParent;
-  (shown ? card : pk).scrollIntoView({block: shown ? "center" : "start", behavior: "smooth"});
+  (shown ? card : pk).scrollIntoView({block: shown ? "center" : "start", behavior: glide()});
 };
 
 var details = function(look){  /* under the stage: the pieces on it, each with the short reason it is his */
@@ -278,7 +280,7 @@ each(tiles, function(t){
     if (notes) { notes.value = state.details; }
     $("forge-fit").hidden = true;
     render();
-    $("forge-stage").scrollIntoView({behavior: "smooth", block: "start"});
+    $("forge-stage").scrollIntoView({behavior: glide(), block: "start"});
   });
 });
 $("forge-copy").addEventListener("click", function(){
