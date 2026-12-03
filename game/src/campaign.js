@@ -25,6 +25,8 @@ add('c_stick',{n:'The Stick',t:'foot',k:'Attack',c:1,m:1,dmg:5,art:'darrow'});
 add('c_bar',{n:'The Stick, Barred',t:'foot',k:'Skill',c:1,blk:8,art:'darrow'});
 add('c_patience',{n:'Patience',t:'blade',k:'Attack',c:1,m:1,dmg:7,art:'high-guard'});
 add('c_guard',{n:'Guard',t:'foot',k:'Skill',c:1,blk:6,art:'darrow'});
+/* the whetstone at the road's camp: each plain card of his own has a honed twin, three better (as the game's Strike, 7 to 10, and Guard, 6 to 9) */
+['c_step','c_brace','c_shoulder','c_word','c_stand','c_pull','c_slack','c_wood','c_bind','c_stick','c_bar','c_patience','c_guard'].forEach(function(id){var c=C[id],d={};for(var k in c)d[k]=c[k];d.r='honed';if(c.dmg)d.dmg=c.dmg+3;else d.blk=c.blk+3;add(id+'h',d);c.hone=id+'h'});
 ranks('c_still','stillwater','Stillwater Stance','foot','Skill',[{r:1,c:1,blk:7},{r:2,c:1,blk:9},{r:3,c:1,blk:11}]);
 ranks('c_mend','menders_patience',"The Mender's Patience",'bind','Skill',[{r:1,c:1,ex:1,heal:4},{r:2,c:1,ex:1,heal:5},{r:3,c:1,ex:1,heal:6,cleanse:1},{r:4,c:1,ex:1,heal:8,cleanse:1}]);
 ranks('c_eye','wardens_eye',"Warden's Eye",'eye','Skill',[{r:1,c:0,draw:1},{r:2,c:0,draw:1,open:1},{r:3,c:0,draw:2},{r:4,c:0,draw:2,open:1}]);
@@ -57,8 +59,8 @@ lend('c_bro',{n:"A Brother's Shoulder",t:'foot',k:'Skill',blk:4,art:'brother'},{
 lend('c_raesh',{n:"Rae's Shoulder",t:'foot',k:'Attack',dmg:6,art:'rae1'},{dmg:8});
 lend('c_lampw',{n:"Wren's Lamp",t:'eye',k:'Skill',draw:1,art:'wren1'},{draw:2});
 lend('c_ashdrop',{n:'Ash on the Drop Side',t:'foot',k:'Skill',blk:4,art:'ash1'},{blk:6});
-lend('c_lamp',{n:'The Lamp',t:'eye',k:'Skill',halve:1,pin:1,art:'wren'},{});
-lend('c_wide',{n:'"Ride Wide"',t:'eye',k:'Skill',blk:6,art:'aldric'},{});
+lend('c_lamp',{n:'The Lamp',t:'eye',k:'Skill',halve:1,pin:1,art:'wren'},{draw:1});
+lend('c_wide',{n:'"Ride Wide"',t:'eye',k:'Skill',blk:6,art:'aldric'},{blk:8});
 /* ---------- growing, by cards: a fighter's marks buy a rank for one of the cards in that fighter's own hand ---------- */
 function variant(id,rank,over){var c={},b=C[id],k;for(k in b)if(k!=='p')c[k]=b[k];for(k in over)c[k]=over[k];c.r=ROM[rank];c.base=id;add(id+'_'+rank,c)}
 variant('hew',2,{dmg:10});variant('hew',3,{dmg:12});variant('fast',2,{blk:10});variant('fast',3,{blk:12});variant('bellow',2,{draw:1});variant('bellow',3,{draw:1,blk:4});
@@ -77,8 +79,8 @@ var COMBO={
   legs:{when:function(K){return !!K.open},up:{dmg:4},text:'On an Open foe, 4 harder, before the half again.'},                 /* Worry, then Take the Legs */
   slip:{when:function(K){return (K._atk||0)>=1},up:{draw:1},text:'After a blow this hand, draw 1 as well.'},                   /* bite, then away */
   stone:{when:function(K){return (K._atk||0)>=1},up:{dmg:3},text:'After another blow this hand, 3 harder.'},                   /* the second stone finds the range */
-  c_stick:{when:function(K){return !!K.open||!!(K.d&&K.d.pinned)},up:{dmg:4},text:'On a foe who is Open or Pinned, 4 harder.'},   /* a friend's work, or the Eye's, then the stick */
-  c_patience:{when:function(K){return !!K.open||!!(K.d&&K.d.pinned)},up:{dmg:4},text:'On a foe who is Open or Pinned, 4 harder.'}
+  c_stick:{when:function(K){return !!K.open||!!K.pin||!!(K.d&&K.d.pinned)},up:{dmg:4},text:'On a foe who is Open or Pinned, 4 harder.'},   /* a friend's work, or the Eye's, then the stick */
+  c_patience:{when:function(K){return !!K.open||!!K.pin||!!(K.d&&K.d.pinned)},up:{dmg:4},text:'On a foe who is Open or Pinned, 4 harder.'}
 };
 function twin(id){var b=C[id],c={},k,cb=COMBO[b.base||id];for(k in b)c[k]=b[k];for(k in cb.up)c[k]=(c[k]||0)+cb.up[k];c.base=b.base||id;c.combo=1;add(id+'_c',c)}
 Object.keys(COMBO).forEach(function(id){twin(id);[2,3].forEach(function(r){if(C[id+'_'+r])twin(id+'_'+r)})});
@@ -86,11 +88,11 @@ Object.keys(COMBO).forEach(function(id){twin(id);[2,3].forEach(function(r){if(C[
 function eff(K,id){var c=C[id],cb=c&&COMBO[c.base||id];return cb&&K&&C[id+'_c']&&!c.combo&&cb.when(K)?id+'_c':id}
 /* words between friends: fights with someone beside him make a bond. At the first, that friend's lent card comes already risen; at the second, he starts with block when they stand with him. The words are the page's. */
 var BOND1=3,BOND2=8,BONDS={
-  Hollis:['"We\'re in the middle of a lesson," said Hollis.','Chapter 4'],
-  Wren:['"Technically he weighs about two of me," said Wren.','Chapter 6'],
+  Hollis:['"We\'re in the middle of a lesson," said Hollis.','Chapter 5'],
+  Wren:['"Technically he weighs about two of me," said Wren.','Chapter 2'],
   Rae:['"Don\'t teach him that, Wren," said Rae.','Chapter 5'],
-  Maelis:['"And you\'ve walked to your stone," said Maelis.','Chapter 6'],
-  Ash:['Ash got there first and lay down across the sill, the way she lay across every door now that had somebody behind it.','Chapter 5']};
+  Maelis:['"And you\'ve walked to your stone," said Maelis.','Chapter 5'],
+  Ash:['Ash got there first and lay down across the sill, the way she lay across every door now that had somebody behind it.','Chapter 4']};
 function rankOf(picks,id){var n=1;(picks||[]).forEach(function(q){if(q===id)n++});return Math.min(3,n)}
 function grown(deck,picks){return deck.map(function(id){var b=(C[id]&&C[id].base)||id,r=rankOf(picks,b);return r>1&&C[b+'_'+r]?b+'_'+r:b})}
 function levelOf(marks){var n=0;LEVELS.forEach(function(t){if((marks||0)>=t)n++});return n}
@@ -410,14 +412,14 @@ function news(id){
   if(b.length){var bs=b.join(', ');out.push({k:'body',t:bs.charAt(0).toUpperCase()+bs.slice(1)+'.'})}
   /* rules that begin here */
   if(P.rounds>1&&S.rounds<2)out.push({k:'rule',t:TIPS.rounds[1]});
-  if(P.insp&&!S.insp)out.push({k:'rule',t:'Inspiration: once a fight he may throw in the hand for a new one.'});
+  if(P.insp&&!S.insp)out.push({k:'rule',t:'Inspiration: he may throw in the hand for a new one. It is spent when he does, and a mission gives him one, now and then two.'});
   if(P.thr&&!S.thr)out.push({k:'rule',t:'Once a battle he can open a fight from two tiles, with a thrown card.'});
   if(P.tall&&!S.tall)out.push({k:'rule',t:'A fight told larger than the page: the pack from the fire goes with him.'});
   /* what he meets */
   for(n in P.foes){var u=P.foes[n],h=habit(u);if(S.foes[n]||!h)continue;if(u.ordeal&&S.ordeal){continue}out.push({k:'foe',key:u.key,t:u.n+': '+h+'.'})}
   return out;
 }
-/* ---------- the fire's shelf fills as he goes: each mission told leaves one card the company can spare, and stars open the last two ---------- */
+/* ---------- the fire's shelf fills as he goes: each mission told leaves one card the company can spare, and stars open the last three ---------- */
 var GIFT={p0:'bandage',p1:'stitch',c1:'closeup',c2:'readline',c3:'bellow',c4a:'hewT',c4b:'callco',c4c:'secondwind',c5b:'twice',c5c:'pinshot',c6:'finish',c6b:'follow',c7:'digin'},STARGIFT=[[12,'legs'],[22,'bloodup'],[30,'steady']];
 function shelf(done){var out=[],stars=0;ORDER.forEach(function(id){if(done&&done[id]){stars+=done[id].stars||0;if(GIFT[id]&&SHOP.indexOf(GIFT[id])>=0)out.push(GIFT[id])}});
   STARGIFT.forEach(function(g){if(stars>=g[0]&&SHOP.indexOf(g[1])>=0)out.push(g[1])});return out}
@@ -431,5 +433,7 @@ var CP={NOW:NOW,KIT:KIT,COMBO:COMBO,eff:eff,DEEP:DEEP,pending:null,road:null,res
   top:function(G){var M=MS[G.ms];return M.top?M.top(G,G.cs,api):'Turn '+G.turn},
   goals:function(G){var M=MS[G.ms],l=M.marks?M.marks(G,G.cs,api):[];(G.cs.finds||[]).forEach(function(f){if(!f.got&&f.y>=0&&f.y<7)l.push([f.x,f.y,'find'])});return l},
   progress:progress};
+/* off the board (a menu, a card read at the fire) the words are the game's own: no mission's wording rides along */
+CP.rest=function(){CUR=null};
 root.CP=CP;
 })(typeof module!=='undefined'&&module.exports?module.exports:window,typeof module!=='undefined'&&module.exports?require('./engine.js').LH:window.LH);

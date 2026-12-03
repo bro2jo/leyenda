@@ -100,8 +100,13 @@ self.addEventListener('fetch',function(e){var q=e.request,u=new URL(q.url);if(q.
   if(u.origin!==location.origin){ /* the lettering: kept as it comes, refreshed when there is signal */
     if(!/fonts\\.(googleapis|gstatic)\\.com$/.test(u.hostname))return;
     e.respondWith(caches.open(V).then(function(c){return c.match(q).then(function(hit){var net=fetch(q).then(function(r){c.put(q,r.clone());return r}).catch(function(){return hit});return hit||net})}));return}
-  if(q.mode==='navigate'){ /* the page itself: the newest when there is signal, the kept one when there is not */
-    e.respondWith(fetch(q).then(function(r){if(r.ok){var k=r.clone();caches.open(V).then(function(c){c.put('./',k)})}return r}).catch(function(){return caches.match('./',{cacheName:V})}));return}
+  if(q.mode==='navigate'){ /* the page itself: the newest when there is signal; the kept one when there is none, or when a weak one
+       has not answered in a few seconds (it could hold the page half a minute). What does come is still kept for next time. */
+    var net=fetch(q),kept=function(){return caches.match('./',{cacheName:V})};
+    e.waitUntil(net.then(function(r){if(!r.ok)return;var k=r.clone();return caches.open(V).then(function(c){return c.put('./',k)})}).catch(function(){}));
+    e.respondWith(new Promise(function(give,fail){var out=false;function send(r){if(r&&!out){out=true;give(r)}}
+      var t=setTimeout(function(){kept().then(send)},3500);
+      net.then(function(r){clearTimeout(t);send(r)},function(){clearTimeout(t);kept().then(function(h){if(h)send(h);else if(!out){out=true;fail(new TypeError('no signal and nothing kept'))}})})}));return}
   e.respondWith(caches.open(V).then(function(c){return c.match(u.pathname,{ignoreSearch:true}).then(function(hit){
     if(hit)return piece(q,hit);
     if(q.headers.get('range'))return fetch(q);

@@ -425,7 +425,7 @@ function effects(G,u){
     if(u.bank)out.push(E('held','Held breath '+u.bank,u.bank+' more breath in '+u.n+"'s next clash.",'good',u.bank));
     var w=wounds(u);if(w)out.push(E('wound',w+(w>1?' Wounds':' Wound'),'Dead cards in the deck until the battle ends. A Clean Bandage or The Mender\'s Patience sets one aside.','bad',w));
     for(var s in u.st)if(u.st[s])out.push(E('stance',STANCE[s][0],STANCE[s][1].replace('%n',u.st[s]),'good',u.st[s]));
-    if(u.tend)out.push(u.tends>0?E('tend','Tends ×'+u.tends,'Rae does not fight. On her turn she mends a friend beside her for '+u.tend+' and sets aside a Wound, '+u.tends+' more time'+(u.tends>1?'s':'')+' this battle. A fighter beside her is lent her hand.','good',u.tends):E('tend','Cart is bare','Rae has nothing left to tend with this battle. A fighter beside her is still lent her hand.','plain',0));
+    if(u.tend)out.push(u.tends>0?E('tend','Tends ×'+u.tends,u.n+' does not fight. On her turn she mends a friend beside her for '+u.tend+' and sets aside a Wound, '+u.tends+' more time'+(u.tends>1?'s':'')+' this battle. A fighter beside her is lent her hand.','good',u.tends):E('tend','Cart is bare',u.n+' has nothing left to tend with this battle. A fighter beside her is still lent her hand.','plain',0));
     if(u.fights>=2)out.push(E('risen','Risen','The card '+u.n+' lends has risen.','good'));
     if(u.throws>0)out.push(E('throw','A throw in hand'+(u.throws>1?' ×'+u.throws:''),'Once this battle '+u.n+' can open a fight from two tiles: thrown cards only, one less breath, and most foes cannot answer.','good',u.throws));
     if(u.attacked&&u.free)out.push(E('again','May still move','The Long Road: one more move this turn.','good'));

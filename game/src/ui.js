@@ -8,7 +8,7 @@ function has(list,name){return !!name&&list.indexOf(name)>=0}
 var root=document.getElementById('game');if(!root)return;
 var FAST=!!window.LH_FAST,REDUCED=!!(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches);
 var prefs={rounds:1,quick:false,sound:false,music:true,buzz:true,deck:'sheet',level:0};
-try{var sv=JSON.parse(localStorage.getItem('lh-prefs')||'{}');if(sv.rounds===3)prefs.rounds=3;if(sv.quick)prefs.quick=true;if(sv.sound)prefs.sound=true;if(sv.buzz===false)prefs.buzz=false;if(sv.deck==='all')prefs.deck='all';if(sv.level===1||sv.level===-1)prefs.level=sv.level}catch(e){}
+try{var sv=JSON.parse(localStorage.getItem('lh-prefs')||'{}');if(sv.rounds===3)prefs.rounds=3;if(sv.quick)prefs.quick=true;if(sv.sound)prefs.sound=true;if(sv.buzz===false)prefs.buzz=false;if(sv.music===false)prefs.music=false;if(sv.deck==='all')prefs.deck='all';if(sv.level===1||sv.level===-1)prefs.level=sv.level}catch(e){}
 function savePrefs(){try{localStorage.setItem('lh-prefs',JSON.stringify(prefs))}catch(e){}}
 function best(v){var b=0;try{b=+localStorage.getItem('lh-best')||0;if(v>b){localStorage.setItem('lh-best',String(v));}}catch(e){}return Math.max(b,v||0)}
 var runId=0,G,UI={sel:null,fc:null,look:null,danger:false,card:-1,fx:null,buy:null,leave:false,ended:false},busy=false;
@@ -249,6 +249,9 @@ function renderMap(acting){
     h+='<div class="acts"><button class="act" type="button" data-a="wait"'+(can&&!s.attacked?'':' disabled')+'><b>Hold here</b><small>4 guard, and done</small></button><button class="act primary" type="button" data-a="end"'+(busy?' disabled':'')+'><b>End the turn</b><small>'+(left?left+' of yours can still act':'They move')+'</small></button></div>';
   }
   $rest.innerHTML=h;
+  /* the forecast sits right above Engage and Hold on a short screen, never under them; its top never above the box's */
+  if(UI.fc)requestAnimationFrame(function(){var pn=$rest.querySelector('.panel'),ac=$rest.querySelector('.acts');if(!pn||!ac)return;
+    var R=$rest.getBoundingClientRect(),P=pn.getBoundingClientRect(),A=ac.getBoundingClientRect(),by=Math.min(P.bottom-A.top+8,P.top-R.top);if(by>0)$rest.scrollTop+=by});
 }
 async function turnBanner(text,cls){if(FAST)return;var el=document.createElement('div');el.className='tbanner '+(cls||'');el.textContent=text;$units.parentNode.appendChild(el);
   await anim(el,[{opacity:0,transform:'translateX(-30%)'},{opacity:1,transform:'translateX(0)',offset:.25},{opacity:1,transform:'translateX(0)',offset:.75},{opacity:0,transform:'translateX(30%)'}],cls?560:500);el.remove()}
@@ -312,6 +315,10 @@ function afterMapChange(){
 
 /* ---------- the camp between battles ---------- */
 function miniMap(m){var h='<span class="mm" aria-hidden="true">';m.rows.forEach(function(r){for(var i=0;i<r.length;i++){var c=r.charAt(i);h+='<i class="'+(c==='w'?'w':c==='~'?'r':c==='f'?'f':c==='d'?'d':c==='b'?'b':'g')+'"></i>'}});return h+'</span>'}
+/* the whetstone: the card of a kind he carries most that has a honed twin (the game's Strike and Guard; on the road, the campaign's own) */
+function honeable(kind,stat){var n={},best=null;G.run.deck.forEach(function(id){var c=C[id];if(c&&c.hone&&c.k===kind&&c[stat]&&C[c.hone]){n[id]=(n[id]||0)+1;if(!best||n[id]>n[best])best=id}});return best}
+function honeBtn(a,kind,stat,none,sp){var id=honeable(kind,stat),c=id&&C[id];
+  return '<button class="act" type="button" data-a="hone-'+a+'"'+(sp<T.honeCost||!id?' disabled':'')+'><b>Hone '+(c?c.n:none)+price(T.honeCost,sp)+'</b><small>'+(c?c[stat]+' becomes '+C[c.hone][stat]:'Nothing of that kind to hone')+'</small></button>'}
 function renderCamp(){
   var D=G.u[0],m=G.camp.market,nx=LH.MAPS[G.run.n],sp=G.run.spoils,deck={},h,co=G.u.filter(function(u){return u.side===0});
   G.run.deck.forEach(function(id){var n=C[id].n+(C[id].r==='honed'?' (honed)':'');deck[n]=deck[n]||{n:0,id:id};deck[n].n++});
@@ -324,8 +331,7 @@ function renderCamp(){
   if(UI.buy&&m.indexOf(UI.buy)>=0){var c=C[UI.buy];h+='<div class="panel"><span><b>'+c.n+'</b> <span class="lbl">'+c.c+' breath · '+c.k+' · '+TREE[c.t]+'</span></span><span>'+LH.cardText(UI.buy)+'</span></div><div class="acts"><button class="act primary wide" type="button" data-a="buy"'+(c.p>sp?' disabled':'')+'><b>Take it for '+c.p+' spoils</b><small>'+(c.p>sp?'You have '+sp:'Leaves '+(sp-c.p)+'. It joins the deck for the rest of the run')+'</small></button></div>'}
   h+='<span class="lbl sec">'+svg('whet')+'Mend, hone, travel light</span><div class="acts"><button class="act" type="button" data-a="mend"'+(sp<T.mendCost||D.hp>=D.max?' disabled':'')+'><b>Mend'+price(T.mendCost,sp)+'</b><small>Darrow gets '+T.mend+' back</small></button>'+
     '<button class="act'+(UI.leave?' on':'')+'" type="button" data-a="leavemode"'+(sp<T.removeCost||G.run.deck.length<=LH.MIN_DECK?' disabled':'')+'><b>Leave one'+price(T.removeCost,sp)+'</b><small>'+(UI.leave?'Now tap a card below':'A leaner deck draws its best more often')+'</small></button>'+
-    '<button class="act" type="button" data-a="hone-strike"'+(sp<T.honeCost||G.run.deck.indexOf('strike')<0?' disabled':'')+'><b>Hone a Strike'+price(T.honeCost,sp)+'</b><small>7 becomes 10</small></button>'+
-    '<button class="act" type="button" data-a="hone-guard"'+(sp<T.honeCost||G.run.deck.indexOf('guard')<0?' disabled':'')+'><b>Hone a Guard'+price(T.honeCost,sp)+'</b><small>6 becomes 9</small></button></div>';
+    honeBtn('strike','Attack','dmg','a Strike',sp)+honeBtn('guard','Skill','blk','a Guard',sp)+'</div>';
   h+='<span class="lbl sec">'+svg('deck')+'The deck · '+G.run.deck.length+' cards</span><div class="decklist'+(UI.leave?' leaving':'')+'">'+Object.keys(deck).sort().map(function(n){return '<button type="button" class="dk" data-leave="'+deck[n].id+'"'+(UI.leave?'':' disabled')+'>'+n+(deck[n].n>1?' ×'+deck[n].n:'')+'</button>'}).join('')+'</div>';
   h+='<div class="marchrow">'+miniMap(nx)+'<button class="act primary" type="button" data-a="march"><b>March on</b><small>'+nx.name+'. Spoils you keep count toward Renown.</small></button></div>';
   $camp.innerHTML=h;
@@ -541,7 +547,7 @@ root.addEventListener('click',function(e){
     if(a==='buy'&&UI.buy){if(LH.campBuy(G,UI.buy))sfx('camp_buy');UI.buy=null}
     else if(a==='mend'){if(LH.campMend(G))sfx('heal')}
     else if(a==='leavemode'){UI.leave=!UI.leave;UI.buy=null;sfx('ui_tap')}
-    else if(a==='hone-strike'||a==='hone-guard'){if(LH.campHone(G,a.slice(5)))sfx('camp_hone')}
+    else if(a==='hone-strike'||a==='hone-guard'){var hk=a==='hone-strike'?['Attack','dmg']:['Skill','blk'],hid=honeable(hk[0],hk[1]);if(hid&&LH.campHone(G,hid))sfx('camp_hone')}
     else if(a==='march'){if(LH.nextBattle(G)){UI.sel=UI.fc=UI.look=UI.tile=null;UI.fx=null;UI.ended=false;sfx('your_turn');curtain('march',G.map.name,'Battle '+G.run.n+' of 3',function(){show('map');renderMap()});return}}
     renderCamp();return spent(had-G.run.spoils);
   }

@@ -153,6 +153,17 @@ let fails=0,checks=0;function ok(c,m){checks++;if(!c){fails++;console.log('  FAI
      ok(await p.evaluate(d=>{var G=__LH.G,D=G.u[0];return __CP.scr==='play'&&G!==window.__old&&G.ms==='c5b'&&D.x===d[0]&&D.y===d[1]&&D.moved&&G.turn===d[2]&&document.getElementById('game').getAttribute('data-th')==='yard'&&!!document.querySelector('#m-rest .cp-obj')},d),'and the board is as he left it: where he stood, his move spent, the aim under the board');
      ok(await p.evaluate(()=>{var G=__LH.G,W=G.u.filter(function(u){return u.id==='W'})[0];var r=__LH.LH.reach(G,W);var k=Object.keys(r).filter(function(q){return q!==W.x+','+W.y})[0].split(',');return __LH.LH.move(G,W,+k[0],+k[1])&&__LH.LH.endTurn(G)}),'and it plays on');
      await p.evaluate(()=>{__CP.forgetBoard()})}
+    /* the road set down: a battle won is kept at once with its marks banked, and picked up again it is the camp, at his difficulty */
+    {await p.evaluate(()=>{__CP.P.level=1;__CP.road()});await p.waitForTimeout(200);const m0=await p.evaluate(()=>(__CP.P.grow.H||{m:0}).m);
+     await p.evaluate(()=>{var G=__LH.G;G.earn={marks:{H:2},bond:{}};G.u.filter(function(u){return u.boss})[0].hp=0;G.run.won++;G.over={win:1};G.camp={market:[],bought:[]};__LH.after()});await p.waitForTimeout(150);
+     ok(await p.evaluate(m0=>{var s=__CP.suspended();return !!s&&!s.ms&&!!s.g.over&&!!s.g.over.win&&!s.g.earn.marks.H&&__CP.P.grow.H.m===m0+2},m0),'a road battle won is kept at once, its marks banked');
+     await p.evaluate(()=>{__LH.prefs.level=0;__CP.title()});await p.click('.cp.on [data-cp="resume"]');await p.waitForTimeout(300);
+     ok(await p.evaluate(m0=>__CP.scr==='road'&&!document.getElementById('scr-camp').hidden&&__LH.prefs.level===1&&__CP.P.grow.H.m===m0+2,m0),'picked up again it is the camp, at his difficulty, and nothing is counted twice');
+     await p.evaluate(()=>{__CP.title();__CP.intro('c1')});await p.click('.cp.on [data-cp="go:c1"]');
+     ok(await p.evaluate(()=>__CP.scr==='intro'&&/This drops the road run/.test(document.querySelector('.cp.on [data-cp="go:c1"]').innerText)&&!!__CP.suspended()),'a new board asks before it takes the place of one set down');
+     await p.click('.cp.on [data-cp="go:c1"]');await p.waitForTimeout(200);
+     ok(await p.evaluate(()=>__CP.scr==='play'&&__LH.G.ms==='c1'),'and on the second tap it does');
+     await p.evaluate(()=>{__CP.P.level=0;__CP.forgetBoard()})}
     /* playtest switches, in Settings: everything the old playtest page could do, inside the game */
     await p.evaluate(()=>{__CP.reset();__CP.settings()});
     ok(await p.locator('.cp.on [data-cp^="pt:"]').count()===8&&await p.locator('.cp.on [data-pref^="rounds"]').count()===2,'Settings has a Playtest section');

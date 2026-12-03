@@ -45,7 +45,7 @@ function bank(G){var e=G&&G.earn,out={marks:{},bonds:[]},k;if(!e)return out;
   G.earn={marks:{},bond:{}};save();syncGrow();return out}
 var growBack='company';
 function grow(id,back){
-  if(back)growBack=back;scr='grow';var g=gr(id),C=LH.C,n=due(id),nextAt=CP.LEVELS[g.picks.length+n];
+  if(back)growBack=back;scr='grow';CP.rest();var g=gr(id),C=LH.C,n=due(id),nextAt=CP.LEVELS[g.picks.length+n];
   var h='<div class="cp-top"><b>'+WHO[id]+'</b>'+btn(growBack,'Back','','mini')+'</div>'+
     '<div class="cp-who me"><img src="'+A+WIMG[id]+'.webp" alt=""><span><b>'+(n?'A rank to give':'Nothing to give yet')+'</b><small>'+g.m+' marks'+(nextAt?' · the next at '+nextAt:' · every card at its third')+'</small><span class="cp-dim">A mark for every fight '+WHO[id]+' takes, another for a foe sent off. Each rank raises every copy of one card, for good.</span></span></div>'+
     '<span class="lbl sec">'+X.svg('deck')+(n?'Choose the card to raise':'The hand as it stands')+'</span><div class="hand3">'+CP.GROW[id].map(function(c){var r=CP.rankOf(g.picks,c),cur=r>1?c+'_'+r:c,nx=r<3?c+'_'+(r+1):null;
@@ -55,15 +55,19 @@ function grow(id,back){
 /* ---------- a board set down and picked up again: saved whenever it is his move, kept in this browser ---------- */
 var SKEY='lh-suspend',stimer=null,slast='';
 function suspended(){try{var d=JSON.parse(localStorage.getItem(SKEY)||'null');return d&&d.g&&d.g.u?d:null}catch(e){return null}}
-function forgetBoard(){slast='';clearTimeout(stimer);try{localStorage.removeItem(SKEY)}catch(e){}}
-function keepBoard(){var G=X.G;if(!G||X.busy||G.clash||(scr!=='play'&&scr!=='road')||(scr==='play'&&(!G.ms||G.over)))return;
-  if(G.phase!=='player'||(G.over&&!G.over.win))return;
+function forgetBoard(){slast='';clearTimeout(stimer);stimer=null;try{localStorage.removeItem(SKEY)}catch(e){}}
+/* now: a road battle just won is kept at once, under its curtain, with its marks banked, so a reload goes to the camp and never wins it twice */
+function keepBoard(now){var G=X.G;if(!G||(X.busy&&!now)||G.clash||(scr!=='play'&&scr!=='road')||(scr==='play'&&(!G.ms||G.over)))return;
+  if(G.over?!G.over.win:G.phase!=='player')return;
   try{var j=JSON.stringify({v:1,ms:G.ms||null,road:scr==='road'?CP.road:null,th:root.getAttribute('data-th')||'',co:root.hasAttribute('data-co'),g:G});if(j===slast)return;slast=j;localStorage.setItem(SKEY,j)}catch(e){}}
-function keepSoon(){clearTimeout(stimer);stimer=setTimeout(keepBoard,500)}
+/* at most a moment behind: a wait that every change on the screen restarted never came on the road, where something always moves */
+function keepSoon(){if(!stimer)stimer=setTimeout(function(){stimer=null;if(X.busy)keepSoon();else keepBoard()},400)}   /* busy (a curtain, their turn): try again when it lifts */
+function keepNow(){if(stimer){clearTimeout(stimer);stimer=null}keepBoard()}
+addEventListener('pagehide',keepNow);document.addEventListener('visibilitychange',function(){if(document.hidden)keepNow()});
 function resume(){
   var d=suspended();if(!d||X.busy)return;var name=d.ms&&CP.MS[d.ms]?CP.MS[d.ms].n:'The road';if(d.ms&&!CP.MS[d.ms]){forgetBoard();return title()}
   X.curtain('march',esc(name),'Picked up where he left it',function(){
-    CP.resumeG=d.g;CP.pending=null;CP.road=d.ms?null:(d.road||roadDeck());
+    CP.resumeG=d.g;CP.pending=null;CP.road=d.ms?null:(d.road||roadDeck());CP.level=X.prefs.level=P.level||0;
     if(d.ms){root.setAttribute('data-cp','1');root.setAttribute('data-th',d.th||'');if(d.co)root.setAttribute('data-co','1');else root.removeAttribute('data-co')}
     else{root.removeAttribute('data-cp');root.removeAttribute('data-th');root.removeAttribute('data-co')}
     kick.click();scr=d.ms?'play':'road';shown=!d.ms;roadSaved=false;hide();toastOff();sweep();
@@ -81,7 +85,12 @@ function tile(a,icon,name,small,cls,off){return '<button type="button" class="cp
 function roadOpen(){return all()||!!P.done.c4c}   /* he is on the road once the Steps are behind him */
 function met(){var had={},l=[];CP.ORDER.forEach(function(id,i){if(!seen(i))return;var p=CP.profile(id),n;for(n in p.all)if(!had[n]){had[n]=1;l.push({n:n,img:p.img[n],first:id})}
     l.forEach(function(o){if(p.all[o.n]){if(p.fights[o.n])o.fights=1;if(p.tends[o.n])o.tends=1;if(p.lends[o.n])o.lend=p.lends[o.n];if(p.img[o.n])o.img=p.img[o.n]}})});return l}
-function arm(b){b.classList.add('sure');b._t=b.textContent;b.textContent='Leave? Tap again';setTimeout(function(){b.classList.remove('sure');if(b._t)b.textContent=b._t},3000)}
+function arm(b,msg){b.classList.add('sure');
+  if(msg){b._h=b.innerHTML;var sm=b.querySelector('small');if(!sm){sm=document.createElement('small');b.appendChild(sm)}sm.textContent=msg}else{b._t=b.textContent;b.textContent='Leave? Tap again'}
+  setTimeout(function(){b.classList.remove('sure');if(b._h)b.innerHTML=b._h;else if(b._t)b.textContent=b._t;b._h=b._t=null},3000)}
+/* there is one place to set a board down: a new one takes it, so what the old one earned is banked first, as leaving would, and he is asked before it goes */
+function setDown(){var s=suspended();return s?(s.ms&&CP.MS[s.ms]?CP.MS[s.ms].n:'the road run')+', turn '+s.g.turn:''}
+function dropSet(){var s=suspended();if(s){bank(s.g);forgetBoard()}}
 /* on a phone, as an app (src/app.js, only on the page at /play/): the menu offers the home screen or the full screen
    until it has one, and a sheet says how where the phone will not do it for him */
 function appOffer(){var o=window.__APP&&window.__APP.offer();return o?'<div class="cp-acts app-offer">'+btn('app:'+o.k,o.t,o.s)+'</div>':''}
@@ -96,7 +105,7 @@ function appSheet(){
     '<div class="cp-acts">'+btn('title','Back to the menu','')+'</div></div>','scroll');
 }
 function title(){
-  scr='title';var nx=nextId(),n=CP.ORDER.filter(function(k){return P.done[k]}).length,M=nx?CP.MS[nx]:null,f=found(),R=P.road||{},sus=suspended(),dn=dueAll();
+  scr='title';CP.rest();var nx=nextId(),n=CP.ORDER.filter(function(k){return P.done[k]}).length,M=nx?CP.MS[nx]:null,f=found(),R=P.road||{},sus=suspended(),dn=dueAll();
   show('<div class="cp-menu"><span class="cp-lbl">The Unkneeling</span><h2>The Line and the Hand</h2>'+
     '<div class="cp-crest"><img src="'+A+'high-guard.webp" alt=""></div>'+
     '<div class="cp-acts">'+(sus?btn('resume','Pick it up again',(sus.ms&&CP.MS[sus.ms]?CP.MS[sus.ms].n:'The road')+' · turn '+sus.g.turn,'primary'):'')+(M?btn('intro:'+nx,n?'Go on':'Begin',M.book+' · '+M.n,sus?'':'primary'):btn('list','Every mission is told',CP.END.t,sus?'':'primary'))+'</div>'+
@@ -111,7 +120,7 @@ function title(){
 }
 /* the journey: the missions as a road, a spur for each fight told larger than the page */
 function list(){
-  scr='list';var h='<div class="cp-top"><b>The journey</b><span class="cp-topacts">'+btn('fire:list','The fire ★ '+purse(),'','mini')+btn('title','Menu','','mini')+'</span></div><div class="cp-road">',book='',nx=nextId();
+  scr='list';CP.rest();var h='<div class="cp-top"><b>The journey</b><span class="cp-topacts">'+btn('fire:list','The fire ★ '+purse(),'','mini')+btn('title','Menu','','mini')+'</span></div><div class="cp-road">',book='',nx=nextId();
   CP.ORDER.forEach(function(id,i){var M=CP.MS[id],d=P.done[id],op=open(i);
     if(M.book!==book){book=M.book;h+='<span class="cp-book">'+esc(book)+'</span>'}
     h+='<button type="button" class="cp-row'+(op?'':' locked')+(d?' done':'')+(M.tall?' tall':'')+(id===nx?' next':'')+'" data-cp="intro:'+id+'"'+(op?'':' disabled')+'><span class="cp-n">'+(d?'★':i+1)+'</span><span class="cp-rt"><b>'+esc(M.n)+'</b><small>'+esc(op?(M.tall?'Told larger than the page · ':'')+M.place:'Not yet')+'</small></span>'+(d?starRow(d.stars,3)+(P.finds[id]?'<span class="cp-fd" title="found on the ground">◆</span>':''):id===nx?'<span class="cp-next">Next</span>':'')+'</button>'});
@@ -120,7 +129,7 @@ function list(){
 }
 /* the company: everyone who has stood beside him so far, and what each brings */
 function company(){
-  scr='company';var l=met(),C=LH.C,last=null;CP.ORDER.forEach(function(id,i){if(open(i))last=id});var p=CP.profile(last),M=CP.MS[last];
+  scr='company';CP.rest();var l=met(),C=LH.C,last=null;CP.ORDER.forEach(function(id,i){if(open(i))last=id});var p=CP.profile(last),M=CP.MS[last];
   var h='<div class="cp-top"><b>The company</b>'+btn('title','Menu','','mini')+'</div>'+
     '<div class="cp-who me"><img src="'+A+(has('darrow')?'darrow':'darrow1')+'.webp" alt=""><span><b>Ser Darrow</b><small>'+esc(M.level)+'</small><span class="cp-dim">Health '+p.hp+' · '+p.br+' breath · a hand of '+p.hn+' · '+(p.mov?'moves '+p.mov:'held to his place')+' <i>(as of '+esc(M.n)+')</i></span></span></div>';
   h+=l.length?l.map(function(o){var role=[];if(o.fights)role.push('fights with a hand of cards');if(o.tends)role.push('tends');if(!o.fights&&!o.tends)role.push('stands by');
@@ -134,7 +143,7 @@ function company(){
 /* settings, inside the game */
 var sure=false;
 function settings(){
-  scr='settings';function seg(l){return '<span class="seg">'+l.join('')+'</span>'}
+  scr='settings';CP.rest();function seg(l){return '<span class="seg">'+l.join('')+'</span>'}
   function pref(k,v,t){return '<button type="button" data-pref="'+k+'='+v+'" aria-pressed="'+(String(X.prefs[k])===String(v))+'">'+t+'</button>'}
   function lev(v,t){return '<button type="button" data-cplevel="'+v+'" aria-pressed="'+((P.level||0)===v)+'">'+t+'</button>'}
   show('<div class="cp-top"><b>Settings</b>'+btn('title','Menu','','mini')+'</div>'+
@@ -158,13 +167,13 @@ var roadSaved=false;
 function road(){
   if(X.busy||!roadOpen())return;
   X.curtain('march','The road','Three crossings, three captains',function(){
-    CP.pending=null;CP.road=roadDeck();X.prefs.level=P.level||0;root.removeAttribute('data-cp');root.removeAttribute('data-th');root.removeAttribute('data-co');
+    dropSet();CP.pending=null;CP.road=roadDeck();X.prefs.level=P.level||0;root.removeAttribute('data-cp');root.removeAttribute('data-th');root.removeAttribute('data-co');
     kick.click();scr='road';shown=true;roadSaved=false;hide();sweep();
   });
 }
 function leaveRoad(){if(X.busy)return;bank(X.G);forgetBoard();CP.road=null;root.setAttribute('data-cp','1');title()}
 function intro(id){
-  scr='intro';var M=CP.MS[id];
+  scr='intro';CP.rest();var M=CP.MS[id];
   show('<div class="cp-card">'+(has('place-'+M.art)?'<div class="cp-pic"><img src="'+A+'place-'+M.art+'.webp" alt=""></div>':'')+
     '<span class="cp-lbl">'+esc(M.book)+(M.book==='Prologue'?'':' · '+esc(M.ch.split(' · ')[0]))+'</span><h2>'+esc(M.n)+'</h2>'+
     '<p class="cp-where">'+esc(M.place)+'<br><span>'+esc(M.when)+'</span></p>'+
@@ -225,7 +234,7 @@ function album(){
   return {mine:mine,lent:lent,nMine:Object.keys(allMine).length,nLent:Object.keys(allLent).length,shelf:shelf()}}
 function found(){var a=album();return [Object.keys(a.mine).length+Object.keys(a.lent).length+a.shelf.length+Object.keys(P.tips).length,a.nMine+a.nLent+CP.SHOP.length+Object.keys(CP.TIPS).length]}
 function cards(back){
-  if(back)cardsBack=back;scr='cards';var a=album(),C=LH.C,f=found(),grace=[],own=[],n,sh=a.shelf;
+  if(back)cardsBack=back;scr='cards';CP.rest();var a=album(),C=LH.C,f=found(),grace=[],own=[],n,sh=a.shelf;
   for(n in a.mine)(C[a.mine[n]].r==='the Grace'&&P.done.p0?grace:own).push(a.mine[n]);
   function grid(l,cls){return '<div class="hand3">'+l.map(function(id){return X.cardHTML(id,{cls:cls||''})}).join('')+'</div>'}
   function back1(t){return '<div class="card back"><span class="q">?</span><small>'+esc(t)+'</small></div>'}
@@ -240,7 +249,7 @@ function cards(back){
     '<span class="lbl sec">'+X.svg('heart')+'Lent by those beside him · '+Object.keys(a.lent).length+' of '+a.nLent+'</span>'+(Object.keys(a.lent).length?grid(Object.keys(a.lent).map(function(k){return a.lent[k]})):'<span class="cp-dim">Whoever stands beside him lends a card. Each is written here the first time.</span>')+
     (function(){var who=met().filter(function(o){return o.fights}),ids=[],k;who.forEach(function(o){for(k in WHO)if(WHO[k]===o.n)CP.grown(CP.KIT[k],gr(k).picks).forEach(function(c){if(ids.indexOf(c)<0&&!LH.C[c].basic)ids.push(c)})});
       return who.length?'<span class="lbl sec">'+X.svg('swords')+'The company\'s own · over the Strike and Guard everyone carries</span>'+grid(['b_strike','b_guard'].concat(ids)):''})()+
-    '<span class="lbl sec">'+X.svg('cart')+'From the fire · '+sh.length+' of '+CP.SHOP.length+'</span><span class="cp-dim">Each mission told leaves one card the company can spare; stars open the last two.</span><div class="hand3">'+sh.map(function(id){return X.cardHTML(id,{cls:P.pack.indexOf(id)>=0?'owned':''})}).join('')+locked.join('')+'</div>'+
+    '<span class="lbl sec">'+X.svg('cart')+'From the fire · '+sh.length+' of '+CP.SHOP.length+'</span><span class="cp-dim">Each mission told leaves one card the company can spare; stars open the last three.</span><div class="hand3">'+sh.map(function(id){return X.cardHTML(id,{cls:P.pack.indexOf(id)>=0?'owned':''})}).join('')+locked.join('')+'</div>'+
     '<span class="lbl sec">'+X.svg('eye')+'What he has learned · '+Object.keys(P.tips).length+' of '+Object.keys(CP.TIPS).length+'</span><dl class="cp-tips">'+Object.keys(CP.TIPS).filter(function(k){return P.tips[k]}).map(function(k){return '<dt>'+esc(CP.TIPS[k][0])+'</dt><dd>'+esc(CP.TIPS[k][1])+'</dd>'}).join('')+'</dl>'+(Object.keys(P.tips).length?'':'<span class="cp-dim">A rule is written here the first time it matters in a fight.</span>');
   show(h,'scroll fire album');
 }
@@ -248,7 +257,7 @@ function cards(back){
 /* The fire: the game's own camp, kept small. What he takes here goes with him into the fights told larger than the page, and nowhere else. */
 var fireBack='title',pick=null;
 function fire(back){
-  if(back)fireBack=back;scr='fire';var pu=purse(),open3=TALL.filter(function(id){return open(CP.ORDER.indexOf(id))}).length,sh=shelf(),shop=sh.filter(function(id){return P.pack.indexOf(id)<0}),
+  if(back)fireBack=back;scr='fire';CP.rest();var pu=purse(),open3=TALL.filter(function(id){return open(CP.ORDER.indexOf(id))}).length,sh=shelf(),shop=sh.filter(function(id){return P.pack.indexOf(id)<0}),
     faces=['darrow','hollis','ash','wren','rae'].filter(has),full=P.pack.length>=CP.PACK;
   if(pick&&shop.indexOf(pick)<0)pick=null;
   var h='<div class="cp-top"><b>The fire</b>'+btn(fireBack,'Back','','mini')+'</div>'+
@@ -271,7 +280,7 @@ var DRAWN={};(AS.drawn||[]).forEach(function(d){DRAWN[d[1]]=1});
 function begin(id){
   if(X.busy)return;var M=CP.MS[id];
   X.curtain('march',esc(M.n),esc(M.place),function(){
-    CP.pending=id;CP.pack=P.pack.slice();CP.level=P.level||0;kick.click();
+    dropSet();CP.pending=id;CP.pack=P.pack.slice();CP.level=P.level||0;kick.click();
     var G=X.G;if(!G||G.ms!==id){CP.pending=null;return}
     if(!P.begun[id]){P.begun[id]=1;save()}
     root.setAttribute('data-th',M.map.theme||'');
@@ -303,10 +312,11 @@ function outro(){
      :'<p>'+esc(M.objective&&typeof M.objective==='string'?M.objective:CP.objective(G))+'</p>'+result)+
     '<div class="cp-acts">'+(won?(nx?btn('intro:'+nx,'Onward',CP.MS[nx].n,'primary'):btn('end',CP.END.t,'','primary')):btn('go:'+id,'Again','From the start','primary'))+(won?btn('go:'+id,'Play it again',''):'')+(dueAll()?btn('company','The company',dueAll()+(dueAll()>1?' ranks':' rank')+' to give'):'')+(won?btn('fire:list','The fire',purse()+' stars to spend'):'')+btn('list','Missions','')+'</div></div>','scroll');
 }
-function end(){scr='end';show('<div class="cp-title"><span class="cp-lbl">Book II · The Tempering Road</span><h2>'+CP.END.t+'</h2><p class="cp-sub">'+CP.END.s+'</p><div class="cp-acts">'+btn('list','Missions','','primary')+'</div></div>')}
+function end(){scr='end';CP.rest();show('<div class="cp-title"><span class="cp-lbl">'+esc(CP.MS[CP.ORDER[CP.ORDER.length-1]].book)+'</span><h2>'+CP.END.t+'</h2><p class="cp-sub">'+CP.END.s+'</p><div class="cp-acts">'+btn('list','Missions','','primary')+'</div></div>')}
 root.addEventListener('click',function(e){
   var fold=e.target.closest('.cp-obj,.cp-hint'),in0=e.target.closest('[data-cp]');if(fold&&(!in0||in0===root)){fold.classList.toggle('open');return} /* on a phone the rule is folded to a line (play.css): a tap opens it */
   var b=e.target.closest('[data-cp]');if(!b||b.disabled||b===root)return;var a=b.getAttribute('data-cp'),k=a.split(':');
+  if((k[0]==='go'||k[0]==='road')&&!b.classList.contains('sure')&&!X.busy&&setDown()){arm(b,'This drops '+setDown()+': tap again');return}
   if(k[0]==='title')title();else if(k[0]==='list')list();else if(k[0]==='intro')intro(k[1]);else if(k[0]==='go')begin(k[1]);else if(k[0]==='end')end();
   else if(k[0]==='fire'){pick=null;fire(k.slice(1).join(':')||'title')}
   else if(k[0]==='cards'){cards(k.slice(1).join(':')||'title')}
@@ -339,7 +349,7 @@ function sweep(){
   if(G&&scr==='road'){var host=G.over&&G.over.win?$('scr-camp'):$('m-rest');
     if(host&&!host.querySelector('.cp-quit')){var qb=document.createElement('button');qb.type='button';qb.className='linkbtn cp-quit';qb.setAttribute('data-cp','quitroad');qb.textContent='Back to the menu';host.appendChild(qb)}
     if(G.over&&!G.over.win&&!roadSaved){roadSaved=true;bank(G);forgetBoard();var R=P.road||{best:0,runs:0,won:0};R.runs++;if(G.over.done)R.won++;R.best=Math.max(R.best||0,G.run.renown||0);P.road=R;save()}
-    if(G.over&&G.over.win)bank(G);if(!G.over)roadSaved=false;keepSoon();return}
+    if(G.over&&G.over.win){bank(G);keepBoard(1)}if(!G.over)roadSaved=false;keepSoon();return}
   if(!G||!G.ms||scr!=='play')return;underCurtain();
   drain();keepSoon();
   if(G.cs.scrolled){var kk=G.cs.scrolled;G.cs.scrolled=0;if(!FAST)['m-board','m-units'].forEach(function(i2){var e2=$(i2);if(e2&&e2.animate)e2.animate([{transform:'translateY('+(kk/7*100)+'%)'},{transform:'translateY(0)'}],{duration:X.prefs.quick?220:480,easing:'cubic-bezier(.2,.7,.3,1)'})});toast({k:'say',t:'The view follows them down.'})}
@@ -355,7 +365,7 @@ function sweep(){
   /* the engine's sentences that reach the screen without passing through LH (the screen's own words) */
   var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,null),n,list=[];
   while((n=w.nextNode()))list.push(n);
-  list.forEach(function(n){var p=n.parentNode;if(!p||!n.nodeValue||n.nodeValue.length<2)return;if(p.closest('.log,.cp,.cp-obj,.cp-hint,.float,.cp-quit'))return;
+  list.forEach(function(n){var p=n.parentNode;if(!p||!n.nodeValue||n.nodeValue.length<2)return;if(p.closest('.log,.cp,.cp-obj,.cp-hint,.cp-toasts,.cp-quit'))return;   /* the floats are read too: a mission that calls a Wound a Cold says so over the board */
     var s=CP.say(G,n.nodeValue);
     if(/^ · the carter · /.test(s)&&n.previousSibling&&n.previousSibling.tagName==='B'){var who=G.u.filter(function(u){return u.n===n.previousSibling.textContent})[0];if(who&&who.role)s=s.replace(' · the carter · ',' · '+who.role+' · ')}
     if(s!==n.nodeValue)n.nodeValue=s});

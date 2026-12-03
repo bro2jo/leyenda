@@ -309,7 +309,7 @@ CP.add({id:'c4c',book:'Book I · The House of Menders',ch:'Chapter 4 · Old Merc
   on:{
     start:function(G,S,a){a.hint(G,'Each stretch is taken like a fight: Steps to walk it, a Brace when the leg tells. The stair goes on below the board: bring everyone down and the view follows. A lit diamond is something worth reaching, though not the same thing twice.')},
     clashEnd:function(G,S,a,K){if(K.d.hp>0)return;var t=K.d.type;
-      a.log(G,t==='last'?'Somewhere in the second hundred the knee stops deciding each step, and only takes them.':t==='reach'?'Behind him Hollis curses the mule at the Long Reach, for its ears.':t==='elbow'?'And at the Elbow, for its opinions. They come out of the cloud into the morning.':'"Eleven hundred and fifteen. Eleven hundred and sixteen."','good')}
+      a.log(G,t==='last'?'Somewhere in the second hundred the knee stops deciding each step, and only takes them.':t==='reach'?'Behind him Hollis curses the mule at the Long Reach, for its ears.':t==='elbow'?'And at the Elbow, for its opinions, and in the cloud, where nobody can see anything, for its ancestry.':'They come out of the cloud at the Shins into the morning. "Eleven hundred and fifteen. Eleven hundred and sixteen."','good')}
   },
   goal:function(G,S,a){return !a.foes(G).length&&!S.ahead.length&&S.top>=CP.MS.c4c.world.rows.length-7},
   win:{t:'Eleven hundred and seventeen',s:'"And anybody who tells you it\'s a thousand can go back up and count it themselves."'},
@@ -322,7 +322,7 @@ CP.add({id:'c4c',book:'Book I · The House of Menders',ch:'Chapter 4 · Old Merc
 
 /* ================= BOOK II: THE TEMPERING ROAD ================= */
 
-CP.add({id:'c5b',book:'Book II · The Tempering Road',ch:'Chapter 5 · The Thornwild Woman\'s',n:'The Yard at Coldmere',place:'The inn yard, Coldmere',when:'A sergeant and six, come to search.',art:'coldmere',
+CP.add({id:'c5b',book:'Book II · The Tempering Road',ch:'Chapter 5 · The Thornwild Woman\'s',n:'The Yard at Coldmere',place:'The inn yard, Coldmere',when:'A sergeant and his levy boys, come to search.',art:'coldmere',
   level:'Level 8 · Kindled',quote:'"Fight from where you\'re put."',
   tall:'The page tells this one without a blow: a pitchfork goes through the hay, and Hale talks the boy away. Here it comes to pikes.',
   intro:['On the Holloway a column came over the rise, riders two and two, the banner dark on a pale field. Rae had the oxen onto a drove road he had not seen at all before he had properly looked. "Your road," said Darrow. It brought them down to Coldmere.',
@@ -341,7 +341,7 @@ CP.add({id:'c5b',book:'Book II · The Tempering Road',ch:'Chapter 5 · The Thorn
   finds:[{at:[0,2],n:'The tailboard of the cart',t:'Something of the carter\'s, kept for a bad day.',pool:[{card:'bandage'},{card:'secondwind'},{card:'stitch'},{card:'hewT'},{insp:1}]}],
   on:{start:function(G,S,a){a.hint(G,'Footing beats Blade, Blade beats Cast, Cast beats Footing. While the boy with the horn stands, the others strike harder. The pitchfork reaches two tiles: Hollis is the one for him.')}},
   goal:function(G,S,a){return !a.foe(G,'sergeant')},
-  win:{t:'The boys remember somewhere else to be',s:'Six pikes go out of the yard a good deal faster than they came in.'},
+  win:{t:'The boys remember somewhere else to be',s:'The pikes go out of the yard a good deal faster than they came in.'},
   lose:{any:{t:'The yard is theirs',s:'There are a great many of them for one stick.'}},
   stars:function(G,S,a){var D=G.u[0];return [['The sergeant is down',true],['Nobody of the company down',a.mates(G).length>=6],['With half his strength left',D.hp*2>=D.max]]},
   outro:['The sergeant sits down in the mud of the yard with his hand to his ribs, and the boys look at him, and at the old man with one leg, and at the dog.',

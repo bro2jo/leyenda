@@ -6,7 +6,9 @@ const ROOT=path.resolve(__dirname,'../dist/play');
 const TYPES={'.html':'text/html; charset=utf-8','.js':'text/javascript','.webmanifest':'application/manifest+json','.png':'image/png','.webp':'image/webp','.mp3':'audio/mpeg'};
 let fails=0,checks=0;function ok(c,m){checks++;if(!c){fails++;console.log('  FAIL '+m)}}
 (async()=>{
-  const srv=http.createServer((q,r)=>{let u=decodeURIComponent(q.url.split('?')[0]);if(u.endsWith('/'))u+='index.html';const f=path.join(ROOT,u);
+  let weak=0;   /* a weak signal: the page itself answers only after this many ms */
+  const srv=http.createServer(async(q,r)=>{let u=decodeURIComponent(q.url.split('?')[0]);if(u.endsWith('/'))u+='index.html';const f=path.join(ROOT,u);
+    if(weak&&u.endsWith('/index.html'))await new Promise(d=>setTimeout(d,weak));
     if(!f.startsWith(ROOT)||!fs.existsSync(f)){r.writeHead(404);r.end();return}r.writeHead(200,{'Content-Type':TYPES[path.extname(f)]||'application/octet-stream'});fs.createReadStream(f).pipe(r)});
   await new Promise(d=>srv.listen(0,'127.0.0.1',d));const URL='http://127.0.0.1:'+srv.address().port+'/';
   const b=await chromium.launch();
@@ -50,6 +52,7 @@ let fails=0,checks=0;function ok(c,m){checks++;if(!c){fails++;console.log('  FAI
     await p.tap(`#m-board .tile[data-x="${t[0]}"][data-y="${t[1]}"]`,{force:true});await p.waitForTimeout(100);
     await p.tap(`#m-board .tile[data-x="${t[2]}"][data-y="${t[3]}"]`,{force:true});await p.waitForTimeout(150);
     ok(await inView(p,'#m-rest>.acts .act'),'Engage and Hold are in reach under the forecast'+at);
+    ok(await p.evaluate(()=>{var r=document.getElementById('m-rest'),pn=r.querySelector('.panel'),a=r.querySelector('.acts');if(!pn||!a)return false;var R=r.getBoundingClientRect(),P=pn.getBoundingClientRect(),A=a.getBoundingClientRect();return P.top>=R.top-1&&P.bottom<=A.top+9}),'and the forecast itself is on the screen above them, not under the buttons'+at);
     await p.locator('#game [data-a="go"]').first().tap();await p.waitForTimeout(500);
     ok(await p.evaluate(()=>!!__LH.G.clash),'the clash opens');
     ok(await inView(p,'#scr-clash .hcard')&&await inView(p,'#c-tray button')&&await inView(p,'#c-stage'),'the stage, the whole hand and the tray are on the screen at once'+at);
@@ -100,6 +103,8 @@ let fails=0,checks=0;function ok(c,m){checks++;if(!c){fails++;console.log('  FAI
    ok(await p.evaluate(()=>typeof __CP!=='undefined'&&__CP.scr==='title').catch(()=>false),'with no signal it still opens on the menu');
    ok(await p.evaluate(()=>{var i=document.querySelector('.cp-crest img');return !!i&&i.complete&&i.naturalWidth>0}).catch(()=>false),'with its pictures');
    ok(await p.evaluate(async()=>{var r=await fetch('music/map.mp3',{headers:{Range:'bytes=0-99'}});var b=await r.arrayBuffer();return r.status===206&&b.byteLength===100}).catch(()=>false),'and its music, a piece at a time as a player asks for it');
+   await c.setOffline(false);weak=20000;{const t0=Date.now();await p.reload({timeout:15000}).catch(()=>{});await p.waitForFunction(()=>typeof __CP!=='undefined'&&__CP.scr==='title',null,{timeout:15000}).catch(()=>{});
+    const ms=Date.now()-t0;ok(ms<7000,'with a signal too weak to answer it opens on the kept page in a few seconds ('+ms+' ms)')}weak=0;
    await c.close()}
   await b.close();srv.close();
   console.log(fails?fails+' of '+checks+' checks failed':'all '+checks+' checks passed');process.exit(fails?1:0);
