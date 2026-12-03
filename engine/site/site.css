@@ -193,6 +193,7 @@ a.chip,button.chip{position:relative;display:inline-flex;align-items:center;just
 .pchip,.portrait .pf-tabs button{position:relative;justify-content:center;min-height:32px;min-width:44px}
 a.chip::after,button.chip::after,.pchip::after,.portrait .pf-tabs button::after,.song::after{content:"";position:absolute;left:0;right:0;top:calc(50% - 22px);bottom:calc(50% - 22px)}
 .chips:has(>a.chip,>button.chip){row-gap:12px}  /* the other rows of them: .fgrp, .filters, .pk-chips, .pf-tabs */
+.chips:has(>a.chip,>button.chip)>span.chip{display:inline-flex;align-items:center;min-height:32px;padding:4px 12px}  /* a plain chip beside them keeps the row even */
 .state{display:inline-block;font-family:var(--label);font-size:calc(.78rem*var(--rs,1));letter-spacing:.08em;padding:1px 8px;border-radius:3px;border:1px solid currentColor;line-height:1.4;white-space:nowrap}
 .state.good{color:var(--good)} .state.warn{color:var(--warn)} .state.bad{color:var(--bad)} .state.dim{color:var(--dim)} .state.sealed{color:var(--t4-text)}
 .bar-row{display:grid;gap:5px}
