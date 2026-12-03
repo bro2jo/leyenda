@@ -6,12 +6,30 @@
   --t1:#EADBA6; --t2:#D9AE5F; --t3:#A86B3C; --t4:#7A4D86; --t5:#4062A3; --t6:#8BB2D3;
   --metal:var(--brass); --metal-dim:var(--brass-dim); --metal-hi:#EBCF96;
   --stage:radial-gradient(ellipse at 50% 42%,#3d2e25 0%,#211f21 50%,#13171c 100%);
-  --display:"Grenze Gotisch","UnifrakturMaguntia",Georgia,serif;
-  --body:"Alegreya Sans","Gill Sans","Segoe UI",system-ui,sans-serif;
-  --label:"Alegreya Sans SC","Alegreya Sans","Segoe UI",system-ui,sans-serif;
+  --display:"Grenze Gotisch","Grenze Gotisch fb","Grenze Gotisch fa","UnifrakturMaguntia",Georgia,serif;
+  --body:"Alegreya Sans","Alegreya Sans fb","Alegreya Sans fa","Gill Sans","Segoe UI",system-ui,sans-serif;
+  --label:"Alegreya Sans SC","Alegreya Sans SC fb","Alegreya Sans SC fa","Alegreya Sans","Segoe UI",system-ui,sans-serif;
   --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
   color-scheme:dark;
 }
+/* the stand-ins: until the web fonts arrive (they load without holding the page, display=swap) the words stand in a
+   common font scaled to the web font's widths (size-adjust) and set on its baseline (ascent and descent), so the swap moves
+   no line. fb: Arial's widths (Arial, Helvetica, Liberation Sans) and Times New Roman's (Liberation Serif); fa: Android's
+   Roboto and Noto Serif. Measured on the site's own words, each face weighted by how much text it carries. */
+@font-face{font-family:"Alegreya Sans fb";font-weight:400 500;src:local("Arial"),local("ArialMT"),local("Helvetica"),local("Liberation Sans"),local("LiberationSans");size-adjust:85.8%;ascent-override:93.2%;descent-override:23.3%;line-gap-override:0%}
+@font-face{font-family:"Alegreya Sans fb";font-weight:400 500;font-style:italic;src:local("Arial Italic"),local("Arial-ItalicMT"),local("Helvetica Oblique"),local("Liberation Sans Italic"),local("LiberationSans-Italic");size-adjust:78.0%;ascent-override:102.6%;descent-override:25.6%;line-gap-override:0%}
+@font-face{font-family:"Alegreya Sans fb";font-weight:600 700;src:local("Arial Bold"),local("Arial-BoldMT"),local("Helvetica Bold"),local("Liberation Sans Bold"),local("LiberationSans-Bold");size-adjust:82.3%;ascent-override:97.2%;descent-override:24.3%;line-gap-override:0%}
+@font-face{font-family:"Alegreya Sans fa";font-weight:400 500;src:local("Roboto"),local("Roboto Regular"),local("Roboto-Regular");size-adjust:86.4%;ascent-override:92.6%;descent-override:23.1%;line-gap-override:0%}
+@font-face{font-family:"Alegreya Sans fa";font-weight:400 500;font-style:italic;src:local("Roboto Italic"),local("Roboto-Italic");size-adjust:78.5%;ascent-override:101.9%;descent-override:25.5%;line-gap-override:0%}
+@font-face{font-family:"Alegreya Sans fa";font-weight:600 700;src:local("Roboto Bold"),local("Roboto-Bold");size-adjust:87.6%;ascent-override:91.3%;descent-override:22.8%;line-gap-override:0%}
+@font-face{font-family:"Alegreya Sans SC fb";font-weight:400 500;src:local("Arial"),local("ArialMT"),local("Helvetica"),local("Liberation Sans"),local("LiberationSans");size-adjust:92.1%;ascent-override:86.9%;descent-override:21.7%;line-gap-override:0%}
+@font-face{font-family:"Alegreya Sans SC fb";font-weight:600 700;src:local("Arial Bold"),local("Arial-BoldMT"),local("Helvetica Bold"),local("Liberation Sans Bold"),local("LiberationSans-Bold");size-adjust:88.3%;ascent-override:90.6%;descent-override:22.7%;line-gap-override:0%}
+@font-face{font-family:"Alegreya Sans SC fa";font-weight:400 500;src:local("Roboto"),local("Roboto Regular"),local("Roboto-Regular");size-adjust:94.7%;ascent-override:84.5%;descent-override:21.1%;line-gap-override:0%}
+@font-face{font-family:"Alegreya Sans SC fa";font-weight:600 700;src:local("Roboto Bold"),local("Roboto-Bold");size-adjust:92.8%;ascent-override:86.2%;descent-override:21.6%;line-gap-override:0%}
+@font-face{font-family:"Grenze Gotisch fb";font-weight:400 500;src:local("Times New Roman"),local("TimesNewRomanPSMT"),local("Liberation Serif"),local("LiberationSerif");size-adjust:85.0%;ascent-override:129.4%;descent-override:44.7%;line-gap-override:0%}
+@font-face{font-family:"Grenze Gotisch fb";font-weight:600 700;src:local("Times New Roman Bold"),local("TimesNewRomanPS-BoldMT"),local("Liberation Serif Bold"),local("LiberationSerif-Bold");size-adjust:86.8%;ascent-override:126.7%;descent-override:43.8%;line-gap-override:0%}
+@font-face{font-family:"Grenze Gotisch fa";font-weight:400 500;src:local("Noto Serif"),local("Noto Serif Regular"),local("NotoSerif-Regular"),local("NotoSerif");size-adjust:76.2%;ascent-override:144.4%;descent-override:49.9%;line-gap-override:0%}
+@font-face{font-family:"Grenze Gotisch fa";font-weight:600 700;src:local("Noto Serif Bold"),local("NotoSerif-Bold");size-adjust:74.7%;ascent-override:147.3%;descent-override:50.9%;line-gap-override:0%}
 *,*::before,*::after{box-sizing:border-box}
 html{background:var(--night);scroll-padding-top:calc(var(--mast-h,93px) + 12px)}
 html:focus-within{scroll-behavior:smooth}  /* smooth for a link followed on the page, never for the jump a page opens with */

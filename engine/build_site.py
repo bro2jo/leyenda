@@ -751,8 +751,8 @@ TIER_SEAL = {"Triumph": "triumph", "Hard-won": "hardwon", "Costly": "costly", "S
 PAL = {"brass": "#CFA65F", "brass_dim": "#8A7044", "ember": "#E2713B", "good": "#72B396", "warn": "#D9A441", "bad": "#D0634D",
        "ink": "#E8E2D4", "dim": "#9AA2AE", "faint": "#646D79", "raw": "#262D37", "plate": "#161B22", "t3": "#A86B3C", "t4": "#7A4D86",
        "t4_text": "#A77FB5", "t5": "#4062A3", "t6": "#8BB2D3", "t2": "#D9AE5F", "night": "#0F1217", "leather": "#4A3826", "rule": "#2B323D"}
-SVG_LABEL_FONT = "Alegreya Sans SC, Alegreya Sans, Segoe UI, sans-serif"
-SVG_DISPLAY_FONT = "Grenze Gotisch, Georgia, serif"
+SVG_LABEL_FONT = "Alegreya Sans SC, Alegreya Sans SC fb, Alegreya Sans SC fa, Alegreya Sans, Segoe UI, sans-serif"  # the stand-ins: site.css
+SVG_DISPLAY_FONT = "Grenze Gotisch, Grenze Gotisch fb, Grenze Gotisch fa, Georgia, serif"
 
 
 def svg_tree(tree, size=22):
@@ -1663,8 +1663,14 @@ TIER_CLS = {"Triumph": "brass", "Hard-won": "brass", "Costly": "ember", "Setback
 CUR = ' aria-current="page"'
 NAV = [("Now", "index.html"), ("Chronicle", "chronicle/index.html"), ("Tales", "tales/index.html"), ("Characters", "characters/index.html"),
        ("Darrow", "darrow/index.html"), ("Codex", "codex/index.html")]
+# the web fonts load without holding the page: the stylesheet comes as a preload and turns into a stylesheet when it lands
+# (a page without scripts takes it the old way, in <noscript>); until the fonts arrive (display=swap) the text stands in a
+# common font scaled to their widths (site.css: the stand-ins), so the swap moves no line
+FONTS_CSS = ("https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@500;700&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400"
+             "&family=Alegreya+Sans+SC:wght@500;700&display=swap")
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
-         '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@500;700&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Alegreya+Sans+SC:wght@500;700&display=swap">')
+         f'<link rel="preload" as="style" href="{FONTS_CSS}" onload="this.onload=null;this.rel=\'stylesheet\'">'
+         f'<noscript><link rel="stylesheet" href="{FONTS_CSS}"></noscript>')
 
 
 ASSET_V = {}
