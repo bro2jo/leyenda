@@ -140,7 +140,14 @@ var render = function(){
   var key = keyOf(state, state.details), look = null;
   D.looks.forEach(function(l){ if (!look && keyOf(l.values, l.details) === key) { look = l; } });
   each(pks, paint);
-  if (look) { $("forge-img").src = look.full; $("forge-img").alt = look.alt; $("forge-zoom").href = look.full; }
+  if (look) {  /* the copy the stage needs on this screen (srcset), and what the zoom may take */
+    var im = $("forge-img"), zl = $("forge-zoom");
+    if (look.set) { im.srcset = look.set; } else { im.removeAttribute("srcset"); }
+    im.src = look.full; im.alt = look.alt; zl.href = look.full;
+    ["zoom-set", "zoom-size"].forEach(function(k){
+      if (look.zoom && look.zoom[k]) { zl.setAttribute("data-" + k, look.zoom[k]); } else { zl.removeAttribute("data-" + k); }
+    });
+  }
   $("forge-zoom").hidden = !look;
   $("forge-empty").hidden = !!look;
   $("forge-name").textContent = look ? look.name : "A new look";

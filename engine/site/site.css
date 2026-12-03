@@ -293,7 +293,16 @@ dialog.zoom{padding:0;border:0;margin:0;inset:0;background:transparent;width:100
 dialog.zoom[open]{display:flex;align-items:center;justify-content:center}
 dialog.zoom::backdrop{background:rgba(6,8,11,.92)}
 dialog.zoom img{max-width:100vw;max-height:100vh;max-height:100dvh;width:auto;height:auto;object-fit:contain;cursor:zoom-out}
-dialog.zoom .x{position:fixed;top:10px;right:12px;width:40px;height:40px;border-radius:50%;border:1px solid var(--rule);background:rgba(15,18,23,.75);color:var(--ink);font-size:1.5rem;line-height:1;cursor:pointer}
+dialog.zoom .x{position:fixed;top:10px;right:12px;width:44px;height:44px;border-radius:50%;border:1px solid var(--rule);background:rgba(15,18,23,.75);color:var(--ink);font-size:1.5rem;line-height:1;cursor:pointer}
+/* a picture that moves opens still: Play loads and plays it, Stop holds it still (site.js) */
+dialog.zoom .zoom-play{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px 0 16px;
+  border:1px solid var(--brass-dim);border-radius:999px;background:rgba(15,18,23,.85);color:var(--brass);font-family:var(--label);font-size:.9rem;letter-spacing:.06em;cursor:pointer}
+dialog.zoom .zoom-play[hidden]{display:none}
+dialog.zoom .zoom-play:hover,dialog.zoom .zoom-play.on{border-color:var(--brass)}
+dialog.zoom .zoom-play[aria-busy=true]{color:var(--dim)}
+.zoom-play .sg-i{width:12px;height:12px;fill:currentColor;flex:none}
+.zoom-play .sg-pause,.zoom-play.on .sg-play{display:none}
+.zoom-play.on .sg-pause{display:inline}
 .fac{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:start}
 
 /* sealed */

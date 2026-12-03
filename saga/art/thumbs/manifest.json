@@ -1,8 +1,16 @@
 {
- "_about": "Small (sm, 256 px) and medium (md, 640 px) WebP copies of the pictures under saga/art/, made by engine/thumbs.py from the file whose SHA-1 is named here. Generated: never edit by hand; run the script.",
+ "_about": "WebP copies of the pictures under saga/art/, made by engine/thumbs.py from the file whose SHA-1 is named here: xs 128 px, sm 256 px, md 640 px and (for a larger picture) lg 1280 px on the long side, and for a zoomed portrait its face cut square at the focus and zoom named here (face-xs 128 px, face-sm 256 px). Generated: never edit by hand; run the script.",
  "images": {
   "arts/far_cast.webp": {
    "sha1": "e937a5d0bd76d860c6e40451573cf089f0f0f4e8",
+   "size": [
+    1024,
+    1024
+   ],
+   "xs": [
+    128,
+    128
+   ],
    "sm": [
     256,
     256
@@ -14,6 +22,14 @@
   },
   "arts/groundbreaker.webp": {
    "sha1": "36ebe313007285d2e00746df961dec06f510f7c0",
+   "size": [
+    1024,
+    1024
+   ],
+   "xs": [
+    128,
+    128
+   ],
    "sm": [
     256,
     256
@@ -25,6 +41,14 @@
   },
   "arts/hammerfall.webp": {
    "sha1": "718f7f073fb98567199d42f167382a7805bb6850",
+   "size": [
+    1024,
+    1024
+   ],
+   "xs": [
+    128,
+    128
+   ],
    "sm": [
     256,
     256
@@ -36,6 +60,14 @@
   },
   "arts/long_breath.webp": {
    "sha1": "f211d56cf25c5b34c6899f88b3ca5d6f72c218de",
+   "size": [
+    1024,
+    1024
+   ],
+   "xs": [
+    128,
+    128
+   ],
    "sm": [
     256,
     256
@@ -47,6 +79,14 @@
   },
   "arts/long_road.webp": {
    "sha1": "a5aca43b6ddc7fc297c7e8d28b1171f686184e21",
+   "size": [
+    1024,
+    1024
+   ],
+   "xs": [
+    128,
+    128
+   ],
    "sm": [
     256,
     256
@@ -58,6 +98,14 @@
   },
   "arts/measured_hand.webp": {
    "sha1": "96e44a3a54d10b9cc0b2665c8c2ca615981a59a8",
+   "size": [
+    1024,
+    1024
+   ],
+   "xs": [
+    128,
+    128
+   ],
    "sm": [
     256,
     256
@@ -69,6 +117,14 @@
   },
   "arts/menders_patience.webp": {
    "sha1": "fc5ed5cc30f018ac503792262b21e14a63ed8074",
+   "size": [
+    1024,
+    1024
+   ],
+   "xs": [
+    128,
+    128
+   ],
    "sm": [
     256,
     256
@@ -80,6 +136,14 @@
   },
   "arts/morning_counsel.webp": {
    "sha1": "3ab2355608a8e9a3b3e3f994d3504b152c871972",
+   "size": [
+    1024,
+    1024
+   ],
+   "xs": [
+    128,
+    128
+   ],
    "sm": [
     256,
     256
@@ -91,6 +155,14 @@
   },
   "arts/overwall.webp": {
    "sha1": "aaab7dbb0979c84845df61d564e0b0d885e466ef",
+   "size": [
+    1024,
+    1024
+   ],
+   "xs": [
+    128,
+    128
+   ],
    "sm": [
     256,
     256
@@ -102,6 +174,14 @@
   },
   "arts/seated_blade.webp": {
    "sha1": "04746d60c251bd0740bd2e75c8972ec9888b91ff",
+   "size": [
+    1024,
+    1024
+   ],
+   "xs": [
+    128,
+    128
+   ],
    "sm": [
     256,
     256
@@ -113,6 +193,14 @@
   },
   "arts/soft_landing.webp": {
    "sha1": "923c15f1f707d88f7aadca972f3b7f72625dd1eb",
+   "size": [
+    1024,
+    1024
+   ],
+   "xs": [
+    128,
+    128
+   ],
    "sm": [
     256,
     256
@@ -124,6 +212,14 @@
   },
   "arts/stillwater.webp": {
    "sha1": "c47a6918207f2a49318f1cc0256e4da873c13b51",
+   "size": [
+    768,
+    768
+   ],
+   "xs": [
+    128,
+    128
+   ],
    "sm": [
     256,
     256
@@ -135,6 +231,14 @@
   },
   "arts/thunderstep.webp": {
    "sha1": "6f3ded4a2f202809bc96af1627716b8e0f37baa0",
+   "size": [
+    1024,
+    1024
+   ],
+   "xs": [
+    128,
+    128
+   ],
    "sm": [
     256,
     256
@@ -146,6 +250,14 @@
   },
   "arts/turning_blade.webp": {
    "sha1": "6483f06ce6b87155b8fe743528d876228ea742ee",
+   "size": [
+    1024,
+    1024
+   ],
+   "xs": [
+    128,
+    128
+   ],
    "sm": [
     256,
     256
@@ -157,6 +269,14 @@
   },
   "arts/wardens_eye.webp": {
    "sha1": "494161e3529a489cd1a87436a3f9e4a43a14055c",
+   "size": [
+    768,
+    768
+   ],
+   "xs": [
+    128,
+    128
+   ],
    "sm": [
     256,
     256
@@ -168,6 +288,14 @@
   },
   "arts/wicket_gate.webp": {
    "sha1": "d684e0fd443308287c5709c94b136be01797bfc2",
+   "size": [
+    1024,
+    1024
+   ],
+   "xs": [
+    128,
+    128
+   ],
    "sm": [
     256,
     256
@@ -179,6 +307,14 @@
   },
   "characters/aldric-vane.jpg": {
    "sha1": "44fc48943ebaad04d6758a1e410159bbc4a9c567",
+   "size": [
+    1024,
+    1024
+   ],
+   "xs": [
+    128,
+    128
+   ],
    "sm": [
     256,
     256
@@ -190,6 +326,14 @@
   },
   "characters/ash-book2.jpg": {
    "sha1": "4b4e056a78b09f0247056e32c7f8dfac83ffaa20",
+   "size": [
+    2048,
+    2048
+   ],
+   "xs": [
+    128,
+    128
+   ],
    "sm": [
     256,
     256
@@ -197,10 +341,34 @@
    "md": [
     640,
     640
-   ]
+   ],
+   "lg": [
+    1280,
+    1280
+   ],
+   "face": {
+    "focus": "66% 28%",
+    "zoom": 2.0,
+    "xs": [
+     128,
+     128
+    ],
+    "sm": [
+     256,
+     256
+    ]
+   }
   },
   "characters/ash.jpg": {
    "sha1": "bfd641fff0110da21164fe03b2eae2fdf3ae5c12",
+   "size": [
+    512,
+    512
+   ],
+   "xs": [
+    128,
+    128
+   ],
    "sm": [
     256,
     256
@@ -212,6 +380,14 @@
   },
   "characters/benedek-orrin.jpg": {
    "sha1": "91ed1423f74f99313a2d3ede0b0f64a7562a7077",
+   "size": [
+    1024,
+    1024
+   ],
+   "xs": [
+    128,
+    128
+   ],
    "sm": [
     256,
     256
@@ -223,6 +399,14 @@
   },
   "characters/brother-anselm.jpg": {
    "sha1": "f6f66c3ed042945c8d7447fe43e2ca4adefcf6d3",
+   "size": [
+    2000,
+    2000
+   ],
+   "xs": [
+    128,
+    128
+   ],
    "sm": [
     256,
     256
@@ -230,10 +414,22 @@
    "md": [
     640,
     640
+   ],
+   "lg": [
+    1280,
+    1280
    ]
   },
   "characters/brother-cobb.jpg": {
    "sha1": "765838ff678360c426c641c89dd68b8eb2201217",
+   "size": [
+    2000,
+    2000
+   ],
+   "xs": [
+    128,
+    128
+   ],
    "sm": [
     256,
     256
@@ -241,10 +437,22 @@
    "md": [
     640,
     640
+   ],
+   "lg": [
+    1280,
+    1280
    ]
   },
   "characters/darrow-book2.jpg": {
    "sha1": "3b6137d03c29255830eb29c83ba236a9d5e10610",
+   "size": [
+    2048,
+    2048
+   ],
+   "xs": [
+    128,
+    128
+   ],
    "sm": [
     256,
     256
@@ -252,10 +460,34 @@
    "md": [
     640,
     640
-   ]
+   ],
+   "lg": [
+    1280,
+    1280
+   ],
+   "face": {
+    "focus": "52% 22%",
+    "zoom": 2.5,
+    "xs": [
+     128,
+     128
+    ],
+    "sm": [
+     256,
+     256
+    ]
+   }
   },
   "characters/darrow.jpg": {
    "sha1": "f9256e067a62cc60288fa8d8a813195a7cc0dd14",
+   "size": [
+    1024,
+    1024
+   ],
+   "xs": [
+    128,
+    128
+   ],
    "sm": [
     256,
     256
@@ -267,6 +499,14 @@
   },
   "characters/hale.jpg": {
    "sha1": "235876dafb201bf9af9c4e90a3a03f9f7747cfa1",
+   "size": [
+    2048,
+    2048
+   ],
+   "xs": [
+    128,
+    128
+   ],
    "sm": [
     256,
     256
@@ -274,10 +514,22 @@
    "md": [
     640,
     640
+   ],
+   "lg": [
+    1280,
+    1280
    ]
   },
   "characters/hollis-garrow-book2.jpg": {
    "sha1": "74670ef2f52b59fd3fbd210570a7db0fd5ae99b5",
+   "size": [
+    2048,
+    2048
+   ],
+   "xs": [
+    128,
+    128
+   ],
    "sm": [
     256,
     256
@@ -285,10 +537,34 @@
    "md": [
     640,
     640
-   ]
+   ],
+   "lg": [
+    1280,
+    1280
+   ],
+   "face": {
+    "focus": "47% 24%",
+    "zoom": 2.3,
+    "xs": [
+     128,
+     128
+    ],
+    "sm": [
+     256,
+     256
+    ]
+   }
   },
   "characters/hollis-garrow.jpg": {
    "sha1": "8daeadb35b6c15aa10cb4dce59730ed59fa5b72a",
+   "size": [
+    1024,
+    1024
+   ],
+   "xs": [
+    128,
+    128
+   ],
    "sm": [
     256,
     256
@@ -300,6 +576,14 @@
   },
   "characters/ivo-marrant.jpg": {
    "sha1": "5c6f3a6589d6445dae248ae75a2f5e8f8990b3d8",
+   "size": [
+    1024,
+    1024
+   ],
+   "xs": [
+    128,
+    128
+   ],
    "sm": [
     256,
     256
@@ -311,6 +595,14 @@
   },
   "characters/maelis-vorne-book2.jpg": {
    "sha1": "408b7132631f72124f96b54193223a0b8fe6477e",
+   "size": [
+    2048,
+    2048
+   ],
+   "xs": [
+    128,
+    128
+   ],
    "sm": [
     256,
     256
@@ -318,10 +610,34 @@
    "md": [
     640,
     640
-   ]
+   ],
+   "lg": [
+    1280,
+    1280
+   ],
+   "face": {
+    "focus": "55% 25%",
+    "zoom": 2.6,
+    "xs": [
+     128,
+     128
+    ],
+    "sm": [
+     256,
+     256
+    ]
+   }
   },
   "characters/maelis-vorne.jpg": {
    "sha1": "4a6d33cc1cfe75f32d6f723c868c5c9c06f3d901",
+   "size": [
+    1024,
+    1024
+   ],
+   "xs": [
+    128,
+    128
+   ],
    "sm": [
     256,
     256
@@ -333,6 +649,14 @@
   },
   "characters/mirren.jpg": {
    "sha1": "e112a067660dc655391b6bef7f304a71e98834cc",
+   "size": [
+    2000,
+    2000
+   ],
+   "xs": [
+    128,
+    128
+   ],
    "sm": [
     256,
     256
@@ -340,10 +664,22 @@
    "md": [
     640,
     640
+   ],
+   "lg": [
+    1280,
+    1280
    ]
   },
   "characters/mother-ione.jpg": {
    "sha1": "2adea4ca8767a201814069118d42f466369a9ced",
+   "size": [
+    1024,
+    1024
+   ],
+   "xs": [
+    128,
+    128
+   ],
    "sm": [
     256,
     256
@@ -355,6 +691,14 @@
   },
   "characters/rae-thorne-book2.jpg": {
    "sha1": "9d12855a9c29b1bde0d7e9c6ed4c10d64c3a1ab0",
+   "size": [
+    2048,
+    2048
+   ],
+   "xs": [
+    128,
+    128
+   ],
    "sm": [
     256,
     256
@@ -362,10 +706,34 @@
    "md": [
     640,
     640
-   ]
+   ],
+   "lg": [
+    1280,
+    1280
+   ],
+   "face": {
+    "focus": "65% 20%",
+    "zoom": 2.6,
+    "xs": [
+     128,
+     128
+    ],
+    "sm": [
+     256,
+     256
+    ]
+   }
   },
   "characters/rae-thorne.jpg": {
    "sha1": "835218f2e0651577ee5fc6b58e5a03e65a251022",
+   "size": [
+    1024,
+    1024
+   ],
+   "xs": [
+    128,
+    128
+   ],
    "sm": [
     256,
     256
@@ -377,6 +745,14 @@
   },
   "characters/red-handed-woman.jpg": {
    "sha1": "52f734a8456be1ee7e89fb17c6d6f599a991d6f0",
+   "size": [
+    1024,
+    1024
+   ],
+   "xs": [
+    128,
+    128
+   ],
    "sm": [
     256,
     256
@@ -388,6 +764,14 @@
   },
   "characters/sister-pell.jpg": {
    "sha1": "886831093e48099309b41c3253076301d32be05d",
+   "size": [
+    1024,
+    1024
+   ],
+   "xs": [
+    128,
+    128
+   ],
    "sm": [
     256,
     256
@@ -399,6 +783,14 @@
   },
   "characters/tobin-marsh.jpg": {
    "sha1": "4891bde39e1e959b37a58dab67c2366f5a26a4c3",
+   "size": [
+    1024,
+    1024
+   ],
+   "xs": [
+    128,
+    128
+   ],
    "sm": [
     256,
     256
@@ -410,6 +802,14 @@
   },
   "characters/wren-ashdown-book2.jpg": {
    "sha1": "4f38e7e3c83a7e490cea9a56c12745bf0d3fdd2f",
+   "size": [
+    2048,
+    2048
+   ],
+   "xs": [
+    128,
+    128
+   ],
    "sm": [
     256,
     256
@@ -417,10 +817,34 @@
    "md": [
     640,
     640
-   ]
+   ],
+   "lg": [
+    1280,
+    1280
+   ],
+   "face": {
+    "focus": "47% 38%",
+    "zoom": 2.0,
+    "xs": [
+     128,
+     128
+    ],
+    "sm": [
+     256,
+     256
+    ]
+   }
   },
   "characters/wren-ashdown.jpg": {
    "sha1": "dc0cbd176bfffb99472e1c095bdf51e863cfed24",
+   "size": [
+    1024,
+    1024
+   ],
+   "xs": [
+    128,
+    128
+   ],
    "sm": [
     256,
     256
@@ -432,6 +856,14 @@
   },
   "characters/ysra-tal.jpg": {
    "sha1": "748af2f4e2082a9777540c460c4fac45ac7c795d",
+   "size": [
+    2048,
+    2048
+   ],
+   "xs": [
+    128,
+    128
+   ],
    "sm": [
     256,
     256
@@ -439,10 +871,22 @@
    "md": [
     640,
     640
+   ],
+   "lg": [
+    1280,
+    1280
    ]
   },
   "codex/thistle.jpg": {
    "sha1": "fe5e019db4772144381497f4daa55846d49df3a7",
+   "size": [
+    1376,
+    768
+   ],
+   "xs": [
+    128,
+    71
+   ],
    "sm": [
     256,
     143
@@ -450,10 +894,22 @@
    "md": [
     640,
     357
+   ],
+   "lg": [
+    1280,
+    714
    ]
   },
   "factions/confessors.jpg": {
    "sha1": "b46150e9eb2936ff38f51b0da7c483a0a86eb14f",
+   "size": [
+    1376,
+    768
+   ],
+   "xs": [
+    128,
+    71
+   ],
    "sm": [
     256,
     143
@@ -461,10 +917,22 @@
    "md": [
     640,
     357
+   ],
+   "lg": [
+    1280,
+    714
    ]
   },
   "looks/and-there-it-stayed.webp": {
    "sha1": "d4664245ce7ec91bbb5d042233bb2c35542d81dd",
+   "size": [
+    1024,
+    1536
+   ],
+   "xs": [
+    85,
+    128
+   ],
    "sm": [
     171,
     256
@@ -472,10 +940,22 @@
    "md": [
     427,
     640
+   ],
+   "lg": [
+    853,
+    1280
    ]
   },
   "looks/ash-at-his-heel.webp": {
    "sha1": "8db90d5e4ce135c2c9c86beb30da37e7a8ccc866",
+   "size": [
+    1024,
+    1536
+   ],
+   "xs": [
+    85,
+    128
+   ],
    "sm": [
     171,
     256
@@ -483,10 +963,22 @@
    "md": [
     427,
     640
+   ],
+   "lg": [
+    853,
+    1280
    ]
   },
   "looks/him-who-can-stand.webp": {
    "sha1": "1a36e7df9f230b0d2b5ece44f93d257d4b07ecac",
+   "size": [
+    1024,
+    1536
+   ],
+   "xs": [
+    85,
+    128
+   ],
    "sm": [
     171,
     256
@@ -494,10 +986,22 @@
    "md": [
     427,
     640
+   ],
+   "lg": [
+    853,
+    1280
    ]
   },
   "looks/like-somebody-s.webp": {
    "sha1": "a8ba66f40e7b7f00b790b68225c418aeb8412277",
+   "size": [
+    1024,
+    1536
+   ],
+   "xs": [
+    85,
+    128
+   ],
    "sm": [
     171,
     256
@@ -505,10 +1009,22 @@
    "md": [
     427,
     640
+   ],
+   "lg": [
+    853,
+    1280
    ]
   },
   "looks/ready.webp": {
    "sha1": "c1f5133e43639dd7737beb01dfad6311703a02cd",
+   "size": [
+    1024,
+    1536
+   ],
+   "xs": [
+    85,
+    128
+   ],
    "sm": [
     171,
     256
@@ -516,10 +1032,22 @@
    "md": [
     427,
     640
+   ],
+   "lg": [
+    853,
+    1280
    ]
   },
   "looks/reference-fullbody.jpg": {
    "sha1": "9eb223874591df6aa717b826b084c93d31fdb0f2",
+   "size": [
+    1024,
+    1536
+   ],
+   "xs": [
+    85,
+    128
+   ],
    "sm": [
     171,
     256
@@ -527,10 +1055,22 @@
    "md": [
     427,
     640
+   ],
+   "lg": [
+    853,
+    1280
    ]
   },
   "looks/the-cup-at-the-wall.webp": {
    "sha1": "d778031012ade7f288f5851fe603c3b7119d1381",
+   "size": [
+    1024,
+    1536
+   ],
+   "xs": [
+    85,
+    128
+   ],
    "sm": [
     171,
     256
@@ -538,10 +1078,22 @@
    "md": [
     427,
     640
+   ],
+   "lg": [
+    853,
+    1280
    ]
   },
   "looks/the-drove-road.webp": {
    "sha1": "05dfee486c9a124fddb089081d2ed064eb354c9f",
+   "size": [
+    1024,
+    1536
+   ],
+   "xs": [
+    85,
+    128
+   ],
    "sm": [
     171,
     256
@@ -549,10 +1101,22 @@
    "md": [
     427,
     640
+   ],
+   "lg": [
+    853,
+    1280
    ]
   },
   "looks/the-high-guard.webp": {
    "sha1": "b43bb1a37e1ad4a8b941847813d3e94d88afab1c",
+   "size": [
+    1024,
+    1536
+   ],
+   "xs": [
+    85,
+    128
+   ],
    "sm": [
     171,
     256
@@ -560,10 +1124,22 @@
    "md": [
     427,
     640
+   ],
+   "lg": [
+    853,
+    1280
    ]
   },
   "places/coldmere.jpg": {
    "sha1": "7b1203edf97c56e6c84015165631425d4b570895",
+   "size": [
+    1376,
+    768
+   ],
+   "xs": [
+    128,
+    71
+   ],
    "sm": [
     256,
     143
@@ -571,10 +1147,22 @@
    "md": [
     640,
     357
+   ],
+   "lg": [
+    1280,
+    714
    ]
   },
   "places/harrow-ford.jpg": {
    "sha1": "d1afea5040d91b8b01e2b8cf7d0537c5d30adce6",
+   "size": [
+    1376,
+    768
+   ],
+   "xs": [
+    128,
+    71
+   ],
    "sm": [
     256,
     143
@@ -582,10 +1170,22 @@
    "md": [
     640,
     357
+   ],
+   "lg": [
+    1280,
+    714
    ]
   },
   "places/saint-ysoldes.webp": {
    "sha1": "8606dd718245079dfe10bcd09af9b2604a3108fe",
+   "size": [
+    1672,
+    941
+   ],
+   "xs": [
+    128,
+    72
+   ],
    "sm": [
     256,
     144
@@ -593,10 +1193,22 @@
    "md": [
     640,
     360
+   ],
+   "lg": [
+    1280,
+    720
    ]
   },
   "places/the-lowmarch.jpg": {
    "sha1": "dcc82d6444675cbe8fd6ff0c140ab55af1ccb3ee",
+   "size": [
+    1376,
+    768
+   ],
+   "xs": [
+    128,
+    71
+   ],
    "sm": [
     256,
     143
@@ -604,10 +1216,22 @@
    "md": [
     640,
     357
+   ],
+   "lg": [
+    1280,
+    714
    ]
   },
   "places/winch-house.jpg": {
    "sha1": "66fa699aeda7d2fcbfc02a2a8be1924a2dbc321f",
+   "size": [
+    1376,
+    768
+   ],
+   "xs": [
+    128,
+    71
+   ],
    "sm": [
     256,
     143
@@ -615,6 +1239,10 @@
    "md": [
     640,
     357
+   ],
+   "lg": [
+    1280,
+    714
    ]
   }
  }

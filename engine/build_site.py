@@ -184,6 +184,27 @@ def image_size(path):
     return None
 
 
+def image_animated(path):
+    """Whether a picture moves: an animated WebP (its VP8X header's animation flag) or PNG (an acTL chunk before its pixels)."""
+    path = Path(path)
+    if not any(path == a or a in path.parents for a in READ_ALLOW):
+        raise SystemExit(f"build refuses to read {path}")
+    with open(path, "rb") as fh:
+        b = fh.read(4096)
+    if b[:4] == b"RIFF" and b[8:12] == b"WEBP":
+        return b[12:16] == b"VP8X" and bool(b[20] & 0x02)
+    if b[:8] == b"\x89PNG\r\n\x1a\n":
+        i = 8
+        while i + 8 <= len(b):
+            kind = b[i + 4:i + 8]
+            if kind == b"acTL":
+                return True
+            if kind == b"IDAT":
+                return False
+            i += 12 + int.from_bytes(b[i:i + 4], "big")
+    return False
+
+
 def mp3_lyrics(path):
     """The lyrics an MP3 carries in its ID3v2 tag (USLT frames), as a list of lines, or None when it carries none.
     Standard library only; anything it cannot parse reads as no lyrics."""
@@ -1569,6 +1590,8 @@ BEARING_LABEL = "who his choices are making him"  # the site's own label for the
 
 LEVEL_NEWS_DAYS = 3  # the Now page carries a level-up banner this many days after the level came (darrow.json → level_reached)
 FINE_PRINT = "Only what the story has shown so far, through {}."  # the one line that replaces a disclaimer on every section head
+PORTRAIT_SIZES = "(max-width: 329px) 112px, (min-width: 589px) 200px, 34vw"  # the frame's width, site.css .hero.with-portrait
+FORGE_SIZES = "min(calc(100vw - 66px), 42.7vh, 574px)"  # the Forge's stage: its plate's width, or two thirds of 64vh (site.css .forge-stage)
 
 
 def sec(title, label, inner, cls="", hid="", label_html=""):
@@ -1747,6 +1770,7 @@ class Site:
         self.chars = load_characters(self.registry, self.factions, self.place_by_id)
         self.assets = {}  # published path -> source file (binary, copied as is)
         self.thumbs, self.thumb_missing = self.load_thumbs(), set()
+        self.pics, self.copy_files = {}, {}  # a picture's size, copies and motion, by its published path; every copy's file
         for c in self.chars.values():
             if c.get("portrait"):
                 self.char_portrait(c)
@@ -1815,10 +1839,45 @@ class Site:
         path = f"art/{rel_src}"
         self.assets[path] = src
         # Every link carries a short hash of the picture, so a picture replaced under the same name shows at once instead
-        # of the copy a browser cached; its small and medium copies are made from it, so the same hash marks them too.
+        # of the copy a browser cached; its copies are made from it, so the same hash marks them too.
         v = f"?v={file_sha1(src)[:10]}"
-        sm, md = self.thumb(src, rel_src, "sm") or path, self.thumb(src, rel_src, "md") or path
-        return path + v, image_size(src), sm + v, md + v
+        size, cps = image_size(src), self.copies(src, rel_src)
+        self.pics[path + v] = {"size": size, "copies": cps, "anim": image_animated(src), "v": v}
+        sm, md = (cps["sm"][0] if "sm" in cps else path), (cps["md"][0] if "md" in cps else path)
+        return path + v, size, sm + v, md + v
+
+    def pic_set(self, full, rel, kinds, whole=False):
+        """A picture's candidates for srcset (full: its published path with ?v=, as register_image gives it): the copies
+        named that exist, each at its width (a width once only: a copy never enlarges), and the picture itself (whole) at
+        its own width unless it moves. [] without copies."""
+        pic = self.pics.get(full) or {}
+        cps, seen, out = pic.get("copies") or {}, set(), []
+        for k in kinds:
+            if k in cps and cps[k][1] not in seen:
+                seen.add(cps[k][1])
+                out.append(f"{rel}{cps[k][0]}{pic['v']} {cps[k][1]}w")
+        size = pic.get("size")
+        if whole and size and size[0] not in seen and not pic.get("anim"):
+            out.append(f"{rel}{full} {size[0]}w")
+        return out
+
+    def srcset(self, full, rel, kinds, sizes):
+        """' srcset="…" sizes="…"' for an <img>: the browser takes the copy the screen needs at the width the page draws it
+        (sizes), so a small circle on a sharp phone takes the small copy, and a plain screen the smallest. '' with no choice."""
+        got = self.pic_set(full, rel, kinds)
+        return f' srcset="{", ".join(got)}" sizes="{sizes}"' if len(got) > 1 else ""
+
+    def zoom_data(self, full, rel):
+        """What a picture's zoom link (data-zoom) tells site.js: the sizes it may take to fill the screen (the medium and
+        large copies and the picture itself; site.js picks by the screen), and the picture's own size, so it is never shown
+        larger. A picture that moves offers its stills only, and says so (data-anim): the moving file, the link's href,
+        loads once it is wanted, never under reduced motion."""
+        pic = self.pics.get(full) or {}
+        got = self.pic_set(full, rel, ("sm", "md", "lg"), whole=True)
+        size = pic.get("size")
+        out = f' data-zoom-set="{", ".join(got)}"' if got else ""
+        out += f' data-zoom-size="{size[0]}x{size[1]}"' if size else ""
+        return out + (" data-anim" if pic.get("anim") and got else "")
 
     def map_picture(self):
         """The painted map's published path (places.json → base_image), or None: it lies under the map, and it is what a
@@ -1846,18 +1905,39 @@ class Site:
             problem(f"saga/art/thumbs/manifest.json: invalid JSON ({e}); run python3 engine/thumbs.py")
             return {}
 
-    def thumb(self, src, rel_src, size):
-        """The small (sm, rows, avatars, previews of a face) or medium (md, a portrait's frame, a place's preview) copy of
-        a picture, published at art/thumbs/…, or None when engine/thumbs.py has not made it from this very file (the
-        page then shows the picture itself, and the build says so)."""
-        t = THUMBS / f"{Path(rel_src).with_suffix('').as_posix()}.{size}.webp"
+    def copies(self, src, rel_src):
+        """The copies engine/thumbs.py made of a picture from this very file, to be published at art/thumbs/…:
+        {kind: (path, width)} for xs (128 px), sm (256), md (640) and, for a picture larger than it, lg (1280); for a
+        zoomed portrait its face cut square (face-xs, face-sm), and under "face" the focus and zoom it was cut at. {} when
+        none was made from this file (the page then shows the picture itself, and the build says so). A copy is published
+        only if a page names it (the build's last step), so a size nothing shows is never copied to docs/."""
         e = self.thumbs.get(rel_src) or {}
-        if not t.is_file() or e.get("sha1") != file_sha1(src):
+        if e.get("sha1") != file_sha1(src):
             self.thumb_missing.add(rel_src)
-            return None
-        path = f"art/thumbs/{t.relative_to(THUMBS).as_posix()}"
-        self.assets[path] = t
-        return path
+            return {}
+        stem, out = Path(rel_src).with_suffix("").as_posix(), {}
+        for k in ("xs", "sm", "md", "lg", "face-xs", "face-sm"):
+            dims = (e.get("face") or {}).get(k[5:]) if k.startswith("face-") else e.get(k)
+            t = THUMBS / f"{stem}.{k}.webp"
+            if dims and t.is_file():
+                out[k] = (f"art/thumbs/{stem}.{k}.webp", dims[0])
+                self.copy_files[out[k][0]] = t
+        if any(k not in out for k in ("xs", "sm", "md")):
+            self.thumb_missing.add(rel_src)
+        if "face-xs" in out and "face-sm" in out:
+            out["face"] = {"focus": e["face"].get("focus"), "zoom": e["face"].get("zoom")}
+        else:
+            out.pop("face-xs", None), out.pop("face-sm", None)
+        return out
+
+    def publish_copies(self):
+        """Publish the copies the pages name (srcset, a preview's data, a backdrop), and only those."""
+        named = set()
+        for html in self.pages.values():
+            named.update(re.findall(r"art/thumbs/[^\"'?\s,)]+", html))
+        for path, t in self.copy_files.items():
+            if path in named:
+                self.assets[path] = t
 
     @staticmethod
     def focus_style(where, focus, default):
@@ -1965,6 +2045,14 @@ class Site:
         c["_portrait_path"], c["_portrait_size"], c["_portrait_sm"], c["_portrait_md"] = got
         c["_portrait_focus"] = self.focus_style(f"{where}: portrait_focus", c.get("portrait_focus"), "50% 30%")
         c["_portrait_face"] = self.face_transform(where, c.get("portrait_focus"), c.get("portrait_zoom"))
+        pic = self.pics.get(got[0]) or {}
+        cps = pic.get("copies") or {}
+        f = cps.get("face") or {}
+        if c["_portrait_face"] and "face-xs" in cps and (f.get("focus"), f.get("zoom")) == (
+                str(c.get("portrait_focus") or "50% 30%").strip(), float(c["portrait_zoom"])):
+            c["_portrait_faces"] = [(cps[k][0] + pic["v"], cps[k][1]) for k in ("face-xs", "face-sm")]
+        elif c["_portrait_face"] and cps:  # no face cut yet, or cut at another focus or zoom: the browser zooms the whole picture
+            self.thumb_missing.add(Path(str(c["portrait"])).as_posix())
         earlier = c.get("portraits_earlier") or []
         if not isinstance(earlier, list):
             problem(f"{where}: portraits_earlier must be a list of {{label, portrait, portrait_alt}}")
@@ -2021,20 +2109,22 @@ class Site:
         wh = c.get("_portrait_size")
         dims = f' width="{wh[0]}" height="{wh[1]}"' if wh else ""
         alt = esc(c.get("portrait_alt", ""))
-        return (f'<figure class="portrait"><a href="{href}" data-zoom aria-label="Enlarge: {alt}">'
-                f'<img src="{rel}{c["_portrait_md"]}" alt="{alt}"{dims}{c.get("_portrait_focus", "")} decoding="async"></a>{overlay}</figure>')
+        ss = self.srcset(c["_portrait_path"], rel, ("sm", "md"), PORTRAIT_SIZES)
+        return (f'<figure class="portrait"><a href="{href}" data-zoom{self.zoom_data(c["_portrait_path"], rel)} aria-label="Enlarge: {alt}">'
+                f'<img src="{rel}{c["_portrait_md"]}"{ss} alt="{alt}"{dims}{c.get("_portrait_focus", "")} decoding="async"></a>{overlay}</figure>')
 
-    @staticmethod
-    def swipe_frame(shots, rel, label, overlay=""):
+    def swipe_frame(self, shots, rel, label, overlay=""):
         """Pictures in one frame that swipes between them, the first shown first, and a row of tabs under it (shown by
         the script) that jumps to one: a character's portraits by Book. Each shot is
-        {label, path, size, md, focus, alt}; tap or click one to see it whole."""
+        {label, path, size, md, focus, alt}; tap or click one to see it whole. The ones further along load as they come near."""
         slides = []
-        for s in shots:
+        for i, s in enumerate(shots):
             dims = f' width="{s["size"][0]}" height="{s["size"][1]}"' if s.get("size") else ""
             a = esc(s["alt"])
-            slides.append(f'<a href="{rel}{s["path"]}" data-zoom aria-label="Enlarge: {a}">'
-                          f'<img src="{rel}{s["md"]}" alt="{a}"{dims}{s["focus"]} decoding="async"></a>')
+            ss = self.srcset(s["path"], rel, ("sm", "md"), PORTRAIT_SIZES)
+            lazy = ' loading="lazy"' if i else ""
+            slides.append(f'<a href="{rel}{s["path"]}" data-zoom{self.zoom_data(s["path"], rel)} aria-label="Enlarge: {a}">'
+                          f'<img src="{rel}{s["md"]}"{ss} alt="{a}"{dims}{s["focus"]}{lazy} decoding="async"></a>')
         tabs = "".join(f'<button type="button" data-pf-i="{i}" aria-pressed="{"true" if i == 0 else "false"}">{esc(s["label"])}</button>'
                        for i, s in enumerate(shots))
         return (f'<figure class="portrait multi" data-pf><div class="pf-frame"><div class="pf-strip">{"".join(slides)}</div>{overlay}</div>'
@@ -2063,22 +2153,30 @@ class Site:
                 seen[p.stem] = p.name
 
     def avatar(self, c, rel, size, cls=""):
-        """A round portrait in place of a sigil (roster cards, the Now page); empty when the character has none. With a
-        portrait_zoom it is a circle zoomed in on the face: the small copy where it stays sharp at the screen's density,
-        the medium one where it would not (the browser picks, from the drawn width: the circle times the zoom)."""
+        """A round portrait in place of a sigil (roster cards, the Now page); empty when the character has none. The
+        browser takes the copy the circle needs at the screen's density (srcset): with a portrait_zoom, the face thumbs.py
+        cut at that focus and zoom; until it has, the whole picture zoomed in by CSS, from copies as large as the circle
+        times the zoom."""
         if not c or not c.get("_portrait_path"):
             return ""
         k = f'avatar{(" " + cls) if cls else ""}'
+        if c.get("_portrait_faces"):
+            (xs, wx), (sm, ws) = c["_portrait_faces"]
+            return (f'<img class="{k}" src="{rel}{sm}" srcset="{rel}{xs} {wx}w, {rel}{sm} {ws}w" sizes="{size}px" alt="" '
+                    f'width="{size}" height="{size}" decoding="async">')
         if c.get("_portrait_face"):
             z = float(c.get("portrait_zoom") or 1)
-            return (f'<span class="{k} zoomed"><img src="{rel}{c["_portrait_sm"]}" srcset="{rel}{c["_portrait_sm"]} 256w, {rel}{c["_portrait_md"]} 640w" '
-                    f'sizes="{round(size * z)}px" alt="" width="{size}" height="{size}" style="{c["_portrait_face"]}" decoding="async"></span>')
-        return (f'<img class="{k}" src="{rel}{c["_portrait_sm"]}" alt="" '
+            ss = self.srcset(c["_portrait_path"], rel, ("xs", "sm", "md"), f"{round(size * z)}px")
+            return (f'<span class="{k} zoomed"><img src="{rel}{c["_portrait_sm"]}"{ss} '
+                    f'alt="" width="{size}" height="{size}" style="{c["_portrait_face"]}" decoding="async"></span>')
+        ss = self.srcset(c["_portrait_path"], rel, ("xs", "sm"), f"{size}px")
+        return (f'<img class="{k}" src="{rel}{c["_portrait_sm"]}"{ss} alt="" '
                 f'width="{size}" height="{size}"{c.get("_portrait_focus", "")} decoding="async">')
 
     def codex_figure(self, p, rel):
-        """The place's picture: shown full width, tap or click to see it whole (a plain link without JavaScript). The full
-        file, lazy: it sits in a closed Codex entry, so the browser fetches it only when the entry is opened."""
+        """The place's picture: shown full width, tap or click to see it whole (a plain link without JavaScript). The size
+        the column needs (the browser picks by the screen), lazy: it sits in a closed Codex entry, so the browser fetches
+        it only when the entry is opened."""
         if not p.get("_image_path"):
             return ""
         href = rel + p["_image_path"]
@@ -2086,15 +2184,18 @@ class Site:
         dims = f' width="{wh[0]}" height="{wh[1]}"' if wh else ""
         cap = p.get("image_caption") or ""
         alt = esc(p.get("image_alt", ""))
-        return (f'<figure class="codex-art"><a href="{href}" data-zoom aria-label="Enlarge: {alt}">'
-                f'<img src="{href}" alt="{alt}"{dims}{p.get("_image_focus", "")} loading="lazy" decoding="async"></a>'
+        got = self.pic_set(p["_image_path"], rel, ("sm", "md", "lg"), whole=True)
+        ss = f' srcset="{", ".join(got)}" sizes="(min-width: 640px) 608px, calc(100vw - 32px)"' if len(got) > 1 else ""
+        return (f'<figure class="codex-art"><a href="{href}" data-zoom{self.zoom_data(p["_image_path"], rel)} aria-label="Enlarge: {alt}">'
+                f'<img src="{rel}{p["_image_md"]}"{ss} alt="{alt}"{dims}{p.get("_image_focus", "")} loading="lazy" decoding="async"></a>'
                 f'<figcaption>{esc(cap)}{" · " if cap else ""}<span class="zoom-hint"><span class="t">Tap</span><span class="c">Click</span> to enlarge</span></figcaption></figure>')
 
     def codex_thumb(self, p, rel):
         song = '<span class="song-tag" title="A song">♪</span>' if p.get("_song") else ""
         if not p.get("_image_path"):
             return song
-        return song + f'<img class="thumb" src="{rel}{p["_image_sm"]}" alt=""{p.get("_image_focus", "")} decoding="async">'
+        ss = self.srcset(p["_image_path"], rel, ("xs", "sm"), "57px")
+        return song + f'<img class="thumb" src="{rel}{p["_image_sm"]}"{ss} alt=""{p.get("_image_focus", "")} decoding="async">'
 
     def codex_song(self, e, rel):
         """A codex entry's song: the browser's own player (works without JavaScript)."""
@@ -2384,9 +2485,11 @@ class Site:
                 if toks & name_tokens:
                     names.append(a)
             key = "c:" + cid
+            faces = c.get("_portrait_faces")  # the face thumbs.py cut, as large as the card's circle on a sharp screen
             self.link_targets[key] = {"href": self.char_href(cid), "t": c["name"], "s": c.get("epithet", ""), "x": "",
-                                      "i": c.get("_portrait_md") if c.get("_portrait_face") else c.get("_portrait_sm"),
-                                      "k": "face", "f": focus_of(c.get("_portrait_focus")), "z": c.get("_portrait_face", "")}
+                                      "i": faces[1][0] if faces else c.get("_portrait_md") if c.get("_portrait_face") else c.get("_portrait_sm"),
+                                      "k": "face", "f": "" if faces else focus_of(c.get("_portrait_focus")),
+                                      "z": "" if faces else c.get("_portrait_face", "")}
             for nm in names:
                 variants = {nm}
                 if nm.lower().startswith("the "):
@@ -3148,6 +3251,11 @@ class Site:
         inner = f'<div class="screen">{self.wearing_figure(rel)}<div class="screen-stats">{wear}{stats}</div></div>' if wear else stats
         return sec("The Reckoning", "", f'<div class="reck">{inner}</div>', cls="reck-sec", hid="reckoning")
 
+    def forge_set(self, full, rel):
+        """The Forge stage's srcset and sizes for a look (forge.js sets the same when another look goes on the stage)."""
+        got = self.pic_set(full, rel, ("md", "lg"), whole=True)
+        return f' srcset="{", ".join(got)}" sizes="{FORGE_SIZES}"' if len(got) > 1 else ""
+
     def wearing_strip(self, rel):
         """The look he wears (looks.json → wearing, else the newest) at the head of his Reckoning: a small picture and its
         name in a strip framed in his rank's metal, opening the Wardrobe. Empty while no look is filed. On a wide screen
@@ -3156,7 +3264,7 @@ class Site:
         if not lk:
             return ""
         return (f'<a class="wear-strip{self.metal(self.darrow["level"])}" href="{rel}darrow/wardrobe.html">'
-                f'<img src="{rel}{lk["_sm"]}" alt="{esc(lk["alt"])}" width="64" height="96" decoding="async">'
+                f'<img src="{rel}{lk["_sm"]}"{self.srcset(lk["_path"], rel, ("xs", "sm"), "64px")} alt="{esc(lk["alt"])}" width="64" height="96" decoding="async">'
                 f'<span><span class="lbl">Wearing</span><b>{esc(lk["name"])}</b><span class="go">The Wardrobe →</span></span></a>')
 
     def wearing_figure(self, rel):
@@ -3166,7 +3274,7 @@ class Site:
         if not lk:
             return ""
         return (f'<a class="wear-fig{self.metal(self.darrow["level"])}" href="{rel}darrow/wardrobe.html">'
-                f'<span class="wear-stage"><img src="{rel}{lk["_md"]}" alt="{esc(lk["alt"])}" width="200" height="300" loading="lazy" decoding="async"></span>'
+                f'<span class="wear-stage"><img src="{rel}{lk["_md"]}"{self.srcset(lk["_path"], rel, ("sm", "md", "lg"), "190px")} alt="{esc(lk["alt"])}" width="200" height="300" loading="lazy" decoding="async"></span>'
                 f'<span class="wear-cap"><span class="lbl">Wearing</span><b>{esc(lk["name"])}</b><span class="go">The Wardrobe →</span></span></a>')
 
     def darrow_panels(self, rel):
@@ -3246,8 +3354,8 @@ class Site:
         if not got:
             return f'<span class="{cls}"><span class="art-in">{svg_tree(tree, 28)}</span>{tab}</span>'
         name = esc(art["name"])
-        return (f'<a class="{cls}" href="{rel}{got[0]}" data-zoom aria-label="Enlarge: {name}">'
-                f'<span class="art-in"><img src="{rel}{got[2]}" alt="{name}" width="58" height="58" loading="lazy" decoding="async"></span>{tab}</a>')
+        return (f'<a class="{cls}" href="{rel}{got[0]}" data-zoom{self.zoom_data(got[0], rel)} aria-label="Enlarge: {name}">'
+                f'<span class="art-in"><img src="{rel}{got[2]}"{self.srcset(got[0], rel, ("xs", "sm"), "58px")} alt="{name}" width="58" height="58" loading="lazy" decoding="async"></span>{tab}</a>')
 
     @property
     def n_knots(self):
@@ -3612,8 +3720,10 @@ class Site:
                 start[c["id"]] = o["id"]
         col = self.collection_stats()
         hide = "" if cur else " hidden"
-        href = f' href="{rel}{cur["_path"]}"' if cur else ""  # no look yet: nothing to fetch
-        img = f' src="{rel}{cur["_path"]}" alt="{esc(cur["alt"])}"' if cur else ' alt=""'  # the stage is large: the full picture, not a copy
+        href = f' href="{rel}{cur["_path"]}"{self.zoom_data(cur["_path"], rel)}' if cur else ""  # no look yet: nothing to fetch
+        # the stage is large: the copy its width needs on this screen (sizes: site.css .forge-stage), up to the whole picture
+        img = (f' src="{rel}{cur["_path"]}"{self.forge_set(cur["_path"], rel)} alt="{esc(cur["alt"])}"' if cur
+               else f' sizes="{FORGE_SIZES}" alt=""')
         stage = (f'<a id="forge-zoom"{href} data-zoom{hide}><img id="forge-img"{img} decoding="async"></a>'
                  f'<div class="forge-empty" id="forge-empty"{"" if not cur else " hidden"}><span class="glyph" aria-hidden="true">✧</span>'
                  '<b>Not painted yet</b><span>Every piece is chosen; the prompt below will paint it.</span></div>')
@@ -3626,7 +3736,8 @@ class Site:
                  '<details class="tip look-detail" id="look-detail" hidden><summary>What he wears, and why</summary><ul class="look-pieces" id="look-pieces"></ul></details>'
                  '<div class="btn-row" id="look-wear-row" hidden><button class="btn ghost" type="button" id="look-wear">Make this his look</button></div>'
                  '<p class="hint" id="look-wear-hint" hidden>Copied. Send it to Claude, and this look goes on his page.</p></section>')
-        tiles = "".join(f'<a class="look-tile" href="{rel}{lk["_path"]}" data-look="{esc(lk["id"])}"><img src="{rel}{lk["_md"]}" alt="" loading="lazy" decoding="async">'
+        tiles = "".join(f'<a class="look-tile" href="{rel}{lk["_path"]}" data-look="{esc(lk["id"])}"><img src="{rel}{lk["_md"]}"'
+                        f'{self.srcset(lk["_path"], rel, ("xs", "sm", "md"), "112px")} alt="" loading="lazy" decoding="async">'
                         f'{"<i class=" + chr(34) + "look-worn" + chr(34) + ">His look</i>" if lk is cur else ""}<span>{esc(lk["name"])}</span></a>' for lk in self.looks)
         n = len(self.looks)
         book = sec("The lookbook", f'{n} look{"" if n == 1 else "s"}', (f'<div class="look-grid">{tiles}</div>'
@@ -3651,7 +3762,7 @@ class Site:
                     f'{"" if o["_usable"] else "<small>" + esc(re.sub(r"^Opens: ", "", o["_tag"])) + "</small>"}{new if o["_new"] else ""}</button>')
 
         def who(o):  # a card for who is in the picture: their reference's small copy, or a mark for him alone
-            pic = (f'<img src="{rel}{o["_ref"]["sm"]}" alt="" loading="lazy" decoding="async">' if o.get("_ref")
+            pic = (f'<img src="{rel}{o["_ref"]["sm"]}"{self.srcset(o["_ref"]["href"], rel, ("xs", "sm"), "56px")} alt="" loading="lazy" decoding="async">' if o.get("_ref")
                    else '<span class="glyph" aria-hidden="true">✧</span>')
             lk = "" if o["_usable"] else f'<span class="who-lock">{esc(o["_tag"])}</span>'
             return (f'<button type="button" class="who-btn{"" if o["_usable"] else " locked"}" role="radio" aria-checked="false" data-id="{esc(o["id"])}" id="piece-{COMPANY}-{esc(o["id"])}"'
@@ -3727,7 +3838,9 @@ class Site:
                 "optRefs": {f'{c["id"]}.{o["id"]}': {"file": o["_ref"]["file"], "use": o["_ref"]["use"], "href": rel + o["_ref"]["href"]}
                             for c in w["categories"] for o in c["options"] if o.get("_ref")},
                 "looks": [{"id": lk["id"], "name": lk["name"], "alt": lk["alt"], "values": lk["values"], "details": lk.get("details") or "",
-                           "full": rel + lk["_path"], "worn": lk is cur} for lk in self.looks],
+                           "full": rel + lk["_path"], "set": ", ".join(self.pic_set(lk["_path"], rel, ("md", "lg"), whole=True)),
+                           "zoom": dict(re.findall(r'data-(zoom-set|zoom-size)="([^"]*)"', self.zoom_data(lk["_path"], rel))),
+                           "worn": lk is cur} for lk in self.looks],
                 "start": start, "company": COMPANY, "template": "\n".join(w["prompt"])}
         for c in data["cats"]:  # the names and notes the Forge shows get the page's curly quotes; the prompt stays as written
             for o in c["options"]:
@@ -3809,14 +3922,13 @@ class Site:
                                        '<p class="hint">Tap a piece to see it in the Forge.</p>')
         self.page("darrow/collection.html", "The Collection", body, rel, "Darrow", "collection-page", desc="Every piece of Darrow's Wardrobe, and where each came from.")
 
-    @staticmethod
-    def ref_card(r, rel, for_piece="", n=0):
+    def ref_card(self, r, rel, for_piece="", n=0):
         """A reference to download and attach, numbered in the order the prompt names them (Image 1, Image 2…); one a
         piece brings (for_piece) shows only while that piece is chosen, and the Forge numbers it then."""
         if not r:
             return ""
         attr = f' data-ref-for="{esc(for_piece)}" hidden' if for_piece else ""
-        return (f'<a class="ref-card" href="{rel}{r["href"]}" download="{esc(r["file"])}"{attr}><img src="{rel}{r["sm"]}" alt="" loading="lazy" decoding="async">'
+        return (f'<a class="ref-card" href="{rel}{r["href"]}" download="{esc(r["file"])}"{attr}><img src="{rel}{r["sm"]}"{self.srcset(r["href"], rel, ("xs", "sm"), "52px")} alt="" loading="lazy" decoding="async">'
                 f'<span class="ref-t"><i class="ref-n">{f"Image {n}" if n else ""}</i><b>{esc(r["label"])}</b><span class="ref-d">Download</span></span></a>')
 
     # ---------------------------------------------------------------- now
@@ -4265,6 +4377,7 @@ class Site:
             else:
                 problem(f"saga/art/site/{name} is missing (the favicon's bitmap; draw it from FAVICON in build_site.py)")
         self.pages[".nojekyll"] = ""
+        self.publish_copies()
 
 
 # ============================================================ checks

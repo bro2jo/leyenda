@@ -133,24 +133,89 @@ if (box) {
   });
   apply();
 }
-/* picture zoom: a link with data-zoom opens its picture in a full-screen dialog (without this file the link opens the picture) */
+/* less motion, less data: what the reader's settings ask for (the zoom's moving pictures, the map, the folds' scrolling) */
+var lessMotion = function(){ return !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches); };
+var lessData = function(){ return !!(navigator.connection && navigator.connection.saveData); };
+/* picture zoom: a link with data-zoom opens its picture in a full-screen dialog (without this file the link opens the
+   picture). The picture already on the page shows at once, drawn at the size it will have; then the copy the screen needs
+   takes its place (data-zoom-set, the build's copies; never drawn larger than the picture itself, data-zoom-size). A
+   picture that moves (data-anim) opens as a still, and its moving file (the link's href) loads only to play: at once,
+   unless the reader asks for less motion or less data, then on Play. Stop holds it still again. */
 var zoomLinks = document.querySelectorAll("a[data-zoom]");
 if (zoomLinks.length && typeof HTMLDialogElement === "function") {
   var dlg = document.createElement("dialog");
   dlg.className = "zoom";
-  dlg.innerHTML = '<button class="x" type="button" aria-label="Close">×</button><img alt="">';
+  dlg.innerHTML = '<button class="x" type="button" aria-label="Close">×</button><img alt="">' +
+    '<button class="zoom-play" type="button" aria-pressed="false" hidden><svg class="sg-i" viewBox="0 0 16 16" aria-hidden="true">' +
+    '<path class="sg-play" d="M4 2.2v11.6L13.4 8z"/><path class="sg-pause" d="M3.5 3.5h9v9h-9z"/></svg><span>Play</span></button>';
   document.body.appendChild(dlg);
-  var big = dlg.querySelector("img");
+  var big = dlg.querySelector("img"), play = dlg.querySelector(".zoom-play"), playWord = play.querySelector("span");
+  var zoomFrom = null, fit = null, stillSrc = "", stillTurn = 0, animTurn = 0, playing = false;
+  var fitBig = function(){  /* the picture's size on this screen: as large as fits, never larger than the picture */
+    if (!fit) { big.style.width = big.style.height = ""; return 0; }
+    var w = Math.min(window.innerWidth, window.innerHeight * fit.r, fit.w);
+    big.style.width = Math.round(w) + "px"; big.style.height = Math.round(w / fit.r) + "px";
+    return w;
+  };
+  var fetchPic = function(srcset, sizes, src, done){
+    var im = new Image();
+    im.onload = function(){ done(im.currentSrc || im.src); };
+    if (sizes) { im.sizes = sizes; }
+    if (srcset) { im.srcset = srcset; }
+    if (src) { im.src = src; }
+  };
+  var paintPlay = function(word, on){
+    playWord.textContent = word;
+    play.setAttribute("aria-pressed", String(!!on));
+    play.classList.toggle("on", !!on);
+  };
+  var startPlay = function(){
+    var turn = ++animTurn, from = zoomFrom;
+    paintPlay("Loading", true);
+    play.setAttribute("aria-busy", "true");
+    fetchPic(null, null, from.getAttribute("href"), function(src){
+      if (turn !== animTurn || zoomFrom !== from || !dlg.open) { return; }
+      play.removeAttribute("aria-busy");
+      big.src = src; playing = true; paintPlay("Stop", true);
+    });
+  };
+  var stopPlay = function(){
+    animTurn += 1; playing = false;
+    play.removeAttribute("aria-busy");
+    if (stillSrc) { big.src = stillSrc; }
+    paintPlay("Play", false);
+  };
+  play.addEventListener("click", function(e){
+    e.stopPropagation();
+    if (play.getAttribute("aria-pressed") === "true") { stopPlay(); } else { startPlay(); }
+  });
   dlg.addEventListener("click", function(){ dlg.close(); });
-  dlg.addEventListener("close", function(){ big.removeAttribute("src"); });
+  dlg.addEventListener("close", function(){
+    stillTurn += 1; animTurn += 1; playing = false; zoomFrom = null; fit = null;
+    big.removeAttribute("src");
+  });
+  window.addEventListener("resize", function(){ if (dlg.open) { fitBig(); } });
   Array.prototype.forEach.call(zoomLinks, function(a){
     a.addEventListener("click", function(e){
       if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) { return; }
       e.preventDefault();
-      var img = a.querySelector("img");
-      big.src = a.getAttribute("href");
+      var img = a.querySelector("img"), set = a.getAttribute("data-zoom-set"), turn = ++stillTurn;
+      var sz = (a.getAttribute("data-zoom-size") || "").split("x").map(Number);
+      zoomFrom = a; animTurn += 1; playing = false;
+      fit = sz[0] > 0 && sz[1] > 0 ? {w: sz[0], r: sz[0] / sz[1]} : null;
+      var w = fitBig();
+      stillSrc = img ? (img.currentSrc || img.src) : "";
+      if (stillSrc) { big.src = stillSrc; } else { big.removeAttribute("src"); }
       big.alt = img ? img.alt : "";
+      var better = function(src){ if (turn === stillTurn) { stillSrc = src; if (!playing) { big.src = src; } } };
+      if (set && w) { fetchPic(set, Math.ceil(w) + "px", null, better); }
+      else if (!set) { fetchPic(null, null, a.getAttribute("href"), better); }
+      var anim = a.hasAttribute("data-anim");
+      play.hidden = !anim;
+      play.removeAttribute("aria-busy");
+      paintPlay("Play", false);
       dlg.showModal();
+      if (anim && !lessMotion() && !lessData()) { startPlay(); }
     });
   });
 }
@@ -172,8 +237,7 @@ Array.prototype.forEach.call(document.querySelectorAll("figure[data-pf]"), funct
     var b = e.target.closest("button[data-pf-i]");
     if (!b) { return; }
     var i = +b.getAttribute("data-pf-i"), x = i * strip.clientWidth;
-    var still = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
-    if (strip.scrollTo) { strip.scrollTo({left: x, behavior: still ? "auto" : "smooth"}); } else { strip.scrollLeft = x; }
+    if (strip.scrollTo) { strip.scrollTo({left: x, behavior: lessMotion() ? "auto" : "smooth"}); } else { strip.scrollLeft = x; }
     mark(i);
   });
 });
