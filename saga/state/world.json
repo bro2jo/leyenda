@@ -43,11 +43,19 @@
         "2026-12-01"
       ],
       "written": "2026-12-02"
+    },
+    {
+      "scene": 4,
+      "title": "The Stump",
+      "covers": [
+        "2026-12-02"
+      ],
+      "written": "2026-12-03"
     }
   ],
   "location": {
     "place": "the-thornwild",
-    "detail": "the clans' river line on the east bank of the Wend, inside the palisade by the ring of lamps",
+    "detail": "the holdfast's yard, on Hollis's stump",
     "_about": "place is an id from saga/state/places.json; detail is a short phrase, where in the place he is (the site prints it after the place's name). Weather is season's, events are last_beat's"
   },
   "season": "deep winter at the Wend: snow over the river ice, and old forest beyond it",
@@ -57,10 +65,10 @@
     "_about": "on_the_page is what the site shows and must be supported by the chronicle; the GM's own summary lives in saga/state/_gm/plan.json (quest_summary). One job: the quest itself (who wants what, what stands in the way, the price), not the latest scene (last_beat) or what he is fighting (current_struggle)"
   },
   "current_struggle": "A watch he cannot see, and a door he has wronged without knowing it.",
-  "last_beat": "Maelis asked to look at the walker before the clans' fire; Ilse turned from her to Darrow, and behind them the watchman trimmed the wick while the knight stared into the light.",
+  "last_beat": "Rae and Ilse, laughing together in the byre door, stopped when he looked; Wren said: \"They stopped when you looked. That's worse.\"",
   "companions": {
     "maelis": {
-      "approval": 65,
+      "approval": 66,
       "present": true,
       "note": "has told him what she dared, and not where she learned it; the Confessor's eyes found her at the gate; she approved his name at the bars in her own coin"
     },
@@ -311,6 +319,17 @@
       "date": "2026-11-29",
       "ledger": "c08.4",
       "by": "darrow"
+    },
+    {
+      "chapter": 9,
+      "scene": "3",
+      "kind": "micro",
+      "option": null,
+      "text": "His own: ask Ilse to let Maelis look at him first, then hold his tongue: their river, their fire, their law.",
+      "date": "2026-12-03",
+      "ledger": "c09.3",
+      "by": "darrow",
+      "priced_as": 1
     }
   ],
   "inventory": [
@@ -395,5 +414,5 @@
     "07-the-far-bank": "At the ring in the frozen marsh Darrow read what the stones are for, Wren read the line he could not, and Maelis said yes.",
     "08-no-bells": "Across the frozen Wend into the Thornwild, the company is turned back by the clans' watch, until Rae spends her grandmother's name and Darrow gives his own at a holdfast's gate."
   },
-  "last_updated": "2026-12-02"
+  "last_updated": "2026-12-03"
 }

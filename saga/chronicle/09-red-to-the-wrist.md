@@ -300,3 +300,89 @@ Ilse turned from her to Darrow: the Vaelmark's captain, the man she had brought 
 1. **Ask Ilse to let Maelis look at him before the fire.**
 2. **Hold his tongue: their river, their fire, their law.**
 3. **Stand watch over him until noon, so someone from the Vaelmark is with him at the end.**
+
+### Scene 4 — The Stump
+
+"Let her look at him," Darrow said to Ilse. "Before the fire. That's all I'll ask."
+
+Ilse looked at him for a long moment, and then at Maelis, and then she lifted one red hand an inch and let it fall, which on the river line seemed to be yes.
+
+Maelis went into the ring of lamps. The watchman with the shears leaned back on his stool to let her by and kept his eyes on the wick. She stood in front of the knight in his frost and his bleached surcoat, and looked at his hands first, as she always did, and then she put two fingers under his jaw, at the side of the throat, as he had seen her do it on a lad in a cot with frost on his mouth, and shut her eyes.
+
+She was there a long time. The wick smoked and was trimmed. Across the ice the grey shapes stood in the trees.
+
+"There's a beat," said Maelis.
+
+Darrow felt it go through him like the cold off the river.
+
+"Slow," she said. "Slower than my row's ever were. Cold." She opened her eyes and looked into the knight's, a hand's breadth from her own, with the lamp's light lying flat on them and going nowhere. She looked for as long as she had held the throat. Then she took her fingers away.
+
+"Nobody," she said.
+
+"Noon," said Ilse.
+
+He had a great deal in his mouth then, and all of it was the Vaelmark's: that this was a man, a knight, somebody's; that the House kept them warm and turned them and called it mending; that there was a beat in him. He looked at Ilse, and at the watchman's arm on its hide down the palisade, and at the far trees full of patience. Their river. Their fire. Their dead, every night, at their stakes. He shut his mouth on all of it and held it there.
+
+Maelis saw him do it. She looked at him across the ring of lamps for the length of a breath, and he could not read her at all.
+
+They burned the knight at noon, at a place inside the bend of the river where the ground was black and the stakes stood charred in a ring. He walked there when they led him, with the lamp held up before his face the whole way, as the men in the far cots had gone where the novices put them. The watch laid the fire round him with their own wood. It took hold slowly in the cold and then all at once, and the mail went dark in it, and the frost in his beard was the last thing on him to go.
+
+Maelis watched all of it, standing, with her hands in her coat. So did he. Ilse watched them both.
+
+On the way back up the valley, an hour of packed snow in the failing light, Maelis spoke once.
+
+"You asked," she said. "Then you let them."
+
+"It's their fire."
+
+"Aye." She walked a while. "I watched you hold your tongue. I've never seen you do it before. I'll not thank you for either of them tonight."
+
+That was all she said until the hold's gate.
+
+---
+
+In the morning the hold's yard was full of light off the snow, and Hollis was on his stump.
+
+He had the three boys again and two more besides, and a little girl who stood at the back with a stick of her own and would not be sent away, and when he saw the Captain come out of the hall he roared across the yard that one of these mornings was this one. Darrow went over. On the way a grandmother of the hold, going past with a basket, stopped him dead in the middle of the yard, did up his coat to the throat with quick hard fingers, and told him off for having it open in two languages, one of them nearly Vaelish. The yard enjoyed that.
+
+Hollis got up off the stump and held out his birch kindling, hilt first.
+
+"Sit," he said. "Before the old woman comes back and does your boots."
+
+He sat. The stump was still warm from Hollis. He held the kindling high in the thumb and two fingers, the slow ones laid along it, and the boys crowded in to watch the Vaelmark make a fool of himself.
+
+The lad with the first beard came out of the byre.
+
+He had been waiting for it; Darrow saw that in how he came, straight across the yard with a practice stick already in his hand, a proper one, ash, the length of a sword. He stopped in front of the stump and said something to the boys, who stopped laughing. Then he said something to Darrow, and pointed with the stick at Darrow's empty hand, and then over his shoulder at the hall's door, where the sword hung on its pegs inside, and smiled the same smile as on the first night.
+
+"He wants to know," said Hollis, who had no clan words at all and needed none, "whether the Vaelmark fights sitting down because he can't stand up."
+
+"Tell him yes," said Darrow.
+
+The lad came in fast and high, as the young do, with the whole yard watching.
+
+`[FINESSE · DC 13]` d20 **8** +0 finesse +4 proficiency +2 The Seated Blade II +1 Ember Blazing = **15** — *Success*
+
+Darrow did not get up, and did not lean back, and did not turn. He moved the birch a hand's breadth, as he had watched Hollis move it a hundred times on the mountain and once at the woodpile, and the ash stick slid off it and went past his ear, and the lad's own weight took him a step too far, into the place where a seated man's reach is longest. The kindling came round and laid itself flat across the back of the lad's knuckles, and then, before he had his stick back, across the side of his neck, lightly, where a blade would not have been light.
+
+The lad stood very still with the birch against his neck.
+
+The yard roared. The boys roared loudest, the lad's own brothers, and the youngest of them shouted something that made the women at the well bend over. The lad went red to the hair. For a moment Darrow watched him decide between his stick and his pride, and then the lad looked down at the birch at his throat, and at the man on the stump holding it, and laughed: short and furious and genuine, at himself.
+
+Darrow laughed with him. He could not help it. It came up out of his chest, loud enough to fill the yard, and the lad stared at him and then laughed harder, and stepped back, and touched his own neck where the birch had been, and said something to Hollis that sounded like a complaint and was received like a compliment.
+
+"He says it's a cheat," said Hollis, delighted. "Sitting."
+
+"It is," said Darrow. "Tell him I'll teach him."
+
+Across the yard, by the byre, Rae and Ilse were standing together in the doorway out of the wind. They had been talking in the clans' tongue, low and quick, and Ilse had said something, and Rae had laughed out loud, which she seldom did, and turned it into a cough that fooled nobody. They had both been watching the stump.
+
+When he looked at them, they stopped.
+
+Wren had come up beside him with her ledger under her arm.
+
+"They were laughing at you," she said.
+
+"Were they?"
+
+"Technically, no." Wren looked at the byre door, where the two women had already turned away. "They stopped when you looked. That's worse."

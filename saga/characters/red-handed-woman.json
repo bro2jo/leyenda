@@ -25,12 +25,12 @@
   },
   "last_seen": {
     "chapter": "09",
-    "scene": "3",
+    "scene": "4",
     "place": "the-thornwild",
-    "anchor": "chronicle/09-red-to-the-wrist.html#scene-3"
+    "anchor": "chronicle/09-red-to-the-wrist.html#scene-4"
   },
-  "last_seen_doing": "Took Darrow and Maelis down to the river line; made him look at a watchman's frozen arm and at the walker held in the lamps; said the walkers were all the Vaelmark's and would be burned at noon.",
-  "now": "At the river line, with the walker to be burned at noon and Maelis's asking unanswered.",
+  "last_seen_doing": "Let Maelis look; burned the walker at noon; next morning stood laughing with Rae in the byre door in the clans' tongue.",
+  "now": "In the hold, with Rae.",
   "story_so_far": "She stood at the front of the clan line at Harrow Ford, knee-deep in the shallows with her hands painted red, and looked at Darrow and no one else before calling something across the water in her own tongue that the river took. Darrow read the line she stood in as drawn up wrong, carts and old people and children where reserves should have been, warriors looking over their shoulders into the trees, and believed the clans were not coming at the lances but through them. When the Grace went out of the Ninth midstream and the knee went, a hand closed in Darrow's collar and hauled him east, away from his own bank, onto the gravel among the standing stones; it was her. She turned his head toward the river and told him in rough Vaelish to look and remember, and when he turned back from what he had seen, she was gone.",
   "quote": {
     "text": "Look at it. Look. Remember it.",
@@ -100,6 +100,12 @@
       "chapter": "09",
       "scene": "3",
       "evidence": "The fire is the only thing that ends it."
+    },
+    {
+      "fact": "Her people burn the walkers they catch, in a ring of charred stakes inside the river's bend.",
+      "chapter": "09",
+      "scene": "4",
+      "evidence": "They burned the knight at noon, at a place inside the bend of the river where the ground was black"
     }
   ],
   "relationships": [
@@ -143,6 +149,10 @@
     {
       "chapter": "09",
       "scene": "3"
+    },
+    {
+      "chapter": "09",
+      "scene": "4"
     }
   ]
 }

@@ -34,12 +34,12 @@
   },
   "last_seen": {
     "chapter": "09",
-    "scene": "2",
+    "scene": "4",
     "place": "the-thornwild",
-    "anchor": "chronicle/09-red-to-the-wrist.html#scene-2"
+    "anchor": "chronicle/09-red-to-the-wrist.html#scene-4"
   },
-  "last_seen_doing": "Held the Captain's sleeve and knew her from his telling of the ford.",
-  "now": "On the guest's bench at the door end.",
+  "last_seen_doing": "Gave the Captain his stump and his birch, and translated the lad's challenge without a word of the tongue.",
+  "now": "In the hold's yard with his clan boys.",
   "story_so_far": "He rode the tailboard as luggage with opinions, held a lamp behind the cart while something followed them up the stream, and shouted at the Captain to run on. On the holdfast's wall the clans sang a slow song about the ford to the tune the Sixth marched into the water singing, and he sang one line of it and grieved Orrin in another. He would not see the Captain walk unarmed into a hall that sings it.",
   "quote": {
     "text": "I'm right about most things. Nobody pays me for it.",
@@ -1540,6 +1540,10 @@
     {
       "chapter": "09",
       "scene": "2"
+    },
+    {
+      "chapter": "09",
+      "scene": "4"
     }
   ]
 }

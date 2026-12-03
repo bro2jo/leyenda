@@ -5,11 +5,11 @@
   "name_at": 8,
   "axes": {
     "mercy_flint": {
-      "value": 0,
+      "value": -1,
       "left": "Mercy",
       "right": "Flint",
       "moved": {
-        "left": 1,
+        "left": 2,
         "right": 1
       },
       "rungs": {
@@ -287,6 +287,12 @@
       "date": "2026-11-29",
       "axis": "sworn_unsworn",
       "delta": -2
+    },
+    {
+      "why": "c09.3",
+      "date": "2026-12-03",
+      "axis": "mercy_flint",
+      "delta": -1
     }
   ],
   "ladder": {

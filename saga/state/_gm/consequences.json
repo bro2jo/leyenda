@@ -2633,7 +2633,7 @@
           "what": "Inside the hold he is what they say he is, with empty hands: the first clan youth who wants to try the Vaelmark captain finds him without a blade, and he must answer it some other way.",
           "fits": "flags.sword_yielded",
           "priority": 3,
-          "status": "pending",
+          "status": "fired@ch09:s4",
           "offered": 6,
           "offered_at": [
             "ch08:choice",
@@ -2642,7 +2642,8 @@
             "ch09:between-2",
             "ch09:s2",
             "ch09:s3"
-          ]
+          ],
+          "evidence": "He had been waiting for it; Darrow saw that in how he came"
         },
         {
           "id": "c08.4b",
@@ -2697,12 +2698,45 @@
           "fits": "present.rae",
           "priority": 2,
           "status": "pending",
-          "offered": 2,
+          "offered": 3,
           "offered_at": [
             "ch09:between-2",
-            "ch09:s2"
+            "ch09:s2",
+            "ch09:s4"
           ]
         }
+      ]
+    },
+    {
+      "id": "c09.3",
+      "made": {
+        "chapter": 9,
+        "scene": "3",
+        "date": "2026-12-02"
+      },
+      "chose": "At the river line, asked Ilse to let Maelis look at the walker before the fire, and then held his tongue and let the clans burn him by their own law.",
+      "now": {
+        "approval": {
+          "maelis": 1
+        },
+        "bearing": {
+          "mercy": 1
+        }
+      },
+      "due": [
+        {
+          "id": "c09.3a",
+          "when": "next",
+          "at": "ch09:s4",
+          "weight": "scene",
+          "what": "The next scene opens on his answer, played: he asks Ilse to let Maelis look at the walker before the fire; Maelis looks; then he holds his tongue while they burn him at noon by their own law, and Maelis sees him hold it.",
+          "status": "fired@ch09:s4",
+          "evidence": "He shut his mouth on all of it and held it there."
+        }
+      ],
+      "declined": [
+        "Hold his tongue: their river, their fire, their law.",
+        "Stand the watch over it himself until noon, so someone from the Vaelmark is with him at the end."
       ]
     }
   ],

@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "09",
-    "scene": "3",
+    "scene": "4",
     "place": "the-thornwild",
-    "anchor": "chronicle/09-red-to-the-wrist.html#scene-3"
+    "anchor": "chronicle/09-red-to-the-wrist.html#scene-4"
   },
-  "last_seen_doing": "Saw the grey figures standing in the far trees by day; saw the watchman's arm and the walker held in the lamps; thought of the Grey Cot.",
-  "now": "At the river line, between Ilse's fire and Maelis's asking.",
+  "last_seen_doing": "Asked Ilse to let Maelis look at the walker, then held his tongue while the clans burned him at noon; next morning took Hollis's stump and beat the lad with the first beard sitting down, and laughed with him.",
+  "now": "In the hold's yard on Hollis's stump with a stick of birch, having offered to teach the lad who tried him.",
   "story_so_far": "Over the Wend and into a forest with no bells, he let Rae choose the road and then found it was the dark's own. He ran for the first time in earnest, found himself ahead of everyone, and dropped back to run last beside Hollis. Turned back by the clans' watch and carried instead by Rae's grandmother's name, he gave the holdfast his own at its gate: captain of the Ninth, from the ford. He was struck in the mouth for it, stood still, was fed anyway, and stands now before the hall's door with the door-warden's hands held out for his sword.",
   "quote": {
     "text": "I was never much good at it anyway.",
@@ -2620,6 +2620,18 @@
       "evidence": "there were more of them now than there had been then, and they were nearer"
     },
     {
+      "fact": "He held his tongue while the clans burned the walker, though Maelis had found a beat in him.",
+      "chapter": "09",
+      "scene": "4",
+      "evidence": "He shut his mouth on all of it and held it there."
+    },
+    {
+      "fact": "Sitting on a stump with a stick of birch, he beat the lad with the first beard in front of the yard, and offered to teach him.",
+      "chapter": "09",
+      "scene": "4",
+      "evidence": "\"It is,\" said Darrow. \"Tell him I'll teach him.\""
+    },
+    {
       "fact": "As a boy of eleven he had walked at a horse's head since before he could argue, the way a horse-breeder's son is raised in the Edgemoor hills.",
       "chapter": "tale01",
       "scene": "p1",
@@ -3338,6 +3350,10 @@
     {
       "chapter": "09",
       "scene": "3"
+    },
+    {
+      "chapter": "09",
+      "scene": "4"
     },
     {
       "chapter": "tale01",

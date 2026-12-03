@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "09",
-    "scene": "3",
+    "scene": "4",
     "place": "the-thornwild",
-    "anchor": "chronicle/09-red-to-the-wrist.html#scene-3"
+    "anchor": "chronicle/09-red-to-the-wrist.html#scene-4"
   },
-  "last_seen_doing": "Read the watchman's frozen arm and said it must come off at the elbow today; asked to look at the walker before the fire.",
-  "now": "At the river line by the walker in the lamps, waiting on her asking.",
+  "last_seen_doing": "Looked at the walker before the fire and found a slow, cold beat in him and nobody behind the eyes; watched the burning; told Darrow she saw him hold his tongue and would not thank him tonight.",
+  "now": "Back at the hold after the river line.",
   "story_so_far": "She checked his foot every night and his knee after the run, in front of strangers. She offered the salt she keeps for wounds at the holdfast's gate, and in the night held a clan child's frost-white hand against her own ribs until it was warmer; the mother stayed all night to watch, and in the morning spoke for the company. She would have him lay the sword down.",
   "quote": {
     "text": "The slow way, Captain. Every time. Or I'll have Wren count your steps and read me the number at every bell.",
@@ -823,6 +823,18 @@
       "chapter": "09",
       "scene": "3",
       "evidence": "none of them ever woke, and none of them ever walked"
+    },
+    {
+      "fact": "She found a beat in the walker, slow and cold, and nobody behind his eyes.",
+      "chapter": "09",
+      "scene": "4",
+      "evidence": "\"There's a beat,\" said Maelis."
+    },
+    {
+      "fact": "She saw Darrow hold his tongue at the burning, and would not thank him for either the asking or the holding.",
+      "chapter": "09",
+      "scene": "4",
+      "evidence": "I watched you hold your tongue. I've never seen you do it before."
     }
   ],
   "relationships": [
@@ -1255,6 +1267,10 @@
     {
       "chapter": "09",
       "scene": "3"
+    },
+    {
+      "chapter": "09",
+      "scene": "4"
     }
   ]
 }
