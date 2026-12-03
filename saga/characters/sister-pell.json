@@ -29,7 +29,7 @@
   },
   "last_seen_doing": "Rang the dawn from the tower with her hands bound in Maelis's linen as the Captain went down, every stroke on its time, and would not hear of anyone else at the rope.",
   "now": "In the bell tower at Saint Ysolde's with her hands bound in linen, ringing Old Mercy for the three still on the list.",
-  "story_so_far": "She rings the hours. Her glass on its strap counted the Captain's letter down the Steps and the riders on the road.",
+  "story_so_far": "Keeper of the House's bells, nearly deaf from them, who reads a speaker's mouth. On the night of Old Mercy fifty years of rope opened the lines across her palms on the first stroke. She rang the Captain down the Steps at dawn with her hands bound in the Mender's linen, and she rings every dusk now with nobody else let near the rope, swearing at it between the strokes.",
   "quote": {
     "text": "Fifty years I've rung the bells. Ask the bell if it's tired.",
     "chapter": "01",
@@ -175,7 +175,7 @@
   "relationships": [
     {
       "to": "wren-ashdown",
-      "label": "Wren used her glass",
+      "label": "the girl who used her glass",
       "note": "Wren watched the Holloway through Sister Pell's glass from the bell tower and carried the news of the riders down to the hall."
     }
   ],

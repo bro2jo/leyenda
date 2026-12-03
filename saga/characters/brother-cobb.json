@@ -31,7 +31,7 @@
   },
   "last_seen_doing": "Sat on a keg in the forge door taking the inside of Hollis's leather cup down a shaving at a time; told the Captain he was in his light and gave his name, Cobb; showed him the half-ring of marks on his right hand and called it a burn from a bar taken out of the fire forty years back; said he made Hollis's beech leg in a week off a tracing on sacking because the Mender would not wait, and that a cup is made to the stump and Hollis will not come down to be measured; named the Ninth's brand, the gate, and said he held the branding iron at the fair for twenty years before the mountain and chalks the lance brands up still because a hand forgets; tossed the cup to the Captain and sent him up to Hollis with it.",
   "now": "At his forge below the cloister with the next piece of leather, the fire banked to a red eye. He has sent the Captain up to Hollis with the remade cup and wants the word of where it bites brought back to him.",
-  "story_so_far": "",
+  "story_so_far": "The farrier at the forge under the cloister wall, at the far end of the kennel yard. He turned Hollis's beech leg in a week off a tracing on sacking because the Mender would not wait, and remade its leather cup to the stump a shaving at a time, though Hollis would not come down to be measured. Across the back of his right hand is a half-ring of small white marks he calls a burn.",
   "quote": null,
   "known_facts": [
     {
@@ -80,7 +80,7 @@
   "relationships": [
     {
       "to": "hollis-garrow",
-      "label": "made his leg",
+      "label": "the knight whose leg he made",
       "note": "He turned the beech leg in a week off a tracing on sacking and is remaking its leather cup to the stump, which Hollis will not come down to have measured."
     }
   ],

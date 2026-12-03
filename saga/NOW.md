@@ -9,6 +9,7 @@
 - **What Darrow is fighting right now:** A watch he cannot see, and a door he has wronged without knowing it.
 - **Just happened (Scene):** *The River Line.* Maelis asked to look at the walker before the clans' fire; Ilse turned from her to Darrow, and behind them the watchman trimmed the wick while the knight stared into the light.
 - **With him:** Maelis Vorne (At the river line by the walker in the lamps, waiting on her asking.) · Ser Hollis Garrow (On the guest's bench at the door end; since *Red to the Wrist*) · Wren Ashdown (At the door end of the long hall; since *Red to the Wrist*) · Rae Thorne (On the guest's bench at the door end; since *Red to the Wrist*) · Ash (At the hearth with the hold's children; since *Red to the Wrist*)
+- **Also here:** Ilse (Took Darrow and Maelis down to the river line; made him look at a watchman's frozen arm and at the walker held in the lamps; said the walke…)
 - **The tales:** Tale 1 — Where Not to Stand (told in full) · Tale 2 — Road's the Road (told in full) · Tale 3 — Two Boys Holding Horses (2 of 3 told)
 - **Against him:** The walker burns at noon, and Maelis wants to look at him first.
 - **Next:** What Darrow asks of Ilse at the river line.

@@ -12,7 +12,7 @@
     "faction": "crown",
     "mark": "none"
   },
-  "appearance": "Not yet seen on the page. Known by her hand: quick, slanting, impatient with its own lines. Aldric Vane's sister; at fourteen she told the chaplain at his knighting, to his face, that the sermon was too long.",
+  "appearance": "Known only by her letters, in a hand quick, slanting and impatient with its own lines. Aldric Vane's sister; at fourteen she told the chaplain at her brother's knighting, to his face, that his sermon was too long.",
   "first_seen": {
     "chapter": "07",
     "scene": "7",
@@ -45,7 +45,7 @@
   "relationships": [
     {
       "to": "aldric-vane",
-      "label": "his sister",
+      "label": "her brother",
       "note": "She hears him on the stair at all hours, and he will not tell her what happened at the ford."
     },
     {

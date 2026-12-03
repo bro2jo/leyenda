@@ -9,7 +9,7 @@
   "epithet": "The woman at the front of the clan line at Harrow Ford",
   "tier": "minor",
   "faction": "thornwild-clans",
-  "status": "unknown",
+  "status": "alive",
   "sigil": {
     "faction": "thornwild-clans",
     "mark": "none"
@@ -105,7 +105,7 @@
   "relationships": [
     {
       "to": "darrow",
-      "label": "pulled him from the Wend",
+      "label": "the knight she pulled from the Wend",
       "note": "She looked at him and no one else across the water before the charge, dragged him to the far bank when the Ninth fell, and made him look at the river before she was gone."
     }
   ],

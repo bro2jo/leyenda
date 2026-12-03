@@ -24,13 +24,13 @@
     "anchor": "chronicle/00-prologue-the-three-heartbeats.html#part-i"
   },
   "last_seen": {
-    "chapter": "03",
-    "scene": "2",
-    "place": "saint-ysoldes",
-    "anchor": "chronicle/03-the-undercroft.html#scene-2"
+    "chapter": "05",
+    "scene": "1",
+    "place": "holloway",
+    "anchor": "chronicle/05-the-thornwild-woman-s.html#scene-1"
   },
-  "last_seen_doing": "Wrote again from Calden, before the list was read: Calden says the Ninth broke faith when its captain turned out of the line for one of his own; he has called it a lie in three rooms and will in a fourth, before the King, given the words; asks Darrow to tell him he did not turn toward the boy; and in a second note, answer me, or I will come myself.",
-  "now": "Offstage in Calden, by his letters. He has written that he will come himself if Darrow does not answer.",
+  "last_seen_doing": "Rode at the head of a Lance's column up the Holloway from Coldmere toward the Steps, a Confessor's cart in the middle of it, with the better seat he had always had; Darrow knew him at five miles, and the carter took the cart off the road round the tarn before they met.",
+  "now": "Last seen at the head of a Lance's column on the Holloway above Coldmere, riding up toward the Steps.",
   "story_so_far": "His seal is on the order that sent the Sixth and the Ninth into the ford: Hollis has looked at it, and Darrow has seen it. His sister writes that he does not sleep.",
   "quote": {
     "text": "Ride wide today.",
@@ -210,8 +210,7 @@
     },
     {
       "chapter": "05",
-      "scene": "1",
-      "mention": true
+      "scene": "1"
     },
     {
       "chapter": "05",
