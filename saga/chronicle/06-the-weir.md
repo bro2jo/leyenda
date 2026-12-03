@@ -796,7 +796,7 @@ It was one more than the script had ever given him, even at the ford, on his bes
 
 "I am alone. You are alone." She looked past him to the cart turned across the near end, the two oxen standing in the traces. "Your people are on the bank, and their hands are where I can see them. There is an ox across the top of the weir."
 
-"She's standing," said Darrow. "Oxen are allowed to stand."
+"He's standing," said Darrow. "Oxen are allowed to stand."
 
 She considered this for longer than it deserved. "That is correct," she said.
 
