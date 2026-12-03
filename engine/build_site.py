@@ -263,6 +263,8 @@ def excerpt(text, limit=150):
         s = s[:limit].rsplit(" ", 1)[0].rstrip(" ,;:") + "…"
     elif s:
         s += "."
+    if s.startswith("\"") and s.count("\"") % 2:
+        s += "\""  # a quoted line cut at its first sentence keeps its closing mark
     return s[:1].upper() + s[1:]
 
 
@@ -3836,9 +3838,10 @@ class Site:
             return ""
         return chip("Bearing · " + self.bearing_summary(), "brass" if self.bearing.get("epithet") else "")
 
-    def roll_where(self, label, rel):
+    def roll_where(self, label, rel, roll=None):
         """Where in the story a roll was cast, as a link: its label starts chNN-<scene key> (rolls.csv) when the scene is on
-        the page; otherwise its chapter. Never the label itself (an engine key)."""
+        the page; else the block whose dice line shows this cast (its stat, DC, die and total); otherwise its chapter.
+        Never the label itself (an engine key)."""
         m = re.match(r"ch(\d+)-([^#]*)", label or "")
         ch = next((c for c in self.chapters if m and c["code"] == m.group(1).zfill(2)), None)
         if not ch:
@@ -3849,6 +3852,14 @@ class Site:
             if rest == k or rest.startswith(k + "-") or rest in ("s" + k, "scene-" + k) or rest.startswith(("s" + k + "-", "scene-" + k + "-")):
                 r = self.registry[(ch["code"], sc["key"])]
                 return f'<a href="{rel}{r["href"]}">{esc(r["label"])}</a>'
+        if roll:
+            head = f'{str(roll.get("stat") or "").upper()} · DC {roll.get("dc")}'
+            die = str(roll.get("d20") or "") + (f'/{roll["d20_b"]}' if roll.get("d20_b") else "")
+            cast = (f'd20 **{die}**', f'= **{roll.get("total")}**')
+            for sc in ch["scenes"]:
+                if any(b[0] == "dice" and b[1] == head and all(x in b[2] for x in cast) for b in sc["blocks"]):
+                    r = self.registry[(ch["code"], sc["key"])]
+                    return f'<a href="{rel}{r["href"]}">{esc(r["label"])}</a>'
         return f'<a href="{rel}chronicle/{ch["slug"]}.html">{esc(ch["label"] + " — " + ch["title"])}</a>'
 
     def dice_html(self, rel, n=5):
@@ -3870,7 +3881,7 @@ class Site:
             first, last = casts[0], casts[-1]
             res = last.get("result", "")
             cls = "good" if "SUCCESS" in res else ("warn" if "PARTIAL" in res else "bad")
-            where = self.roll_where(first.get("label", ""), rel)
+            where = self.roll_where(first.get("label", ""), rel, first)
             times = f'<span class="roll-times">cast ×{len(casts)}</span>' if len(casts) > 1 else ""
             lines = []
             for i, c in enumerate(casts):
@@ -4175,6 +4186,14 @@ class Site:
         self.page("codex/index.html", "Codex", body, rel, "Codex", desc="Places, factions and sayings of The Unkneeling.")
 
     # ---------------------------------------------------------------- run
+    def render_404(self):
+        """404.html: GitHub Pages serves it for any address that is not a page, at that address, so its links and its
+        stylesheet use the site's whole address (SITE_URL), never a path relative to itself."""
+        rel = SITE_URL
+        body = sec("Not in the Chronicle", "", f'<p>Nothing is written at this address. The story goes on at <a href="{rel}index.html">Now</a>, '
+                   f'and every chapter is in <a href="{rel}chronicle/index.html">the Chronicle</a>.</p>' + self.continue_button(rel))
+        self.page("404.html", "Not found", body, rel, "", desc="Nothing is written at this address.")
+
     def build(self):
         self.load_wardrobe()
         for i in range(len(self.chapters)):
@@ -4192,6 +4211,7 @@ class Site:
         self.render_collection()
         self.render_now()
         self.render_codex()
+        self.render_404()
         self.pages["site.css"] = CSS
         self.pages["site.js"] = JS
         self.pages["forge.js"] = FORGE_JS
