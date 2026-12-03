@@ -93,7 +93,7 @@ She grabbed his jaw and turned his head toward the river.
 
 "Look at it," she said in rough Vaelish. "Look. Remember it."
 
-He looked. The Wend was carrying knights downstream like driftwood. On the west bank, the Second Lance sat its horses in perfect order, untouched, watching. And when he looked round, behind the clan carts, in the dark under the trees of the Thornwild, stood a line of grey figures he had not seen before. They were very still. They were wearing armor. They didn't move at all, not even when the river screamed.
+He looked. The Wend was carrying knights downstream like driftwood. On the west bank, the Second Lance sat its horses in perfect order, untouched, watching. And when he looked round, behind the clan carts, in the dark under the trees of the Thornwild, stood a line of grey figures he had not seen before. They were very still. They were wearing armour. They didn't move at all, not even when the river screamed.
 
 When he turned back, the woman was gone.
 
@@ -145,7 +145,7 @@ She didn't stop until the top, where bells were ringing and the air smelled of s
 
 "It isn't broken," said Maelis Vorne. "It's undone."
 
-She had her two first fingers on the joint, her grey braid over one shoulder, and her eyes shut. She had been like that for a long time. The infirmary hall was dark except for her candle and the long double row of cots running away into shadow, and from the far end, where they put the ones who didn't speak anymore, came the slow, even breathing of people who no longer needed to be told when to sleep.
+She had her two first fingers on the joint, her grey braid over one shoulder, and her eyes shut. She had been like that for a long time. The infirmary hall was dark except for her candle and the long double row of cots running away into shadow, and from the far end, where they put the ones who didn't speak any more, came the slow, even breathing of people who no longer needed to be told when to sleep.
 
 "The cord that holds the thighbone to the shin," she said. "The one in the middle, that stops it sliding. It's gone. Snapped." She opened her eyes. "What hit you?"
 

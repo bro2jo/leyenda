@@ -1002,9 +1002,7 @@ Rae put the spoon down.
 
 Darrow sat with that. Aldric's hand, and Aldric's wax, and it had come up the Holloway in the keeping of the men who had come for his name.
 
-"He always did know how to pick a courier," he said. It was meant for a joke, and it did not come out as one.
-
-"You could have sent it up in the cage."
+"He always did know how to pick a courier," he said. It was meant for a joke, and it did not come out as one. "You could have sent it up in the cage."
 
 "A night's a long time for a letter to lie at the bottom of a cage with a man like that sitting over it." She picked the spoon up again. "So I didn't."
 

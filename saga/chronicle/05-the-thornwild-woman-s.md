@@ -1383,7 +1383,7 @@ The fire was a good one. It did not reach him. He had been cold since the mornin
 
 The man at the next table was not cold.
 
-You could see it from across the room: a big fair knight with his travelling cloak thrown back from the green of the Fourth Lance, red to the cheekbones, sleeves rolled, warmth coming off him in the lamplight as off a horse that had been ridden hard. He had the bones, and two carters' coppers in front of him, and a laugh that Hollis turned his head at. He threw the stone, all five swept and the bone caught on the back of his hand, and the carters groaned, and he laughed again and gave one of them his copper back for the sake of it.
+You could see it from across the room: a big fair knight with his travelling cloak thrown back from the green of the Fourth Lance, red to the cheekbones, sleeves rolled, warmth coming off him in the lamplight as off a horse that had been ridden hard. He had the bones, and two carters' coppers in front of him, and a laugh that Hollis turned his head at. He threw the stone, all four swept and the fifth caught on the back of his hand, and the carters groaned, and he laughed again and gave one of them his copper back for the sake of it.
 
 Then he looked up, and saw Darrow, and the laugh stayed where it was and the eyes changed behind it.
 

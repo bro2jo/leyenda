@@ -132,7 +132,7 @@ He looked past her, down the track toward Coldmere, as he had twice that morning
 
 "Are you still angry about the river road?"
 
-He had got himself up onto the box to ask it, which took the rail, the new grip and longer than he liked, and he asked it before he had his breath back before he could think better of it. Rae moved along the board to give him the side away from the wheel. Behind them Wren had gone to sleep in the sacks with the ledger under her cheek, and Maelis walked a dozen yards back, where the hedges kept the talk. Hollis sat on the tailboard with his eyes shut, which proved nothing.
+He had got himself up onto the box to ask it, which took the rail, the new grip and longer than he liked, and he asked it before he had his breath back, before he could think better of it. Rae moved along the board to give him the side away from the wheel. Behind them Wren had gone to sleep in the sacks with the ledger under her cheek, and Maelis walked a dozen yards back, where the hedges kept the talk. Hollis sat on the tailboard with his eyes shut, which proved nothing.
 
 "Aye," said Rae.
 
@@ -505,7 +505,7 @@ Then she turned the long-legged horse, unhurried, and walked it into the alders,
 
 He walked back. It was further than it had been going out.
 
-"That's a duelist," said Hollis, low, when he reached the track. "Did you see her hands? Never moved. A duelist doesn't move her hands till it's worth her while."
+"That's a duellist," said Hollis, low, when he reached the track. "Did you see her hands? Never moved. A duellist doesn't move her hands till it's worth her while."
 
 "She could have closed with us any time since the shoulder," said Maelis. "A hunter who could have closed and didn't is waiting for something." She looked at the meadow, then at him, and let the twenty paces go unsaid, which was worse than saying them.
 

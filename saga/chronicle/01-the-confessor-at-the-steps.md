@@ -52,7 +52,7 @@ Wren Ashdown stood there with snow on her shoulders and her ledger clutched to h
 
 "I've been at Sister Pell's glass," she said. "There are riders on the Holloway: six of them, and a cart. Grey cloaks." She swallowed. "And a censer. Smoking. In the snow, which you'd think would be impractical."
 
-Even Hollis had stopped snoring. Darrow couldn't have said when. Hollis was propped on one elbow, and his face had gone the color of the window.
+Even Hollis had stopped snoring. Darrow couldn't have said when. Hollis was propped on one elbow, and his face had gone the colour of the window.
 
 "Confessors," Hollis said.
 
@@ -367,7 +367,7 @@ Hollis had the knucklebones out when Darrow came back to the hall that afternoon
 
 "My hands are a wonder of the age. Sit down or play."
 
-He sat. They played for a story told true, which is what you play for when neither man has a coin. Ones, twos, threes, fours: Hollis's thick fingers quicker than they had any right to be. Then the stone, all five swept and the thrown bone caught on the back of the hand.
+He sat. They played for a story told true, which is what you play for when neither man has a coin. Ones, twos, threes, fours: Hollis's thick fingers quicker than they had any right to be. Then the stone, all four swept and the thrown bone caught on the back of the hand.
 
 `[FINESSE · DC 11]` d20 **19** -1 finesse = **18** — *Success*
 
@@ -435,7 +435,7 @@ It was not a question. He said he would.
 
 By noon he was on the low wall-walk beside the gate, which could be reached from the court without a stair, and that was the whole of Maelis's reason for allowing it. The cloud had torn open below, as it did on hard cold days, and through the tear the valley lay white and very far down, every fence on it drawn in snow.
 
-Wren had Pell's glass to her eye, her ledger under one arm and her chin in her scarf. "Lent," she said, before anyone could ask. "Counted out. One glass, two caps, one strap, and I'm to count them back to her by the next bell or she'll know why." The glass crept along the road. "Six riders. One cart. One censer. And one of the six isn't on the road anymore." She lowered it. "Three bells early. The snow held off."
+Wren had Pell's glass to her eye, her ledger under one arm and her chin in her scarf. "Lent," she said, before anyone could ask. "Counted out. One glass, two caps, one strap, and I'm to count them back to her by the next bell or she'll know why." The glass crept along the road. "Six riders. One cart. One censer. And one of the six isn't on the road any more." She lowered it. "Three bells early. The snow held off."
 
 Rae Thorne stood at the parapet on his other side. She had not asked for the glass. The wind came over the wall and took her hood back, and she let it; her hair came loose and went where the wind sent it, and she went on looking down at the winch-house, a grey block the size of a thumbnail, and the seed beside it that was her cart. The bell at her belt hung still. There was nothing up here to jolt it.
 
