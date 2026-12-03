@@ -6,7 +6,7 @@
 
 ---
 
-### Scene 1 — Three Fingers and a Thumb
+### Scene 1 — Two Fingers and a Thumb
 
 The last two fingers of his right hand had not come back.
 
@@ -82,7 +82,7 @@ He got down off the tailboard and took the stick in the hand he had always taken
 
 She brought the oilcloth bundle out from under the salt and unwrapped the hilt and a hand's breadth of dull blade, with the one word cut near the hilt that he had laughed at on the mountain.
 
-He took it high, three fingers and a thumb, the other two along the leather with nothing to do. The sword sat farther back in his hand, and lighter. He cut the air once over the stream, slowly, and the point went where the wrist went and stopped there. His old hand, out of long habit, would have sent it a span past the mark.
+He took it high, two fingers and a thumb, the other two along the leather with nothing to do. The sword sat farther back in his hand, and lighter. He cut the air once over the stream, slowly, and the point went where the wrist went and stopped there. His old hand, out of long habit, would have sent it a span past the mark.
 
 "Well?" said Maelis.
 
@@ -300,7 +300,7 @@ Darrow came. Hollis sat with his back to the wall and the beech leg out along th
 
 Darrow stood at the wall with his feet planted. The far side was already dark. Somewhere back over the shoulder a rider who could not see them either was likely doing the same sum.
 
-The stone sat in three fingers and a thumb, and the other two lay along it and did nothing.
+The stone sat in two fingers and a thumb, and the other two lay along it and did nothing.
 
 "Let go with the first two," said Hollis. "The others never did anything but hold on too long."
 
@@ -497,7 +497,7 @@ The meadow was flat as a table from his feet to the alders, and the ditch ran ac
 
 He stopped.
 
-He planted the stick in the frost beside his right foot and took it high, three fingers and a thumb, and stood square, and let her look. If she wanted him, she could get down off that horse and cross the ditch herself.
+He planted the stick in the frost beside his right foot and took it high, two fingers and a thumb, and stood square, and let her look. If she wanted him, she could get down off that horse and cross the ditch herself.
 
 She looked a long time. The wind came across the meadow and found his collar, and behind him the mule said something about it. Her hands stayed quiet on the reins.
 
@@ -688,7 +688,7 @@ It was a good shove, low and sudden, all of Hollis behind it, and it should have
 
 "Now the sword," said Hollis.
 
-Hollis had brought it out across his knees with the goad, still in its oilcloth, and passed it up hilt first. Darrow took it up high in the new grip, three fingers and a thumb, and at once the old hand wanted what it had always wanted, to flick the point out and round and in. The point went out, and stopped short where the wrist stopped, and hung there.
+Hollis had brought it out across his knees with the goad, still in its oilcloth, and passed it up hilt first. Darrow took it up high in the new grip, two fingers and a thumb, and at once the old hand wanted what it had always wanted, to flick the point out and round and in. The point went out, and stopped short where the wrist stopped, and hung there.
 
 "Aye," said Hollis, watching it. "That." It was all the kindness he spent on it. "So stop asking the wrist. You're not fencing her. You learned this sat in a chair, and a post is only a chair stood up. Let her come to the post."
 
@@ -824,7 +824,7 @@ She looked at him for a long moment with her head a little on one side.
 
 She came along the glaze the way Hollis had said she would, and made the front feel like six: a step that was not a step, a shoulder going left while she went right, the point of her sword in three places at once and none of them where he was looking.
 
-He let all of it go by. He stood on the keeper's stone as he had stood for Hollis's goad, the sword high in three fingers and a thumb, and let her come to the post.
+He let all of it go by. He stood on the keeper's stone as he had stood for Hollis's goad, the sword high in two fingers and a thumb, and let her come to the post.
 
 `[MIGHT · DC 16]` d20 **11/6 (adv)** +1 might +4 proficiency +2 The Seated Blade II = **18** — *Success*
 
@@ -958,7 +958,7 @@ It was the oldest invitation there was. A man bleeding, without his stick, with 
 
 `[RESOLVE · DC 9]` d20 **20** +0 resolve +1 chapter 6 Hard-won = **21** — *Critical success*
 
-He stayed where he was, and lifted the sword back up into the new grip, three fingers and a thumb, and the blood ran down the blade's flat. "No," he said, quite pleasantly. "You come to the post."
+He stayed where he was, and lifted the sword back up into the new grip, two fingers and a thumb, and the blood ran down the blade's flat. "No," he said, quite pleasantly. "You come to the post."
 
 He saw her understand it. He saw her look at the three glazed stones between them, and at the dry one under his feet, and at the man on it, who would stand there bleeding until noon became evening, and would not come one step for her. She had built the morning on everyone moving. She had nothing in her for a man who stayed.
 
