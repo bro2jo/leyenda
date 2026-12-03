@@ -2,7 +2,6 @@
 
 One or two italic sentences close each log reply (rules: `.claude/skills/log/reply.md`, "The glimpse"). Texture only: no plot, no plants, no names the page has not spoken, nothing a later scene must honour. Newest last, one line each, `- YYYY-MM-DD · kind · text`; keep the last 20. The site never reads this file.
 
-- 2026-11-30 · ledger · Wren's count for the morning, chalked on the end of the bench where she thinks nobody reads it: snowballs thrown at her, 23; returned, 1; children who have since declared her their sister, 3.
 - 2026-11-30 · verse · Someone has taught the clan boys "Sixty and a Mule," and they have kept only the last line, which they sing at every door they pass: "and the mule's at the inn and the captain is shot."
 - 2026-11-30 · house · Maelis has begun learning the hold's dogs by name and is up to eleven, though she suspects two of them are the same dog arriving by different doors.
 - 2026-11-30 · overheard · Overheard at the hearth: an old man telling a younger one that the cold this winter is nothing, nothing at all, and then moving closer to the fire to say it again.
@@ -22,3 +21,4 @@ One or two italic sentences close each log reply (rules: `.claude/skills/log/rep
 - 2026-12-02 · ledger · Wren's count, chalked on the bench end under yesterday's: lamps lit at dusk, 41; lamps still burning at dawn, 41; her own candle, out by midnight, 1.
 - 2026-12-03 · weather · Snow again before dawn, small and dry and endless, the kind that does not so much fall as hang about the yard, deciding.
 - 2026-12-03 · saying · Rae teaches Wren the carters' rule for naming a man, Call him what he does twice, and Wren tries it on Hollis and has eleven names for him before Rae makes her stop.
+- 2026-12-03 · overheard · From the kitchen end, a woman's laugh so sudden and so loud that half the hall turns to look, and she, unrepentant, does it again.
