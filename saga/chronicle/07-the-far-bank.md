@@ -986,7 +986,7 @@ The ring was bigger close to. The stones stood in a circle a long stone's throw 
 
 And every one of them was written on.
 
-He had thought, from the causeway, that the marks were weather. They were not. They ran round each stone in a single line at the height of a man's chest, cut deep and worn soft: angular strokes, and dots hung just above them, and here and there a long stroke that went back on itself like a hook. He had seen that hand every few days since the Steps, pale and gold, on the skin of his own palms, and only there. He had never once thought that anyone had cut it into stone.
+He had thought, from the causeway, that the marks were weather. They were not. They ran round each stone in a single line at the height of a man's chest, cut deep and worn soft: angular strokes, and dots hung just above them, and here and there a long stroke that went back on itself like a hook. He had seen that hand every few days since the Steps, pale and gold, on the skin of his own palms, and once in the dark under the House, cut beside a stair and over a door. He had never thought to find it out here under the sky, on stones a man could ride to.
 
 He stood in front of the first stone a long time without moving. Behind him the company waited.
 

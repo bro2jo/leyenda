@@ -254,7 +254,7 @@ Ilse came for him at first light, as she had said, and Maelis came too, because 
 
 They went down the valley on foot for an hour, Ilse ahead on the packed track with her spear over her shoulder and her red hands bare, saying nothing, and Maelis behind with her roll under her arm, saying less. The track went down out of the trees at last onto the flat, and there was the river line.
 
-It was a palisade of stakes along the east bank of the Wend, as far as he could see in both directions, the height of a man and sharpened, with a walk behind it of beaten snow. Every ten paces a lamp stood on a post above the stakes, lit, in full day. Under the lamps the watch slept sitting up, wrapped in furs with their spears across their knees, one in three awake. Beyond the stakes the Wend lay white and flat to the far bank, and on the far bank the trees began.
+It was the Wend again, come round the forest to meet them: three days by the stream, and an hour from the hold's gate. Along its east bank ran a palisade of stakes, as far as he could see in both directions, the height of a man and sharpened, with a walk behind it of beaten snow. Every ten paces a lamp stood on a post above the stakes, lit, in full day. Under the lamps the watch slept sitting up, wrapped in furs with their spears across their knees, one in three awake. Beyond the stakes the Wend lay white and flat to the far bank, and on the far bank the trees began.
 
 The trees were full of them.
 
