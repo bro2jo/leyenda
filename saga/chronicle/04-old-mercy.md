@@ -613,7 +613,7 @@ Not at Maelis. Not at the gate or the hand on her head. She had put her nose to 
 
 "Drain," said the kennel-master. "Runs to the old cellars. She does that."
 
-Darrow knew where the old cellars ran. He had been down them with a lamp. He put his left hand flat on the grate.
+Darrow knew where the old cellars ran. He had been down them with a lamp. He took his right hand out from under his arm and put it flat on the grate.
 
 It was cold. Not the day's cold, which was in his knuckles already and knew its way. This came up through the bars into the palm like water, and he knew it before he had a name for it: the stone in the wall under the row, the black glass under Benedek's tongue, the cold that a hand remembers. He took the hand away before he had decided to.
 
@@ -887,7 +887,7 @@ In the kitchen doorway the cook paid a lay brother a chit, without a word. The l
 
 Maelis's room was the last door down the hall from the infirmary. When Darrow got there it stood open a hand's width, which was as much as Maelis Vorne ever opened a door, and Ash got there first and lay down across the sill, the way she lay across every door now that had somebody behind it.
 
-Maelis stepped over the dog without looking at her. She was at the table under the window with a pestle and a stone bowl and the clay pipe cold in her teeth, and she did not stop grinding.
+Darrow stepped over the dog without looking at her. Maelis was at the table under the window with a pestle and a stone bowl and the clay pipe cold in her teeth, and she did not stop grinding.
 
 "Hollis says I'm to tell you about my fingers," Darrow said. "He says you'll not hear it from me."
 
