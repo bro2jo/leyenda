@@ -1,10 +1,10 @@
 {
-  "asof": "2026-12-02",
+  "asof": "2026-12-03",
   "name": "Ser Darrow of Edgemoor",
   "level": 10,
   "rank": "Tempered",
   "level_reached": "2026-11-23",
-  "xp": 5310,
+  "xp": 5330,
   "xp_this_level": 4500,
   "xp_next_level": 5500,
   "proficiency": 4,
@@ -52,7 +52,7 @@
     }
   },
   "ember": {
-    "value": 97,
+    "value": 95,
     "tier": "Blazing",
     "effect": "+1 to every check"
   },
@@ -591,8 +591,8 @@
   },
   "chapter_now": {
     "week_start": "2026-11-29",
-    "through": "2026-12-02",
-    "tier_so_far": "Triumph",
+    "through": "2026-12-03",
+    "tier_so_far": "Hard-won",
     "chapter": 9
   },
   "fell": {
