@@ -246,6 +246,21 @@ console.log('13. refusals');
   ok(LH.enemyStep(G) === null, 'the enemy does not act on your turn'); ok(!LH.nextBattle(G) && !LH.campBuy(G, 'hew') && !LH.campMend(G), 'no camp before a win'); ok(!LH.hold(G, U(G, 'P')), 'a foe cannot be ordered');
   rig(G, 'D', 'P'); ok(!LH.move(G, U(G, 'H'), 4, 5) && !LH.endTurn(G), 'the map is frozen during a clash'); ok(!LH.closeClash(G), 'a clash in play cannot be closed'); }
 
+console.log('14. How it plays: the sheet says the rules the engine keeps');
+{ const S = LH.gloss(), ids = {}, txt = {}; S.forEach(s => { ok(!ids[s.id], 'one section ' + s.id); ids[s.id] = 1; s.items.forEach(x => { ok(!ids[x.id], 'one entry ' + x.id); ids[x.id] = 1; txt[x.id] = x.t; ok(!!x.n && !!x.t && !/!/.test(x.n + x.t), x.id + ' has a name and plain words'); }); });
+  ok(['tri', 'turn', 'clash', 'foe', 'yours'].every(k => ids[k]), 'the triangle, a turn, a clash, a foe and your side each have a section');
+  ok(txt.night.indexOf('turn ' + T.maxTurns) >= 0 && txt.held.indexOf('up to ' + LH.HELD_MAX) >= 0 && txt.rally.indexOf(T.rally + ' harder') >= 0, 'nightfall, held breath and the banner say the engine\'s numbers');
+  ok(txt.holds.indexOf(T.capHolds + ' tiles') >= 0 && txt.holds.indexOf('turn ' + T.capPatience) >= 0 && txt.cover.indexOf(T.woodCover + ' lighter') >= 0 && txt.cover.indexOf(T.woodBlock + ' block') >= 0, 'the captain\'s patience and cover say theirs');
+  ok(!/\b(his|her)\b/i.test(txt.ahead.split('.')[0]) && !/ of his /.test(txt.barbed), 'no "his" stands alone, so a mission\'s she or it reads right');
+  /* a chip the forecast raises names its entry, so a tap on it opens the right one */
+  const seen = {}; [['D', 'P', {}], ['D', 'P', { far: true }], ['D', 'C', {}], ['H', 'S', {}], ['W', 'P', {}], ['A', 'K', {}]].forEach(([a, d, o]) => { let G; try { G = duel(a, d, o); } catch (e) { return; } const p = LH.preview(G, U(G, a), U(G, d)); if (!p) return; (p.chips || []).forEach(c => { if (c[2]) { seen[c[2]] = 1; ok(!!ids[c[2]], 'the chip "' + c[0] + '" opens ' + c[2]); } }); });
+  ok(Object.keys(seen).length >= 2, 'the forecast\'s chips carry where they lead (' + Object.keys(seen).join(', ') + ')');
+  const G = fresh(), fx = LH.effects(G, U(G, 'D')); ok(fx.some(e => e.id === 'life' && /run ends there/.test(e.text)), 'Darrow\'s panel says the run rests on him');
+  const H = U(G, 'H'); ok(fx && !LH.effects(G, H).some(e => e.id === 'life'), 'and only his'); }
+{ const G = fresh(), R = U(G, 'R'), D = U(G, 'D'); G.u.filter(u => u.side === 1).forEach(u => { u.x = 5; u.y = 0; }); place(G, 'R', 2, 5); place(G, 'D', 2, 4);
+  ok(LH.tendTargets(G, R).indexOf(D) < 0, 'a mender has nothing to tend in a friend who is whole'); D.sore = true; ok(LH.tendTargets(G, R).indexOf(D) >= 0, 'unless something else ails him (a mission says what)');
+  const r = LH.tend(G, R, D); ok(r && r.heal === 0 && /tends Darrow\./.test(G.log[0][0]), 'and a tend that mends nothing says so plainly'); }
+
 /* ---------- fuzz: random legal play, invariants after every action ---------- */
 function invariants(G, tag) {
   const bad = m => { throw new Error('invariant: ' + m + ' @ ' + tag); };
@@ -300,7 +315,7 @@ function fuzzOne(seed, rounds, skill) {
   }
   return { o: outcome + '@' + G.run.n, seen };
 }
-console.log('14. fuzz: random legal play with invariants checked after every action');
+console.log('15. fuzz: random legal play with invariants checked after every action');
 { const kinds = {};
   [[1, 0], [3, 0], [1, 1], [3, 1]].forEach(([rounds, skill]) => { const tally = {}; let threw = null;
     for (let s = 1; s <= 1000 && !threw; s++) { try { const r = fuzzOne(s, rounds, skill); tally[r.o] = (tally[r.o] || 0) + 1; Object.assign(kinds, r.seen); } catch (e) { threw = e.message; } }
@@ -308,7 +323,7 @@ console.log('14. fuzz: random legal play with invariants checked after every act
   const never = Object.keys(C).filter(id => !C[id].dead && !kinds[id]); ok(never.length === 0, 'every card was played somewhere in the fuzz' + (never.length ? ': never ' + never.join(', ') : ''));
   const a = fuzzOne(42, 1, 1).o, b = fuzzOne(42, 1, 1).o; eq(a, b, 'the same seed and the same choices give the same game'); }
 
-console.log('15. bots: is it winnable, is it losable, does anything stall');
+console.log('16. bots: is it winnable, is it losable, does anything stall');
 { const { measure } = require('./bots.js');
   [[1, 'fair'], [1, 'rush'], [3, 'fair'], [3, 'rush']].forEach(([rounds, kind]) => { const m = measure(rounds, kind, 300), name = kind + ', ' + (rounds === 1 ? 'one hand' : 'three rounds');
     ok(m.stalled === 0, name + ': no run stalls'); ok(kind === 'rush' ? m.won <= 60 : (m.won >= 10 && m.won <= 95), name + (kind === 'rush' ? ': rushing the captain is not the way to win (' : ': winnable and losable (') + m.won + '%)');

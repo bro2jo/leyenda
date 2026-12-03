@@ -128,9 +128,13 @@ var IC={
   road:'<path d="M9 3L5 21M15 3l4 18M12 5v2M12 11v2M12 17v2"/>',
   note:'<path d="M9 18V6l10-2v12"/><circle cx="6.500" cy="18" r="2.500"/><circle cx="16.500" cy="16" r="2.500"/>',
   speaker:'<path d="M4 10v4h3l5 4V6L7 10zM16 9.500a3.500 3.500 0 010 5M18.500 7a7 7 0 010 10"/>',
-  moon:'<path d="M19 14.500A8 8 0 019.500 5 7 7 0 1019 14.500z"/>'
+  moon:'<path d="M19 14.500A8 8 0 019.500 5 7 7 0 1019 14.500z"/>',
+  help:'<circle cx="12" cy="12" r="9"/><path d="M9.300 9.300a2.800 2.800 0 115.100 1.600c-.900 1.100-2.400 1.500-2.400 3.100M12 17.300v.100"/>'
 };
-var FXI={throw:'throw',guard:'shield',block:'shield',held:'breath',wound:'drop',stance:'pillar',risen:'star',again:'arrowR',cover:'tree',tend:'heart',pinned:'pin',marked:'target',open:'crack',tough:'square',barbed:'barb',banner:'flag',rallied:'flag',enraged:'flame',temper:'flame',holds:'hourglass',flurry:'bars',far:'dots',down:'arrowD',broken:'x',edge:'arrowU',halved:'half',pushed:'arrowL'};
+var FXI={throw:'throw',guard:'shield',block:'shield',held:'breath',wound:'drop',stance:'pillar',risen:'star',again:'arrowR',cover:'tree',tend:'heart',pinned:'pin',marked:'target',open:'crack',tough:'square',barbed:'barb',banner:'flag',rallied:'flag',enraged:'flame',temper:'flame',holds:'hourglass',flurry:'bars',far:'dots',down:'arrowD',broken:'x',edge:'arrowU',halved:'half',pushed:'arrowL',life:'flag'};
+/* an effect's word in How it plays (sheet below): the same word, by the id its chip carries */
+var FXG={guard:'guard',held:'held',wound:'wound',tend:'tend',risen:'risen',throw:'far',far:'far',cover:'cover',pinned:'pinned',marked:'marked',open:'open',tough:'tough',barbed:'barbed',banner:'rally',rallied:'rally',enraged:'enrage',temper:'enrage',holds:'holds',flurry:'flurry',block:'block',down:'behind',broken:'ahead',edge:'ahead',life:'life'};
+function more(e){var g=!e.own&&FXG[e.id];return g?' <button type="button" class="linkbtn glink" data-gloss="'+g+'">'+svg('help')+'How it plays</button>':''}
 var TREEI={blade:'sword',foot:'shield',cast:'cast',breath:'breath',bind:'heart',eye:'eye'};
 var FXORDER=['wound','throw','pinned','marked','open','enraged','rallied','banner','tough','barbed','held','stance','risen','again','tend','flurry','holds','temper','cover'];
 function svg(name,cls){return '<svg class="ic'+(cls?' '+cls:'')+'" viewBox="0 0 24 24" aria-hidden="true">'+(IC[name]||IC.square)+'</svg>'}
@@ -139,11 +143,12 @@ function fxChips(list,side){return '<div class="fxs">'+list.map(function(e,i){re
 function bar(v,m,c){return '<div class="bar '+(c||'')+'"><i style="width:'+Math.max(0,100*v/m)+'%"></i></div>'}
 function pips(n,max,c){var h='';for(var i=0;i<max;i++)h+='<span class="pip '+(c||'')+(i<n?' on':'')+'"></span>';return h}
 function logBox(l){return '<div class="log" aria-live="polite">'+l.slice(-5).map(function(x){return '<div class="'+(x[1]||'')+'">'+x[0]+'</div>'}).join('')+'</div>'}
-function chipRow(c){return c.length?'<div class="chips">'+c.map(function(x){return '<span class="chip '+x[1]+'">'+x[0]+'</span>'}).join('')+'</div>':''}
+/* a chip that names a rule opens it in How it plays */
+function chipRow(c){return c.length?'<div class="chips">'+c.map(function(x){return x[2]?'<button type="button" class="chip '+x[1]+'" data-gloss="'+x[2]+'">'+x[0]+svg('help')+'</button>':'<span class="chip '+x[1]+'">'+x[0]+'</span>'}).join('')+'</div>':''}
 function cardHTML(id,o){o=o||{};var c=C[id],tag=o.tag||'div',pr=o.price?'<span class="price num">'+svg('coin')+c.p+'</span>':'';
   return '<'+tag+' class="card t-'+c.t+' k-'+c.k.toLowerCase()+' '+(o.cls||'')+'"'+(tag==='button'?' type="button"':'')+(o.attrs||'')+'>'+(c.dead?'':'<span class="cost num">'+c.c+'</span>')+
     '<span class="gem">'+svg(c.dead?'drop':TREEI[c.t])+'</span>'+(has(AS.art,c.art)?'<span class="art"><img src="'+A+c.art+'.webp" alt="" draggable="false">'+pr+'</span>':'<span class="art ph"><span>'+(c.dead?'wound':'art to make')+'</span>'+pr+'</span>')+
-    '<b>'+c.n+'</b><span class="rk">'+(c.r?c.r+' · ':'')+(c.lent?'lent · ':'')+c.k+' · '+TREE[c.t]+'</span><small>'+LH.cardText(id,o.K)+'</small></'+tag+'>'}
+    '<b>'+c.n+'</b><span class="rk">'+(c.r?c.r+' · ':'')+(c.lent&&c.r!=='risen'?'lent · ':'')+c.k+'<span class="tr"> · '+TREE[c.t]+'</span></span><small>'+LH.cardText(id,o.K)+'</small></'+tag+'>'}
 function floatAt(layer,x,y,text,cls){
   if(FAST||!layer)return;var el=document.createElement('span');el.className='float '+(cls||'');el.textContent=text;el.style.left=x+'%';el.style.top=y+'%';layer.appendChild(el);
   if(REDUCED||!el.animate){setTimeout(function(){el.remove()},700);return}
@@ -157,7 +162,7 @@ function decorate(){var l=root.querySelectorAll('.act[data-a]:not(.deco)');for(v
 if(window.MutationObserver)new MutationObserver(decorate).observe(root,{childList:true,subtree:true});
 
 /* ---------- screens ---------- */
-root.innerHTML='<div class="scr map" id="scr-map"><div class="scr-top"><b id="m-name"></b><span class="num" id="m-top"></span></div>'+
+root.innerHTML='<div class="scr map" id="scr-map"><div class="scr-top"><b id="m-name"></b><button type="button" class="helpq" data-gloss="turn" aria-label="How it plays">?</button><span class="num" id="m-top"></span></div>'+
   '<div class="boardwrap"><div class="board" id="m-board"></div><div class="terr" id="m-terr"></div><div class="units" id="m-units"></div><div class="fxl" id="m-fx"></div></div><div class="scr" id="m-rest"></div></div>'+
   '<div class="scr camp" id="scr-camp" hidden></div><div class="scr clash" id="scr-clash" hidden></div>'+
   '<div class="foot"><button type="button" class="tgl" data-toggle="music"></button><button type="button" class="tgl" data-toggle="sound"></button></div><div class="banner" id="banner" hidden></div>';
@@ -175,7 +180,7 @@ function unitInfo(u){
   else if(u.side===0)h='<b>'+u.n+'</b> · '+TREE[u.t]+' · '+u.hp+' of '+u.max+' HP · '+(u.moved?'has moved':'moves '+u.mov)+' · hand of '+(u.hn+u.st.drawUp)+(u.rng>1?' · reaches 2':'');
   else{an=u.ans[u.ai%u.ans.length];h='<b>'+u.n+'</b> · '+TREE[u.t]+' · '+u.hp+' of '+u.max+' HP · moves '+u.mov+(u.rng>1?' · reaches 2':'')+' · strikes for '+(u.atk+(LH.rallied(G,u)?T.rally:0)+(LH.enraged(u)?u.enrage:0))+' on his turn. Fought now, he '+LH.ansText({b:an.b,d:an.d+(LH.rallied(G,u)?T.rally:0)+(LH.enraged(u)?u.enrage:0),n:an.n})+'.'}
   h='<span>'+h+'</span>';
-  if(fx.length){h+=fxChips(fx,'m');if(UI.fx!==null&&fx[UI.fx])h+='<span class="fxtext"><b>'+fx[UI.fx].label+'.</b> '+fx[UI.fx].text+'</span>';else h+='<span class="fxtext dimm">Tap an effect to read it.</span>'}
+  if(fx.length){h+=fxChips(fx,'m');if(UI.fx!==null&&fx[UI.fx])h+='<span class="fxtext"><b>'+fx[UI.fx].label+'.</b> '+fx[UI.fx].text+more(fx[UI.fx])+'</span>';else h+='<span class="fxtext dimm">Tap an effect to read it.</span>'}
   return h;
 }
 var boardKey='',unitEls={};
@@ -231,7 +236,8 @@ function renderMap(acting){
     t.classList.toggle('ask',!!UI.tile&&UI.tile[0]===x&&UI.tile[1]===y);
     t.setAttribute('aria-label',u?u.n+', '+u.hp+' of '+u.max:LH.ground(G,x,y).n)}
   syncUnits(acting);
-  h='<div class="legend tri"><span class="trio" title="Footing beats Blade, Blade beats Cast, Cast beats Footing"><span class="tg foot">'+svg('shield')+'Footing</span>'+svg('arrowR')+'<span class="tg blade">'+svg('sword')+'Blade</span>'+svg('arrowR')+'<span class="tg cast">'+svg('cast')+'Cast</span>'+svg('arrowR')+'<span class="tg foot">'+svg('shield')+'</span></span><button class="linkbtn" type="button" data-a="dz" aria-pressed="'+!!UI.danger+'">'+svg('eye')+'<span>'+(UI.danger?'Hide their reach':'Show their reach')+'</span></button></div>';
+  /* the triangle is a button: it opens How it plays at the triangle (the ? by the map's name opens it at a turn) */
+  h='<div class="legend tri"><button class="trio" type="button" data-gloss="tri" aria-label="Footing beats Blade, Blade beats Cast, Cast beats Footing. How it plays"><span class="tg foot">'+svg('shield')+'Footing</span>'+svg('arrowR')+'<span class="tg blade">'+svg('sword')+'Blade</span>'+svg('arrowR')+'<span class="tg cast">'+svg('cast')+'Cast</span>'+svg('arrowR')+'<span class="tg foot">'+svg('shield')+'</span>'+svg('help','q')+'</button><button class="linkbtn" type="button" data-a="dz" aria-pressed="'+!!UI.danger+'">'+svg('eye')+'<span>'+(UI.danger?'Hide their reach':'Show their reach')+'</span></button></div>';
   if(G.over&&!G.over.win&&(UI.ended||!busy)){
     if(!UI.ended){UI.ended=true;sfx(G.over.done?'run_won':'run_lost')}
     h+=logBox(G.log)+'<div class="end"><b>'+G.over.t+'</b><span>'+G.over.s+'</span><span class="renown">Renown <b class="num">'+G.run.renown+'</b> · best <span class="num">'+best(G.run.renown)+'</span></span><span class="legend">Spoils kept, 6 for each battle won, 1 for each turn under '+T.par+' in a battle won, 2 for each friend standing at the end, and a little for health.</span><button class="act primary wide" type="button" data-a="again"><b>A new run</b><small>From the first crossing</small></button></div>';
@@ -249,6 +255,8 @@ function renderMap(acting){
     h+='<div class="acts"><button class="act" type="button" data-a="wait"'+(can&&!s.attacked?'':' disabled')+'><b>Hold here</b><small>4 guard, and done</small></button><button class="act primary" type="button" data-a="end"'+(busy?' disabled':'')+'><b>End the turn</b><small>'+(left?left+' of yours can still act':'They move')+'</small></button></div>';
   }
   $rest.innerHTML=h;
+  /* back from a forecast (or the clash it opened), the box starts from its top again: the orders and the rule first */
+  if(!UI.fc&&$rest._fc)$rest.scrollTop=0;$rest._fc=!!UI.fc;
   /* the forecast sits right above Engage and Hold on a short screen, never under them; its top never above the box's */
   if(UI.fc)requestAnimationFrame(function(){var pn=$rest.querySelector('.panel'),ac=$rest.querySelector('.acts');if(!pn||!ac)return;
     var R=$rest.getBoundingClientRect(),P=pn.getBoundingClientRect(),A=ac.getBoundingClientRect(),by=Math.min(P.bottom-A.top+8,P.top-R.top);if(by>0)$rest.scrollTop+=by});
@@ -261,7 +269,7 @@ function tapTile(x,y){
   if(busy||G.over||G.clash||G.phase!=='player')return;
   var u=LH.at(G,x,y),s=UI.sel,was=UI.tile;UI.fx=null;UI.tile=null;
   if(UI.fc){UI.fc=null}
-  if(u&&u.side===0&&s&&s.tend&&LH.tendTargets(G,s).indexOf(u)>=0){var r=LH.tend(G,s,u),p=tileXY(u.x,u.y);UI.sel=null;UI.look=null;renderMap();floatAt($mfx,p[0],p[1],'+'+r.heal,'heal');if(r.wound)floatAt($mfx,p[0],p[1]-7,'Wound set aside','heal');sfx('heal');return}
+  if(u&&u.side===0&&s&&s.tend&&LH.tendTargets(G,s).indexOf(u)>=0){var r=LH.tend(G,s,u),p=tileXY(u.x,u.y);UI.sel=null;UI.look=null;renderMap();if(r.heal)floatAt($mfx,p[0],p[1],'+'+r.heal,'heal');if(r.wound)floatAt($mfx,p[0],p[1]-7,'Wound set aside','heal');sfx('heal');return}
   if(u&&u.side===0){UI.look=null;UI.sel=LH.canAct(u)?(s===u?null:u):null;if(!UI.sel&&!LH.canAct(u))UI.look=u;sfx('unit_select');return renderMap()}
   if(u){if(s&&LH.targets(G,s).indexOf(u)>=0){UI.fc={a:s,d:u};UI.look=null;sfx('forecast_open')}else{UI.look=UI.look===u?null:u;UI.sel=null;sfx('ui_tap')}return renderMap()}
   var pth=s?LH.path(G,s,x,y):[];
@@ -302,6 +310,26 @@ async function curtain(kind,title,sub,swap){
   await anim($banner,[{clipPath:'inset(0 0 0 0)'},{clipPath:'inset(0 0 0 100%)'}],300,{easing:ease,fill:'forwards'});
   $banner.hidden=true;still($banner);$banner.className='banner';lock(was);
 }
+/* ---------- How it plays: every word the screen uses, from the rules' own text (LH.gloss), over whatever is showing ---------- */
+var $gloss=document.createElement('div');$gloss.className='gloss';$gloss.id='gloss';$gloss.hidden=true;$gloss.setAttribute('role','dialog');$gloss.setAttribute('aria-modal','true');$gloss.setAttribute('aria-labelledby','gl-h');root.appendChild($gloss);
+var glossFrom=null;
+function triArt(){return '<div class="gl-tri" aria-hidden="true">'+[['foot','shield','Footing'],['blade','sword','Blade'],['cast','cast','Cast']].map(function(t){return '<span class="tg '+t[0]+'">'+svg(t[1])+t[2]+'</span>'}).join(svg('arrowR'))+svg('arrowR')+'<span class="tg foot">'+svg('shield')+'</span></div>'}
+function gloss(id,from){
+  if(!$gloss.hidden&&$gloss.firstChild)return glossAt(id);
+  var S=LH.gloss(),h='<div class="gl-head"><div class="gl-top"><b id="gl-h">How it plays</b><button type="button" class="gl-back" data-gloss-close>'+svg('arrowL')+'Back</button></div>'+
+    '<nav class="gl-nav" aria-label="Sections">'+S.map(function(s){return '<button type="button" data-gloss="'+s.id+'">'+s.h+'</button>'}).join('')+'</nav></div><div class="gl-body">';
+  S.forEach(function(s){h+='<section class="gl-sec" id="gl-'+s.id+'"><h3>'+s.h+'</h3>'+(s.id==='tri'?triArt():'')+(s.p?'<p>'+s.p+'</p>':'')+'<dl>'+s.items.map(function(x){return '<div class="gl-i" id="gl-'+x.id+'"><dt>'+x.n+'</dt><dd>'+x.t+'</dd></div>'}).join('')+'</dl></section>'});
+  if(!glossFrom)glossFrom=from||document.activeElement;
+  $gloss.innerHTML=h+'</div>';$gloss.hidden=false;$gloss.scrollTop=0;
+  var cl=$gloss.querySelector('[data-gloss-close]');if(cl)cl.focus({preventScroll:true});
+  glossAt(id);
+}
+/* to a section, or to one word, which is lit for a moment so the eye lands on it */
+function glossAt(id){var at=id&&document.getElementById('gl-'+id),l=$gloss.querySelectorAll('.gl-i.hl');for(var i=0;i<l.length;i++)l[i].classList.remove('hl');
+  if(!at){$gloss.scrollTop=0;return}$gloss.scrollTop=Math.max(0,at.offsetTop-$gloss.querySelector('.gl-head').offsetHeight-8);if(at.classList.contains('gl-i'))at.classList.add('hl')}
+function glossOff(){$gloss.hidden=true;$gloss.innerHTML='';var f=glossFrom;glossFrom=null;if(f&&f.focus&&document.contains(f))f.focus({preventScroll:true})}
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!$gloss.hidden)glossOff()});
+
 /* after anything on the map that might have ended the battle */
 function afterMapChange(){
   if(G.over&&G.over.win){
@@ -350,7 +378,7 @@ function figure(u){
 }
 function buildClash(){
   var K=G.clash;
-  $clash.innerHTML='<div class="scr-top"><b>The Clash</b><span id="c-top"></span></div>'+
+  $clash.innerHTML='<div class="scr-top"><b>The Clash</b><button type="button" class="helpq" data-gloss="clash" aria-label="How it plays">?</button><span id="c-top"></span></div>'+
     '<div class="stage g-'+({w:'wood',f:'ford',b:'bridge',d:'road'}[LH.ter(G,K.d.x,K.d.y)]||'grass')+'" id="c-stage"><div class="side me" id="c-me">'+figure(K.a)+'</div><div class="side foe" id="c-foe">'+figure(K.d)+'</div><div class="intent" id="c-intent"></div>'+
     (K.p.lend.length?'<div class="linked">'+K.p.lend.map(function(o){return '<img src="'+A+o.img+'.webp" alt="'+o.n+' is with you">'}).join('')+'</div>':'')+
     '<div class="fxl" id="c-fx"></div></div>'+
@@ -385,7 +413,7 @@ function tell(html,cls){$tell.innerHTML=html?'<div class="'+(cls||'')+'">'+html+
 function defaultTell(){
   var K=G.clash;if(K.phase!=='play')return '';
   if(K.round>1)return '<div>Round '+K.round+'. He strikes '+(T.pressUp*(K.round-1))+' harder and you have '+(T.pressBreath*(K.round-1))+' less breath.</div>';
-  return '<div class="dimm">Tap a card to read it, tap again or drag it up to play. Tap an effect to read it.</div>';
+  return '<div class="dimm">Tap a card to read it, tap again or drag it up to play. Tap an effect to read it, or ? for how it plays.</div>';
 }
 function tellCard(i){
   var K=G.clash,id=K.hand[i],c=C[id],why=LH.playable(G,i);
@@ -531,11 +559,13 @@ function cardKey(e){if(e.key!=='Enter'&&e.key!==' ')return;var el=e.target.close
 /* ---------- buttons ---------- */
 function newRun(){runId++;G=LH.newRun({rounds:prefs.rounds,level:prefs.level,seed:window.LH_SEED,deck:prefs.deck==='all'?LH.BASE_DECK.concat(LH.POOL):undefined});UI={sel:null,fc:null,look:null,danger:UI.danger,card:-1,fx:null,buy:null,leave:false,ended:false};show('map');renderMap()}
 root.addEventListener('click',function(e){
+  var gl=e.target.closest('[data-gloss]');if(gl){sfx('ui_tap');return gloss(gl.getAttribute('data-gloss'),gl)}
+  if(e.target.closest('[data-gloss-close]')){sfx('ui_tap');return glossOff()}
   if($piles&&!$piles.hidden&&e.target.closest('#c-piles')){$piles.hidden=true;return}
   var f=e.target.closest('[data-fx]');
   if(f){var kv=f.getAttribute('data-fx').split(':'),i=+kv[1];sfx('ui_tap');
     if(kv[0]==='m'){UI.fx=UI.fx===i?null:i;return renderMap()}
-    if(G.clash){var list=LH.clashEffects(G)[kv[0]].filter(function(x){return x.id!=='block'});if(list[i]){UI.card=-1;for(var k=0;k<$hand.children.length;k++)$hand.children[k].classList.remove('sel');tell('<b>'+list[i].label+'.</b> '+list[i].text)}}return}
+    if(G.clash){var list=LH.clashEffects(G)[kv[0]].filter(function(x){return x.id!=='block'});if(list[i]){UI.card=-1;for(var k=0;k<$hand.children.length;k++)$hand.children[k].classList.remove('sel');tell('<b>'+list[i].label+'.</b> '+list[i].text+more(list[i]))}}return}
   var bu=e.target.closest('[data-buy]');if(bu&&!busy&&LH.inCamp(G)){UI.buy=UI.buy===bu.getAttribute('data-buy')?null:bu.getAttribute('data-buy');UI.leave=false;sfx('card_lift');return renderCamp()}
   var lv=e.target.closest('[data-leave]');if(lv&&!lv.disabled&&UI.leave&&LH.inCamp(G)){var h0=G.run.spoils;if(LH.campRemove(G,lv.getAttribute('data-leave')))sfx('camp_leave');UI.leave=false;renderCamp();return spent(h0-G.run.spoils)}
   var t=e.target.closest('[data-x]');if(t)return tapTile(+t.getAttribute('data-x'),+t.getAttribute('data-y'));
@@ -580,7 +610,7 @@ document.addEventListener('click',function(e){
   savePrefs();paintPrefs();music()});
 (function(){var l=AS.art.map(function(n){return A+n+'.webp'}).concat(AS.fig.map(function(n){return A+'fig-'+n+'.webp'}),AS.tok.map(function(n){return A+'tok-'+n+'.webp'}));window.__pre=l.map(function(u){var im=new Image();im.src=u;return im})})();
 paintPrefs();lock(false);newRun();
-window.__LH={canBuzz:canBuzz,get buzzed(){return buzzed},LH:LH,get G(){return G},get busy(){return busy},prefs:prefs,curtain:curtain,cardHTML:cardHTML,svg:svg,after:function(){return afterMapChange()},heard:heard,played:played,assets:AS,SFX:SFX,get music(){return {want:musWant,playing:musNow(),started:musStarted}}};
+window.__LH={gloss:gloss,glossOff:glossOff,canBuzz:canBuzz,get buzzed(){return buzzed},LH:LH,get G(){return G},get busy(){return busy},prefs:prefs,curtain:curtain,cardHTML:cardHTML,svg:svg,after:function(){return afterMapChange()},heard:heard,played:played,assets:AS,SFX:SFX,get music(){return {want:musWant,playing:musNow(),started:musStarted}}};
 
 /* ---------- lists the page shows: the deck, the camp's cards, the sounds ---------- */
 var gal=$('gallery');

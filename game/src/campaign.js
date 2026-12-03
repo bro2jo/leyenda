@@ -96,12 +96,20 @@ var BOND1=3,BOND2=8,BONDS={
 function rankOf(picks,id){var n=1;(picks||[]).forEach(function(q){if(q===id)n++});return Math.min(3,n)}
 function grown(deck,picks){return deck.map(function(id){var b=(C[id]&&C[id].base)||id,r=rankOf(picks,b);return r>1&&C[b+'_'+r]?b+'_'+r:b})}
 function levelOf(marks){var n=0;LEVELS.forEach(function(t){if((marks||0)>=t)n++});return n}
+/* the road is a supplement to the missions, never a way round them: its marks (r) count only as far as the next rank the
+   missions' own marks (m) have not reached yet. roadRoom is how many more it can still bring; marksOf what counts. */
+function roadRoom(g){var nx=LEVELS[levelOf(g.m)];return nx?Math.max(0,nx-g.m-(g.r||0)):0}
+function marksOf(g){var nx=LEVELS[levelOf(g.m)];return g.m+Math.min(g.r||0,nx?nx-g.m:0)}
 function growAll(G,grow,bond,kit){grow=grow||{};bond=bond||{};G.u.forEach(function(u){if(u.side!==0)return;
   if(GROW[u.id]&&u.deck&&u.deck.length&&(kit||(grow[u.id]&&grow[u.id].length)))setDeck(G,u,grown(kit?KIT[u.id]:u.deck,grow[u.id]||[]));
   if((bond[u.n]||0)>=BOND1)u.fights=Math.max(u.fights||0,2)})}
 function earnOf(G){return G.earn||(G.earn={marks:{},bond:{}})}
+function roadWon(G){if(!G.over||!(G.over.win||G.over.done)||G.over.paid||!G.rf||G.rf.n!==G.run.n)return;G.over.paid=1;var e=earnOf(G).marks;for(var id in G.rf.ids)e[id]=(e[id]||0)+1}
 function bondUp(G,K){if(K.a!==G.u[0])return;(K.p.lend||[]).forEach(function(o){if(!BONDS[o.n])return;var e=earnOf(G).bond;e[o.n]=(e[o.n]||0)+1;if(((CP.bond||{})[o.n]||0)>=BOND2)K.block+=2})}
-function markUp(G,K){var a=K.a,e=earnOf(G).marks;if(GROW[a.id])e[a.id]=(e[a.id]||0)+1+(K.d.hp<=0?1:0);
+/* on the road a fighter earns by the battle won, one mark for each he fought in, not by the fight */
+function markUp(G,K){var a=K.a,e=earnOf(G).marks;
+  if(!G.ms){if(GROW[a.id]){var f=G.rf&&G.rf.n===G.run.n?G.rf:(G.rf={n:G.run.n,ids:{}});f.ids[a.id]=1}roadWon(G);return}
+  if(GROW[a.id])e[a.id]=(e[a.id]||0)+1+(K.d.hp<=0?1:0);
   if(G.cs&&G.cs.tally){var t=G.cs.tally[a.n]||(G.cs.tally[a.n]={f:0,d:0,k:0});t.f++;t.d+=K.dealt||0;if(K.d.hp<=0)t.k++}}
 
 /* ---------- something on the map besides foes: a thing to reach. What it gives is a card, a breath of luck, or a moment's rest. ---------- */
@@ -133,30 +141,30 @@ var FD={
   Z:{n:'',key:'zz',t:'foot',hp:1,mov:0,rng:0,atk:0,boss:1,ans:[{b:0,d:0}]},   /* never seen: the engine wants a captain on every board */
   wend:{n:'The Wend',key:'wend',t:'cast',hp:90,mov:0,rng:1,atk:1,ordeal:1,ans:[{b:0,d:6},{b:0,d:8}]},
   hall1:{n:'The Length of the Hall',key:'hall',t:'foot',hp:20,mov:0,rng:1,atk:1,ordeal:1,ans:[{b:0,d:6},{b:0,d:8}]},
-  hall2:{n:'Without the Stick',key:'hall',bare:1,t:'foot',hp:26,mov:0,rng:1,atk:1,ordeal:1,ans:[{b:0,d:8},{b:0,d:10}]},
-  doorman:{n:'Third Man',key:'greycloak',t:'blade',hp:34,mov:0,rng:1,atk:5,tough:1,ans:[{b:4,d:7},{b:0,d:9}]},   /* his shoulder in the gap: the wicket shuts when he is put back out */
+  hall2:{n:'Without the Stick',key:'hall',bare:1,t:'foot',hp:24,mov:0,rng:1,atk:1,ordeal:1,ans:[{b:0,d:8},{b:0,d:10}]},
+  doorman:{n:'Third Man',key:'greycloak',t:'blade',hp:28,mov:0,rng:1,atk:5,tough:1,ans:[{b:4,d:7},{b:0,d:9}]},   /* his shoulder in the gap: the wicket shuts when he is put back out */
   seeker:{n:'Grey Cloak',key:'greycloak',t:'blade',hp:20,mov:0,rng:0,atk:1,scripted:1,ans:[{b:0,d:1}]},
   question:{n:'The Question',key:'question',t:'foot',hp:25,mov:0,rng:1,atk:1,ordeal:1,ans:[{b:0,d:10},{b:4,d:12}]},
   sliver:{n:'The Black Glass',key:'sliver',t:'foot',hp:30,mov:0,rng:1,atk:1,ordeal:1,tough:99,fixed:1,ans:[{b:0,d:14},{b:0,d:19},{b:0,d:25}]},   /* the cold climbs: its order is the scene's */
-  spar:{n:'Hollis',key:'hollis-foe',t:'blade',hp:46,mov:0,rng:1,atk:8,proper:1,ans:[{b:6,d:12},{b:0,d:16},{b:9,d:11}]},
-  guest:{n:"Confessor's Man",key:'guest',t:'blade',hp:18,mov:2,rng:1,atk:5,ans:[{b:3,d:7},{b:0,d:9}]},
-  bigman:{n:'Big Man',key:'guest',t:'blade',hp:40,mov:2,rng:1,atk:11,tough:1,ans:[{b:5,d:14},{b:0,d:18}]},
-  last:{n:'The Last Hundred',key:'steps',t:'foot',hp:22,mov:0,rng:1,atk:1,ordeal:1,ans:[{b:0,d:13},{b:0,d:15}]},
-  reach:{n:'The Long Reach',key:'steps',t:'foot',hp:28,mov:0,rng:1,atk:1,ordeal:1,ans:[{b:0,d:15},{b:0,d:17}]},
-  elbow:{n:'The Elbow',key:'steps',t:'foot',hp:24,mov:0,rng:1,atk:1,ordeal:1,ans:[{b:4,d:16},{b:0,d:18}]},
-  shins:{n:'The Shins',key:'steps',t:'foot',hp:20,mov:0,rng:1,atk:1,ordeal:1,ans:[{b:0,d:14},{b:0,d:15}]},
+  spar:{n:'Hollis',key:'hollis-foe',t:'blade',hp:46,mov:0,rng:1,atk:6,proper:1,ans:[{b:6,d:11},{b:0,d:15},{b:9,d:10}]},
+  guest:{n:"Confessor's Man",key:'guest',t:'blade',hp:18,mov:2,rng:1,atk:5,ans:[{b:3,d:6},{b:0,d:8}]},
+  bigman:{n:'Big Man',key:'guest',t:'blade',hp:40,mov:2,rng:1,atk:11,tough:1,ans:[{b:5,d:11},{b:0,d:14}]},
+  last:{n:'The Last Hundred',key:'steps',t:'foot',hp:16,mov:0,rng:1,atk:1,ordeal:1,ans:[{b:0,d:11},{b:0,d:13}]},
+  reach:{n:'The Long Reach',key:'steps',t:'foot',hp:22,mov:0,rng:1,atk:1,ordeal:1,ans:[{b:0,d:13},{b:0,d:15}]},
+  elbow:{n:'The Elbow',key:'steps',t:'foot',hp:18,mov:0,rng:1,atk:1,ordeal:1,ans:[{b:4,d:14},{b:0,d:16}]},
+  shins:{n:'The Shins',key:'steps',t:'foot',hp:14,mov:0,rng:1,atk:1,ordeal:1,ans:[{b:0,d:12},{b:0,d:13}]},
   /* for the fights told larger than the page tells them */
-  pike:{n:'Levy Pike',key:'pikeman',t:'foot',hp:20,mov:2,rng:1,atk:6,ans:[{b:5,d:8},{b:0,d:11}]},
-  pitch:{n:'Boy with a Pitchfork',key:'pitchfork',t:'cast',hp:16,mov:2,rng:2,atk:6,ans:[{b:0,d:7},{b:0,d:9}]},          /* reaches two tiles; Cast, so Hollis is his answer */
-  horn:{n:'Boy with the Horn',key:'hornboy',t:'foot',hp:16,mov:2,rng:1,atk:4,rally:1,ans:[{b:3,d:5},{b:4,d:4}]},      /* while he stands, the others strike harder */
+  pike:{n:'Levy Pike',key:'pikeman',t:'foot',hp:20,mov:2,rng:1,atk:5,ans:[{b:5,d:6},{b:0,d:9}]},
+  pitch:{n:'Boy with a Pitchfork',key:'pitchfork',t:'cast',hp:16,mov:2,rng:2,atk:5,ans:[{b:0,d:5},{b:0,d:7}]},          /* reaches two tiles; Cast, so Hollis is his answer */
+  horn:{n:'Boy with the Horn',key:'hornboy',t:'foot',hp:16,mov:2,rng:1,atk:4,rally:1,ans:[{b:3,d:3},{b:4,d:2}]},      /* while he stands, the others strike harder */
   lymer:{n:'Lymer',key:'lymer',t:'cast',hp:18,mov:4,rng:1,atk:7,ans:[{b:0,d:4,n:2},{b:0,d:3,n:3}]},                 /* the grey cloaks' hound: quick, and it bites more than once */
-  lister:{n:'Grey Cloak with the List',key:'greycloak',t:'blade',hp:28,mov:2,rng:1,atk:8,rally:1,ans:[{b:4,d:9},{b:0,d:11}]},
-  darkmail:{n:'Dark Coat in Mail',key:'darkcoat',t:'foot',hp:34,mov:3,rng:1,atk:10,tough:2,ans:[{b:5,d:10},{b:0,d:13}]},
-  darklead:{n:'First Rider',key:'darkcoat',t:'blade',hp:34,mov:4,rng:1,atk:11,rally:1,enrage:3,ans:[{b:0,d:12},{b:6,d:10}]},
-  sergeant:{n:'Levy Sergeant',key:'sergeant',t:'blade',hp:38,mov:2,rng:1,atk:9,enrage:3,ans:[{b:6,d:11},{b:0,d:14}]},
-  cloak:{n:'Grey Cloak',key:'greycloak',t:'blade',hp:34,mov:3,rng:1,atk:11,ans:[{b:0,d:13},{b:5,d:11}]},
-  darkcoat:{n:'Dark Coat',key:'darkcoat',t:'blade',hp:32,mov:4,rng:1,atk:11,ans:[{b:0,d:8,n:2},{b:0,d:6,n:3}]},
-  ysra:{n:'Ysra Tal',key:'ysra-tal',t:'blade',hp:72,mov:3,rng:1,atk:13,proper:1,ans:[{b:0,d:7,n:3},{b:8,d:18},{b:0,d:22}]},
+  lister:{n:'Grey Cloak with the List',key:'greycloak',t:'blade',hp:28,mov:2,rng:1,atk:7,rally:1,ans:[{b:4,d:9},{b:0,d:11}]},
+  darkmail:{n:'Dark Coat in Mail',key:'darkcoat',t:'foot',hp:30,mov:3,rng:1,atk:8,tough:2,ans:[{b:5,d:8},{b:0,d:11}]},
+  darklead:{n:'First Rider',key:'darkcoat',t:'blade',hp:30,mov:4,rng:1,atk:9,rally:1,enrage:3,ans:[{b:0,d:10},{b:6,d:8}]},
+  sergeant:{n:'Levy Sergeant',key:'sergeant',t:'blade',hp:34,mov:2,rng:1,atk:7,enrage:3,ans:[{b:6,d:9},{b:0,d:12}]},
+  cloak:{n:'Grey Cloak',key:'greycloak',t:'blade',hp:34,mov:3,rng:1,atk:8,ans:[{b:0,d:11},{b:5,d:9}]},
+  darkcoat:{n:'Dark Coat',key:'darkcoat',t:'blade',hp:26,mov:4,rng:1,atk:9,ans:[{b:0,d:6,n:2},{b:0,d:5,n:3}]},
+  ysra:{n:'Ysra Tal',key:'ysra-tal',t:'blade',hp:62,mov:3,rng:1,atk:11,proper:1,ans:[{b:0,d:6,n:3},{b:8,d:15},{b:0,d:19}]},
   walker:{n:'Walker',key:'walker',t:'foot',hp:22,mov:1,rng:1,atk:7,barbed:1,ans:[{b:0,d:12},{b:0,d:15}]}
 };
 FOES.Z=FD.Z;
@@ -197,11 +205,20 @@ var TIPS={
   combo:['A combo','Some cards want something first: block already up, a foe laid Open, a blow already struck. Played then, they land harder. The card says what it wants.']
 };
 function tip(G,id){if(G.cs&&G.cs.tips&&TIPS[id]&&G.cs.tips.indexOf(id)<0)G.cs.tips.push(id)}
+/* How it plays, with the campaign's own words after the game's */
+var glossG=LH.gloss;LH.gloss=function(){function Y(id,n,t){return {id:id,n:n,t:t}}return glossG().concat([{id:'cp',h:'The campaign',items:[
+  Y('stars','Stars','A mission gives a star for each thing on its list, up to three. Only the best telling of each counts, and they are spent at the fire.'),
+  Y('marks','Marks and ranks','Hollis, Ash and Wren earn a mark for each fight they take in a mission, and one more for a foe sent off. A rank comes at '+LEVELS.join(', ')+' marks: it raises every copy of one card, for good.'),
+  Y('roadmarks','Marks on the road','One mark for each battle won, to each of them who fought in it. The road takes them as far as their next rank and no further: the ranks beyond come from the missions.'),
+  Y('fire','The fire and the pack','Stars buy cards at the fire. The pack goes into the fights told larger than the page; the page\'s own scenes keep the page\'s deck.'),
+  Y('find','Found on the ground','A ◆ on the board is something to pick up: whoever steps onto it takes it.'),
+  Y('bond','Bonds','Darrow\'s fights beside a friend bring a bond: that friend\'s lent card comes already risen. A second bond adds 2 block when Darrow fights beside them.')]}])};
 function tipsFor(G,K){
   var d=K.d;if(K.canBreak)tip(G,'brk');if(K.p&&K.p.lend&&K.p.lend.length){tip(G,'lent');if(K.hand.some(function(c){return C[c]&&C[c].r==='risen'}))tip(G,'rise')}if(K.p&&K.p.far)tip(G,'far');if(K.p&&K.p.wood)tip(G,'cover');
   if(d.ordeal)tip(G,'ordeal');else{if(d.tough)tip(G,'tough');if(d.ans.some(function(x){return x.n>1}))tip(G,'flurry');if(d.rally)tip(G,'rally');if(d.enrage)tip(G,'enrage')}
 }
-function hint(G,t){G.cs.hint=t||''}
+/* hot: the rule matters now, and the screen opens it in full rather than folding it to a line */
+function hint(G,t,hot){G.cs.hint=t||'';G.cs.hot=!!hot}
 /* a pile set by hand: these ids are drawn first, in this order; the rest of the deck is shuffled under them */
 function stack(G,u,ids){var rest=u.deck.slice(),rn=lcg(G.seed^0x5bd1);ids.forEach(function(id){var j=rest.indexOf(id);if(j>=0)rest.splice(j,1)});u.dk={draw:shuffle(rest,rn).concat(ids.slice().reverse()),disc:[],gone:[]}}
 /* one step toward a tile, round the walls and round whoever stands in the way; false when there is no way */
@@ -290,7 +307,7 @@ LH.cardText=function(id,K){if(CT[id])return CT[id];var c=C[id],cb=c&&!c.combo&&C
   if(cb&&K&&K.hand&&eff(K,id)!==id)s=O.cardText(id+'_c',K)+' <em>Combo.</em>';else s=O.cardText(id,K)+(cb?' '+cb.text:'');
   return CUR&&CUR.ms?say(CUR,s):s};
 LH.playable=function(G,i){return say(G,O.playable(G,i))};
-LH.preview=function(G,a,d){var p=O.preview(G,a,d);if(G.ms){p.txt=say(G,p.txt);p.chips=p.chips.map(function(c){return [say(G,c[0]),c[1]]})}return p};
+LH.preview=function(G,a,d){var p=O.preview(G,a,d);if(G.ms){p.txt=say(G,p.txt);p.chips=p.chips.map(function(c){return [say(G,c[0]),c[1],c[2]]})}return p};
 function sayFx(G,l){return l.map(function(e){e.label=say(G,e.label);e.text=say(G,e.text);return e})}
 /* ---------- the ground of each place: what each letter of its map is there. [kind, name, what it does (the engine's words if none)] ---------- */
 var NO='No way through.',SLOW='Slow going: two steps to enter.';
@@ -310,10 +327,10 @@ LH.ground=function(G,x,y){var g=O.ground(G,x,y);if(!G.ms)return g;var M=MS[G.ms]
   var lb=LH.labels(G).filter(function(l){return l[0]===x&&l[1]===y})[0];if(lb&&lb[3])g={k:g.k,n:lb[3],t:lb[4]||g.t};return g};
 /* a caption on a tile that has a name: [x, y, caption, its name in full, what it is] */
 LH.labels=function(G){if(!G.ms)return [];var M=MS[G.ms],l=typeof M.labels==='function'?M.labels(G,G.cs,api):(M.labels||[]);return (G.cs.top&&M.world)?[]:l};
-LH.effects=function(G,u){if(u.side===2)return [];var l=O.effects(G,u);return G.ms?sayFx(G,l):l};
+LH.effects=function(G,u){if(u.side===2)return [];var l=O.effects(G,u);return G.ms?sayFx(G,l.filter(function(e){return e.id!=='life'})):l};   /* a mission is not a run */
 /* a mission's own state, shown where a hand is played: [side a|d, icon, label, what it means, tone, number] */
 LH.clashEffects=function(G){var f=O.clashEffects(G);if(G.ms){f.a=sayFx(G,f.a);f.d=sayFx(G,f.d);var M=MS[G.ms];
-  if(M.chips)M.chips(G,G.cs,api).forEach(function(c){f[c[0]].unshift({id:c[1],label:c[2],text:c[3],tone:c[4]||'plain',n:c[5]===undefined?null:c[5]})})}return f};
+  if(M.chips)M.chips(G,G.cs,api).forEach(function(c){f[c[0]].unshift({id:c[1],label:c[2],text:c[3],tone:c[4]||'plain',n:c[5]===undefined?null:c[5],own:1})})}return f};   /* own: the mission's word, not one How it plays tells */
 
 /* ---------- winning and losing: the mission's own ---------- */
 function ev(G,name,a,b){var M=MS[G.ms];if(M.on&&M.on[name])return M.on[name](G,G.cs,api,a,b)}
@@ -366,6 +383,7 @@ LH.endTurn=function(G){
 };
 LH.enemyStep=function(G){
   var e=O.enemyStep(G);
+  if(e&&!G.ms&&CP.road)roadWon(G);   /* a captain put down by a guard that held */
   if(e&&G.ms){if(e.k!=='turn'&&e.target)ev(G,'struck',e);if(e.k==='turn'){G.u.forEach(function(u){if(u._r!==undefined){u.rng=u._r;delete u._r}});if(!G.over)ev(G,'turn',G.turn);rest(G)}after(G)}
   return e;
 };
@@ -426,7 +444,7 @@ function shelf(done){var out=[],stars=0;ORDER.forEach(function(id){if(done&&done
 
 /* ---------- what the screen asks ---------- */
 function progress(){try{return JSON.parse(root.localStorage.getItem('lh-campaign')||'{}')}catch(e){return {}}}
-var CP={NOW:NOW,KIT:KIT,COMBO:COMBO,eff:eff,DEEP:DEEP,pending:null,road:null,resumeG:null,grow:{},bond:{},GROW:GROW,LEVELS:LEVELS,BONDS:BONDS,BOND1:BOND1,BOND2:BOND2,rankOf:rankOf,grown:grown,levelOf:levelOf,growAll:growAll,march:march,pack:[],level:0,PACK:PACK,SHOP:SHOP,TIPS:TIPS,GIFT:GIFT,STARGIFT:STARGIFT,shelf:shelf,news:news,profile:profile,habit:habit,MS:MS,ORDER:ORDER,FD:FD,api:api,start:start,say:say,check:check,
+var CP={NOW:NOW,KIT:KIT,COMBO:COMBO,eff:eff,DEEP:DEEP,pending:null,road:null,resumeG:null,grow:{},bond:{},GROW:GROW,LEVELS:LEVELS,BONDS:BONDS,BOND1:BOND1,BOND2:BOND2,rankOf:rankOf,grown:grown,levelOf:levelOf,roadRoom:roadRoom,marksOf:marksOf,growAll:growAll,march:march,pack:[],level:0,PACK:PACK,SHOP:SHOP,TIPS:TIPS,GIFT:GIFT,STARGIFT:STARGIFT,shelf:shelf,news:news,profile:profile,habit:habit,MS:MS,ORDER:ORDER,FD:FD,api:api,start:start,say:say,check:check,
   add:function(M){MS[M.id]=M;ORDER.push(M.id)},
   mission:function(G){return G&&G.ms?MS[G.ms]:null},
   objective:function(G){var M=MS[G.ms];return typeof M.objective==='function'?M.objective(G,G.cs,api):M.objective},

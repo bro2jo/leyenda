@@ -48,6 +48,19 @@
 .cp-h,.cp-hint{color:var(--ink);font-size:.86rem;border-left:2px solid var(--brass);padding-left:8px}
 .cp-hint{background:rgba(15,18,23,.6);padding:6px 8px;border-radius:0 6px 6px 0;line-height:1.3}
 .cp-quit{justify-self:center;font-size:.8rem;opacity:.7}
+.cp-more{display:none}
+/* a rule that matters now (the mission said so): opened in full and lit, until it stops mattering */
+.cp-obj.hot{border-color:var(--ember);background:linear-gradient(180deg,#3A2417,#22160E);box-shadow:0 0 14px rgba(226,113,59,.2)}
+.cp-obj.hot .cp-h,.cp-hint.hot{border-left-color:var(--ember);color:#FFE6D4}
+.cp-hint.hot{background:rgba(58,36,23,.92)}
+.cp-obj.hot .cp-more,.cp-hint.hot::after{border-color:var(--ember)!important;background:#3A2417!important}
+/* the road: its sheet before the first crossing, and what a crossing paid, in the camp and at the end */
+.cp-brief.hot{border-color:var(--ember);background:linear-gradient(180deg,#2E2016,#1C1610)}
+.cp-brief.hot .cp-lbl{color:#FFC9A8}
+.cp-roadnote{margin:0;font-size:.9rem;line-height:1.35;color:var(--ink);background:var(--plate-hi);border:1px solid var(--rule);border-radius:8px;padding:8px 10px}
+.cp-roadnote b{color:var(--brass-hi);font-weight:700}
+.cp-roadnote .cp-dim{display:block;margin-top:2px}
+.cp-how{margin-top:0}
 #game[data-cp] .end,#game[data-cp] [data-a="again"],#game[data-cp] .unit[data-u="Z"],#game[data-cp]:not([data-co]) .legend.tri .trio{display:none}
 #game[data-cp] .tile[data-mark]::before{content:"";position:absolute;inset:3px;border-radius:6px;z-index:0;pointer-events:none}
 #game[data-cp] .tile[data-mark="go"]::before{box-shadow:inset 0 0 0 2px var(--brass-hi),0 0 12px rgba(235,207,150,.6);animation:breathe 1.5s ease-in-out infinite}
@@ -163,7 +176,7 @@
 .cp-words i{color:var(--faint);font-size:.85em}
 .cp-who .act{margin-top:6px;justify-items:start;text-align:left}
 .cp-up{display:grid;gap:4px;align-content:start}
-.cp-up small{color:var(--dim);font-size:.74rem;line-height:1.25}
+.cp-up small{color:var(--dim);font-size:.76rem;line-height:1.25}
 .cp-upc .card{width:100%}
 .cp-result{display:grid;gap:5px;background:var(--plate-hi);border:1px solid var(--rule);border-radius:8px;padding:9px 10px}
 .cp-result ul{list-style:none;margin:0;padding:0;display:grid;gap:2px;font-size:.9rem}

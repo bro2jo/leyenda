@@ -24,6 +24,8 @@ let fails=0,checks=0;function ok(c,m){checks++;if(!c){fails++;console.log('  FAI
     ok(await p.evaluate(()=>__CP.scr==='title'&&document.documentElement.classList.contains('app')),'it opens on the menu, as the app'+at);
     ok(await still(),'the game is the whole screen and the page does not scroll'+at);
     ok(await p.locator('.cp.on .app-offer .act').count()===1&&await inView(p,'.cp.on .cp-acts .act.primary'),'the menu offers the full screen, and Begin is in reach'+at);
+    ok(await p.evaluate(()=>{var m=99;[].forEach.call(document.querySelectorAll('.cp.on *'),function(e){if(e.childNodes.length&&[].some.call(e.childNodes,function(n){return n.nodeType===3&&n.nodeValue.trim()})&&e.getBoundingClientRect().width)m=Math.min(m,parseFloat(getComputedStyle(e).fontSize))});return m>=11}),'nothing on the menu is smaller than 11px'+at);
+    await p.tap('.cp.on .cp-how [data-gloss]');await p.waitForTimeout(120);ok(await p.evaluate(()=>!document.getElementById('gloss').hidden&&document.getElementById('gloss').scrollTop===0),'the menu opens How it plays from the top'+at);await p.tap('#gloss .gl-back');
     /* a mission's card: Begin without scrolling, however long the card */
     await p.evaluate(()=>{__CP.P.all=1;__CP.intro('c5c')});await p.waitForTimeout(150);
     ok(await inView(p,'.cp.on .cp-card>.cp-acts .act'),'on a mission\'s card Begin and the ways back are in reach without scrolling'+at);
@@ -34,7 +36,13 @@ let fails=0,checks=0;function ok(c,m){checks++;if(!c){fails++;console.log('  FAI
     ok(await inView(p,'#m-rest>.acts .act'),'what he can do is in reach without scrolling'+at);
     ok(await inView(p,'#game>.foot .tgl')&&await inView(p,'#game .cp-quit'),'music, sound and the way out are at the top'+at);
     ok(await p.evaluate(()=>getComputedStyle(document.querySelector('#m-rest .cp-obj .cp-h')).webkitLineClamp==='1'),'the mission\'s rule is folded to a line');
-    await p.tap('#m-rest .cp-obj');ok(await p.evaluate(()=>document.querySelector('#m-rest .cp-obj').classList.contains('open')),'a tap opens it');await p.tap('#m-rest .cp-obj');
+    ok(await p.evaluate(()=>{var o=document.querySelector('#m-rest .cp-obj'),m=o.querySelector('.cp-more');return o.classList.contains('long')&&o.getAttribute('aria-expanded')==='false'&&!!m&&getComputedStyle(m).display!=='none'&&/More/.test(getComputedStyle(m,'::before').content)}),'and says it opens: a More on it'+at);
+    await p.tap('#m-rest .cp-obj');ok(await p.evaluate(()=>{var o=document.querySelector('#m-rest .cp-obj');return o.classList.contains('open')&&o.getAttribute('aria-expanded')==='true'}),'a tap opens it');await p.tap('#m-rest .cp-obj');
+    /* a rule that matters now is said in full, unfolded, until it stops mattering */
+    await p.evaluate(()=>{var S=__LH.G.cs;S.hint='The knee is full. One more Step floods it, and he loses a week. Brace, or end the hand here, and have Maelis tend it: tap her, then him.';S.hot=true;__CP.sweep()});await p.waitForTimeout(80);
+    ok(await p.evaluate(()=>{var o=document.querySelector('#m-rest .cp-obj');return o.classList.contains('open')&&o.classList.contains('hot')&&/tap her, then him\./.test(o.innerText)}),'a rule that matters now is said in full'+at);
+    await p.evaluate(()=>{var S=__LH.G.cs;S.hint='';S.hot=false;__CP.sweep()});await p.waitForTimeout(80);
+    ok(await p.evaluate(()=>!document.querySelector('#m-rest .cp-obj').classList.contains('open')),'and folds again once it does not');
     /* a thumb's worth, and plain words */
     ok(await p.evaluate(()=>[].every.call(document.querySelectorAll('#game>.foot .tgl,#game .cp-quit,#m-rest [data-a="dz"],#m-rest>.acts .act'),function(e){var r=e.getBoundingClientRect();return r.width>=34&&r.height>=34})),'nothing he taps on the map is smaller than a fingertip'+at);
     ok(await p.evaluate(()=>{var r=document.getElementById('m-rest'),i=r.querySelector('.panel.info'),l=r.querySelector('.log');return !!i&&(!l||(i.compareDocumentPosition(l)&Node.DOCUMENT_POSITION_FOLLOWING)>0)}),'who or what he tapped is told before what has happened');
@@ -43,6 +51,16 @@ let fails=0,checks=0;function ok(c,m){checks++;if(!c){fails++;console.log('  FAI
      const tx=await p.locator('#m-rest .panel.info').innerText();ok(/on his turn\. Fought now, he /.test(tx)&&!/Next answer/.test(tx),'a foe tapped says what he does on his turn, and what he does if fought now');
      await p.tap(`#m-board .tile[data-x="${q[0]}"][data-y="${q[1]}"]`,{force:true});await p.waitForTimeout(80)}
     await p.tap('#m-rest [data-a="dz"]');ok(await p.evaluate(()=>document.querySelector('#m-rest [data-a="dz"]').getAttribute('aria-pressed')==='true'&&document.querySelectorAll('#m-board .tile.dz').length>3),'the reach switch is a button, and shows when it is on');await p.tap('#m-rest [data-a="dz"]');
+    /* nothing on the screen is drawn smaller than 11px */
+    const least=s=>p.evaluate(s=>{var m=99,at='',w=document.createTreeWalker(document.querySelector(s)||document.body,NodeFilter.SHOW_TEXT);for(var t;t=w.nextNode();){if(!t.nodeValue.trim())continue;var e=t.parentElement,r=e.getBoundingClientRect();
+      if(!r.width||!r.height||e.closest('[hidden]')||getComputedStyle(e).visibility==='hidden')continue;var f=parseFloat(getComputedStyle(e).fontSize);if(f&&f<m){m=f;at=e.className+' "'+t.nodeValue.trim().slice(0,20)+'"'}}return [m,at]},s);
+    {const m=await least('#game');ok(m[0]>=11,'nothing on the board is smaller than 11px'+at+' ('+m[0]+'px, '+m[1]+')')}
+    /* How it plays: the ? by the board's name opens it at a turn, in words a phone can read; Back closes it, and Escape too */
+    await p.tap('#scr-map .scr-top .helpq');await p.waitForTimeout(150);
+    ok(await p.evaluate(()=>{var g=document.getElementById('gloss'),r=g.getBoundingClientRect(),t=document.getElementById('gl-turn').getBoundingClientRect(),h=g.querySelector('.gl-head').getBoundingClientRect();return !g.hidden&&r.width>=innerWidth-1&&r.height>=innerHeight-1&&t.top>=h.bottom-2&&t.top<h.bottom+40}),'the ? opens How it plays at a turn, over the whole screen'+at);
+    ok(await p.evaluate(()=>[].every.call(document.querySelectorAll('#gloss dd,#gloss p'),e=>parseFloat(getComputedStyle(e).fontSize)>=12))&&(await least('#gloss'))[0]>=11&&await inView(p,'#gloss .gl-back'),'its words are 12px or more, and Back is in reach'+at);
+    await p.tap('#gloss .gl-back');ok(await p.evaluate(()=>document.getElementById('gloss').hidden&&document.activeElement&&document.activeElement.classList.contains('helpq')),'Back closes it, where it was opened from');
+    await p.tap('#m-rest .legend.tri [data-a="dz"]');await p.waitForTimeout(80);await p.tap('#m-rest .legend.tri [data-a="dz"]');
     /* leaving takes two taps */
     await p.tap('#game .cp-quit');ok(await p.evaluate(()=>__CP.scr==='play'&&/Leave\?/.test(document.querySelector('#game .cp-quit').textContent)),'the first tap on the way out only asks');
     await p.tap('#game .cp-quit');await p.waitForTimeout(150);ok(await p.evaluate(()=>__CP.scr==='list'),'the second leaves');
@@ -56,6 +74,9 @@ let fails=0,checks=0;function ok(c,m){checks++;if(!c){fails++;console.log('  FAI
     await p.locator('#game [data-a="go"]').first().tap();await p.waitForTimeout(500);
     ok(await p.evaluate(()=>!!__LH.G.clash),'the clash opens');
     ok(await inView(p,'#scr-clash .hcard')&&await inView(p,'#c-tray button')&&await inView(p,'#c-stage'),'the stage, the whole hand and the tray are on the screen at once'+at);
+    {const m=await least('#scr-clash');ok(m[0]>=11,'nothing in the clash is smaller than 11px, the cards and the tray included'+at+' ('+m[0]+'px, '+m[1]+')')}
+    await p.tap('#scr-clash .scr-top .helpq');await p.waitForTimeout(150);ok(await p.evaluate(()=>{var g=document.getElementById('gloss'),t=document.getElementById('gl-clash').getBoundingClientRect();return !g.hidden&&t.top<g.querySelector('.gl-head').getBoundingClientRect().bottom+40}),'in the clash the ? opens it at a clash'+at);
+    await p.keyboard.press('Escape');ok(await p.evaluate(()=>document.getElementById('gloss').hidden),'and Escape closes it');
     ok(await p.evaluate(()=>{var s=document.getElementById('scr-clash');return s.scrollHeight<=s.clientHeight+1})&&await still(),'and nothing there needs scrolling'+at);
     await p.tap('#scr-clash .hcard');await p.waitForTimeout(150);
     ok(await inView(p,'#c-tray button')&&(await p.locator('#c-tell').innerText()).length>10,'a card read still leaves the tray in reach'+at);

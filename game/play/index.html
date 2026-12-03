@@ -116,7 +116,7 @@ dl.kv dt{font-family:var(--label);font-size:.85rem;letter-spacing:.06em;color:va
 .tok.spent{filter:grayscale(1) brightness(.6)}
 .hpb{position:absolute;left:12%;right:12%;bottom:2px;height:4px;background:var(--night);border-radius:2px;overflow:hidden;z-index:2}
 .hpb i{display:block;height:100%;background:var(--good)} .hpb.foe i{background:var(--bad)}
-.badge{position:absolute;top:1px;right:1px;z-index:2;min-width:15px;height:15px;border-radius:8px;background:var(--night);border:1px solid var(--t-breath);color:var(--t-breath);font-size:.62rem;font-weight:700;display:grid;place-items:center;padding:0 2px}
+.badge{position:absolute;top:1px;right:1px;z-index:2;min-width:16px;height:16px;border-radius:8px;background:var(--night);border:1px solid var(--t-breath);color:var(--t-breath);font-size:.7rem;font-weight:700;display:grid;place-items:center;padding:0 2px}
 .tree{position:absolute;top:2px;left:2px;z-index:2;width:9px;height:9px;border-radius:2px;border:1px solid var(--night)}
 .tree.blade,.dot.blade{background:var(--t-blade)} .tree.foot,.dot.foot{background:var(--t-foot)} .tree.cast,.dot.cast{background:var(--t-cast)}
 .dot{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:3px}
@@ -128,7 +128,7 @@ dl.kv dt{font-family:var(--label);font-size:.85rem;letter-spacing:.06em;color:va
 .fig.ph{border:1px dashed var(--ink);border-radius:4px;background:rgba(15,18,23,.3);height:150px;width:100px;margin-bottom:6px;overflow:hidden}
 .fig.ph svg{height:128px;width:auto;fill:rgba(15,18,23,.72)}
 .fig.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.85;border-radius:3px}
-.phtag{position:absolute;font-family:var(--label);font-size:.62rem;letter-spacing:.06em;color:var(--ink);background:rgba(15,18,23,.8);padding:0 5px;border-radius:2px;white-space:nowrap}
+.phtag{position:absolute;font-family:var(--label);font-size:.7rem;letter-spacing:.04em;color:var(--ink);background:rgba(15,18,23,.8);padding:0 5px;border-radius:2px;white-space:nowrap}
 .fig .phtag{top:4px;left:50%;transform:translateX(-50%)}
 .stage>.phtag{bottom:4px;left:50%;transform:translateX(-50%)}
 .linked{position:absolute;top:6px;left:50%;transform:translateX(-50%);display:flex;gap:3px}
@@ -144,10 +144,10 @@ button.card:hover:not(:disabled){border-color:var(--brass);border-top-color:var(
 .card .art{aspect-ratio:4/3;border-radius:3px;overflow:hidden;background:var(--raw);display:block}
 .card .art img{width:100%;height:100%;object-fit:cover;display:block}
 .card .art.ph{background:repeating-linear-gradient(45deg,var(--raw) 0 6px,var(--plate) 6px 12px);border:1px dashed var(--faint);display:grid;place-items:center}
-.card .art.ph>span:not(.price){font-family:var(--label);font-size:.64rem;letter-spacing:.06em;color:var(--dim);background:var(--night);padding:0 5px;border-radius:2px}
-.card b{font-size:.84em;line-height:1.12;margin-top:2px}
-.card .rk{font-family:var(--label);font-size:.66em;letter-spacing:.05em;color:var(--tc)}
-.card small{font-size:.76em;color:var(--dim);line-height:1.22}
+.card .art.ph>span:not(.price){font-family:var(--label);font-size:.7rem;letter-spacing:.04em;color:var(--dim);background:var(--night);padding:0 5px;border-radius:2px}
+.card b{font-size:max(12px,.84em);line-height:1.12;margin-top:2px}
+.card .rk{font-family:var(--label);font-size:max(11px,.66em);letter-spacing:.03em;line-height:1.2;color:var(--tc)}
+.card small{font-size:max(11px,.76em);color:var(--dim);line-height:1.22}
 .card .cost{position:absolute;top:8px;left:8px;width:19px;height:19px;border-radius:50%;background:var(--brass);color:var(--night);font-weight:700;font-size:.8em;display:grid;place-items:center;box-shadow:0 1px 2px rgba(0,0,0,.6);z-index:1}
 .card.sealed{opacity:.5} .card.sealed b{text-decoration:line-through}
 
@@ -193,7 +193,7 @@ td:first-child{font-weight:700;color:var(--brass-hi)}
 .intent{position:absolute;top:6px;right:10px;z-index:4;display:flex;align-items:center;gap:5px;background:rgba(15,18,23,.88);border:1px solid var(--bad);border-radius:16px;padding:2px 10px 2px 8px}
 .intent svg{width:15px;height:15px;color:var(--bad)}
 .intent b{font-size:1.2rem;line-height:1.2}
-.intent small{font-family:var(--label);font-size:.62rem;letter-spacing:.06em;color:var(--dim)}
+.intent small{font-family:var(--label);font-size:.7rem;letter-spacing:.04em;color:var(--dim)}
 .intent.halved b{color:var(--good)}
 .intent.none{border-color:var(--good)} .intent.none b{font-size:.95rem;color:var(--good)}
 .linked{top:6px;left:10px;transform:none}
@@ -216,7 +216,9 @@ td:first-child{font-weight:700;color:var(--brass-hi)}
 .hcard{position:absolute;left:0;bottom:8px;width:104px;height:156px;overflow:hidden;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;
   transform:translate(var(--x,0px),var(--y,0px)) rotate(var(--r,0deg));transform-origin:50% 100%;transition:transform .2s ease,box-shadow .14s ease,filter .14s ease;
   box-shadow:0 0 0 1px var(--good),0 3px 8px rgba(0,0,0,.65);font-size:14px;gap:1px}
-.hcard small{font-size:.74em;line-height:1.18}
+.hcard small{font-size:max(11px,.74em);line-height:1.18}
+/* a card in the hand names its kind; its tree is the gem and the colour, and the whole line comes back when it is lifted */
+.hcard:not(.sel) .rk .tr{display:none}
 .hcard small em{font-style:normal;color:var(--good);font-weight:700}
 .hcard.cant{box-shadow:0 3px 8px rgba(0,0,0,.65);filter:saturate(.35) brightness(.6)}
 @media (hover:hover){.hcard:hover:not(.sel):not(.drag){transform:translate(var(--x,0px),calc(var(--y,0px) - 12px)) rotate(var(--r,0deg))}}
@@ -233,18 +235,18 @@ td:first-child{font-weight:700;color:var(--brass-hi)}
 /* the tray */
 .tray{display:flex;align-items:center;gap:5px;min-width:0}
 .tray .grow{display:none}
-.pile{width:42px;flex:none;background:var(--night);border:1px solid var(--rule);border-radius:6px;padding:4px 2px 2px;display:grid;justify-items:center;gap:0;cursor:pointer;position:relative}
+.pile{width:46px;flex:none;background:var(--night);border:1px solid var(--rule);border-radius:6px;padding:4px 2px 2px;display:grid;justify-items:center;gap:0;cursor:pointer;position:relative}
 .pile svg{width:20px;height:20px;color:var(--brass-dim)}
 .pile i{position:absolute;top:5px;left:0;right:0;text-align:center;font-style:normal;font-weight:700;font-size:.8rem;color:var(--ink);text-shadow:0 1px 2px #000}
-.pile small{font-family:var(--label);font-size:.6rem;letter-spacing:.05em;color:var(--dim)}
-.orb{width:48px;height:48px;flex:none;border-radius:50%;display:grid;place-content:center;justify-items:center;background:radial-gradient(circle at 35% 30%,#A9CDE8,#2D4E66 70%);border:2px solid var(--night);box-shadow:0 0 0 1px var(--t-breath)}
+.pile small{font-family:var(--label);font-size:.7rem;letter-spacing:.02em;color:var(--dim)}
+.orb{width:52px;height:52px;flex:none;border-radius:50%;display:grid;place-content:center;justify-items:center;background:radial-gradient(circle at 35% 30%,#A9CDE8,#2D4E66 70%);border:2px solid var(--night);box-shadow:0 0 0 1px var(--t-breath)}
 .orb b{font-family:var(--display);font-size:1.5rem;line-height:.9;color:var(--night)}
-.orb small{font-family:var(--label);font-size:.56rem;letter-spacing:.05em;color:var(--night);font-weight:700}
+.orb small{font-family:var(--label);font-size:.7rem;letter-spacing:0;color:var(--night);font-weight:700}
 .orb.empty{background:var(--raw);box-shadow:0 0 0 1px var(--rule)} .orb.empty b,.orb.empty small{color:var(--faint)}
 .orb.pop{animation:pop .3s}
-.mini{width:48px;flex:none;background:var(--night);border:1px solid var(--rule);border-radius:6px;padding:4px 2px 2px;cursor:pointer;display:grid;justify-items:center;gap:1px;line-height:1.1}
+.mini{width:58px;flex:none;background:var(--night);border:1px solid var(--rule);border-radius:6px;padding:4px 2px 2px;cursor:pointer;display:grid;justify-items:center;gap:1px;line-height:1.1}
 .mini b{font-size:.9rem}
-.mini small{font-family:var(--label);font-size:.58rem;letter-spacing:.03em;color:var(--dim);white-space:nowrap}
+.mini small{font-family:var(--label);font-size:.7rem;letter-spacing:0;color:var(--dim);white-space:nowrap}
 .mini .pip{margin:3px 0 1px}
 .mini:disabled{opacity:.4;cursor:default}
 .endbtn{flex:1;background:var(--plate-hi);border:1px solid var(--brass-dim);border-radius:6px;padding:6px 9px;cursor:pointer;display:grid;text-align:left;min-width:0}
@@ -296,7 +298,7 @@ details.more>.inner{display:grid;gap:44px}
 .float.gold{color:var(--brass-hi);font-family:var(--label);font-size:1rem;letter-spacing:.06em}
 .intent.up{border-color:var(--warn)} .intent.up b{color:var(--warn)}
 .intent b i{font-style:normal;font-size:.7em;margin-left:2px;color:var(--dim)}
-.card .price{position:absolute;top:6px;right:6px;z-index:1;display:inline-flex;align-items:center;gap:2px;background:var(--night);border:1px solid var(--brass);border-radius:9px;padding:0 5px 0 3px;font-size:.78em;font-weight:700;color:var(--brass-hi)}
+.card .price{position:absolute;top:6px;right:6px;z-index:1;display:inline-flex;align-items:center;gap:2px;background:var(--night);border:1px solid var(--brass);border-radius:9px;padding:0 5px 0 3px;font-size:max(11px,.78em);font-weight:700;color:var(--brass-hi)}
 .card .price svg{width:10px;height:10px;color:var(--brass)}
 .card.k-stance{box-shadow:inset 0 0 0 1px var(--tc)}
 .card.k-wound{--tc:var(--bad);filter:saturate(.5)}
@@ -397,7 +399,7 @@ code{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:.88em
 .unit .tree .ic{width:9px;height:9px;stroke-width:2.800}
 .unit .hpb{height:5px;left:14%;right:14%;bottom:3%;border:1px solid var(--night);border-radius:3px;background:#0A0C10}
 .unit .hpb i{transition:width .3s ease;background:linear-gradient(#93D3B3,#5E9F81)} .unit .hpb.foe i{background:linear-gradient(#E68268,#B94F3B)}
-.unit .badge{top:3%;right:3%;border-radius:4px 4px 8px 8px;min-width:16px;height:16px;background:var(--t-breath);color:var(--night);border-color:var(--night);font-size:.66rem}
+.unit .badge{top:3%;right:3%;border-radius:4px 4px 8px 8px;min-width:17px;height:17px;background:var(--t-breath);color:var(--night);border-color:var(--night);font-size:.7rem}
 .unit.guarded .fxrow{right:20px}
 .unit.gone{opacity:0;transform:scale(.6);transition:left .26s ease,top .26s ease,opacity .3s ease,transform .3s ease}
 .fi{width:13px;height:13px} .fi .ic{width:9px;height:9px;stroke-width:2.800;color:var(--ink)}
@@ -457,7 +459,7 @@ code{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:.88em
 @keyframes scrin{from{opacity:0;transform:scale(.97)}}
 
 /* the tray */
-.pile{width:44px;border-radius:8px;padding:5px 2px 3px;grid-template-columns:auto auto;justify-content:center;align-items:center;column-gap:3px;background:linear-gradient(180deg,#1A2028,#11151B)}
+.pile{width:48px;border-radius:8px;padding:5px 2px 3px;grid-template-columns:auto auto;justify-content:center;align-items:center;column-gap:3px;background:linear-gradient(180deg,#1A2028,#11151B)}
 .pile .ic{width:15px;height:15px;color:var(--brass-dim)}
 .pile i{position:static;font-size:.92rem;text-shadow:none}
 .pile small{grid-column:1/-1}
@@ -488,7 +490,7 @@ code{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:.88em
 .stat .si{position:absolute;left:6px;top:8px;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:var(--night);border:1px solid var(--rule);color:var(--dim);font-size:12px}
 .stat b{font-family:var(--display);font-size:1.6rem;line-height:1;color:var(--ink);justify-self:start}
 .stat b i{font-style:normal;font-family:var(--body);font-size:.8rem;font-weight:400;color:var(--dim);margin-left:1px}
-.stat small{font-family:var(--label);font-size:.62rem;letter-spacing:.04em;color:var(--dim);line-height:1.2}
+.stat small{font-family:var(--label);font-size:.7rem;letter-spacing:.02em;color:var(--dim);line-height:1.2}
 .stat .bar{margin-top:3px;height:5px}
 .stat.gold{border-color:var(--brass);background:linear-gradient(180deg,rgba(207,166,95,.2),rgba(207,166,95,.05))}
 .stat.gold b{color:var(--brass-hi)} .stat.gold .si{color:var(--brass);border-color:var(--brass-dim)}
@@ -552,10 +554,10 @@ code{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:.88em
 .tc .sh{inset:0;background:linear-gradient(180deg,rgba(4,6,9,.6),rgba(4,6,9,.2) 24%,rgba(4,6,9,0) 46%)}
 .tc .rim{inset:0;--n:0 0 #0000;--s:0 0 #0000;--w:0 0 #0000;--e:0 0 #0000;box-shadow:var(--n),var(--s),var(--w),var(--e)}
 .tc .rim.n{--n:inset 0 9px 7px -4px rgba(3,6,10,.8)} .tc .rim.s{--s:inset 0 -5px 5px -3px rgba(3,6,10,.5)} .tc .rim.w{--w:inset 6px 0 6px -3px rgba(3,6,10,.6)} .tc .rim.e{--e:inset -6px 0 6px -3px rgba(3,6,10,.6)}
-.tc .gb{right:2px;bottom:2px;width:15px;height:15px;border-radius:50%;display:grid;place-items:center;background:rgba(12,15,20,.85);border:1px solid var(--brass-dim);color:var(--brass-hi);font:700 9.5px/1 var(--label)}
+.tc .gb{right:2px;bottom:2px;width:17px;height:17px;border-radius:50%;display:grid;place-items:center;background:rgba(12,15,20,.85);border:1px solid var(--brass-dim);color:var(--brass-hi);font:700 11px/1 var(--label)}
 .tc .gb .ic{width:9px;height:9px;stroke-width:2.6}
 .tc .gb.n2{color:#CDE2F1;border-color:#5B7A91}
-.tc .gl{left:50%;top:1px;transform:translateX(-50%);padding:0 4px;border-radius:3px;background:rgba(12,15,20,.82);color:var(--brass-hi);font:700 8.5px/12px var(--label);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+.tc .gl{left:50%;top:1px;transform:translateX(-50%);padding:0 4px;border-radius:3px;background:rgba(12,15,20,.82);color:var(--brass-hi);font:700 11px/14px var(--label);letter-spacing:.04em;text-transform:uppercase;white-space:nowrap}
 .tile[data-g="wall"],.tile[data-g="deep"]{cursor:default}
 .tile[data-g="wall"]{--wt:#23272E;--wf:#7C828C;background-color:var(--wt);background-image:none;box-shadow:inset 0 0 0 1px rgba(255,255,255,.07),inset 0 2px 0 rgba(255,255,255,.1)}
 .tile[data-g="wall"]::before{content:"";position:absolute;left:0;right:0;bottom:0;height:32%;background-color:var(--wf);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 12' preserveAspectRatio='none'%3E%3Crect width='40' height='12' fill='none'/%3E%3Cpath d='M0 6h40M10 0v6M30 0v6M20 6v6M0 6' stroke='%23000' stroke-opacity='.38' stroke-width='1'/%3E%3C/svg%3E");background-size:100% 100%;box-shadow:inset 0 2px 0 rgba(255,255,255,.28),inset 0 -2px 0 rgba(0,0,0,.35)}
@@ -565,6 +567,45 @@ code{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:.88em
 .tile.ask{box-shadow:inset 0 0 0 2px var(--ink)!important}
 /* the reach switch carries an eye; on the game's own page it stays a line of words */
 .legend.tri [data-a="dz"] .ic{display:none}
+
+/* ---- How it plays: one sheet of every word the screen uses, over whatever is showing (ui.js gloss). The triangle under the
+   board opens it at the triangle, the ? beside it at a turn, the ? in a clash at the clash, a chip at its own word ---- */
+.gloss{position:absolute;inset:0;z-index:78;background:radial-gradient(ellipse at 50% 0%,#232B37 0%,#121620 60%,#0C0F14 100%);border-radius:20px;overflow-y:auto;overscroll-behavior:contain;padding:0 16px 22px;font-size:15px;line-height:1.4;scrollbar-width:thin}
+.gloss[hidden]{display:none}
+.gl-head{position:sticky;top:0;z-index:2;margin:0 -16px;padding:12px 16px 10px;background:var(--night);border-bottom:1px solid var(--rule);display:grid;gap:9px}
+.gl-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.gl-top b{font-family:var(--display);font-size:1.55rem;line-height:1;color:var(--brass)}
+.gl-back{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 13px 0 10px;border-radius:18px;background:var(--plate-hi);border:1px solid var(--brass-dim);color:var(--brass-hi);font:700 13px/1 var(--label);letter-spacing:.05em;cursor:pointer}
+.gl-back .ic{width:15px;height:15px}
+.gl-nav{display:flex;flex-wrap:wrap;gap:6px}
+.gl-nav button{min-height:32px;padding:0 11px;border-radius:16px;background:var(--night);border:1px solid var(--rule);color:var(--ink);font:700 12.5px/1 var(--label);letter-spacing:.04em;cursor:pointer}
+.gl-nav button:hover{border-color:var(--brass)}
+.gl-body{display:grid;gap:22px;padding-top:16px}
+.gl-sec{display:grid;gap:9px}
+.gl-sec h3{font-family:var(--display);font-weight:700;font-size:1.3rem;letter-spacing:.01em;color:var(--brass-hi);margin:0}
+.gl-sec p{color:var(--ink);margin:0}
+.gl-sec dl{display:grid;gap:6px;margin:0}
+.gl-i{display:grid;gap:2px;padding:8px 11px;border-radius:8px;background:rgba(28,34,43,.75);border:1px solid var(--rule)}
+.gl-i dt{font-family:var(--label);font-weight:700;font-size:13.5px;letter-spacing:.05em;color:var(--brass-hi)}
+.gl-i dd{margin:0;color:var(--ink);font-size:14.5px}
+.gl-i.hl{border-color:var(--brass-hi);box-shadow:0 0 0 1px var(--brass-hi),0 0 18px rgba(235,207,150,.22);animation:glhl 1.6s ease-out}
+@keyframes glhl{from{background:rgba(207,166,95,.28)}}
+.gl-tri{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px;padding:10px 8px;border-radius:10px;background:var(--night);border:1px solid var(--rule);font-size:15px}
+.gl-tri>.ic{width:14px;height:14px;color:var(--faint)}
+.gl-tri .tg .ic{width:16px;height:16px}
+/* the triangle under the board is a button, and says so; the ? by a screen's name opens the whole sheet */
+button.trio{flex:none;gap:3px;white-space:nowrap;background:var(--night);border:1px solid var(--rule);border-radius:16px;min-height:34px;padding:0 6px 0 9px;cursor:pointer;font:inherit}
+button.trio:hover{border-color:var(--brass)}
+.trio>.ic.q{width:16px;height:16px;color:var(--brass);margin-left:3px}
+.helpq{flex:none;width:30px;height:30px;border-radius:50%;display:inline-grid;place-items:center;align-self:center;background:var(--night);border:1px solid var(--brass-dim);color:var(--brass-hi);font:700 15px/1 var(--display);cursor:pointer;padding:0}
+.helpq:hover{border-color:var(--brass-hi)}
+.scr-top .helpq{margin-right:auto}
+/* a chip that names a rule is a button to that rule */
+button.chip{display:inline-flex;align-items:center;gap:4px;background:none;font:inherit;font-size:.8em;line-height:1.35;cursor:pointer;text-align:left}
+button.chip .ic{width:12px;height:12px;flex:none;opacity:.85}
+.glink{display:inline-flex;align-items:center;gap:3px;white-space:nowrap;font-size:.95em}
+.glink .ic{width:13px;height:13px}
+@media (prefers-reduced-motion:reduce){.gl-i.hl{animation:none}}
 /* The campaign's own look: the layer over the board, the objective strip, and the grounds the story is set on. Loaded after style.css. */
 #game[data-cp]{min-height:640px}
 .cp{display:none}
@@ -615,6 +656,19 @@ code{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:.88em
 .cp-h,.cp-hint{color:var(--ink);font-size:.86rem;border-left:2px solid var(--brass);padding-left:8px}
 .cp-hint{background:rgba(15,18,23,.6);padding:6px 8px;border-radius:0 6px 6px 0;line-height:1.3}
 .cp-quit{justify-self:center;font-size:.8rem;opacity:.7}
+.cp-more{display:none}
+/* a rule that matters now (the mission said so): opened in full and lit, until it stops mattering */
+.cp-obj.hot{border-color:var(--ember);background:linear-gradient(180deg,#3A2417,#22160E);box-shadow:0 0 14px rgba(226,113,59,.2)}
+.cp-obj.hot .cp-h,.cp-hint.hot{border-left-color:var(--ember);color:#FFE6D4}
+.cp-hint.hot{background:rgba(58,36,23,.92)}
+.cp-obj.hot .cp-more,.cp-hint.hot::after{border-color:var(--ember)!important;background:#3A2417!important}
+/* the road: its sheet before the first crossing, and what a crossing paid, in the camp and at the end */
+.cp-brief.hot{border-color:var(--ember);background:linear-gradient(180deg,#2E2016,#1C1610)}
+.cp-brief.hot .cp-lbl{color:#FFC9A8}
+.cp-roadnote{margin:0;font-size:.9rem;line-height:1.35;color:var(--ink);background:var(--plate-hi);border:1px solid var(--rule);border-radius:8px;padding:8px 10px}
+.cp-roadnote b{color:var(--brass-hi);font-weight:700}
+.cp-roadnote .cp-dim{display:block;margin-top:2px}
+.cp-how{margin-top:0}
 #game[data-cp] .end,#game[data-cp] [data-a="again"],#game[data-cp] .unit[data-u="Z"],#game[data-cp]:not([data-co]) .legend.tri .trio{display:none}
 #game[data-cp] .tile[data-mark]::before{content:"";position:absolute;inset:3px;border-radius:6px;z-index:0;pointer-events:none}
 #game[data-cp] .tile[data-mark="go"]::before{box-shadow:inset 0 0 0 2px var(--brass-hi),0 0 12px rgba(235,207,150,.6);animation:breathe 1.5s ease-in-out infinite}
@@ -730,7 +784,7 @@ code{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:.88em
 .cp-words i{color:var(--faint);font-size:.85em}
 .cp-who .act{margin-top:6px;justify-items:start;text-align:left}
 .cp-up{display:grid;gap:4px;align-content:start}
-.cp-up small{color:var(--dim);font-size:.74rem;line-height:1.25}
+.cp-up small{color:var(--dim);font-size:.76rem;line-height:1.25}
 .cp-upc .card{width:100%}
 .cp-result{display:grid;gap:5px;background:var(--plate-hi);border:1px solid var(--rule);border-radius:8px;padding:9px 10px}
 .cp-result ul{list-style:none;margin:0;padding:0;display:grid;gap:2px;font-size:.9rem}
@@ -802,13 +856,18 @@ html.app #game #m-rest::-webkit-scrollbar{display:none}
 html.app #game #m-rest>*{flex:none}
 html.app #game #m-rest>.acts{position:sticky;bottom:0;margin-top:auto;z-index:3;padding-top:8px;background:linear-gradient(180deg,rgba(18,22,28,0),#12161C 34%)}
 html.app .act{min-height:48px}
-/* the mission's rule folds to a line; a tap opens it */
-html.app .cp-obj{cursor:pointer;position:relative;padding-right:26px}
-html.app .cp-obj::after{content:"";position:absolute;right:10px;top:13px;width:7px;height:7px;border-right:2px solid var(--brass);border-bottom:2px solid var(--brass);transform:rotate(45deg);transition:transform .15s}
-html.app .cp-obj.open::after{transform:rotate(-135deg);top:16px}
+/* the mission's rule folds to a line; a tap opens it. Where the line is cut a More pill says so (Less once open: campaign_ui fold) */
+html.app .cp-obj,html.app .cp-hint{cursor:pointer;position:relative}
 html.app .cp-obj:not(.open) .cp-h,html.app .cp-hint:not(.open){display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:1;overflow:hidden}
-html.app .cp-hint{cursor:pointer}
 html.app .cp-hint:not(.open){-webkit-line-clamp:2;padding-bottom:0;border-bottom:6px solid transparent}
+html.app .cp-obj.long .cp-h,html.app .cp-hint.long{padding-right:68px}
+html.app .cp-obj.long .cp-more,html.app .cp-hint.long::after{position:absolute;right:6px;bottom:5px;display:inline-flex;align-items:center;gap:5px;padding:2px 8px 2px 9px;border-radius:10px;background:#2A2416;border:1px solid var(--brass-dim);font-family:var(--label);font-weight:700;font-size:12px;letter-spacing:.05em;line-height:1.25;color:var(--brass-hi)}
+html.app .cp-obj.long .cp-more::before{content:"More"}
+html.app .cp-obj.long.open .cp-more::before{content:"Less"}
+html.app .cp-obj.long .cp-more::after{content:"";width:6px;height:6px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg)}
+html.app .cp-obj.long.open .cp-more::after{transform:translateY(1px) rotate(-135deg)}
+html.app .cp-hint.long::after{content:"More";bottom:3px}
+html.app .cp-hint.long.open::after{content:"Less"}
 /* the clash: the stage gives way on a short phone, the hand and the tray stay at the bottom, what a card says takes the room between */
 html.app #game{--sh:clamp(126px,calc((100dvh - var(--st) - var(--sb))*.215),214px)}
 html.app .stage{height:var(--sh)}
@@ -818,9 +877,12 @@ html.app .fig.ph{height:calc(var(--sh) - 40px);width:calc((var(--sh) - 40px)*.67
 html.app .fig.ph svg{height:80%}
 html.app #game>#scr-clash>.tell{flex:1 1 0;min-height:3em;overflow-y:auto;scrollbar-width:none}
 html.app #game>#scr-clash>.handwrap,html.app #game>#scr-clash>.tray{flex:none}
-@media (max-height:700px){html.app #scr-clash>.cp-hint:not(.open){display:none}}
+@media (max-height:700px){html.app #scr-clash>.cp-hint:not(.open){display:none}}   /* a rule that matters now is opened (hot), so it shows here too */
 @media (max-height:680px){html.app #game>.scr{gap:6px}html.app .hand{height:176px}html.app .handwrap{min-height:176px}html.app #game>#scr-clash>.tell{min-height:2.4em}html.app .vs{font-size:.94em}}
-html.app .banner,html.app .cp.on{border-radius:0}
+html.app .banner,html.app .cp.on,html.app .gloss{border-radius:0}
+html.app .helpq{width:34px;height:34px;font-size:16px}
+html.app .gloss{padding:0 calc(16px + var(--sr)) calc(22px + var(--sb)) calc(16px + var(--sl))}
+html.app .gl-head{margin:0 calc(-16px - var(--sr)) 0 calc(-16px - var(--sl));padding:calc(12px + var(--st)) calc(16px + var(--sr)) 10px calc(16px + var(--sl))}
 html.app .cp.on{padding:calc(16px + var(--st)) calc(16px + var(--sr)) calc(18px + var(--sb)) calc(16px + var(--sl));scrollbar-width:none}
 html.app .cp-toasts{left:calc(12px + var(--sl));right:calc(12px + var(--sr))}
 /* a wide screen (a tablet, a desk): the same phone, in the middle */
@@ -852,12 +914,14 @@ html.app .cp-set .seg button{min-height:40px;padding:4px 14px}
 html.app .linkbtn{display:inline-flex;align-items:center;min-height:36px}
 html.app #game .cp-quit.sure{width:auto}
 /* what the foes can reach is a switch worth finding: a button, not a line of small print */
-html.app .legend.tri{flex-wrap:nowrap}
+html.app .legend.tri{flex-wrap:wrap;row-gap:6px}
 html.app .legend.tri [data-a="dz"]{flex:none;gap:6px;min-height:34px;padding:0 11px;border:1px solid var(--rule);border-radius:17px;text-decoration:none;color:var(--ink);font-family:var(--label);font-size:.76rem;letter-spacing:.04em;background:rgba(15,18,23,.5);margin-left:auto}
 html.app .legend.tri [data-a="dz"] .ic{display:block;width:15px;height:15px}
 html.app .legend.tri [data-a="dz"] span{font-size:0}
-html.app .legend.tri [data-a="dz"] span::after{content:"Their reach";font-size:.76rem}
-html.app .trio{min-width:0;flex-wrap:wrap}
+html.app .legend.tri [data-a="dz"] span::after{content:"Reach";font-size:.76rem}
+html.app .trio{min-width:0}
+/* on the narrowest phones the pill itself says it opens; the ? waits for the room */
+@media (max-width:370px){html.app .trio>.ic.q{display:none}}
 /* what he tapped takes the room it needs and no more: on a short phone every line counts */
 html.app .panel.info{min-height:0}
 html.app .legend.tri [data-a="dz"][aria-pressed="true"]{border-color:var(--bad);color:#FFB4A0;background:#2A1512}
@@ -1103,13 +1167,13 @@ function move(G,u,x,y){
 function canUnmove(G,u){return live(G)&&u.side===0&&u.hp>0&&u.moved&&!u.attacked&&!!u.from&&!at(G,u.from[0],u.from[1])}
 function unmove(G,u){if(!canUnmove(G,u))return false;u.x=u.from[0];u.y=u.from[1];u.from=null;u.moved=false;return true}
 function hold(G,u){if(!live(G)||!canAct(u)||u.attacked)return false;u.attacked=true;u.moved=true;u.free=false;u.from=null;u.guard+=4;return true}
-function tendTargets(G,u){if(!live(G)||!canAct(u)||u.attacked||!u.tend||u.tends<1)return [];return matesUp(G).filter(function(o){return o!==u&&dist(o,u)===1&&(o.hp<o.max||wounds(o)>0)})}
+function tendTargets(G,u){if(!live(G)||!canAct(u)||u.attacked||!u.tend||u.tends<1)return [];return matesUp(G).filter(function(o){return o!==u&&dist(o,u)===1&&(o.hp<o.max||wounds(o)>0||o.sore)})}
 function tend(G,u,t){
   if(tendTargets(G,u).indexOf(t)<0)return null;
   var h=Math.min(u.tend,t.max-t.hp),w=false;t.hp+=h;
   if(t.dk){var p=t.dk.disc.indexOf('wound')>=0?t.dk.disc:(t.dk.draw.indexOf('wound')>=0?t.dk.draw:null);if(p){p.splice(p.indexOf('wound'),1);w=true}}
   u.attacked=true;u.moved=true;u.free=false;u.from=null;u.fights++;u.tends--;
-  G.log=[[u.n+' tends '+t.n+': '+h+' mended'+(w?', a Wound set aside':'')+'.','good']];
+  G.log=[[u.n+' tends '+t.n+(h?': '+h+' mended':'')+(w?(h?',':':')+' a Wound set aside':'')+'.','good']];
   return {heal:h,wound:w};
 }
 /* A fight can be started within reach; Darrow, a few times a battle, can open one from two tiles with a throw. */
@@ -1131,18 +1195,18 @@ function preview(G,a,d){
   p.ans={b:base.b,d:base.d+bonus(G,d),n:base.n};
   p.lend=G.u.filter(function(o){return o.side===0&&o.hp>0&&o!==a&&(dist(o,a)===1||inRange(o,d))});
   p.en=Math.max(1,a.br+(p.tri<0?-1:0)+(p.mark?1:0)+a.bank-(p.far?(a.far||0):0));p.chips=[];
-  if(p.tri>0)p.chips.push([TREE[a.t]+' beats '+TREE[d.t]+': land a hit and his answer is halved','up']);
-  if(p.tri<0)p.chips.push([TREE[d.t]+' beats '+TREE[a.t]+': 1 less breath','dn']);
-  p.lend.forEach(function(o){p.chips.push([o.n+' is with you: a card lent'+(o.fights>=2?', risen':''),'up'])});
-  if(a.bank)p.chips.push(['Held breath: +'+a.bank,'up']);
-  if(p.mark)p.chips.push(['Marked: +1 breath','up']);
-  if(p.open)p.chips.push(['He has fought already: Open','up']);
-  if(p.wood)p.chips.push(['He is in the wood: '+T.woodBlock+' block','dn']);
-  if(d.tough)p.chips.push(['Tough: each hit deals '+d.tough+' less','dn']);
-  if(d.barbed&&p.can)p.chips.push(['Barbed: a blow that lands leaves a Wound','dn']);
-  if(rallied(G,d))p.chips.push(['Rallied by the banner: +'+T.rally,'dn']);
-  if(enraged(d))p.chips.push(['Enraged: +'+d.enrage,'dn']);
-  if(p.far)p.chips.push(['From two tiles: thrown cards only'+(a.far?', '+a.far+' less breath. Uses his throw for this battle':''),a.far?'dn':'']);
+  if(p.tri>0)p.chips.push([TREE[a.t]+' beats '+TREE[d.t]+': land a hit and his answer is halved','up','ahead']);
+  if(p.tri<0)p.chips.push([TREE[d.t]+' beats '+TREE[a.t]+': 1 less breath','dn','behind']);
+  p.lend.forEach(function(o){p.chips.push([o.n+' is with you: a card lent'+(o.fights>=2?', risen':''),'up',o.fights>=2?'risen':'lent'])});
+  if(a.bank)p.chips.push(['Held breath: +'+a.bank,'up','held']);
+  if(p.mark)p.chips.push(['Marked: +1 breath','up','marked']);
+  if(p.open)p.chips.push(['He has fought already: Open','up','open']);
+  if(p.wood)p.chips.push(['He is in the wood: '+T.woodBlock+' block','dn','cover']);
+  if(d.tough)p.chips.push(['Tough: each hit deals '+d.tough+' less','dn','tough']);
+  if(d.barbed&&p.can)p.chips.push(['Barbed: a blow that lands leaves a Wound','dn','barbed']);
+  if(rallied(G,d))p.chips.push(['Rallied by the banner: +'+T.rally,'dn','rally']);
+  if(enraged(d))p.chips.push(['Enraged: +'+d.enrage,'dn','enrage']);
+  if(p.far)p.chips.push(['From two tiles: thrown cards only'+(a.far?', '+a.far+' less breath. Uses his throw for this battle':''),a.far?'dn':'','far']);
   if(p.can&&p.ans.d*p.ans.n>=a.hp)p.chips.push(['This could put '+a.n+' down','dn']);
   p.txt=p.can?'He '+ansText(p.ans)+'.':'He cannot reach to answer.';
   p.worst=p.can?Math.max(0,a.hp-p.ans.d*p.ans.n):a.hp;p.cards=a.hn+a.st.drawUp+p.lend.length;
@@ -1322,7 +1386,7 @@ function enemyStep(G){
 function renown(G){return G.run.spoils+6*G.run.won+G.run.quick+2*(G.over&&G.over.done?matesUp(G).length-1:0)+Math.floor(G.u[0].hp/8)}
 function check(G){
   if(G.over)return;var cap=G.u.filter(function(u){return u.boss})[0];
-  if(G.u[0].hp<=0){G.over={lost:1,t:'The line is broken',s:'Darrow is carried back from the water. The run ends here.'};G.run.renown=renown(G)}
+  if(G.u[0].hp<=0){G.over={lost:1,t:'Darrow falls',s:'He is carried back from the water. A friend who falls misses the rest of a battle; when Darrow falls, the run is over.'};G.run.renown=renown(G)}
   else if(cap.hp<=0){
     fell(G,cap);G.run.won++;G.run.quick+=Math.max(0,T.par-G.turn);
     if(G.run.n<MAPS.length){G.over={win:1};G.camp={market:shuf(G,POOL).slice(0,T.market),bought:[]}}
@@ -1352,13 +1416,14 @@ function effects(G,u){
     if(u.fights>=2)out.push(E('risen','Risen','The card '+u.n+' lends has risen.','good'));
     if(u.throws>0)out.push(E('throw','A throw in hand'+(u.throws>1?' ×'+u.throws:''),'Once this battle '+u.n+' can open a fight from two tiles: thrown cards only, one less breath, and most foes cannot answer.','good',u.throws));
     if(u.attacked&&u.free)out.push(E('again','May still move','The Long Road: one more move this turn.','good'));
+    if(u.id==='D')out.push(E('life','The run rests on him','If Darrow falls, the run ends there, whatever is left of it. A friend who falls is out of this battle only, and back for the next.','plain'));
     if(t==='w')out.push(E('cover','In the wood','Blows on their turn deal '+T.woodCover+' less here.','good'));
   }else{
     if(u.pinned)out.push(E('pinned','Pinned','He will not move on his next turn.','good'));
     if(u.marked)out.push(E('marked','Marked','The next friend to fight him has 1 more breath.','good'));
     if(u.fought)out.push(E('open','Open','He has fought this turn. The next first hit on him lands for half again.','good'));
     if(u.tough)out.push(E('tough','Tough '+u.tough,'Each hit on him deals '+u.tough+' less. Few big blows beat many small ones.','bad',u.tough));
-    if(u.barbed)out.push(E('barbed','Barbed','A blow of his that gets through leaves a Wound in the deck.','bad'));
+    if(u.barbed)out.push(E('barbed','Barbed','A blow from him that gets through leaves a Wound in the deck.','bad'));
     if(u.rally)out.push(E('banner','Banner','While he stands, every other foe strikes '+T.rally+' harder.','bad'));
     if(rallied(G,u))out.push(E('rallied','Rallied +'+T.rally,'The banner is up: he strikes '+T.rally+' harder.','bad',T.rally));
     if(u.enrage)out.push(enraged(u)?E('enraged','Enraged +'+u.enrage,'At half health or less he strikes '+u.enrage+' harder.','bad',u.enrage):E('temper','Will enrage','At half health he will strike '+u.enrage+' harder.','plain'));
@@ -1394,6 +1459,49 @@ function clashEffects(G){
 
 /* ---------- what a card says, made from what it does ---------- */
 function times(n){return n===2?' twice':' '+n+' times'}
+/* How it plays: every word the screen uses, said once, with the rules' own numbers. In order: the triangle, a turn, a clash,
+   what can be on a foe, what can be on your side. A word's id is the id its chip or effect carries, so a tap can open it.
+   "He" is always the foe here (a mission that calls its foe "she" or "it" rewrites these words, never your fighter's). */
+function gloss(){function Y(id,n,t){return {id:id,n:n,t:t}}return [
+  {id:'tri',h:'The triangle',p:'Every fighter and every foe stands in one of three trees: Footing, Blade or Cast. The small mark at the top left of a token says which. Footing beats Blade, Blade beats Cast, Cast beats Footing.',items:[
+    Y('ahead','Ahead: Broken','Your tree beats the foe\'s. Land one hit that gets through his block, and he answers for half that hand.'),
+    Y('behind','Behind: Outmatched','His tree beats yours: 1 less breath for the hand.'),
+    Y('theirs','On their turn','A blow from a tree that beats yours lands 2 harder; from one yours beats, 2 lighter.'),
+    Y('same','The same tree','Neither side has the edge.'),
+    Y('colour','The cards','A card\'s colour is the kind of work it does. Only the fighter\'s own tree counts in the triangle.')]},
+  {id:'turn',h:'A turn',items:[
+    Y('move','Move','Tap one of the company, then a lit tile. Slow ground costs two steps.'),
+    Y('fight','Fight','Tap a foe in reach to see what the fight will cost, then Engage. Each fighter moves, then fights or holds, once a turn.'),
+    Y('hold','Hold here','Instead of fighting: 4 guard through their turn.'),
+    Y('reach','Their reach','The eye under the board lights every tile they can strike on their turn. Tap a foe to see his reach alone.'),
+    Y('end','End the turn','Then they move, and each strikes the weakest of yours he can reach.'),
+    Y('night','Nightfall','A battle not won by turn '+T.maxTurns+' is lost.')]},
+  {id:'clash',h:'A clash',items:[
+    Y('breath','Breath','Each card costs breath, and a fighter has only so much a hand. Play what you can, then End hand.'),
+    Y('answer','His answer','When the hand ends he answers, for the number shown over him. Out of reach, he cannot.'),
+    Y('block','Block','Soaks the answer at the end of the hand. What is left of it stays on as guard.'),
+    Y('guard','Guard','Soaks blows on their turn. A guard that holds a blow whole hits back.'),
+    Y('held','Held breath','Breath not spent is kept for that fighter\'s next hand, up to '+HELD_MAX+'.'),
+    Y('lent','A lent card','A friend beside the fighter, or one who can reach the foe, lends a card for the fight. It costs nothing and goes when the fight ends.'),
+    Y('risen','Risen','After two fights a friend\'s lent card comes back stronger.'),
+    Y('insp','A new hand','Darrow can spend an Inspiration on a fresh hand, once a fight.')]},
+  {id:'foe',h:'On a foe',items:[
+    Y('open','Open','He has fought already this turn. The next first hit on him lands for half again.'),
+    Y('pinned','Pinned','He will not move on his next turn. He still strikes whoever is in reach.'),
+    Y('marked','Marked','The next friend to fight him has 1 more breath.'),
+    Y('tough','Tough','Each hit on him deals that much less. One big blow beats two small ones.'),
+    Y('barbed','Barbed','A blow from him that gets through leaves a Wound in the deck.'),
+    Y('rally','Banner','While he stands, every other foe strikes '+T.rally+' harder. Send him off first.'),
+    Y('enrage','Enraged','At half health he strikes harder.'),
+    Y('flurry','Flurry','His answer comes as several small blows. Block soaks each in turn.'),
+    Y('holds','Holds his ground','A captain waits until someone comes within '+T.capHolds+' tiles, his men are thinned, or turn '+T.capPatience+' comes.')]},
+  {id:'yours',h:'On your side',items:[
+    Y('wound','Wound','A dead card in the deck until the battle ends. A tending hand, or the right card, sets one aside.'),
+    Y('cover','Cover','In the wood blows on their turn land '+T.woodCover+' lighter, and a foe there starts a fight with '+T.woodBlock+' block. Two steps to enter.'),
+    Y('far','From two tiles','Once a battle Darrow can open a fight from two tiles: thrown cards only, 1 less breath, and most foes cannot answer.'),
+    Y('tend','Tending','A mender does not fight. On her turn she mends a friend beside her and sets aside a Wound, a few times a battle.'),
+    Y('life','The run','On the road the run lasts as long as Darrow stands. A friend who falls is out of that battle only.'),
+    Y('spoils','Spoils and Renown','Foes put down leave spoils, to spend at the camp between battles. At the end, what the run did is its Renown.')]}]}
 function cardText(id,K){
   var c=C[id],s=[];
   if(c.dead)return 'Cannot be played. Gone after the battle.';
@@ -1428,7 +1536,7 @@ root.LH={T:T,SHEET:SHEET,W:W,H:H,MAPS:MAPS,FOES:FOES,TREE:TREE,BEAT:BEAT,C:C,POO
   newRun:newRun,nm:nm,byId:byId,at:at,ter:ter,ok:ok,cost:cost,ground:ground,labels:labels,COVER_T:COVER_T,dist:dist,inRange:inRange,tri:tri,canAct:canAct,reach:reach,path:path,fallBack:fallBack,fellBack:fellBack,dangerSet:dangerSet,foesUp:foesUp,matesUp:matesUp,
   move:move,canUnmove:canUnmove,unmove:unmove,hold:hold,canEngage:canEngage,tendTargets:tendTargets,tend:tend,targets:targets,preview:preview,engage:engage,hitList:hitList,cardDmg:cardDmg,playable:playable,play:play,redraw:redraw,intent:intent,nextIntent:nextIntent,ansText:ansText,
   endHand:endHand,pressOn:pressOn,leave:leave,closeClash:closeClash,endTurn:endTurn,enemyStep:enemyStep,rallied:rallied,enraged:enraged,holding:holding,wounds:wounds,
-  inCamp:inCamp,campBuy:campBuy,campMend:campMend,campRemove:campRemove,campHone:campHone,nextBattle:nextBattle,renown:renown,effects:effects,clashEffects:clashEffects,cardText:cardText};
+  inCamp:inCamp,campBuy:campBuy,campMend:campMend,campRemove:campRemove,campHone:campHone,nextBattle:nextBattle,renown:renown,effects:effects,clashEffects:clashEffects,cardText:cardText,gloss:gloss};
 })(typeof module!=='undefined'&&module.exports?module.exports:window);
 </script>
 <script>
@@ -1530,12 +1638,20 @@ var BOND1=3,BOND2=8,BONDS={
 function rankOf(picks,id){var n=1;(picks||[]).forEach(function(q){if(q===id)n++});return Math.min(3,n)}
 function grown(deck,picks){return deck.map(function(id){var b=(C[id]&&C[id].base)||id,r=rankOf(picks,b);return r>1&&C[b+'_'+r]?b+'_'+r:b})}
 function levelOf(marks){var n=0;LEVELS.forEach(function(t){if((marks||0)>=t)n++});return n}
+/* the road is a supplement to the missions, never a way round them: its marks (r) count only as far as the next rank the
+   missions' own marks (m) have not reached yet. roadRoom is how many more it can still bring; marksOf what counts. */
+function roadRoom(g){var nx=LEVELS[levelOf(g.m)];return nx?Math.max(0,nx-g.m-(g.r||0)):0}
+function marksOf(g){var nx=LEVELS[levelOf(g.m)];return g.m+Math.min(g.r||0,nx?nx-g.m:0)}
 function growAll(G,grow,bond,kit){grow=grow||{};bond=bond||{};G.u.forEach(function(u){if(u.side!==0)return;
   if(GROW[u.id]&&u.deck&&u.deck.length&&(kit||(grow[u.id]&&grow[u.id].length)))setDeck(G,u,grown(kit?KIT[u.id]:u.deck,grow[u.id]||[]));
   if((bond[u.n]||0)>=BOND1)u.fights=Math.max(u.fights||0,2)})}
 function earnOf(G){return G.earn||(G.earn={marks:{},bond:{}})}
+function roadWon(G){if(!G.over||!(G.over.win||G.over.done)||G.over.paid||!G.rf||G.rf.n!==G.run.n)return;G.over.paid=1;var e=earnOf(G).marks;for(var id in G.rf.ids)e[id]=(e[id]||0)+1}
 function bondUp(G,K){if(K.a!==G.u[0])return;(K.p.lend||[]).forEach(function(o){if(!BONDS[o.n])return;var e=earnOf(G).bond;e[o.n]=(e[o.n]||0)+1;if(((CP.bond||{})[o.n]||0)>=BOND2)K.block+=2})}
-function markUp(G,K){var a=K.a,e=earnOf(G).marks;if(GROW[a.id])e[a.id]=(e[a.id]||0)+1+(K.d.hp<=0?1:0);
+/* on the road a fighter earns by the battle won, one mark for each he fought in, not by the fight */
+function markUp(G,K){var a=K.a,e=earnOf(G).marks;
+  if(!G.ms){if(GROW[a.id]){var f=G.rf&&G.rf.n===G.run.n?G.rf:(G.rf={n:G.run.n,ids:{}});f.ids[a.id]=1}roadWon(G);return}
+  if(GROW[a.id])e[a.id]=(e[a.id]||0)+1+(K.d.hp<=0?1:0);
   if(G.cs&&G.cs.tally){var t=G.cs.tally[a.n]||(G.cs.tally[a.n]={f:0,d:0,k:0});t.f++;t.d+=K.dealt||0;if(K.d.hp<=0)t.k++}}
 
 /* ---------- something on the map besides foes: a thing to reach. What it gives is a card, a breath of luck, or a moment's rest. ---------- */
@@ -1567,30 +1683,30 @@ var FD={
   Z:{n:'',key:'zz',t:'foot',hp:1,mov:0,rng:0,atk:0,boss:1,ans:[{b:0,d:0}]},   /* never seen: the engine wants a captain on every board */
   wend:{n:'The Wend',key:'wend',t:'cast',hp:90,mov:0,rng:1,atk:1,ordeal:1,ans:[{b:0,d:6},{b:0,d:8}]},
   hall1:{n:'The Length of the Hall',key:'hall',t:'foot',hp:20,mov:0,rng:1,atk:1,ordeal:1,ans:[{b:0,d:6},{b:0,d:8}]},
-  hall2:{n:'Without the Stick',key:'hall',bare:1,t:'foot',hp:26,mov:0,rng:1,atk:1,ordeal:1,ans:[{b:0,d:8},{b:0,d:10}]},
-  doorman:{n:'Third Man',key:'greycloak',t:'blade',hp:34,mov:0,rng:1,atk:5,tough:1,ans:[{b:4,d:7},{b:0,d:9}]},   /* his shoulder in the gap: the wicket shuts when he is put back out */
+  hall2:{n:'Without the Stick',key:'hall',bare:1,t:'foot',hp:24,mov:0,rng:1,atk:1,ordeal:1,ans:[{b:0,d:8},{b:0,d:10}]},
+  doorman:{n:'Third Man',key:'greycloak',t:'blade',hp:28,mov:0,rng:1,atk:5,tough:1,ans:[{b:4,d:7},{b:0,d:9}]},   /* his shoulder in the gap: the wicket shuts when he is put back out */
   seeker:{n:'Grey Cloak',key:'greycloak',t:'blade',hp:20,mov:0,rng:0,atk:1,scripted:1,ans:[{b:0,d:1}]},
   question:{n:'The Question',key:'question',t:'foot',hp:25,mov:0,rng:1,atk:1,ordeal:1,ans:[{b:0,d:10},{b:4,d:12}]},
   sliver:{n:'The Black Glass',key:'sliver',t:'foot',hp:30,mov:0,rng:1,atk:1,ordeal:1,tough:99,fixed:1,ans:[{b:0,d:14},{b:0,d:19},{b:0,d:25}]},   /* the cold climbs: its order is the scene's */
-  spar:{n:'Hollis',key:'hollis-foe',t:'blade',hp:46,mov:0,rng:1,atk:8,proper:1,ans:[{b:6,d:12},{b:0,d:16},{b:9,d:11}]},
-  guest:{n:"Confessor's Man",key:'guest',t:'blade',hp:18,mov:2,rng:1,atk:5,ans:[{b:3,d:7},{b:0,d:9}]},
-  bigman:{n:'Big Man',key:'guest',t:'blade',hp:40,mov:2,rng:1,atk:11,tough:1,ans:[{b:5,d:14},{b:0,d:18}]},
-  last:{n:'The Last Hundred',key:'steps',t:'foot',hp:22,mov:0,rng:1,atk:1,ordeal:1,ans:[{b:0,d:13},{b:0,d:15}]},
-  reach:{n:'The Long Reach',key:'steps',t:'foot',hp:28,mov:0,rng:1,atk:1,ordeal:1,ans:[{b:0,d:15},{b:0,d:17}]},
-  elbow:{n:'The Elbow',key:'steps',t:'foot',hp:24,mov:0,rng:1,atk:1,ordeal:1,ans:[{b:4,d:16},{b:0,d:18}]},
-  shins:{n:'The Shins',key:'steps',t:'foot',hp:20,mov:0,rng:1,atk:1,ordeal:1,ans:[{b:0,d:14},{b:0,d:15}]},
+  spar:{n:'Hollis',key:'hollis-foe',t:'blade',hp:46,mov:0,rng:1,atk:6,proper:1,ans:[{b:6,d:11},{b:0,d:15},{b:9,d:10}]},
+  guest:{n:"Confessor's Man",key:'guest',t:'blade',hp:18,mov:2,rng:1,atk:5,ans:[{b:3,d:6},{b:0,d:8}]},
+  bigman:{n:'Big Man',key:'guest',t:'blade',hp:40,mov:2,rng:1,atk:11,tough:1,ans:[{b:5,d:11},{b:0,d:14}]},
+  last:{n:'The Last Hundred',key:'steps',t:'foot',hp:16,mov:0,rng:1,atk:1,ordeal:1,ans:[{b:0,d:11},{b:0,d:13}]},
+  reach:{n:'The Long Reach',key:'steps',t:'foot',hp:22,mov:0,rng:1,atk:1,ordeal:1,ans:[{b:0,d:13},{b:0,d:15}]},
+  elbow:{n:'The Elbow',key:'steps',t:'foot',hp:18,mov:0,rng:1,atk:1,ordeal:1,ans:[{b:4,d:14},{b:0,d:16}]},
+  shins:{n:'The Shins',key:'steps',t:'foot',hp:14,mov:0,rng:1,atk:1,ordeal:1,ans:[{b:0,d:12},{b:0,d:13}]},
   /* for the fights told larger than the page tells them */
-  pike:{n:'Levy Pike',key:'pikeman',t:'foot',hp:20,mov:2,rng:1,atk:6,ans:[{b:5,d:8},{b:0,d:11}]},
-  pitch:{n:'Boy with a Pitchfork',key:'pitchfork',t:'cast',hp:16,mov:2,rng:2,atk:6,ans:[{b:0,d:7},{b:0,d:9}]},          /* reaches two tiles; Cast, so Hollis is his answer */
-  horn:{n:'Boy with the Horn',key:'hornboy',t:'foot',hp:16,mov:2,rng:1,atk:4,rally:1,ans:[{b:3,d:5},{b:4,d:4}]},      /* while he stands, the others strike harder */
+  pike:{n:'Levy Pike',key:'pikeman',t:'foot',hp:20,mov:2,rng:1,atk:5,ans:[{b:5,d:6},{b:0,d:9}]},
+  pitch:{n:'Boy with a Pitchfork',key:'pitchfork',t:'cast',hp:16,mov:2,rng:2,atk:5,ans:[{b:0,d:5},{b:0,d:7}]},          /* reaches two tiles; Cast, so Hollis is his answer */
+  horn:{n:'Boy with the Horn',key:'hornboy',t:'foot',hp:16,mov:2,rng:1,atk:4,rally:1,ans:[{b:3,d:3},{b:4,d:2}]},      /* while he stands, the others strike harder */
   lymer:{n:'Lymer',key:'lymer',t:'cast',hp:18,mov:4,rng:1,atk:7,ans:[{b:0,d:4,n:2},{b:0,d:3,n:3}]},                 /* the grey cloaks' hound: quick, and it bites more than once */
-  lister:{n:'Grey Cloak with the List',key:'greycloak',t:'blade',hp:28,mov:2,rng:1,atk:8,rally:1,ans:[{b:4,d:9},{b:0,d:11}]},
-  darkmail:{n:'Dark Coat in Mail',key:'darkcoat',t:'foot',hp:34,mov:3,rng:1,atk:10,tough:2,ans:[{b:5,d:10},{b:0,d:13}]},
-  darklead:{n:'First Rider',key:'darkcoat',t:'blade',hp:34,mov:4,rng:1,atk:11,rally:1,enrage:3,ans:[{b:0,d:12},{b:6,d:10}]},
-  sergeant:{n:'Levy Sergeant',key:'sergeant',t:'blade',hp:38,mov:2,rng:1,atk:9,enrage:3,ans:[{b:6,d:11},{b:0,d:14}]},
-  cloak:{n:'Grey Cloak',key:'greycloak',t:'blade',hp:34,mov:3,rng:1,atk:11,ans:[{b:0,d:13},{b:5,d:11}]},
-  darkcoat:{n:'Dark Coat',key:'darkcoat',t:'blade',hp:32,mov:4,rng:1,atk:11,ans:[{b:0,d:8,n:2},{b:0,d:6,n:3}]},
-  ysra:{n:'Ysra Tal',key:'ysra-tal',t:'blade',hp:72,mov:3,rng:1,atk:13,proper:1,ans:[{b:0,d:7,n:3},{b:8,d:18},{b:0,d:22}]},
+  lister:{n:'Grey Cloak with the List',key:'greycloak',t:'blade',hp:28,mov:2,rng:1,atk:7,rally:1,ans:[{b:4,d:9},{b:0,d:11}]},
+  darkmail:{n:'Dark Coat in Mail',key:'darkcoat',t:'foot',hp:30,mov:3,rng:1,atk:8,tough:2,ans:[{b:5,d:8},{b:0,d:11}]},
+  darklead:{n:'First Rider',key:'darkcoat',t:'blade',hp:30,mov:4,rng:1,atk:9,rally:1,enrage:3,ans:[{b:0,d:10},{b:6,d:8}]},
+  sergeant:{n:'Levy Sergeant',key:'sergeant',t:'blade',hp:34,mov:2,rng:1,atk:7,enrage:3,ans:[{b:6,d:9},{b:0,d:12}]},
+  cloak:{n:'Grey Cloak',key:'greycloak',t:'blade',hp:34,mov:3,rng:1,atk:8,ans:[{b:0,d:11},{b:5,d:9}]},
+  darkcoat:{n:'Dark Coat',key:'darkcoat',t:'blade',hp:26,mov:4,rng:1,atk:9,ans:[{b:0,d:6,n:2},{b:0,d:5,n:3}]},
+  ysra:{n:'Ysra Tal',key:'ysra-tal',t:'blade',hp:62,mov:3,rng:1,atk:11,proper:1,ans:[{b:0,d:6,n:3},{b:8,d:15},{b:0,d:19}]},
   walker:{n:'Walker',key:'walker',t:'foot',hp:22,mov:1,rng:1,atk:7,barbed:1,ans:[{b:0,d:12},{b:0,d:15}]}
 };
 FOES.Z=FD.Z;
@@ -1631,11 +1747,20 @@ var TIPS={
   combo:['A combo','Some cards want something first: block already up, a foe laid Open, a blow already struck. Played then, they land harder. The card says what it wants.']
 };
 function tip(G,id){if(G.cs&&G.cs.tips&&TIPS[id]&&G.cs.tips.indexOf(id)<0)G.cs.tips.push(id)}
+/* How it plays, with the campaign's own words after the game's */
+var glossG=LH.gloss;LH.gloss=function(){function Y(id,n,t){return {id:id,n:n,t:t}}return glossG().concat([{id:'cp',h:'The campaign',items:[
+  Y('stars','Stars','A mission gives a star for each thing on its list, up to three. Only the best telling of each counts, and they are spent at the fire.'),
+  Y('marks','Marks and ranks','Hollis, Ash and Wren earn a mark for each fight they take in a mission, and one more for a foe sent off. A rank comes at '+LEVELS.join(', ')+' marks: it raises every copy of one card, for good.'),
+  Y('roadmarks','Marks on the road','One mark for each battle won, to each of them who fought in it. The road takes them as far as their next rank and no further: the ranks beyond come from the missions.'),
+  Y('fire','The fire and the pack','Stars buy cards at the fire. The pack goes into the fights told larger than the page; the page\'s own scenes keep the page\'s deck.'),
+  Y('find','Found on the ground','A ◆ on the board is something to pick up: whoever steps onto it takes it.'),
+  Y('bond','Bonds','Darrow\'s fights beside a friend bring a bond: that friend\'s lent card comes already risen. A second bond adds 2 block when Darrow fights beside them.')]}])};
 function tipsFor(G,K){
   var d=K.d;if(K.canBreak)tip(G,'brk');if(K.p&&K.p.lend&&K.p.lend.length){tip(G,'lent');if(K.hand.some(function(c){return C[c]&&C[c].r==='risen'}))tip(G,'rise')}if(K.p&&K.p.far)tip(G,'far');if(K.p&&K.p.wood)tip(G,'cover');
   if(d.ordeal)tip(G,'ordeal');else{if(d.tough)tip(G,'tough');if(d.ans.some(function(x){return x.n>1}))tip(G,'flurry');if(d.rally)tip(G,'rally');if(d.enrage)tip(G,'enrage')}
 }
-function hint(G,t){G.cs.hint=t||''}
+/* hot: the rule matters now, and the screen opens it in full rather than folding it to a line */
+function hint(G,t,hot){G.cs.hint=t||'';G.cs.hot=!!hot}
 /* a pile set by hand: these ids are drawn first, in this order; the rest of the deck is shuffled under them */
 function stack(G,u,ids){var rest=u.deck.slice(),rn=lcg(G.seed^0x5bd1);ids.forEach(function(id){var j=rest.indexOf(id);if(j>=0)rest.splice(j,1)});u.dk={draw:shuffle(rest,rn).concat(ids.slice().reverse()),disc:[],gone:[]}}
 /* one step toward a tile, round the walls and round whoever stands in the way; false when there is no way */
@@ -1724,7 +1849,7 @@ LH.cardText=function(id,K){if(CT[id])return CT[id];var c=C[id],cb=c&&!c.combo&&C
   if(cb&&K&&K.hand&&eff(K,id)!==id)s=O.cardText(id+'_c',K)+' <em>Combo.</em>';else s=O.cardText(id,K)+(cb?' '+cb.text:'');
   return CUR&&CUR.ms?say(CUR,s):s};
 LH.playable=function(G,i){return say(G,O.playable(G,i))};
-LH.preview=function(G,a,d){var p=O.preview(G,a,d);if(G.ms){p.txt=say(G,p.txt);p.chips=p.chips.map(function(c){return [say(G,c[0]),c[1]]})}return p};
+LH.preview=function(G,a,d){var p=O.preview(G,a,d);if(G.ms){p.txt=say(G,p.txt);p.chips=p.chips.map(function(c){return [say(G,c[0]),c[1],c[2]]})}return p};
 function sayFx(G,l){return l.map(function(e){e.label=say(G,e.label);e.text=say(G,e.text);return e})}
 /* ---------- the ground of each place: what each letter of its map is there. [kind, name, what it does (the engine's words if none)] ---------- */
 var NO='No way through.',SLOW='Slow going: two steps to enter.';
@@ -1744,10 +1869,10 @@ LH.ground=function(G,x,y){var g=O.ground(G,x,y);if(!G.ms)return g;var M=MS[G.ms]
   var lb=LH.labels(G).filter(function(l){return l[0]===x&&l[1]===y})[0];if(lb&&lb[3])g={k:g.k,n:lb[3],t:lb[4]||g.t};return g};
 /* a caption on a tile that has a name: [x, y, caption, its name in full, what it is] */
 LH.labels=function(G){if(!G.ms)return [];var M=MS[G.ms],l=typeof M.labels==='function'?M.labels(G,G.cs,api):(M.labels||[]);return (G.cs.top&&M.world)?[]:l};
-LH.effects=function(G,u){if(u.side===2)return [];var l=O.effects(G,u);return G.ms?sayFx(G,l):l};
+LH.effects=function(G,u){if(u.side===2)return [];var l=O.effects(G,u);return G.ms?sayFx(G,l.filter(function(e){return e.id!=='life'})):l};   /* a mission is not a run */
 /* a mission's own state, shown where a hand is played: [side a|d, icon, label, what it means, tone, number] */
 LH.clashEffects=function(G){var f=O.clashEffects(G);if(G.ms){f.a=sayFx(G,f.a);f.d=sayFx(G,f.d);var M=MS[G.ms];
-  if(M.chips)M.chips(G,G.cs,api).forEach(function(c){f[c[0]].unshift({id:c[1],label:c[2],text:c[3],tone:c[4]||'plain',n:c[5]===undefined?null:c[5]})})}return f};
+  if(M.chips)M.chips(G,G.cs,api).forEach(function(c){f[c[0]].unshift({id:c[1],label:c[2],text:c[3],tone:c[4]||'plain',n:c[5]===undefined?null:c[5],own:1})})}return f};   /* own: the mission's word, not one How it plays tells */
 
 /* ---------- winning and losing: the mission's own ---------- */
 function ev(G,name,a,b){var M=MS[G.ms];if(M.on&&M.on[name])return M.on[name](G,G.cs,api,a,b)}
@@ -1800,6 +1925,7 @@ LH.endTurn=function(G){
 };
 LH.enemyStep=function(G){
   var e=O.enemyStep(G);
+  if(e&&!G.ms&&CP.road)roadWon(G);   /* a captain put down by a guard that held */
   if(e&&G.ms){if(e.k!=='turn'&&e.target)ev(G,'struck',e);if(e.k==='turn'){G.u.forEach(function(u){if(u._r!==undefined){u.rng=u._r;delete u._r}});if(!G.over)ev(G,'turn',G.turn);rest(G)}after(G)}
   return e;
 };
@@ -1860,7 +1986,7 @@ function shelf(done){var out=[],stars=0;ORDER.forEach(function(id){if(done&&done
 
 /* ---------- what the screen asks ---------- */
 function progress(){try{return JSON.parse(root.localStorage.getItem('lh-campaign')||'{}')}catch(e){return {}}}
-var CP={NOW:NOW,KIT:KIT,COMBO:COMBO,eff:eff,DEEP:DEEP,pending:null,road:null,resumeG:null,grow:{},bond:{},GROW:GROW,LEVELS:LEVELS,BONDS:BONDS,BOND1:BOND1,BOND2:BOND2,rankOf:rankOf,grown:grown,levelOf:levelOf,growAll:growAll,march:march,pack:[],level:0,PACK:PACK,SHOP:SHOP,TIPS:TIPS,GIFT:GIFT,STARGIFT:STARGIFT,shelf:shelf,news:news,profile:profile,habit:habit,MS:MS,ORDER:ORDER,FD:FD,api:api,start:start,say:say,check:check,
+var CP={NOW:NOW,KIT:KIT,COMBO:COMBO,eff:eff,DEEP:DEEP,pending:null,road:null,resumeG:null,grow:{},bond:{},GROW:GROW,LEVELS:LEVELS,BONDS:BONDS,BOND1:BOND1,BOND2:BOND2,rankOf:rankOf,grown:grown,levelOf:levelOf,roadRoom:roadRoom,marksOf:marksOf,growAll:growAll,march:march,pack:[],level:0,PACK:PACK,SHOP:SHOP,TIPS:TIPS,GIFT:GIFT,STARGIFT:STARGIFT,shelf:shelf,news:news,profile:profile,habit:habit,MS:MS,ORDER:ORDER,FD:FD,api:api,start:start,say:say,check:check,
   add:function(M){MS[M.id]=M;ORDER.push(M.id)},
   mission:function(G){return G&&G.ms?MS[G.ms]:null},
   objective:function(G){var M=MS[G.ms];return typeof M.objective==='function'?M.objective(G,G.cs,api):M.objective},
@@ -1935,15 +2061,21 @@ function frost(G,S,a,K){
 }
 
 /* Six weeks, and a knee that floods if he asks too much of it: every Step swells it, a week or the Mender's hand brings it down.
-   Too slow and the weeks run out; too fast and he spends one on his back. */
+   Too slow and the weeks run out; too fast and he spends one on his back. On Gentle the knee takes one more before it floods. */
 var WEEKS=6,FLOOD=3;
+function cap(G){return FLOOD+(G.cs&&G.cs.level<0?1:0)}
+function kneeRule(G){return 'Each Step swells the knee by one. A new week takes one down, and so does the Mender\'s hand: tap her, then him. Past '+cap(G)+' it floods, and he loses a week. Maelis beside him lends a card.'}
+/* the knee is full: the rule is said in full, over the board and in the fight, until it comes down.
+   While it is up at all, she can tend it, whatever his health (sore) */
+function full(G,S,a){G.u[0].sore=(S.sw||0)>0;if(S.sw>=cap(G)){if(!S.hot){S.hot=1;a.hint(G,'The knee is full. One more Step floods it, and he loses a week. Brace, or end the hand here, and have Maelis tend it: tap her, then him.',true);a.toast(G,'The knee is full: one more Step floods it.','hurt','maelis1')}}
+  else if(S.hot){S.hot=0;a.hint(G,kneeRule(G))}}
 CP.add({id:'p1',book:'Prologue',ch:'The Three Heartbeats',n:'The Binding',place:"Saint Ysolde's, the House of Menders",when:'Six weeks on his back.',art:'saint-ysoldes',
   level:'Level 1 · Bound',quote:'"It isn\'t broken. It\'s undone."',
   intro:['They carried him up the Thousand Steps on a litter, with a girl counting every one aloud. There are eleven hundred and seventeen.',
     'Maelis Vorne will not touch the knee for six weeks. "You don\'t bind a river in flood. The swelling comes down first. The leg straightens first. Strength before the Binding, because a Binding takes the measure of whatever you tie it to."',
     'So he learns to walk the length of the hall with a stick, then without one: six weeks to do it in, on a knee that floods if he asks too much of it. Hollis watches from the next cot and offers commentary.'],
   objective:function(G,S,a){return (a.foe(G,'hall1')?'Walk the length of the hall with the stick, then without it,':'Now without the stick,')+' before the six weeks are out. Do not let the knee flood.'},
-  top:function(G){return 'Week '+Math.min(G.turn,WEEKS)+' of '+WEEKS+' · swelling '+(G.cs.sw||0)+' of '+FLOOD},
+  top:function(G){return 'Week '+Math.min(G.turn,WEEKS)+' of '+WEEKS+' · swelling '+(G.cs.sw||0)+' of '+cap(G)},
   open:'The infirmary hall is dark except for her candle and the long double row of cots.',
   map:{name:'The Infirmary Hall',theme:'hall',rows:['~~..~~','~~..~~','~~..~~','~~..~~','~~..~~','~~..~~','~...~~']},
   pro:'it',down:'is walked',say:[[/\bstrikes\b/g,'tells'],[/\bstrike\b/g,'tell'],[/\b(his|its) answer/g,'the leg']],
@@ -1951,15 +2083,21 @@ CP.add({id:'p1',book:'Prologue',ch:'The Three Heartbeats',n:'The Binding',place:
     H:{at:[1,6],still:1,deck:null,img:'hollis1',lend:'lH'},
     more:[{id:'M',from:'R',n:'Maelis',role:'the Mender',img:'maelis1',mov:2,tend:4,tends:3,lend:'c_now',at:[3,6]}]},
   foes:[{k:'hall1',at:[2,4]},{k:'hall2',at:[2,3]}],
-  chips:function(G,S){var n=S.sw||0;return [['a','wound','Swelling '+n+' of '+FLOOD,'Each Step swells the knee by one. A new week takes one down, and so does the Mender\'s hand. One more than '+FLOOD+' floods it: he loses a week.',n>=FLOOD?'bad':'plain',n]]},
+  chips:function(G,S){var n=S.sw||0,c=cap(G);return [['a','wound','Swelling '+n+' of '+c,'Each Step swells the knee by one. A new week takes one down, and so does the Mender\'s hand. One more than '+c+' floods it: he loses a week.',n>=c?'bad':'plain',n]]},
+  /* Maelis is the way through: when the knee wants her, her tile says so */
+  marks:function(G,S,a){var M=a.U(G,'M');return M&&a.up(M)&&M.tends>0&&(S.sw||0)>=cap(G)-1?[[M.x,M.y,'go']]:[]},
   on:{
-    start:function(G,S,a){S.sw=0;a.hint(G,'Each Step swells the knee by one. A new week takes one down, and so does the Mender\'s hand: tap her, then him. Past '+FLOOD+' it floods, and he loses a week. Maelis beside him lends a card.')},
+    start:function(G,S,a){S.sw=0;a.hint(G,kneeRule(G))},
     play:function(G,S,a,id){var c=LH.C[id]||{};if((c.base||id)!=='c_step')return;S.sw=(S.sw||0)+1;
-      if(S.sw>FLOOD){var D=G.u[0];S.sw=2;S.flood=(S.flood||0)+1;S.bed=G.turn+1;D.hp=Math.max(1,D.hp-4);
-        a.log(G,'The knee floods. "You don\'t bind a river in flood," says Maelis.','hurt');return [{k:'status',who:'a',t:'Flooded'}]}},
-    tended:function(G,S,a,u,t){if(t&&t.id==='D'&&S.sw>0){S.sw--;a.log(G,'Her two first fingers on the joint. The swelling comes down a little.','good')}},
+      if(S.sw>cap(G)){var D=G.u[0];S.sw=cap(G)-1;S.flood=(S.flood||0)+1;S.bed=G.turn+1;D.hp=Math.max(1,D.hp-4);S.hot=0;D.sore=true;
+        a.log(G,'The knee floods. "You don\'t bind a river in flood," says Maelis.','hurt');a.hint(G,kneeRule(G));return [{k:'status',who:'a',t:'Flooded'}]}
+      full(G,S,a)},
+    tended:function(G,S,a,u,t){if(t&&t.id==='D'){S.tendedAt=G.turn;if(S.sw>0){S.sw--;a.log(G,'Her two first fingers on the joint. The swelling comes down a little.','good')}full(G,S,a)}},
     clashEnd:function(G,S,a,K){if(K.d.hp<=0&&K.d.type==='hall1'){a.log(G,'He leaves the stick against the last cot.','good');a.hint(G,'Now without it. The leg tells harder here: Brace when it does, and mind the swelling.')}},
-    turn:function(G,S,a,t){var D=G.u[0];S.sw=Math.max(0,(S.sw||0)-1);
+    turn:function(G,S,a,t){var D=G.u[0],M=a.U(G,'M');S.sw=Math.max(0,(S.sw||0)-1);
+      /* nobody has asked her yet and the knee is still up: she comes down the hall anyway, once */
+      if(M&&a.up(M)&&M.tends>0&&!S.came&&S.tendedAt===undefined&&t>=3&&S.sw>=cap(G)-1){S.came=1;M.tends--;S.sw--;a.log(G,'Maelis comes down the hall with her candle. Her two first fingers on the joint: the swelling comes down a little. Next time, ask her: tap her, then him.','good')}
+      full(G,S,a);
       if(S.bed===t&&D.hp>0){D.attacked=true;D.moved=true;D.free=false;a.log(G,'A week on his back with his heel on a rolled blanket, letting the weight of the leg pull it straight.','hurt')}
       if(t===3)a.log(G,'From the next cot Hollis, still mostly drunk, offers commentary.','dimm')}
   },
@@ -2003,9 +2141,10 @@ CP.add({id:'c1',book:'Book I · The House of Menders',ch:'Chapter 1 · The Confe
     start:function(G,S,a){var sets=[[[1,1],[4,2]],[[0,1],[5,2]],[[1,1],[5,1]],[[0,1],[4,3]],[[1,1],[4,3]]],pick=sets[Math.abs(G.seed|0)%sets.length],i=0;
       G.u.forEach(function(u){if(u.type==='seeker'&&u.hp>0&&pick[i]){var q=pick[i++];if(!LH.at(G,q[0],q[1])||LH.at(G,q[0],q[1])===u){u.x=q[0];u.y=q[1]}}});
       a.hint(G,'Put the Third Man back out and the wicket shuts. Whoever stands beside him lends a shoulder to his hand; each turn the wicket stands open, another grey cloak puts one of them down. Wren runs for the tower door: tap her, then a tile. The bell rings two turns after she is there.')},
-    clashEnd:function(G,S,a,K){if(K.d.type==='doorman'&&K.d.hp<=0){S.shut=G.turn;a.log(G,'The wicket shuts on the third man\'s arm, the arm goes back out, and the bar goes across.','good')}},
+    clashEnd:function(G,S,a,K){shut(G,S,a)},
+    struck:function(G,S,a){shut(G,S,a)},   /* his own blow on their turn, held whole and struck back, puts him out too */
     turn:function(G,S,a,t){
-      var W=a.U(G,'W');
+      var W=a.U(G,'W');shut(G,S,a);
       /* the wicket: another shoulder in the gap, and one of the House goes down under it */
       if(!S.shut&&a.foe(G,'doorman')){var by=beside(G,a),b=by[0];
         if(b){b.hp=0;S.fell=(S.fell||0)+1;a.log(G,'Another grey cloak puts his shoulder in. '+b.n+' goes down under him, with a sound like a dropped sack.','hurt')}
@@ -2037,6 +2176,8 @@ CP.add({id:'c1',book:'Book I · The House of Menders',ch:'Chapter 1 · The Confe
 function onStair(u){return STAIR.some(function(q){return u.x===q[0]&&u.y===q[1]})}
 /* who is lending him a shoulder at the wicket, in the order they go down: the Gate-ward, the lay brother, then Rae */
 function beside(G,a){var D=G.u[0];return ['B','L','R'].map(function(id){return a.U(G,id)}).filter(function(u){return u&&u.hp>0&&a.dist(u,D)===1})}
+/* the third man put back out, however it happened: in his own hand, or by a guard that held and struck back on their turn */
+function shut(G,S,a){if(!S.shut&&!a.foe(G,'doorman')){S.shut=G.turn;a.log(G,'The wicket shuts on the third man\'s arm, the arm goes back out, and the bar goes across.','good')}}
 
 CP.add({id:'c2',book:'Book I · The House of Menders',ch:'Chapter 2 · The Grey Cot',n:'The Fourth Bell',place:"The infirmary hall, Saint Ysolde's",when:'After the night bell. No wind.',art:'saint-ysoldes',
   level:'Level 6 · Kindled',quote:'"Neither does the cold."',
@@ -2242,7 +2383,7 @@ CP.add({id:'c5c',book:'Book II · The Tempering Road',ch:'Chapter 5 · The Thorn
   finds:[{at:[5,2],n:'That stone',t:'From up here the whole slope can be read.',pool:[{card:'readline'},{card:'pinshot'},{card:'bellow'},{card:'closeup'},{heal:6}]}],
   on:{start:function(G,S,a){S.wave=3+Math.abs(G.seed|0)%2;a.hint(G,'The wall is cover: whoever stands in it takes less on their turn, and they must come to it. The one with the list makes the others strike harder. The lymer is quick and bites more than once. There are more on the shore road.')},
     turn:function(G,S,a,t){if(t!==S.wave)return;var xs=[0,5,1,4,2,3].filter(function(x){return !LH.at(G,x,0)}),n=0;if(Math.abs(G.seed|0)%3===0)xs.reverse();
-      xs.slice(0,2).forEach(function(x){if(a.spawn(G,'cloak',x,0))n++});if(n)a.log(G,(n>1?'Two more grey cloaks come':'Another grey cloak comes')+' up from the shore road.','hurt')}},
+      xs.slice(0,1).forEach(function(x){if(a.spawn(G,'cloak',x,0))n++});if(n)a.log(G,(n>1?'Two more grey cloaks come':'Another grey cloak comes')+' up from the shore road.','hurt')}},
   goal:function(G,S,a){return G.turn>(S.wave||3)&&!a.foes(G).length},
   win:{t:'The fold is held',s:'And the cart is on the mill tracks before dawn.'},
   lose:{any:{t:'They have a name off the list',s:'The first on it.'}},
@@ -2286,6 +2427,7 @@ CP.add({id:'c6',book:'Book II · The Tempering Road',ch:'Chapter 6 · The Weir',
     'She lies on the ice and waits for him to decide what she is.'],
   read:'Chapter 6, the climax'});
 
+var BLED=46;   /* what Ysra's blade left him on the stone */
 CP.add({id:'c6b',book:'Book II · The Tempering Road',ch:'Chapter 6 · The Weir',n:'The Forms Break',place:'The weir, and the near bank',when:'Noon. Blood on the glaze.',art:'the-lowmarch',
   level:'Level 9 · Kindled',quote:'"Technically…"',
   tall:'On the page the forms hold the four riders where they sit. Here they do not.',
@@ -2304,27 +2446,28 @@ CP.add({id:'c6b',book:'Book II · The Tempering Road',ch:'Chapter 6 · The Weir'
   finds:[{at:[4,4],n:'His stick, on the ice',t:'Whoever reaches it sends it skating back to him.',pool:[{card:'c_bar'},{card:'c_bar'},{card:'c_stick'},{card:'c_still3'}]}],
   marks:function(){return [[2,3,'keep']]},
   labels:[[2,3,'Stone']],
-  on:{start:function(G,S,a){G.u[0].hp=40;a.hint(G,'The ice costs two steps. Maelis can reach him in one move, and Wren\'s stones carry two tiles. The first rider gives the word: while he sits his horse the others strike harder. One wears mail, and small blows glance off it.')}},
+  on:{start:function(G,S,a){G.u[0].hp=BLED;a.hint(G,'The ice costs two steps. Maelis can reach him in one move, and Wren\'s stones carry two tiles. The first rider gives the word: while he sits his horse the others strike harder. One wears mail, and small blows glance off it.')}},
   goal:function(G,S,a){return !a.foes(G).length},
   win:{t:'The forms, such as they are',s:'Four riders go back the way they came, and one of them is leading her horse.'},
   lose:{any:{t:'Off the stone',s:'Without the stick, and with the river very loud under the glaze.'}},
-  stars:function(G,S,a){var D=G.u[0];return [['The riders sent back',true],['Nobody of the company down',a.mates(G).length>=6],['He ended with more than he began',D.hp>=40]]},
+  stars:function(G,S,a){var D=G.u[0];return [['The riders sent back',true],['Nobody of the company down',a.mates(G).length>=6],['He ended with more than he began',D.hp>=BLED]]},
   outro:['Maelis has her roll open on the ice beside him and her needle threaded before the last of them is across.',
     'Hollis stands at the oxen\'s heads with his fists at his sides, breathing like a bellows, and says a thing about the forms that Wren does not write down.',
     'On the page the four of them stayed where they were. The forms held.'],
   read:'Chapter 6, the climax (told there with the riders held)'});
 
+var PACES=5;   /* the paces behind him before the cart: a blow that gets through costs one */
 CP.add({id:'c7',book:'Book II · The Tempering Road',ch:'Chapter 7 · The Far Bank',n:'The Far Bank',place:'The mill bridge',when:'Night. The last cart is over.',art:'the-lowmarch',
   level:'Level 9 · Kindled',quote:'"Count it."',
   intro:['The bridge is barely wider than a cart. Rae has turned hers across the end of it, rail to rail, so that he is on the span with a wall at his back.',
     'The first of them comes onto the bridge. He wears mail under a surcoat whose colours have washed out past reading, and there is frost in his beard. His eyes are open, and there is nobody behind them.',
     'Wren is up on the cart with a lamp tied to the end of a hay-fork. While a flame burns, nothing on the bridge moves. Each lamp burns shorter than the last.'],
-  objective:function(G,S){return 'Hold the bridge for five turns. A blow that lands moves him back a pace: four, and they pass ('+(S.gave||0)+' given). '+((S.lamps===undefined?4:S.lamps)>0?'Lamps left: '+(S.lamps===undefined?4:S.lamps)+'.':'The lamps are out.')},
+  objective:function(G,S){return 'Hold the bridge for five turns. A blow that lands moves him back a pace: five, and they pass ('+(S.gave||0)+' given). '+((S.lamps===undefined?4:S.lamps)>0?'Lamps left: '+(S.lamps===undefined?4:S.lamps)+'.':'The lamps are out.')},
   top:function(G){return 'Turn '+G.turn+' of 5'},
   open:'He takes the stick in both hands and holds it crosswise, like a bar across a door, and the first man walks into it.',
   map:{name:'The Mill Bridge',theme:'bridge',rows:['~~b~~~','~~b~~~','~~b~~~','~.b.~~','..d...','......','......']},
   down:'lets go',idle:'The line stands, and stares.',insp:1,
-  say:[[/\bWounds\b/g,'Colds'],[/\bWound\b/g,'Cold'],[/\bwound\b/g,'cold'],[/Barbed/g,'The cold'],[/A blow of his that gets through leaves a Cold in the deck\./g,'A hand of theirs that gets through leaves Cold in the deck: a dead card.'],[/is still finding his feet\./g,'stands and stares at the flame.']],
+  say:[[/\bWounds\b/g,'Colds'],[/\bWound\b/g,'Cold'],[/\bwound\b/g,'cold'],[/Barbed/g,'The cold'],[/A blow (?:of his|from (?:him|her|it)) that gets through leaves a Cold in the deck\./g,'A hand of theirs that gets through leaves Cold in the deck: a dead card.'],[/is still finding his feet\./g,'stands and stares at the flame.']],
   party:{D:{at:[2,3],t:'foot',mov:0,hp:58,br:3,hn:5,throws:0,far:0,img:'darrow',deck:deck(rep('c_bar',3),rep('c_stick',2),['c_still3','c_ground3','c_breath2','c_mend4','c_eye4','c_seated2','c_seated2','c_soft1','c_hammer1','c_road1'])},
     W:{at:[1,3],still:1,deck:null,img:'wren',lend:'c_lamp'},
     R:{at:[3,3],still:1,img:'rae',lend:'lR'},
@@ -2335,17 +2478,17 @@ CP.add({id:'c7',book:'Book II · The Tempering Road',ch:'Chapter 7 · The Far Ba
     start:function(G,S,a){S.lamps=4;a.hint(G,'Wren, Rae and the Mender each lend a card. The Lamp halves a walker\'s answer and holds him where he stands. There are four.')},
     before:function(G,S,a){var w=a.U(G,'W');if(w)w.lend=S.lamps>0?'c_lamp':'lW'},
     engage:function(G,S,a,K){if(K.hand.indexOf('c_lamp')>=0||K.hand.indexOf('c_lamp2')>=0){S.lamps--;if(S.lamps===0)a.hint(G,'That was the last lamp.')}},
-    struck:function(G,S,a,e){if(e.target==='D'&&e.dmg>0){S.gave=(S.gave||0)+1;a.log(G,S.gave>=4?'He gives a fourth pace, and there is no more bridge behind him.':'He gives a pace. The bridge is a pace shorter.','hurt')}},
+    struck:function(G,S,a,e){if(e.target==='D'&&e.dmg>0){S.gave=(S.gave||0)+1;a.log(G,S.gave>=PACES?'He gives a fifth pace, and there is no more bridge behind him.':'He gives a pace. The bridge is a pace shorter.','hurt')}},
     turn:function(G,S,a,t){
       var line=['','','"Eleven breaths," says Wren. The flame shrinks, and goes blue, and goes out.','"Nine."','"Seven. It\'s getting shorter, Captain. Every one\'s shorter than the last."','"Five."'][t];if(line)a.log(G,line,'dimm');
       /* the cold off them grows: every turn each hand is a little heavier */
       a.foes(G).forEach(function(e){e.atk+=2;e.ans.forEach(function(x){x.d+=2})});G.tpl.walker.atk+=2;G.tpl.walker.ans.forEach(function(x){x.d+=2});
       if(t<=5&&a.foes(G).length<3)a.spawn(G,'walker',2,0)}
   },
-  fail:function(G,S){return (S.gave||0)>=4?'pass':''},
+  fail:function(G,S){return (S.gave||0)>=PACES?'pass':''},
   goal:function(G){return G.turn>=6},
   win:{t:'The biggest lamp in the hills',s:'Every face on the bridge turns to it, like one head.'},
-  lose:{pass:{t:'They pass',s:'A fourth pace, and the bridge is behind him.'},any:{t:'The stick comes down',s:'The cold comes down the wood like water, and his hands have stopped feeling like his own.'}},
+  lose:{pass:{t:'They pass',s:'A fifth pace, and the bridge is behind him.'},any:{t:'The stick comes down',s:'The cold comes down the wood like water, and his hands have stopped feeling like his own.'}},
   stars:function(G,S){var D=G.u[0],c=0;['draw','disc'].forEach(function(p){D.dk[p].forEach(function(id){if(id==='wound')c++})});return [['Held, and not beaten',true],['A lamp to spare',S.lamps>0],['Fewer than three Cold in his hands',c<3]]},
   outro:['"The lamps hold them," says the miller. "The lamps go out." "A big enough one wouldn\'t." He is not looking at the bridge any more. He is looking at his mill.',
     'The fire goes up through the mill floor by floor, and light goes out across the river, yellow and enormous. The hands open. The cold on the stick is only cold.',
@@ -2486,9 +2629,13 @@ var IC={
   road:'<path d="M9 3L5 21M15 3l4 18M12 5v2M12 11v2M12 17v2"/>',
   note:'<path d="M9 18V6l10-2v12"/><circle cx="6.500" cy="18" r="2.500"/><circle cx="16.500" cy="16" r="2.500"/>',
   speaker:'<path d="M4 10v4h3l5 4V6L7 10zM16 9.500a3.500 3.500 0 010 5M18.500 7a7 7 0 010 10"/>',
-  moon:'<path d="M19 14.500A8 8 0 019.500 5 7 7 0 1019 14.500z"/>'
+  moon:'<path d="M19 14.500A8 8 0 019.500 5 7 7 0 1019 14.500z"/>',
+  help:'<circle cx="12" cy="12" r="9"/><path d="M9.300 9.300a2.800 2.800 0 115.100 1.600c-.900 1.100-2.400 1.500-2.400 3.100M12 17.300v.100"/>'
 };
-var FXI={throw:'throw',guard:'shield',block:'shield',held:'breath',wound:'drop',stance:'pillar',risen:'star',again:'arrowR',cover:'tree',tend:'heart',pinned:'pin',marked:'target',open:'crack',tough:'square',barbed:'barb',banner:'flag',rallied:'flag',enraged:'flame',temper:'flame',holds:'hourglass',flurry:'bars',far:'dots',down:'arrowD',broken:'x',edge:'arrowU',halved:'half',pushed:'arrowL'};
+var FXI={throw:'throw',guard:'shield',block:'shield',held:'breath',wound:'drop',stance:'pillar',risen:'star',again:'arrowR',cover:'tree',tend:'heart',pinned:'pin',marked:'target',open:'crack',tough:'square',barbed:'barb',banner:'flag',rallied:'flag',enraged:'flame',temper:'flame',holds:'hourglass',flurry:'bars',far:'dots',down:'arrowD',broken:'x',edge:'arrowU',halved:'half',pushed:'arrowL',life:'flag'};
+/* an effect's word in How it plays (sheet below): the same word, by the id its chip carries */
+var FXG={guard:'guard',held:'held',wound:'wound',tend:'tend',risen:'risen',throw:'far',far:'far',cover:'cover',pinned:'pinned',marked:'marked',open:'open',tough:'tough',barbed:'barbed',banner:'rally',rallied:'rally',enraged:'enrage',temper:'enrage',holds:'holds',flurry:'flurry',block:'block',down:'behind',broken:'ahead',edge:'ahead',life:'life'};
+function more(e){var g=!e.own&&FXG[e.id];return g?' <button type="button" class="linkbtn glink" data-gloss="'+g+'">'+svg('help')+'How it plays</button>':''}
 var TREEI={blade:'sword',foot:'shield',cast:'cast',breath:'breath',bind:'heart',eye:'eye'};
 var FXORDER=['wound','throw','pinned','marked','open','enraged','rallied','banner','tough','barbed','held','stance','risen','again','tend','flurry','holds','temper','cover'];
 function svg(name,cls){return '<svg class="ic'+(cls?' '+cls:'')+'" viewBox="0 0 24 24" aria-hidden="true">'+(IC[name]||IC.square)+'</svg>'}
@@ -2497,11 +2644,12 @@ function fxChips(list,side){return '<div class="fxs">'+list.map(function(e,i){re
 function bar(v,m,c){return '<div class="bar '+(c||'')+'"><i style="width:'+Math.max(0,100*v/m)+'%"></i></div>'}
 function pips(n,max,c){var h='';for(var i=0;i<max;i++)h+='<span class="pip '+(c||'')+(i<n?' on':'')+'"></span>';return h}
 function logBox(l){return '<div class="log" aria-live="polite">'+l.slice(-5).map(function(x){return '<div class="'+(x[1]||'')+'">'+x[0]+'</div>'}).join('')+'</div>'}
-function chipRow(c){return c.length?'<div class="chips">'+c.map(function(x){return '<span class="chip '+x[1]+'">'+x[0]+'</span>'}).join('')+'</div>':''}
+/* a chip that names a rule opens it in How it plays */
+function chipRow(c){return c.length?'<div class="chips">'+c.map(function(x){return x[2]?'<button type="button" class="chip '+x[1]+'" data-gloss="'+x[2]+'">'+x[0]+svg('help')+'</button>':'<span class="chip '+x[1]+'">'+x[0]+'</span>'}).join('')+'</div>':''}
 function cardHTML(id,o){o=o||{};var c=C[id],tag=o.tag||'div',pr=o.price?'<span class="price num">'+svg('coin')+c.p+'</span>':'';
   return '<'+tag+' class="card t-'+c.t+' k-'+c.k.toLowerCase()+' '+(o.cls||'')+'"'+(tag==='button'?' type="button"':'')+(o.attrs||'')+'>'+(c.dead?'':'<span class="cost num">'+c.c+'</span>')+
     '<span class="gem">'+svg(c.dead?'drop':TREEI[c.t])+'</span>'+(has(AS.art,c.art)?'<span class="art"><img src="'+A+c.art+'.webp" alt="" draggable="false">'+pr+'</span>':'<span class="art ph"><span>'+(c.dead?'wound':'art to make')+'</span>'+pr+'</span>')+
-    '<b>'+c.n+'</b><span class="rk">'+(c.r?c.r+' · ':'')+(c.lent?'lent · ':'')+c.k+' · '+TREE[c.t]+'</span><small>'+LH.cardText(id,o.K)+'</small></'+tag+'>'}
+    '<b>'+c.n+'</b><span class="rk">'+(c.r?c.r+' · ':'')+(c.lent&&c.r!=='risen'?'lent · ':'')+c.k+'<span class="tr"> · '+TREE[c.t]+'</span></span><small>'+LH.cardText(id,o.K)+'</small></'+tag+'>'}
 function floatAt(layer,x,y,text,cls){
   if(FAST||!layer)return;var el=document.createElement('span');el.className='float '+(cls||'');el.textContent=text;el.style.left=x+'%';el.style.top=y+'%';layer.appendChild(el);
   if(REDUCED||!el.animate){setTimeout(function(){el.remove()},700);return}
@@ -2515,7 +2663,7 @@ function decorate(){var l=root.querySelectorAll('.act[data-a]:not(.deco)');for(v
 if(window.MutationObserver)new MutationObserver(decorate).observe(root,{childList:true,subtree:true});
 
 /* ---------- screens ---------- */
-root.innerHTML='<div class="scr map" id="scr-map"><div class="scr-top"><b id="m-name"></b><span class="num" id="m-top"></span></div>'+
+root.innerHTML='<div class="scr map" id="scr-map"><div class="scr-top"><b id="m-name"></b><button type="button" class="helpq" data-gloss="turn" aria-label="How it plays">?</button><span class="num" id="m-top"></span></div>'+
   '<div class="boardwrap"><div class="board" id="m-board"></div><div class="terr" id="m-terr"></div><div class="units" id="m-units"></div><div class="fxl" id="m-fx"></div></div><div class="scr" id="m-rest"></div></div>'+
   '<div class="scr camp" id="scr-camp" hidden></div><div class="scr clash" id="scr-clash" hidden></div>'+
   '<div class="foot"><button type="button" class="tgl" data-toggle="music"></button><button type="button" class="tgl" data-toggle="sound"></button></div><div class="banner" id="banner" hidden></div>';
@@ -2533,7 +2681,7 @@ function unitInfo(u){
   else if(u.side===0)h='<b>'+u.n+'</b> · '+TREE[u.t]+' · '+u.hp+' of '+u.max+' HP · '+(u.moved?'has moved':'moves '+u.mov)+' · hand of '+(u.hn+u.st.drawUp)+(u.rng>1?' · reaches 2':'');
   else{an=u.ans[u.ai%u.ans.length];h='<b>'+u.n+'</b> · '+TREE[u.t]+' · '+u.hp+' of '+u.max+' HP · moves '+u.mov+(u.rng>1?' · reaches 2':'')+' · strikes for '+(u.atk+(LH.rallied(G,u)?T.rally:0)+(LH.enraged(u)?u.enrage:0))+' on his turn. Fought now, he '+LH.ansText({b:an.b,d:an.d+(LH.rallied(G,u)?T.rally:0)+(LH.enraged(u)?u.enrage:0),n:an.n})+'.'}
   h='<span>'+h+'</span>';
-  if(fx.length){h+=fxChips(fx,'m');if(UI.fx!==null&&fx[UI.fx])h+='<span class="fxtext"><b>'+fx[UI.fx].label+'.</b> '+fx[UI.fx].text+'</span>';else h+='<span class="fxtext dimm">Tap an effect to read it.</span>'}
+  if(fx.length){h+=fxChips(fx,'m');if(UI.fx!==null&&fx[UI.fx])h+='<span class="fxtext"><b>'+fx[UI.fx].label+'.</b> '+fx[UI.fx].text+more(fx[UI.fx])+'</span>';else h+='<span class="fxtext dimm">Tap an effect to read it.</span>'}
   return h;
 }
 var boardKey='',unitEls={};
@@ -2589,7 +2737,8 @@ function renderMap(acting){
     t.classList.toggle('ask',!!UI.tile&&UI.tile[0]===x&&UI.tile[1]===y);
     t.setAttribute('aria-label',u?u.n+', '+u.hp+' of '+u.max:LH.ground(G,x,y).n)}
   syncUnits(acting);
-  h='<div class="legend tri"><span class="trio" title="Footing beats Blade, Blade beats Cast, Cast beats Footing"><span class="tg foot">'+svg('shield')+'Footing</span>'+svg('arrowR')+'<span class="tg blade">'+svg('sword')+'Blade</span>'+svg('arrowR')+'<span class="tg cast">'+svg('cast')+'Cast</span>'+svg('arrowR')+'<span class="tg foot">'+svg('shield')+'</span></span><button class="linkbtn" type="button" data-a="dz" aria-pressed="'+!!UI.danger+'">'+svg('eye')+'<span>'+(UI.danger?'Hide their reach':'Show their reach')+'</span></button></div>';
+  /* the triangle is a button: it opens How it plays at the triangle (the ? by the map's name opens it at a turn) */
+  h='<div class="legend tri"><button class="trio" type="button" data-gloss="tri" aria-label="Footing beats Blade, Blade beats Cast, Cast beats Footing. How it plays"><span class="tg foot">'+svg('shield')+'Footing</span>'+svg('arrowR')+'<span class="tg blade">'+svg('sword')+'Blade</span>'+svg('arrowR')+'<span class="tg cast">'+svg('cast')+'Cast</span>'+svg('arrowR')+'<span class="tg foot">'+svg('shield')+'</span>'+svg('help','q')+'</button><button class="linkbtn" type="button" data-a="dz" aria-pressed="'+!!UI.danger+'">'+svg('eye')+'<span>'+(UI.danger?'Hide their reach':'Show their reach')+'</span></button></div>';
   if(G.over&&!G.over.win&&(UI.ended||!busy)){
     if(!UI.ended){UI.ended=true;sfx(G.over.done?'run_won':'run_lost')}
     h+=logBox(G.log)+'<div class="end"><b>'+G.over.t+'</b><span>'+G.over.s+'</span><span class="renown">Renown <b class="num">'+G.run.renown+'</b> · best <span class="num">'+best(G.run.renown)+'</span></span><span class="legend">Spoils kept, 6 for each battle won, 1 for each turn under '+T.par+' in a battle won, 2 for each friend standing at the end, and a little for health.</span><button class="act primary wide" type="button" data-a="again"><b>A new run</b><small>From the first crossing</small></button></div>';
@@ -2607,6 +2756,8 @@ function renderMap(acting){
     h+='<div class="acts"><button class="act" type="button" data-a="wait"'+(can&&!s.attacked?'':' disabled')+'><b>Hold here</b><small>4 guard, and done</small></button><button class="act primary" type="button" data-a="end"'+(busy?' disabled':'')+'><b>End the turn</b><small>'+(left?left+' of yours can still act':'They move')+'</small></button></div>';
   }
   $rest.innerHTML=h;
+  /* back from a forecast (or the clash it opened), the box starts from its top again: the orders and the rule first */
+  if(!UI.fc&&$rest._fc)$rest.scrollTop=0;$rest._fc=!!UI.fc;
   /* the forecast sits right above Engage and Hold on a short screen, never under them; its top never above the box's */
   if(UI.fc)requestAnimationFrame(function(){var pn=$rest.querySelector('.panel'),ac=$rest.querySelector('.acts');if(!pn||!ac)return;
     var R=$rest.getBoundingClientRect(),P=pn.getBoundingClientRect(),A=ac.getBoundingClientRect(),by=Math.min(P.bottom-A.top+8,P.top-R.top);if(by>0)$rest.scrollTop+=by});
@@ -2619,7 +2770,7 @@ function tapTile(x,y){
   if(busy||G.over||G.clash||G.phase!=='player')return;
   var u=LH.at(G,x,y),s=UI.sel,was=UI.tile;UI.fx=null;UI.tile=null;
   if(UI.fc){UI.fc=null}
-  if(u&&u.side===0&&s&&s.tend&&LH.tendTargets(G,s).indexOf(u)>=0){var r=LH.tend(G,s,u),p=tileXY(u.x,u.y);UI.sel=null;UI.look=null;renderMap();floatAt($mfx,p[0],p[1],'+'+r.heal,'heal');if(r.wound)floatAt($mfx,p[0],p[1]-7,'Wound set aside','heal');sfx('heal');return}
+  if(u&&u.side===0&&s&&s.tend&&LH.tendTargets(G,s).indexOf(u)>=0){var r=LH.tend(G,s,u),p=tileXY(u.x,u.y);UI.sel=null;UI.look=null;renderMap();if(r.heal)floatAt($mfx,p[0],p[1],'+'+r.heal,'heal');if(r.wound)floatAt($mfx,p[0],p[1]-7,'Wound set aside','heal');sfx('heal');return}
   if(u&&u.side===0){UI.look=null;UI.sel=LH.canAct(u)?(s===u?null:u):null;if(!UI.sel&&!LH.canAct(u))UI.look=u;sfx('unit_select');return renderMap()}
   if(u){if(s&&LH.targets(G,s).indexOf(u)>=0){UI.fc={a:s,d:u};UI.look=null;sfx('forecast_open')}else{UI.look=UI.look===u?null:u;UI.sel=null;sfx('ui_tap')}return renderMap()}
   var pth=s?LH.path(G,s,x,y):[];
@@ -2660,6 +2811,26 @@ async function curtain(kind,title,sub,swap){
   await anim($banner,[{clipPath:'inset(0 0 0 0)'},{clipPath:'inset(0 0 0 100%)'}],300,{easing:ease,fill:'forwards'});
   $banner.hidden=true;still($banner);$banner.className='banner';lock(was);
 }
+/* ---------- How it plays: every word the screen uses, from the rules' own text (LH.gloss), over whatever is showing ---------- */
+var $gloss=document.createElement('div');$gloss.className='gloss';$gloss.id='gloss';$gloss.hidden=true;$gloss.setAttribute('role','dialog');$gloss.setAttribute('aria-modal','true');$gloss.setAttribute('aria-labelledby','gl-h');root.appendChild($gloss);
+var glossFrom=null;
+function triArt(){return '<div class="gl-tri" aria-hidden="true">'+[['foot','shield','Footing'],['blade','sword','Blade'],['cast','cast','Cast']].map(function(t){return '<span class="tg '+t[0]+'">'+svg(t[1])+t[2]+'</span>'}).join(svg('arrowR'))+svg('arrowR')+'<span class="tg foot">'+svg('shield')+'</span></div>'}
+function gloss(id,from){
+  if(!$gloss.hidden&&$gloss.firstChild)return glossAt(id);
+  var S=LH.gloss(),h='<div class="gl-head"><div class="gl-top"><b id="gl-h">How it plays</b><button type="button" class="gl-back" data-gloss-close>'+svg('arrowL')+'Back</button></div>'+
+    '<nav class="gl-nav" aria-label="Sections">'+S.map(function(s){return '<button type="button" data-gloss="'+s.id+'">'+s.h+'</button>'}).join('')+'</nav></div><div class="gl-body">';
+  S.forEach(function(s){h+='<section class="gl-sec" id="gl-'+s.id+'"><h3>'+s.h+'</h3>'+(s.id==='tri'?triArt():'')+(s.p?'<p>'+s.p+'</p>':'')+'<dl>'+s.items.map(function(x){return '<div class="gl-i" id="gl-'+x.id+'"><dt>'+x.n+'</dt><dd>'+x.t+'</dd></div>'}).join('')+'</dl></section>'});
+  if(!glossFrom)glossFrom=from||document.activeElement;
+  $gloss.innerHTML=h+'</div>';$gloss.hidden=false;$gloss.scrollTop=0;
+  var cl=$gloss.querySelector('[data-gloss-close]');if(cl)cl.focus({preventScroll:true});
+  glossAt(id);
+}
+/* to a section, or to one word, which is lit for a moment so the eye lands on it */
+function glossAt(id){var at=id&&document.getElementById('gl-'+id),l=$gloss.querySelectorAll('.gl-i.hl');for(var i=0;i<l.length;i++)l[i].classList.remove('hl');
+  if(!at){$gloss.scrollTop=0;return}$gloss.scrollTop=Math.max(0,at.offsetTop-$gloss.querySelector('.gl-head').offsetHeight-8);if(at.classList.contains('gl-i'))at.classList.add('hl')}
+function glossOff(){$gloss.hidden=true;$gloss.innerHTML='';var f=glossFrom;glossFrom=null;if(f&&f.focus&&document.contains(f))f.focus({preventScroll:true})}
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!$gloss.hidden)glossOff()});
+
 /* after anything on the map that might have ended the battle */
 function afterMapChange(){
   if(G.over&&G.over.win){
@@ -2708,7 +2879,7 @@ function figure(u){
 }
 function buildClash(){
   var K=G.clash;
-  $clash.innerHTML='<div class="scr-top"><b>The Clash</b><span id="c-top"></span></div>'+
+  $clash.innerHTML='<div class="scr-top"><b>The Clash</b><button type="button" class="helpq" data-gloss="clash" aria-label="How it plays">?</button><span id="c-top"></span></div>'+
     '<div class="stage g-'+({w:'wood',f:'ford',b:'bridge',d:'road'}[LH.ter(G,K.d.x,K.d.y)]||'grass')+'" id="c-stage"><div class="side me" id="c-me">'+figure(K.a)+'</div><div class="side foe" id="c-foe">'+figure(K.d)+'</div><div class="intent" id="c-intent"></div>'+
     (K.p.lend.length?'<div class="linked">'+K.p.lend.map(function(o){return '<img src="'+A+o.img+'.webp" alt="'+o.n+' is with you">'}).join('')+'</div>':'')+
     '<div class="fxl" id="c-fx"></div></div>'+
@@ -2743,7 +2914,7 @@ function tell(html,cls){$tell.innerHTML=html?'<div class="'+(cls||'')+'">'+html+
 function defaultTell(){
   var K=G.clash;if(K.phase!=='play')return '';
   if(K.round>1)return '<div>Round '+K.round+'. He strikes '+(T.pressUp*(K.round-1))+' harder and you have '+(T.pressBreath*(K.round-1))+' less breath.</div>';
-  return '<div class="dimm">Tap a card to read it, tap again or drag it up to play. Tap an effect to read it.</div>';
+  return '<div class="dimm">Tap a card to read it, tap again or drag it up to play. Tap an effect to read it, or ? for how it plays.</div>';
 }
 function tellCard(i){
   var K=G.clash,id=K.hand[i],c=C[id],why=LH.playable(G,i);
@@ -2889,11 +3060,13 @@ function cardKey(e){if(e.key!=='Enter'&&e.key!==' ')return;var el=e.target.close
 /* ---------- buttons ---------- */
 function newRun(){runId++;G=LH.newRun({rounds:prefs.rounds,level:prefs.level,seed:window.LH_SEED,deck:prefs.deck==='all'?LH.BASE_DECK.concat(LH.POOL):undefined});UI={sel:null,fc:null,look:null,danger:UI.danger,card:-1,fx:null,buy:null,leave:false,ended:false};show('map');renderMap()}
 root.addEventListener('click',function(e){
+  var gl=e.target.closest('[data-gloss]');if(gl){sfx('ui_tap');return gloss(gl.getAttribute('data-gloss'),gl)}
+  if(e.target.closest('[data-gloss-close]')){sfx('ui_tap');return glossOff()}
   if($piles&&!$piles.hidden&&e.target.closest('#c-piles')){$piles.hidden=true;return}
   var f=e.target.closest('[data-fx]');
   if(f){var kv=f.getAttribute('data-fx').split(':'),i=+kv[1];sfx('ui_tap');
     if(kv[0]==='m'){UI.fx=UI.fx===i?null:i;return renderMap()}
-    if(G.clash){var list=LH.clashEffects(G)[kv[0]].filter(function(x){return x.id!=='block'});if(list[i]){UI.card=-1;for(var k=0;k<$hand.children.length;k++)$hand.children[k].classList.remove('sel');tell('<b>'+list[i].label+'.</b> '+list[i].text)}}return}
+    if(G.clash){var list=LH.clashEffects(G)[kv[0]].filter(function(x){return x.id!=='block'});if(list[i]){UI.card=-1;for(var k=0;k<$hand.children.length;k++)$hand.children[k].classList.remove('sel');tell('<b>'+list[i].label+'.</b> '+list[i].text+more(list[i]))}}return}
   var bu=e.target.closest('[data-buy]');if(bu&&!busy&&LH.inCamp(G)){UI.buy=UI.buy===bu.getAttribute('data-buy')?null:bu.getAttribute('data-buy');UI.leave=false;sfx('card_lift');return renderCamp()}
   var lv=e.target.closest('[data-leave]');if(lv&&!lv.disabled&&UI.leave&&LH.inCamp(G)){var h0=G.run.spoils;if(LH.campRemove(G,lv.getAttribute('data-leave')))sfx('camp_leave');UI.leave=false;renderCamp();return spent(h0-G.run.spoils)}
   var t=e.target.closest('[data-x]');if(t)return tapTile(+t.getAttribute('data-x'),+t.getAttribute('data-y'));
@@ -2938,7 +3111,7 @@ document.addEventListener('click',function(e){
   savePrefs();paintPrefs();music()});
 (function(){var l=AS.art.map(function(n){return A+n+'.webp'}).concat(AS.fig.map(function(n){return A+'fig-'+n+'.webp'}),AS.tok.map(function(n){return A+'tok-'+n+'.webp'}));window.__pre=l.map(function(u){var im=new Image();im.src=u;return im})})();
 paintPrefs();lock(false);newRun();
-window.__LH={canBuzz:canBuzz,get buzzed(){return buzzed},LH:LH,get G(){return G},get busy(){return busy},prefs:prefs,curtain:curtain,cardHTML:cardHTML,svg:svg,after:function(){return afterMapChange()},heard:heard,played:played,assets:AS,SFX:SFX,get music(){return {want:musWant,playing:musNow(),started:musStarted}}};
+window.__LH={gloss:gloss,glossOff:glossOff,canBuzz:canBuzz,get buzzed(){return buzzed},LH:LH,get G(){return G},get busy(){return busy},prefs:prefs,curtain:curtain,cardHTML:cardHTML,svg:svg,after:function(){return afterMapChange()},heard:heard,played:played,assets:AS,SFX:SFX,get music(){return {want:musWant,playing:musNow(),started:musStarted}}};
 
 /* ---------- lists the page shows: the deck, the camp's cards, the sounds ---------- */
 var gal=$('gallery');
@@ -2992,19 +3165,23 @@ function purse(){return starsAll()+findsAll()-P.pack.reduce(function(n,id){retur
 /* ---------- growing by cards: marks earned in fights are banked here, and each rank they buy is his to place ---------- */
 var WHO={H:'Hollis',A:'Ash',W:'Wren'},WIMG={H:'hollis',A:'ash',W:'wren'};
 function gr(id){return P.grow[id]||(P.grow[id]={m:0,picks:[]})}
-function due(id){return Math.max(0,CP.levelOf(gr(id).m)-gr(id).picks.length)}
+function marks(id){return CP.marksOf(gr(id))}   /* the missions' marks, and the road's as far as it reaches (campaign.js) */
+function due(id){return Math.max(0,CP.levelOf(marks(id))-gr(id).picks.length)}
 function dueAll(){return Object.keys(WHO).reduce(function(n,id){return n+due(id)},0)}
 function syncGrow(){var g={};Object.keys(WHO).forEach(function(id){g[id]=gr(id).picks.slice()});CP.grow=g;CP.bond=P.bond}
-/* take what a board has earned: marks for those who fought, a fight nearer a bond for whoever stood beside him */
-function bank(G){var e=G&&G.earn,out={marks:{},bonds:[]},k;if(!e)return out;
-  for(k in e.marks)if(WHO[k]&&e.marks[k]){gr(k).m+=e.marks[k];out.marks[k]=e.marks[k]}
+/* take what a board has earned: marks for those who fought, a fight nearer a bond for whoever stood beside him.
+   A road board's marks are the road's (r), and go only as far as the next rank: what they could not take is said (out.full). */
+function bank(G){var e=G&&G.earn,out={marks:{},bonds:[],full:[]},k;if(!e)return out;
+  for(k in e.marks)if(WHO[k]&&e.marks[k]){var g=gr(k);
+    if(G.ms){g.m+=e.marks[k];out.marks[k]=e.marks[k]}
+    else{var add=Math.min(e.marks[k],CP.roadRoom(g));if(add){g.r=(g.r||0)+add;out.marks[k]=add}if(add<e.marks[k])out.full.push(k)}}
   for(k in e.bond)if(CP.BONDS[k]&&e.bond[k]){var was=P.bond[k]||0,now=was+e.bond[k];P.bond[k]=now;if((was<CP.BOND1&&now>=CP.BOND1)||(was<CP.BOND2&&now>=CP.BOND2))out.bonds.push(k)}
   G.earn={marks:{},bond:{}};save();syncGrow();return out}
 var growBack='company';
 function grow(id,back){
-  if(back)growBack=back;scr='grow';CP.rest();var g=gr(id),C=LH.C,n=due(id),nextAt=CP.LEVELS[g.picks.length+n];
+  if(back)growBack=back;scr='grow';CP.rest();var g=gr(id),C=LH.C,n=due(id),nextAt=CP.LEVELS[g.picks.length+n],mk=marks(id);
   var h='<div class="cp-top"><b>'+WHO[id]+'</b>'+btn(growBack,'Back','','mini')+'</div>'+
-    '<div class="cp-who me"><img src="'+A+WIMG[id]+'.webp" alt=""><span><b>'+(n?'A rank to give':'Nothing to give yet')+'</b><small>'+g.m+' marks'+(nextAt?' · the next at '+nextAt:' · every card at its third')+'</small><span class="cp-dim">A mark for every fight '+WHO[id]+' takes, another for a foe sent off. Each rank raises every copy of one card, for good.</span></span></div>'+
+    '<div class="cp-who me"><img src="'+A+WIMG[id]+'.webp" alt=""><span><b>'+(n?'A rank to give':'Nothing to give yet')+'</b><small>'+mk+' marks'+(mk>g.m?' ('+(mk-g.m)+' from the road)':'')+(nextAt?' · the next at '+nextAt:' · every card at its third')+'</small><span class="cp-dim">A mark for every fight '+WHO[id]+' takes in a mission, another for a foe sent off; on the road, one for each battle won. Each rank raises every copy of one card, for good.</span></span></div>'+
     '<span class="lbl sec">'+X.svg('deck')+(n?'Choose the card to raise':'The hand as it stands')+'</span><div class="hand3">'+CP.GROW[id].map(function(c){var r=CP.rankOf(g.picks,c),cur=r>1?c+'_'+r:c,nx=r<3?c+'_'+(r+1):null;
       return '<div class="cp-up"><div class="cp-upc">'+X.cardHTML(nx&&n?nx:cur,{tag:nx&&n?'button':'div',cls:nx&&n?'fresh':'',attrs:nx&&n?' data-cp="rank:'+id+':'+c+'"':''})+'</div><small>'+(nx?(n?'Now '+(r>1?['','I','II','III'][r]:'I')+': '+LH.cardText(cur).replace(/<[^>]+>/g,''):'Rank '+['','I','II','III'][r]):'Third rank: as far as it goes')+'</small></div>'}).join('')+'</div>';
   show(h,'scroll fire');
@@ -3034,6 +3211,8 @@ function resume(){
 function names(l){return l.map(function(id){return LH.C[id].n}).join(', ')}
 function starCard(id,cls,act){return X.cardHTML(id,{tag:'button',price:1,cls:cls,attrs:' data-cp="'+act+':'+id+'"'}).replace(/<span class="price num">.*?<\/span>/,'<span class="price num star">★ '+cost(id)+'</span>')}
 function btnLink(a,label){return '<button type="button" class="linkbtn" data-cp="'+a+'">'+label+'</button>'}
+/* How it plays is the game's own sheet (ui.js): a button for it here carries data-gloss, not data-cp */
+function btn0(label,small,id){return '<button type="button" class="act" data-gloss="'+(id||'')+'"><b>'+label+'</b>'+(small?'<small>'+small+'</small>':'')+'</button>'}
 function btn(a,label,small,cls){return '<button type="button" class="act '+(cls||'')+'" data-cp="'+a+'"><b>'+label+'</b>'+(small?'<small>'+small+'</small>':'')+'</button>'}
 
 /* ---------- title, missions, the place card, the telling after ---------- */
@@ -3068,12 +3247,12 @@ function title(){
     '<div class="cp-acts">'+(sus?btn('resume','Pick it up again',(sus.ms&&CP.MS[sus.ms]?CP.MS[sus.ms].n:'The road')+' · turn '+sus.g.turn,'primary'):'')+(M?btn('intro:'+nx,n?'Go on':'Begin',M.book+' · '+M.n,sus?'':'primary'):btn('list','Every mission is told',CP.END.t,sus?'':'primary'))+'</div>'+
     '<div class="cp-tiles">'+
       tile('list',X.svg('road'),'The journey',n+' of '+CP.ORDER.length+' told · ★ '+starsAll())+
-      tile('road',X.svg('swords'),'The road',roadOpen()?(R.best?'Best Renown '+R.best:'Three crossings, his own deck'):'Opens when he is on the road','',!roadOpen())+
+      tile('roadintro',X.svg('swords'),'The road',roadOpen()?(R.best?'Best Renown '+R.best:'Three crossings, his own deck'):'Opens when he is on the road','',!roadOpen())+
       tile('fire:title',X.svg('tent'),'The fire',purse()+' stars to spend')+
       tile('cards:title',X.svg('deck'),'The cards',f[0]?f[0]+' of '+f[1]+' found':f[1]+' to find')+
       tile('company',X.svg('heart'),'The company',dn?dn+(dn>1?' ranks':' rank')+' to give':met().length?met().length+' beside him so far':'Met along the way',dn?'hot':'')+
       tile('settings',X.svg('pillar'),'Settings',['Gentle','Standard','Hard'][(P.level||0)+1]+(X.prefs.music?' · music':'')+(X.prefs.sound?' · sound':''))+
-    '</div>'+appOffer()+(P.all||P.bonus||P.shelfAll||P.roadAll?'<p class="cp-note">Playtest switches are on (Settings).</p>':'')+'<p class="cp-note">Nothing here changes the story. A mission that goes wrong is only played again: the page has already happened.</p></div>','scroll');
+    '</div><div class="cp-acts cp-how">'+btn0('How it plays','The triangle, a turn, a clash, and every word on the board')+'</div>'+appOffer()+(P.all||P.bonus||P.shelfAll||P.roadAll?'<p class="cp-note">Playtest switches are on (Settings).</p>':'')+'<p class="cp-note">Nothing here changes the story. A mission that goes wrong is only played again: the page has already happened.</p></div>','scroll');
 }
 /* the journey: the missions as a road, a spur for each fight told larger than the page */
 function list(){
@@ -3091,7 +3270,7 @@ function company(){
     '<div class="cp-who me"><img src="'+A+(has('darrow')?'darrow':'darrow1')+'.webp" alt=""><span><b>Ser Darrow</b><small>'+esc(M.level)+'</small><span class="cp-dim">Health '+p.hp+' · '+p.br+' breath · a hand of '+p.hn+' · '+(p.mov?'moves '+p.mov:'held to his place')+' <i>(as of '+esc(M.n)+')</i></span></span></div>';
   h+=l.length?l.map(function(o){var role=[];if(o.fights)role.push('fights with a hand of cards');if(o.tends)role.push('tends');if(!o.fights&&!o.tends)role.push('stands by');
     var gid=null,k;for(k in WHO)if(WHO[k]===o.n)gid=k;var b=P.bond[o.n]||0,B=CP.BONDS[o.n],extra='';
-    if(gid&&o.fights){var g=gr(gid),nd=due(gid),na=CP.LEVELS[g.picks.length+nd];extra+='<span class="cp-meter"><i style="width:'+Math.min(100,na?100*g.m/na:100)+'%"></i></span><span class="cp-dim">'+g.m+' marks'+(na?' of '+na:'')+' · '+CP.GROW[gid].map(function(c){return C[c].n+' '+['','I','II','III'][CP.rankOf(g.picks,c)]}).join(', ')+'. A deck of '+CP.KIT[gid].length+', with the Strikes and Guards everyone carries.</span>'+
+    if(gid&&o.fights){var g=gr(gid),nd=due(gid),na=CP.LEVELS[g.picks.length+nd],mk=marks(gid);extra+='<span class="cp-meter"><i style="width:'+Math.min(100,na?100*mk/na:100)+'%"></i></span><span class="cp-dim">'+mk+' marks'+(na?' of '+na:'')+' · '+CP.GROW[gid].map(function(c){return C[c].n+' '+['','I','II','III'][CP.rankOf(g.picks,c)]}).join(', ')+'. A deck of '+CP.KIT[gid].length+', with the Strikes and Guards everyone carries.</span>'+
       (nd?'<button type="button" class="act primary" data-cp="grow:'+gid+'"><b>'+nd+(nd>1?' ranks':' rank')+' to give</b><small>Choose the card to raise</small></button>':'<button type="button" class="linkbtn" data-cp="grow:'+gid+'">See the hand</button>')}
     if(B)extra+='<span class="cp-dim">'+(b>=CP.BOND2?'Bond, twice over: the lent card comes risen, and he starts with block beside '+esc(o.n)+'.':b>=CP.BOND1?'Bond: the lent card comes already risen. '+(CP.BOND2-b)+' more fights together for the second.':'Fights together: '+b+' of '+CP.BOND1+' for a bond.')+'</span>'+(b>=CP.BOND1?'<span class="cp-words">'+esc(B[0])+' <i>'+esc(B[1])+'</i></span>':'');
     return '<div class="cp-who"><img src="'+A+(o.img&&has(o.img)?o.img:'brother')+'.webp" alt=""><span><b>'+esc(o.n)+'</b><small>'+esc(role.join(' · '))+'</small><span class="cp-dim">'+(o.lend&&C[o.lend]?'Lends '+esc(C[o.lend].n)+': '+LH.cardText(o.lend).replace(/<[^>]+>/g,''):'')+' <i>First beside him in '+esc(CP.MS[o.first].n)+'.</i></span>'+extra+'</span></div>'}).join(''):'<span class="cp-dim">Nobody has stood beside him yet.</span>';
@@ -3104,6 +3283,7 @@ function settings(){
   function pref(k,v,t){return '<button type="button" data-pref="'+k+'='+v+'" aria-pressed="'+(String(X.prefs[k])===String(v))+'">'+t+'</button>'}
   function lev(v,t){return '<button type="button" data-cplevel="'+v+'" aria-pressed="'+((P.level||0)===v)+'">'+t+'</button>'}
   show('<div class="cp-top"><b>Settings</b>'+btn('title','Menu','','mini')+'</div>'+
+    '<div class="cp-set"><span class="lbl">The rules</span>'+btn0('How it plays','The triangle, a turn, a clash, and every word on the board')+'</div>'+
     '<div class="cp-set"><span class="lbl">Difficulty</span>'+seg([lev(-1,'Gentle'),lev(0,'Standard'),lev(1,'Hard')])+'<span class="cp-dim">What a foe deals and how long a man stands, from the next mission begun. The road uses it too.</span></div>'+
     '<div class="cp-set"><span class="lbl">Animation</span>'+seg([pref('quick',false,'Full'),pref('quick',true,'Quick')])+'<span class="cp-dim">Quick halves every wait. A curtain goes on at a tap either way.</span></div>'+
     '<div class="cp-set"><span class="lbl">Music</span>'+seg([pref('music',false,'Off'),pref('music',true,'On')])+'</div>'+
@@ -3121,6 +3301,16 @@ function settings(){
 /* the road: three crossings of the game itself, with the deck he has in the campaign and the pack from the fire */
 function roadDeck(){var d=null;CP.ORDER.forEach(function(id,i){var k=CP.MS[id].party.D.deck;if(open(i)&&k&&k.length>=10)d=k});return (d||[]).concat(CP.NOW,P.pack,P.roadAll?CP.SHOP.filter(function(c){return P.pack.indexOf(c)<0}):[])}
 var roadSaved=false;
+/* before the road: what a run is, said once where it starts. Set out starts it (road below). */
+function roadIntro(){
+  if(!roadOpen())return;scr='roadintro';CP.rest();var R=P.road||{};
+  show('<div class="cp-card road-card"><span class="cp-lbl">Away from the page</span><h2>The road</h2>'+
+    '<p class="cp-where">Three crossings, three captains<br><span>With the deck he carries now, and the pack from the fire</span></p>'+
+    '<div class="cp-brief hot"><span class="cp-lbl">The run rests on Darrow</span><span>If he falls, the run ends there, whatever is left of it. A friend who falls is out of that battle only, and stands again at the next. His health goes with him from battle to battle: a little comes back on the march, and the camp can mend more.</span></div>'+
+    '<div class="cp-brief"><span class="cp-lbl">Marks on the road</span><span>Hollis, Ash and Wren each earn one mark for a battle won that they fought in. The road takes them as far as their next rank and no further: the ranks beyond come from the missions.</span></div>'+
+    (R.runs?'<p class="cp-note">'+R.runs+(R.runs>1?' runs':' run')+' so far'+(R.won?', '+R.won+' to the end':'')+' · best Renown '+(R.best||0)+'.</p>':'')+
+    '<div class="cp-acts">'+btn('setout','Set out','The first crossing','primary')+btn0('How it plays','Every word on the board','life')+btn('title','Back to the menu','')+'</div></div>','scroll');
+}
 function road(){
   if(X.busy||!roadOpen())return;
   X.curtain('march','The road','Three crossings, three captains',function(){
@@ -3271,9 +3461,9 @@ function outro(){
 }
 function end(){scr='end';CP.rest();show('<div class="cp-title"><span class="cp-lbl">'+esc(CP.MS[CP.ORDER[CP.ORDER.length-1]].book)+'</span><h2>'+CP.END.t+'</h2><p class="cp-sub">'+CP.END.s+'</p><div class="cp-acts">'+btn('list','Missions','','primary')+'</div></div>')}
 root.addEventListener('click',function(e){
-  var fold=e.target.closest('.cp-obj,.cp-hint'),in0=e.target.closest('[data-cp]');if(fold&&(!in0||in0===root)){fold.classList.toggle('open');return} /* on a phone the rule is folded to a line (play.css): a tap opens it */
+  var fd=e.target.closest('.cp-obj,.cp-hint'),in0=e.target.closest('[data-cp]');if(fd&&(!in0||in0===root)){fd.classList.toggle('open');fd.setAttribute('aria-expanded',String(fd.classList.contains('open')));fold(fd,fd._hot||'',!!fd._hot&&fd.classList.contains('hot'));return} /* on a phone the rule is folded to a line (play.css): a tap opens it */
   var b=e.target.closest('[data-cp]');if(!b||b.disabled||b===root)return;var a=b.getAttribute('data-cp'),k=a.split(':');
-  if((k[0]==='go'||k[0]==='road')&&!b.classList.contains('sure')&&!X.busy&&setDown()){arm(b,'This drops '+setDown()+': tap again');return}
+  if((k[0]==='go'||k[0]==='setout')&&!b.classList.contains('sure')&&!X.busy&&setDown()){arm(b,'This drops '+setDown()+': tap again');return}
   if(k[0]==='title')title();else if(k[0]==='list')list();else if(k[0]==='intro')intro(k[1]);else if(k[0]==='go')begin(k[1]);else if(k[0]==='end')end();
   else if(k[0]==='fire'){pick=null;fire(k.slice(1).join(':')||'title')}
   else if(k[0]==='cards'){cards(k.slice(1).join(':')||'title')}
@@ -3287,11 +3477,12 @@ root.addEventListener('click',function(e){
   else if(k[0]==='rank'){if(due(k[1])>0&&CP.GROW[k[1]].indexOf(k[2])>=0&&CP.rankOf(gr(k[1]).picks,k[2])<3){gr(k[1]).picks.push(k[2]);save();syncGrow()}grow(k[1])}
   else if(k[0]==='company')company();else if(k[0]==='settings'){sure=false;settings()}
   else if(k[0]==='forget'){if(sure){sure=false;P.done={};P.begun={};P.pack=[];P.tips={};P.grow={};P.bond={};P.finds={};P.road=null;P.all=P.shelfAll=P.roadAll=false;P.bonus=0;forgetBoard();syncGrow();save();title()}else{sure=true;settings()}}
-  else if(k[0]==='road')road();else if(k[0]==='quitroad')leaveRoad();
+  else if(k[0]==='roadintro')roadIntro();else if(k[0]==='setout'||k[0]==='road')road();else if(k[0]==='quitroad')leaveRoad();
   else if(k[0]==='app'){if(window.__APP&&window.__APP.take(k[1])==='steps')appSheet();else title()}
   else if(k[0]==='pt'){if(k[1]==='all')P.all=k[2]==='1';else if(k[1]==='shelf'){P.shelfAll=k[2]==='1';trimPack()}else if(k[1]==='deck')P.roadAll=k[2]==='1';else if(k[1]==='stars')P.bonus=(P.bonus||0)+10;
     else if(k[1]==='marks')Object.keys(WHO).forEach(function(id){var g=gr(id),nx=CP.LEVELS[CP.levelOf(g.m)];if(nx)g.m=nx});save();syncGrow();settings()}
 });
+root.addEventListener('keydown',function(e){var fd=e.target.closest&&e.target.closest('.cp-obj,.cp-hint');if(fd&&(e.key==='Enter'||e.key===' ')){e.preventDefault();fd.click()}});   /* the folded rule opens from the keyboard too */
 var FAST=!!window.LH_FAST;
 /* the mission is over: the telling comes up. Where the game draws its curtain across the screen, the telling is laid under it
    once the curtain has closed, so the board is never seen bare between the two; with no curtain (animations off), it follows the board. */
@@ -3299,23 +3490,39 @@ setInterval(function(){var G=X.G;if(scr==='play'&&G&&G.ms&&G.over&&!X.busy&&!sho
 function underCurtain(){var G=X.G,bn=$('banner');if(scr==='play'&&G&&G.ms&&G.over&&!shown&&bn&&!bn.hidden&&/\bcur\b/.test(bn.className)){shown=true;setTimeout(outro,X.prefs.quick?170:350)}}
 
 /* ---------- on the game's own screen: the objective, the marked tiles, and the words that fit this board ---------- */
-function objHTML(G){var h=G.cs.hint;return '<span class="cp-o"><b>'+esc(CP.objective(G))+'</b></span>'+(h?'<span class="cp-h">'+esc(h)+'</span>':'')}
+/* (an empty mark when the rule matters now, so the line is redrawn when only that changes) */
+function objHTML(G){var h=G.cs.hint;return '<span class="cp-o"><b>'+esc(CP.objective(G))+'</b></span>'+(h?'<span class="cp-h">'+esc(h)+'</span><span class="cp-more" aria-hidden="true"></span>':'')+(G.cs.hot?'<i hidden></i>':'')}
+/* on a phone the rule under the objective is folded to a line (play.css). A rule that runs past its line says so (More), and one
+   the mission marks as mattering now (hint(G,t,true)) is opened in full, once, and lit until it stops mattering. */
+function fold(el,txt,hot){
+  if(hot&&el._hot!==txt){el.classList.add('open')}else if(!hot&&el._hot)el.classList.remove('open');el._hot=hot?txt:'';el.classList.toggle('hot',!!hot);
+  el.setAttribute('role','button');el.setAttribute('tabindex','0');el.setAttribute('aria-expanded',String(el.classList.contains('open')));
+  var t=el.classList.contains('cp-hint')?el:el.querySelector('.cp-h');if(!t){el.classList.remove('long');return}
+  var open=el.classList.contains('open'),lh=parseFloat(getComputedStyle(t).lineHeight)||18;
+  el.classList.toggle('long',open?t.offsetHeight>lh*(el.classList.contains('cp-hint')?2.5:1.5):t.scrollHeight>t.clientHeight+2)}
+/* what a road battle won paid, kept on the board (it is banked at once, so the camp would not know it otherwise) */
+function roadGot(G,o){if(Object.keys(o.marks).length||o.full.length)G.rgot={n:G.run.n,marks:o.marks,full:o.full}}
+function roadNote(G){var g=G.rgot&&G.rgot.n===G.run.n?G.rgot:null,l=g?Object.keys(g.marks).map(function(k){return WHO[k]+' +'+g.marks[k]}):[],f=g?g.full.map(function(k){return WHO[k]}):[];
+  return (l.length?'<b>Marks for this crossing: '+esc(l.join(', '))+'.</b> ':'')+(f.length?esc(list2(f))+(f.length>1?' are':' is')+' at the road\'s limit: the next rank comes from the missions. ':'')+
+    '<span class="cp-dim">On the road a mark comes for each battle won, to each of the company who fought in it, as far as the next rank.</span>'}
 var pend=false;
 function sweep(){
   pend=false;var G=X.G;
   if(G&&scr==='road'){var host=G.over&&G.over.win?$('scr-camp'):$('m-rest');
     if(host&&!host.querySelector('.cp-quit')){var qb=document.createElement('button');qb.type='button';qb.className='linkbtn cp-quit';qb.setAttribute('data-cp','quitroad');qb.textContent='Back to the menu';host.appendChild(qb)}
-    if(G.over&&!G.over.win&&!roadSaved){roadSaved=true;bank(G);forgetBoard();var R=P.road||{best:0,runs:0,won:0};R.runs++;if(G.over.done)R.won++;R.best=Math.max(R.best||0,G.run.renown||0);P.road=R;save()}
-    if(G.over&&G.over.win){bank(G);keepBoard(1)}if(!G.over)roadSaved=false;keepSoon();return}
+    if(G.over&&!G.over.win&&!roadSaved){roadSaved=true;roadGot(G,bank(G));forgetBoard();var R=P.road||{best:0,runs:0,won:0};R.runs++;if(G.over.done)R.won++;R.best=Math.max(R.best||0,G.run.renown||0);P.road=R;save()}
+    if(G.over&&G.over.win){roadGot(G,bank(G));keepBoard(1)}if(!G.over)roadSaved=false;
+    if(host&&G.over&&!host.querySelector('.cp-roadnote')){var nt=document.createElement('p');nt.className='cp-roadnote';nt.innerHTML=roadNote(G);var mr=host.querySelector('.marchrow');host.insertBefore(nt,mr||host.querySelector('.cp-quit'))}
+    keepSoon();return}
   if(!G||!G.ms||scr!=='play')return;underCurtain();
   drain();keepSoon();
   if(G.cs.scrolled){var kk=G.cs.scrolled;G.cs.scrolled=0;if(!FAST)['m-board','m-units'].forEach(function(i2){var e2=$(i2);if(e2&&e2.animate)e2.animate([{transform:'translateY('+(kk/7*100)+'%)'},{transform:'translateY(0)'}],{duration:X.prefs.quick?220:480,easing:'cubic-bezier(.2,.7,.3,1)'})});toast({k:'say',t:'The view follows them down.'})}
   var top=$('m-top'),t=CP.top(G);if(top&&top.textContent!==t)top.textContent=t;
   var rest=$('m-rest'),map=$('scr-map');
-  if(rest&&map&&!map.hidden){var o=rest.querySelector('.cp-obj'),h=objHTML(G);if(!o){o=document.createElement('div');o.className='cp-obj';rest.insertBefore(o,rest.firstChild)}if(o._h!==h){o.innerHTML=h;o._h=h}
+  if(rest&&map&&!map.hidden){var o=rest.querySelector('.cp-obj'),h=objHTML(G);if(!o){o=document.createElement('div');o.className='cp-obj';rest.insertBefore(o,rest.firstChild)}if(o._h!==h){o.innerHTML=h;o._h=h;fold(o,G.cs.hint,G.cs.hot)}
     if(!rest.querySelector('.cp-quit')&&!G.over){var q=document.createElement('button');q.type='button';q.className='linkbtn cp-quit';q.setAttribute('data-cp','quit');q.textContent='Leave the mission';rest.appendChild(q)}}
   var clash=$('scr-clash');
-  if(clash&&!clash.hidden&&clash.children.length){var hh=clash.querySelector('.cp-hint'),tx=G.cs.hint||'';if(!hh){hh=document.createElement('div');hh.className='cp-hint';clash.insertBefore(hh,clash.children[1]||null)}if(hh.textContent!==tx)hh.textContent=tx;if(hh.hidden!==!tx)hh.hidden=!tx;
+  if(clash&&!clash.hidden&&clash.children.length){var hh=clash.querySelector('.cp-hint'),tx=G.cs.hint||'';if(!hh){hh=document.createElement('div');hh.className='cp-hint';clash.insertBefore(hh,clash.children[1]||null)}if(hh.textContent!==tx||hh._k!==!!G.cs.hot){hh.textContent=tx;hh._k=!!G.cs.hot;if(tx)fold(hh,tx,G.cs.hot)}if(hh.hidden!==!tx)hh.hidden=!tx;
     var fg=clash.querySelector('#c-foe .fig');if(fg&&G.clash&&G.clash.d.ordeal&&!fg.classList.contains('ordeal'))fg.classList.add('ordeal')}
   var board=$('m-board'),marks={};CP.goals(G).forEach(function(m){marks[m[0]+','+m[1]]=m[2]});
   if(board)for(var i=0;i<board.children.length;i++){var tl=board.children[i],k=tl.getAttribute('data-x')+','+tl.getAttribute('data-y'),want=marks[k]||'';if((tl.getAttribute('data-mark')||'')!==want){if(want)tl.setAttribute('data-mark',want);else tl.removeAttribute('data-mark')}}

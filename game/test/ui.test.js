@@ -112,6 +112,11 @@ async function winBattle(p, tap, during) { await p.evaluate(() => { const g = wi
     await winBattle(p, tap); s = await st(p); ok(s.over && s.over.done && (await p.textContent(G + '#m-rest')).includes('Renown'), 'the third captain ends the run with a Renown score'); await p.locator('#game').screenshot({ path: shots + '7-run-won.png' });
     Object.assign(heardAll, await p.evaluate(() => window.__LH.heard));
     await tap(G + '[data-a="again"]'); await idle(p); s = await st(p); ok(s.n === 1 && s.spoils === 0 && s.deck === 16, 'a new run starts clean');
+    /* the triangle under the board is a way into How it plays; and the run ends the moment Darrow falls, and says so */
+    await tap(G + '.legend.tri .trio'); ok(await p.evaluate(() => !document.getElementById('gloss').hidden && /Footing beats Blade/.test(document.getElementById('gl-tri').innerText) && document.getElementById('gl-tri').getBoundingClientRect().top < document.querySelector('#gloss .gl-head').getBoundingClientRect().bottom + 40), 'the triangle under the board opens How it plays at the triangle'); await tap(G + '#gloss .gl-back');
+    await p.evaluate(() => { const D = window.__LH.G.u[0]; D.hp = 1; D.guard = 0; });
+    for (let n = 0; n < 8 && !(await st(p)).over; n++) { await tap(G + '[data-a="end"]'); await idle(p); }
+    s = await st(p); ok(s.over && s.over.lost && /when Darrow falls, the run is over/.test(await p.textContent(G + '#m-rest')), 'when Darrow falls the run is over, and the end says so plainly');
     ok(errs.length === 0, 'no errors on the phone: ' + errs.join(' | ')); await ctx.close();
   }
 

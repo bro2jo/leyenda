@@ -35,19 +35,23 @@ function purse(){return starsAll()+findsAll()-P.pack.reduce(function(n,id){retur
 /* ---------- growing by cards: marks earned in fights are banked here, and each rank they buy is his to place ---------- */
 var WHO={H:'Hollis',A:'Ash',W:'Wren'},WIMG={H:'hollis',A:'ash',W:'wren'};
 function gr(id){return P.grow[id]||(P.grow[id]={m:0,picks:[]})}
-function due(id){return Math.max(0,CP.levelOf(gr(id).m)-gr(id).picks.length)}
+function marks(id){return CP.marksOf(gr(id))}   /* the missions' marks, and the road's as far as it reaches (campaign.js) */
+function due(id){return Math.max(0,CP.levelOf(marks(id))-gr(id).picks.length)}
 function dueAll(){return Object.keys(WHO).reduce(function(n,id){return n+due(id)},0)}
 function syncGrow(){var g={};Object.keys(WHO).forEach(function(id){g[id]=gr(id).picks.slice()});CP.grow=g;CP.bond=P.bond}
-/* take what a board has earned: marks for those who fought, a fight nearer a bond for whoever stood beside him */
-function bank(G){var e=G&&G.earn,out={marks:{},bonds:[]},k;if(!e)return out;
-  for(k in e.marks)if(WHO[k]&&e.marks[k]){gr(k).m+=e.marks[k];out.marks[k]=e.marks[k]}
+/* take what a board has earned: marks for those who fought, a fight nearer a bond for whoever stood beside him.
+   A road board's marks are the road's (r), and go only as far as the next rank: what they could not take is said (out.full). */
+function bank(G){var e=G&&G.earn,out={marks:{},bonds:[],full:[]},k;if(!e)return out;
+  for(k in e.marks)if(WHO[k]&&e.marks[k]){var g=gr(k);
+    if(G.ms){g.m+=e.marks[k];out.marks[k]=e.marks[k]}
+    else{var add=Math.min(e.marks[k],CP.roadRoom(g));if(add){g.r=(g.r||0)+add;out.marks[k]=add}if(add<e.marks[k])out.full.push(k)}}
   for(k in e.bond)if(CP.BONDS[k]&&e.bond[k]){var was=P.bond[k]||0,now=was+e.bond[k];P.bond[k]=now;if((was<CP.BOND1&&now>=CP.BOND1)||(was<CP.BOND2&&now>=CP.BOND2))out.bonds.push(k)}
   G.earn={marks:{},bond:{}};save();syncGrow();return out}
 var growBack='company';
 function grow(id,back){
-  if(back)growBack=back;scr='grow';CP.rest();var g=gr(id),C=LH.C,n=due(id),nextAt=CP.LEVELS[g.picks.length+n];
+  if(back)growBack=back;scr='grow';CP.rest();var g=gr(id),C=LH.C,n=due(id),nextAt=CP.LEVELS[g.picks.length+n],mk=marks(id);
   var h='<div class="cp-top"><b>'+WHO[id]+'</b>'+btn(growBack,'Back','','mini')+'</div>'+
-    '<div class="cp-who me"><img src="'+A+WIMG[id]+'.webp" alt=""><span><b>'+(n?'A rank to give':'Nothing to give yet')+'</b><small>'+g.m+' marks'+(nextAt?' · the next at '+nextAt:' · every card at its third')+'</small><span class="cp-dim">A mark for every fight '+WHO[id]+' takes, another for a foe sent off. Each rank raises every copy of one card, for good.</span></span></div>'+
+    '<div class="cp-who me"><img src="'+A+WIMG[id]+'.webp" alt=""><span><b>'+(n?'A rank to give':'Nothing to give yet')+'</b><small>'+mk+' marks'+(mk>g.m?' ('+(mk-g.m)+' from the road)':'')+(nextAt?' · the next at '+nextAt:' · every card at its third')+'</small><span class="cp-dim">A mark for every fight '+WHO[id]+' takes in a mission, another for a foe sent off; on the road, one for each battle won. Each rank raises every copy of one card, for good.</span></span></div>'+
     '<span class="lbl sec">'+X.svg('deck')+(n?'Choose the card to raise':'The hand as it stands')+'</span><div class="hand3">'+CP.GROW[id].map(function(c){var r=CP.rankOf(g.picks,c),cur=r>1?c+'_'+r:c,nx=r<3?c+'_'+(r+1):null;
       return '<div class="cp-up"><div class="cp-upc">'+X.cardHTML(nx&&n?nx:cur,{tag:nx&&n?'button':'div',cls:nx&&n?'fresh':'',attrs:nx&&n?' data-cp="rank:'+id+':'+c+'"':''})+'</div><small>'+(nx?(n?'Now '+(r>1?['','I','II','III'][r]:'I')+': '+LH.cardText(cur).replace(/<[^>]+>/g,''):'Rank '+['','I','II','III'][r]):'Third rank: as far as it goes')+'</small></div>'}).join('')+'</div>';
   show(h,'scroll fire');
@@ -77,6 +81,8 @@ function resume(){
 function names(l){return l.map(function(id){return LH.C[id].n}).join(', ')}
 function starCard(id,cls,act){return X.cardHTML(id,{tag:'button',price:1,cls:cls,attrs:' data-cp="'+act+':'+id+'"'}).replace(/<span class="price num">.*?<\/span>/,'<span class="price num star">★ '+cost(id)+'</span>')}
 function btnLink(a,label){return '<button type="button" class="linkbtn" data-cp="'+a+'">'+label+'</button>'}
+/* How it plays is the game's own sheet (ui.js): a button for it here carries data-gloss, not data-cp */
+function btn0(label,small,id){return '<button type="button" class="act" data-gloss="'+(id||'')+'"><b>'+label+'</b>'+(small?'<small>'+small+'</small>':'')+'</button>'}
 function btn(a,label,small,cls){return '<button type="button" class="act '+(cls||'')+'" data-cp="'+a+'"><b>'+label+'</b>'+(small?'<small>'+small+'</small>':'')+'</button>'}
 
 /* ---------- title, missions, the place card, the telling after ---------- */
@@ -111,12 +117,12 @@ function title(){
     '<div class="cp-acts">'+(sus?btn('resume','Pick it up again',(sus.ms&&CP.MS[sus.ms]?CP.MS[sus.ms].n:'The road')+' · turn '+sus.g.turn,'primary'):'')+(M?btn('intro:'+nx,n?'Go on':'Begin',M.book+' · '+M.n,sus?'':'primary'):btn('list','Every mission is told',CP.END.t,sus?'':'primary'))+'</div>'+
     '<div class="cp-tiles">'+
       tile('list',X.svg('road'),'The journey',n+' of '+CP.ORDER.length+' told · ★ '+starsAll())+
-      tile('road',X.svg('swords'),'The road',roadOpen()?(R.best?'Best Renown '+R.best:'Three crossings, his own deck'):'Opens when he is on the road','',!roadOpen())+
+      tile('roadintro',X.svg('swords'),'The road',roadOpen()?(R.best?'Best Renown '+R.best:'Three crossings, his own deck'):'Opens when he is on the road','',!roadOpen())+
       tile('fire:title',X.svg('tent'),'The fire',purse()+' stars to spend')+
       tile('cards:title',X.svg('deck'),'The cards',f[0]?f[0]+' of '+f[1]+' found':f[1]+' to find')+
       tile('company',X.svg('heart'),'The company',dn?dn+(dn>1?' ranks':' rank')+' to give':met().length?met().length+' beside him so far':'Met along the way',dn?'hot':'')+
       tile('settings',X.svg('pillar'),'Settings',['Gentle','Standard','Hard'][(P.level||0)+1]+(X.prefs.music?' · music':'')+(X.prefs.sound?' · sound':''))+
-    '</div>'+appOffer()+(P.all||P.bonus||P.shelfAll||P.roadAll?'<p class="cp-note">Playtest switches are on (Settings).</p>':'')+'<p class="cp-note">Nothing here changes the story. A mission that goes wrong is only played again: the page has already happened.</p></div>','scroll');
+    '</div><div class="cp-acts cp-how">'+btn0('How it plays','The triangle, a turn, a clash, and every word on the board')+'</div>'+appOffer()+(P.all||P.bonus||P.shelfAll||P.roadAll?'<p class="cp-note">Playtest switches are on (Settings).</p>':'')+'<p class="cp-note">Nothing here changes the story. A mission that goes wrong is only played again: the page has already happened.</p></div>','scroll');
 }
 /* the journey: the missions as a road, a spur for each fight told larger than the page */
 function list(){
@@ -134,7 +140,7 @@ function company(){
     '<div class="cp-who me"><img src="'+A+(has('darrow')?'darrow':'darrow1')+'.webp" alt=""><span><b>Ser Darrow</b><small>'+esc(M.level)+'</small><span class="cp-dim">Health '+p.hp+' · '+p.br+' breath · a hand of '+p.hn+' · '+(p.mov?'moves '+p.mov:'held to his place')+' <i>(as of '+esc(M.n)+')</i></span></span></div>';
   h+=l.length?l.map(function(o){var role=[];if(o.fights)role.push('fights with a hand of cards');if(o.tends)role.push('tends');if(!o.fights&&!o.tends)role.push('stands by');
     var gid=null,k;for(k in WHO)if(WHO[k]===o.n)gid=k;var b=P.bond[o.n]||0,B=CP.BONDS[o.n],extra='';
-    if(gid&&o.fights){var g=gr(gid),nd=due(gid),na=CP.LEVELS[g.picks.length+nd];extra+='<span class="cp-meter"><i style="width:'+Math.min(100,na?100*g.m/na:100)+'%"></i></span><span class="cp-dim">'+g.m+' marks'+(na?' of '+na:'')+' · '+CP.GROW[gid].map(function(c){return C[c].n+' '+['','I','II','III'][CP.rankOf(g.picks,c)]}).join(', ')+'. A deck of '+CP.KIT[gid].length+', with the Strikes and Guards everyone carries.</span>'+
+    if(gid&&o.fights){var g=gr(gid),nd=due(gid),na=CP.LEVELS[g.picks.length+nd],mk=marks(gid);extra+='<span class="cp-meter"><i style="width:'+Math.min(100,na?100*mk/na:100)+'%"></i></span><span class="cp-dim">'+mk+' marks'+(na?' of '+na:'')+' · '+CP.GROW[gid].map(function(c){return C[c].n+' '+['','I','II','III'][CP.rankOf(g.picks,c)]}).join(', ')+'. A deck of '+CP.KIT[gid].length+', with the Strikes and Guards everyone carries.</span>'+
       (nd?'<button type="button" class="act primary" data-cp="grow:'+gid+'"><b>'+nd+(nd>1?' ranks':' rank')+' to give</b><small>Choose the card to raise</small></button>':'<button type="button" class="linkbtn" data-cp="grow:'+gid+'">See the hand</button>')}
     if(B)extra+='<span class="cp-dim">'+(b>=CP.BOND2?'Bond, twice over: the lent card comes risen, and he starts with block beside '+esc(o.n)+'.':b>=CP.BOND1?'Bond: the lent card comes already risen. '+(CP.BOND2-b)+' more fights together for the second.':'Fights together: '+b+' of '+CP.BOND1+' for a bond.')+'</span>'+(b>=CP.BOND1?'<span class="cp-words">'+esc(B[0])+' <i>'+esc(B[1])+'</i></span>':'');
     return '<div class="cp-who"><img src="'+A+(o.img&&has(o.img)?o.img:'brother')+'.webp" alt=""><span><b>'+esc(o.n)+'</b><small>'+esc(role.join(' · '))+'</small><span class="cp-dim">'+(o.lend&&C[o.lend]?'Lends '+esc(C[o.lend].n)+': '+LH.cardText(o.lend).replace(/<[^>]+>/g,''):'')+' <i>First beside him in '+esc(CP.MS[o.first].n)+'.</i></span>'+extra+'</span></div>'}).join(''):'<span class="cp-dim">Nobody has stood beside him yet.</span>';
@@ -147,6 +153,7 @@ function settings(){
   function pref(k,v,t){return '<button type="button" data-pref="'+k+'='+v+'" aria-pressed="'+(String(X.prefs[k])===String(v))+'">'+t+'</button>'}
   function lev(v,t){return '<button type="button" data-cplevel="'+v+'" aria-pressed="'+((P.level||0)===v)+'">'+t+'</button>'}
   show('<div class="cp-top"><b>Settings</b>'+btn('title','Menu','','mini')+'</div>'+
+    '<div class="cp-set"><span class="lbl">The rules</span>'+btn0('How it plays','The triangle, a turn, a clash, and every word on the board')+'</div>'+
     '<div class="cp-set"><span class="lbl">Difficulty</span>'+seg([lev(-1,'Gentle'),lev(0,'Standard'),lev(1,'Hard')])+'<span class="cp-dim">What a foe deals and how long a man stands, from the next mission begun. The road uses it too.</span></div>'+
     '<div class="cp-set"><span class="lbl">Animation</span>'+seg([pref('quick',false,'Full'),pref('quick',true,'Quick')])+'<span class="cp-dim">Quick halves every wait. A curtain goes on at a tap either way.</span></div>'+
     '<div class="cp-set"><span class="lbl">Music</span>'+seg([pref('music',false,'Off'),pref('music',true,'On')])+'</div>'+
@@ -164,6 +171,16 @@ function settings(){
 /* the road: three crossings of the game itself, with the deck he has in the campaign and the pack from the fire */
 function roadDeck(){var d=null;CP.ORDER.forEach(function(id,i){var k=CP.MS[id].party.D.deck;if(open(i)&&k&&k.length>=10)d=k});return (d||[]).concat(CP.NOW,P.pack,P.roadAll?CP.SHOP.filter(function(c){return P.pack.indexOf(c)<0}):[])}
 var roadSaved=false;
+/* before the road: what a run is, said once where it starts. Set out starts it (road below). */
+function roadIntro(){
+  if(!roadOpen())return;scr='roadintro';CP.rest();var R=P.road||{};
+  show('<div class="cp-card road-card"><span class="cp-lbl">Away from the page</span><h2>The road</h2>'+
+    '<p class="cp-where">Three crossings, three captains<br><span>With the deck he carries now, and the pack from the fire</span></p>'+
+    '<div class="cp-brief hot"><span class="cp-lbl">The run rests on Darrow</span><span>If he falls, the run ends there, whatever is left of it. A friend who falls is out of that battle only, and stands again at the next. His health goes with him from battle to battle: a little comes back on the march, and the camp can mend more.</span></div>'+
+    '<div class="cp-brief"><span class="cp-lbl">Marks on the road</span><span>Hollis, Ash and Wren each earn one mark for a battle won that they fought in. The road takes them as far as their next rank and no further: the ranks beyond come from the missions.</span></div>'+
+    (R.runs?'<p class="cp-note">'+R.runs+(R.runs>1?' runs':' run')+' so far'+(R.won?', '+R.won+' to the end':'')+' · best Renown '+(R.best||0)+'.</p>':'')+
+    '<div class="cp-acts">'+btn('setout','Set out','The first crossing','primary')+btn0('How it plays','Every word on the board','life')+btn('title','Back to the menu','')+'</div></div>','scroll');
+}
 function road(){
   if(X.busy||!roadOpen())return;
   X.curtain('march','The road','Three crossings, three captains',function(){
@@ -314,9 +331,9 @@ function outro(){
 }
 function end(){scr='end';CP.rest();show('<div class="cp-title"><span class="cp-lbl">'+esc(CP.MS[CP.ORDER[CP.ORDER.length-1]].book)+'</span><h2>'+CP.END.t+'</h2><p class="cp-sub">'+CP.END.s+'</p><div class="cp-acts">'+btn('list','Missions','','primary')+'</div></div>')}
 root.addEventListener('click',function(e){
-  var fold=e.target.closest('.cp-obj,.cp-hint'),in0=e.target.closest('[data-cp]');if(fold&&(!in0||in0===root)){fold.classList.toggle('open');return} /* on a phone the rule is folded to a line (play.css): a tap opens it */
+  var fd=e.target.closest('.cp-obj,.cp-hint'),in0=e.target.closest('[data-cp]');if(fd&&(!in0||in0===root)){fd.classList.toggle('open');fd.setAttribute('aria-expanded',String(fd.classList.contains('open')));fold(fd,fd._hot||'',!!fd._hot&&fd.classList.contains('hot'));return} /* on a phone the rule is folded to a line (play.css): a tap opens it */
   var b=e.target.closest('[data-cp]');if(!b||b.disabled||b===root)return;var a=b.getAttribute('data-cp'),k=a.split(':');
-  if((k[0]==='go'||k[0]==='road')&&!b.classList.contains('sure')&&!X.busy&&setDown()){arm(b,'This drops '+setDown()+': tap again');return}
+  if((k[0]==='go'||k[0]==='setout')&&!b.classList.contains('sure')&&!X.busy&&setDown()){arm(b,'This drops '+setDown()+': tap again');return}
   if(k[0]==='title')title();else if(k[0]==='list')list();else if(k[0]==='intro')intro(k[1]);else if(k[0]==='go')begin(k[1]);else if(k[0]==='end')end();
   else if(k[0]==='fire'){pick=null;fire(k.slice(1).join(':')||'title')}
   else if(k[0]==='cards'){cards(k.slice(1).join(':')||'title')}
@@ -330,11 +347,12 @@ root.addEventListener('click',function(e){
   else if(k[0]==='rank'){if(due(k[1])>0&&CP.GROW[k[1]].indexOf(k[2])>=0&&CP.rankOf(gr(k[1]).picks,k[2])<3){gr(k[1]).picks.push(k[2]);save();syncGrow()}grow(k[1])}
   else if(k[0]==='company')company();else if(k[0]==='settings'){sure=false;settings()}
   else if(k[0]==='forget'){if(sure){sure=false;P.done={};P.begun={};P.pack=[];P.tips={};P.grow={};P.bond={};P.finds={};P.road=null;P.all=P.shelfAll=P.roadAll=false;P.bonus=0;forgetBoard();syncGrow();save();title()}else{sure=true;settings()}}
-  else if(k[0]==='road')road();else if(k[0]==='quitroad')leaveRoad();
+  else if(k[0]==='roadintro')roadIntro();else if(k[0]==='setout'||k[0]==='road')road();else if(k[0]==='quitroad')leaveRoad();
   else if(k[0]==='app'){if(window.__APP&&window.__APP.take(k[1])==='steps')appSheet();else title()}
   else if(k[0]==='pt'){if(k[1]==='all')P.all=k[2]==='1';else if(k[1]==='shelf'){P.shelfAll=k[2]==='1';trimPack()}else if(k[1]==='deck')P.roadAll=k[2]==='1';else if(k[1]==='stars')P.bonus=(P.bonus||0)+10;
     else if(k[1]==='marks')Object.keys(WHO).forEach(function(id){var g=gr(id),nx=CP.LEVELS[CP.levelOf(g.m)];if(nx)g.m=nx});save();syncGrow();settings()}
 });
+root.addEventListener('keydown',function(e){var fd=e.target.closest&&e.target.closest('.cp-obj,.cp-hint');if(fd&&(e.key==='Enter'||e.key===' ')){e.preventDefault();fd.click()}});   /* the folded rule opens from the keyboard too */
 var FAST=!!window.LH_FAST;
 /* the mission is over: the telling comes up. Where the game draws its curtain across the screen, the telling is laid under it
    once the curtain has closed, so the board is never seen bare between the two; with no curtain (animations off), it follows the board. */
@@ -342,23 +360,39 @@ setInterval(function(){var G=X.G;if(scr==='play'&&G&&G.ms&&G.over&&!X.busy&&!sho
 function underCurtain(){var G=X.G,bn=$('banner');if(scr==='play'&&G&&G.ms&&G.over&&!shown&&bn&&!bn.hidden&&/\bcur\b/.test(bn.className)){shown=true;setTimeout(outro,X.prefs.quick?170:350)}}
 
 /* ---------- on the game's own screen: the objective, the marked tiles, and the words that fit this board ---------- */
-function objHTML(G){var h=G.cs.hint;return '<span class="cp-o"><b>'+esc(CP.objective(G))+'</b></span>'+(h?'<span class="cp-h">'+esc(h)+'</span>':'')}
+/* (an empty mark when the rule matters now, so the line is redrawn when only that changes) */
+function objHTML(G){var h=G.cs.hint;return '<span class="cp-o"><b>'+esc(CP.objective(G))+'</b></span>'+(h?'<span class="cp-h">'+esc(h)+'</span><span class="cp-more" aria-hidden="true"></span>':'')+(G.cs.hot?'<i hidden></i>':'')}
+/* on a phone the rule under the objective is folded to a line (play.css). A rule that runs past its line says so (More), and one
+   the mission marks as mattering now (hint(G,t,true)) is opened in full, once, and lit until it stops mattering. */
+function fold(el,txt,hot){
+  if(hot&&el._hot!==txt){el.classList.add('open')}else if(!hot&&el._hot)el.classList.remove('open');el._hot=hot?txt:'';el.classList.toggle('hot',!!hot);
+  el.setAttribute('role','button');el.setAttribute('tabindex','0');el.setAttribute('aria-expanded',String(el.classList.contains('open')));
+  var t=el.classList.contains('cp-hint')?el:el.querySelector('.cp-h');if(!t){el.classList.remove('long');return}
+  var open=el.classList.contains('open'),lh=parseFloat(getComputedStyle(t).lineHeight)||18;
+  el.classList.toggle('long',open?t.offsetHeight>lh*(el.classList.contains('cp-hint')?2.5:1.5):t.scrollHeight>t.clientHeight+2)}
+/* what a road battle won paid, kept on the board (it is banked at once, so the camp would not know it otherwise) */
+function roadGot(G,o){if(Object.keys(o.marks).length||o.full.length)G.rgot={n:G.run.n,marks:o.marks,full:o.full}}
+function roadNote(G){var g=G.rgot&&G.rgot.n===G.run.n?G.rgot:null,l=g?Object.keys(g.marks).map(function(k){return WHO[k]+' +'+g.marks[k]}):[],f=g?g.full.map(function(k){return WHO[k]}):[];
+  return (l.length?'<b>Marks for this crossing: '+esc(l.join(', '))+'.</b> ':'')+(f.length?esc(list2(f))+(f.length>1?' are':' is')+' at the road\'s limit: the next rank comes from the missions. ':'')+
+    '<span class="cp-dim">On the road a mark comes for each battle won, to each of the company who fought in it, as far as the next rank.</span>'}
 var pend=false;
 function sweep(){
   pend=false;var G=X.G;
   if(G&&scr==='road'){var host=G.over&&G.over.win?$('scr-camp'):$('m-rest');
     if(host&&!host.querySelector('.cp-quit')){var qb=document.createElement('button');qb.type='button';qb.className='linkbtn cp-quit';qb.setAttribute('data-cp','quitroad');qb.textContent='Back to the menu';host.appendChild(qb)}
-    if(G.over&&!G.over.win&&!roadSaved){roadSaved=true;bank(G);forgetBoard();var R=P.road||{best:0,runs:0,won:0};R.runs++;if(G.over.done)R.won++;R.best=Math.max(R.best||0,G.run.renown||0);P.road=R;save()}
-    if(G.over&&G.over.win){bank(G);keepBoard(1)}if(!G.over)roadSaved=false;keepSoon();return}
+    if(G.over&&!G.over.win&&!roadSaved){roadSaved=true;roadGot(G,bank(G));forgetBoard();var R=P.road||{best:0,runs:0,won:0};R.runs++;if(G.over.done)R.won++;R.best=Math.max(R.best||0,G.run.renown||0);P.road=R;save()}
+    if(G.over&&G.over.win){roadGot(G,bank(G));keepBoard(1)}if(!G.over)roadSaved=false;
+    if(host&&G.over&&!host.querySelector('.cp-roadnote')){var nt=document.createElement('p');nt.className='cp-roadnote';nt.innerHTML=roadNote(G);var mr=host.querySelector('.marchrow');host.insertBefore(nt,mr||host.querySelector('.cp-quit'))}
+    keepSoon();return}
   if(!G||!G.ms||scr!=='play')return;underCurtain();
   drain();keepSoon();
   if(G.cs.scrolled){var kk=G.cs.scrolled;G.cs.scrolled=0;if(!FAST)['m-board','m-units'].forEach(function(i2){var e2=$(i2);if(e2&&e2.animate)e2.animate([{transform:'translateY('+(kk/7*100)+'%)'},{transform:'translateY(0)'}],{duration:X.prefs.quick?220:480,easing:'cubic-bezier(.2,.7,.3,1)'})});toast({k:'say',t:'The view follows them down.'})}
   var top=$('m-top'),t=CP.top(G);if(top&&top.textContent!==t)top.textContent=t;
   var rest=$('m-rest'),map=$('scr-map');
-  if(rest&&map&&!map.hidden){var o=rest.querySelector('.cp-obj'),h=objHTML(G);if(!o){o=document.createElement('div');o.className='cp-obj';rest.insertBefore(o,rest.firstChild)}if(o._h!==h){o.innerHTML=h;o._h=h}
+  if(rest&&map&&!map.hidden){var o=rest.querySelector('.cp-obj'),h=objHTML(G);if(!o){o=document.createElement('div');o.className='cp-obj';rest.insertBefore(o,rest.firstChild)}if(o._h!==h){o.innerHTML=h;o._h=h;fold(o,G.cs.hint,G.cs.hot)}
     if(!rest.querySelector('.cp-quit')&&!G.over){var q=document.createElement('button');q.type='button';q.className='linkbtn cp-quit';q.setAttribute('data-cp','quit');q.textContent='Leave the mission';rest.appendChild(q)}}
   var clash=$('scr-clash');
-  if(clash&&!clash.hidden&&clash.children.length){var hh=clash.querySelector('.cp-hint'),tx=G.cs.hint||'';if(!hh){hh=document.createElement('div');hh.className='cp-hint';clash.insertBefore(hh,clash.children[1]||null)}if(hh.textContent!==tx)hh.textContent=tx;if(hh.hidden!==!tx)hh.hidden=!tx;
+  if(clash&&!clash.hidden&&clash.children.length){var hh=clash.querySelector('.cp-hint'),tx=G.cs.hint||'';if(!hh){hh=document.createElement('div');hh.className='cp-hint';clash.insertBefore(hh,clash.children[1]||null)}if(hh.textContent!==tx||hh._k!==!!G.cs.hot){hh.textContent=tx;hh._k=!!G.cs.hot;if(tx)fold(hh,tx,G.cs.hot)}if(hh.hidden!==!tx)hh.hidden=!tx;
     var fg=clash.querySelector('#c-foe .fig');if(fg&&G.clash&&G.clash.d.ordeal&&!fg.classList.contains('ordeal'))fg.classList.add('ordeal')}
   var board=$('m-board'),marks={};CP.goals(G).forEach(function(m){marks[m[0]+','+m[1]]=m[2]});
   if(board)for(var i=0;i<board.children.length;i++){var tl=board.children[i],k=tl.getAttribute('data-x')+','+tl.getAttribute('data-y'),want=marks[k]||'';if((tl.getAttribute('data-mark')||'')!==want){if(want)tl.setAttribute('data-mark',want);else tl.removeAttribute('data-mark')}}

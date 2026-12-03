@@ -34,13 +34,18 @@ html.app #game #m-rest::-webkit-scrollbar{display:none}
 html.app #game #m-rest>*{flex:none}
 html.app #game #m-rest>.acts{position:sticky;bottom:0;margin-top:auto;z-index:3;padding-top:8px;background:linear-gradient(180deg,rgba(18,22,28,0),#12161C 34%)}
 html.app .act{min-height:48px}
-/* the mission's rule folds to a line; a tap opens it */
-html.app .cp-obj{cursor:pointer;position:relative;padding-right:26px}
-html.app .cp-obj::after{content:"";position:absolute;right:10px;top:13px;width:7px;height:7px;border-right:2px solid var(--brass);border-bottom:2px solid var(--brass);transform:rotate(45deg);transition:transform .15s}
-html.app .cp-obj.open::after{transform:rotate(-135deg);top:16px}
+/* the mission's rule folds to a line; a tap opens it. Where the line is cut a More pill says so (Less once open: campaign_ui fold) */
+html.app .cp-obj,html.app .cp-hint{cursor:pointer;position:relative}
 html.app .cp-obj:not(.open) .cp-h,html.app .cp-hint:not(.open){display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:1;overflow:hidden}
-html.app .cp-hint{cursor:pointer}
 html.app .cp-hint:not(.open){-webkit-line-clamp:2;padding-bottom:0;border-bottom:6px solid transparent}
+html.app .cp-obj.long .cp-h,html.app .cp-hint.long{padding-right:68px}
+html.app .cp-obj.long .cp-more,html.app .cp-hint.long::after{position:absolute;right:6px;bottom:5px;display:inline-flex;align-items:center;gap:5px;padding:2px 8px 2px 9px;border-radius:10px;background:#2A2416;border:1px solid var(--brass-dim);font-family:var(--label);font-weight:700;font-size:12px;letter-spacing:.05em;line-height:1.25;color:var(--brass-hi)}
+html.app .cp-obj.long .cp-more::before{content:"More"}
+html.app .cp-obj.long.open .cp-more::before{content:"Less"}
+html.app .cp-obj.long .cp-more::after{content:"";width:6px;height:6px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg)}
+html.app .cp-obj.long.open .cp-more::after{transform:translateY(1px) rotate(-135deg)}
+html.app .cp-hint.long::after{content:"More";bottom:3px}
+html.app .cp-hint.long.open::after{content:"Less"}
 /* the clash: the stage gives way on a short phone, the hand and the tray stay at the bottom, what a card says takes the room between */
 html.app #game{--sh:clamp(126px,calc((100dvh - var(--st) - var(--sb))*.215),214px)}
 html.app .stage{height:var(--sh)}
@@ -50,9 +55,12 @@ html.app .fig.ph{height:calc(var(--sh) - 40px);width:calc((var(--sh) - 40px)*.67
 html.app .fig.ph svg{height:80%}
 html.app #game>#scr-clash>.tell{flex:1 1 0;min-height:3em;overflow-y:auto;scrollbar-width:none}
 html.app #game>#scr-clash>.handwrap,html.app #game>#scr-clash>.tray{flex:none}
-@media (max-height:700px){html.app #scr-clash>.cp-hint:not(.open){display:none}}
+@media (max-height:700px){html.app #scr-clash>.cp-hint:not(.open){display:none}}   /* a rule that matters now is opened (hot), so it shows here too */
 @media (max-height:680px){html.app #game>.scr{gap:6px}html.app .hand{height:176px}html.app .handwrap{min-height:176px}html.app #game>#scr-clash>.tell{min-height:2.4em}html.app .vs{font-size:.94em}}
-html.app .banner,html.app .cp.on{border-radius:0}
+html.app .banner,html.app .cp.on,html.app .gloss{border-radius:0}
+html.app .helpq{width:34px;height:34px;font-size:16px}
+html.app .gloss{padding:0 calc(16px + var(--sr)) calc(22px + var(--sb)) calc(16px + var(--sl))}
+html.app .gl-head{margin:0 calc(-16px - var(--sr)) 0 calc(-16px - var(--sl));padding:calc(12px + var(--st)) calc(16px + var(--sr)) 10px calc(16px + var(--sl))}
 html.app .cp.on{padding:calc(16px + var(--st)) calc(16px + var(--sr)) calc(18px + var(--sb)) calc(16px + var(--sl));scrollbar-width:none}
 html.app .cp-toasts{left:calc(12px + var(--sl));right:calc(12px + var(--sr))}
 /* a wide screen (a tablet, a desk): the same phone, in the middle */
@@ -84,12 +92,14 @@ html.app .cp-set .seg button{min-height:40px;padding:4px 14px}
 html.app .linkbtn{display:inline-flex;align-items:center;min-height:36px}
 html.app #game .cp-quit.sure{width:auto}
 /* what the foes can reach is a switch worth finding: a button, not a line of small print */
-html.app .legend.tri{flex-wrap:nowrap}
+html.app .legend.tri{flex-wrap:wrap;row-gap:6px}
 html.app .legend.tri [data-a="dz"]{flex:none;gap:6px;min-height:34px;padding:0 11px;border:1px solid var(--rule);border-radius:17px;text-decoration:none;color:var(--ink);font-family:var(--label);font-size:.76rem;letter-spacing:.04em;background:rgba(15,18,23,.5);margin-left:auto}
 html.app .legend.tri [data-a="dz"] .ic{display:block;width:15px;height:15px}
 html.app .legend.tri [data-a="dz"] span{font-size:0}
-html.app .legend.tri [data-a="dz"] span::after{content:"Their reach";font-size:.76rem}
-html.app .trio{min-width:0;flex-wrap:wrap}
+html.app .legend.tri [data-a="dz"] span::after{content:"Reach";font-size:.76rem}
+html.app .trio{min-width:0}
+/* on the narrowest phones the pill itself says it opens; the ? waits for the room */
+@media (max-width:370px){html.app .trio>.ic.q{display:none}}
 /* what he tapped takes the room it needs and no more: on a short phone every line counts */
 html.app .panel.info{min-height:0}
 html.app .legend.tri [data-a="dz"][aria-pressed="true"]{border-color:var(--bad);color:#FFB4A0;background:#2A1512}

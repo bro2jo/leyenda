@@ -51,7 +51,7 @@ var PLAN={c5b:battle,c5c:battle,c6b:battle,
   /* the Binding: Steps while the knee will take one, the Mender's hand when it is swollen or he is hurt */
   p1:function(G){var D=G.u[0],S=G.cs,f=nearestFoe(G,D),M=U(G,'M');if(f)go(G,D,f.x,f.y,true);go(G,M,D.x,D.y,true);
     if(M&&LH.tendTargets(G,M).indexOf(D)>=0&&(S.sw>=2||D.max-D.hp>=8))LH.tend(G,M,D);
-    fight(G,D,{blockFirst:D.hp<12,hitFirst:function(K){return K.a.hp>10},veto:function(id){return ((LH.C[id]||{}).base||id)==='c_step'&&(G.cs.sw||0)>=3}})},
+    fight(G,D,{blockFirst:D.hp<12,hitFirst:function(K){return K.a.hp>10},veto:function(id){return ((LH.C[id]||{}).base||id)==='c_step'&&(G.cs.sw||0)>=3+(G.cs.level<0?1:0)}})},
   /* the Wicket: Wren runs, the Gate-ward lends his shoulder at the wicket until it is shut, the others hold the stair */
   c1:function(G){var S=G.cs,D=G.u[0],W=U(G,'W'),V=process.env.C1||'a',door=CP.api.foe(G,'doorman');if(W&&!W.still)go(G,W,5,6);
     if(V==='c')['B','L','R'].forEach(function(id,i){go(G,U(G,id),i,5)});   /* a bad plan, to measure against: everyone leaves him at the wicket */

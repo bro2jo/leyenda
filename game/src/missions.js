@@ -60,15 +60,21 @@ function frost(G,S,a,K){
 }
 
 /* Six weeks, and a knee that floods if he asks too much of it: every Step swells it, a week or the Mender's hand brings it down.
-   Too slow and the weeks run out; too fast and he spends one on his back. */
+   Too slow and the weeks run out; too fast and he spends one on his back. On Gentle the knee takes one more before it floods. */
 var WEEKS=6,FLOOD=3;
+function cap(G){return FLOOD+(G.cs&&G.cs.level<0?1:0)}
+function kneeRule(G){return 'Each Step swells the knee by one. A new week takes one down, and so does the Mender\'s hand: tap her, then him. Past '+cap(G)+' it floods, and he loses a week. Maelis beside him lends a card.'}
+/* the knee is full: the rule is said in full, over the board and in the fight, until it comes down.
+   While it is up at all, she can tend it, whatever his health (sore) */
+function full(G,S,a){G.u[0].sore=(S.sw||0)>0;if(S.sw>=cap(G)){if(!S.hot){S.hot=1;a.hint(G,'The knee is full. One more Step floods it, and he loses a week. Brace, or end the hand here, and have Maelis tend it: tap her, then him.',true);a.toast(G,'The knee is full: one more Step floods it.','hurt','maelis1')}}
+  else if(S.hot){S.hot=0;a.hint(G,kneeRule(G))}}
 CP.add({id:'p1',book:'Prologue',ch:'The Three Heartbeats',n:'The Binding',place:"Saint Ysolde's, the House of Menders",when:'Six weeks on his back.',art:'saint-ysoldes',
   level:'Level 1 · Bound',quote:'"It isn\'t broken. It\'s undone."',
   intro:['They carried him up the Thousand Steps on a litter, with a girl counting every one aloud. There are eleven hundred and seventeen.',
     'Maelis Vorne will not touch the knee for six weeks. "You don\'t bind a river in flood. The swelling comes down first. The leg straightens first. Strength before the Binding, because a Binding takes the measure of whatever you tie it to."',
     'So he learns to walk the length of the hall with a stick, then without one: six weeks to do it in, on a knee that floods if he asks too much of it. Hollis watches from the next cot and offers commentary.'],
   objective:function(G,S,a){return (a.foe(G,'hall1')?'Walk the length of the hall with the stick, then without it,':'Now without the stick,')+' before the six weeks are out. Do not let the knee flood.'},
-  top:function(G){return 'Week '+Math.min(G.turn,WEEKS)+' of '+WEEKS+' · swelling '+(G.cs.sw||0)+' of '+FLOOD},
+  top:function(G){return 'Week '+Math.min(G.turn,WEEKS)+' of '+WEEKS+' · swelling '+(G.cs.sw||0)+' of '+cap(G)},
   open:'The infirmary hall is dark except for her candle and the long double row of cots.',
   map:{name:'The Infirmary Hall',theme:'hall',rows:['~~..~~','~~..~~','~~..~~','~~..~~','~~..~~','~~..~~','~...~~']},
   pro:'it',down:'is walked',say:[[/\bstrikes\b/g,'tells'],[/\bstrike\b/g,'tell'],[/\b(his|its) answer/g,'the leg']],
@@ -76,15 +82,21 @@ CP.add({id:'p1',book:'Prologue',ch:'The Three Heartbeats',n:'The Binding',place:
     H:{at:[1,6],still:1,deck:null,img:'hollis1',lend:'lH'},
     more:[{id:'M',from:'R',n:'Maelis',role:'the Mender',img:'maelis1',mov:2,tend:4,tends:3,lend:'c_now',at:[3,6]}]},
   foes:[{k:'hall1',at:[2,4]},{k:'hall2',at:[2,3]}],
-  chips:function(G,S){var n=S.sw||0;return [['a','wound','Swelling '+n+' of '+FLOOD,'Each Step swells the knee by one. A new week takes one down, and so does the Mender\'s hand. One more than '+FLOOD+' floods it: he loses a week.',n>=FLOOD?'bad':'plain',n]]},
+  chips:function(G,S){var n=S.sw||0,c=cap(G);return [['a','wound','Swelling '+n+' of '+c,'Each Step swells the knee by one. A new week takes one down, and so does the Mender\'s hand. One more than '+c+' floods it: he loses a week.',n>=c?'bad':'plain',n]]},
+  /* Maelis is the way through: when the knee wants her, her tile says so */
+  marks:function(G,S,a){var M=a.U(G,'M');return M&&a.up(M)&&M.tends>0&&(S.sw||0)>=cap(G)-1?[[M.x,M.y,'go']]:[]},
   on:{
-    start:function(G,S,a){S.sw=0;a.hint(G,'Each Step swells the knee by one. A new week takes one down, and so does the Mender\'s hand: tap her, then him. Past '+FLOOD+' it floods, and he loses a week. Maelis beside him lends a card.')},
+    start:function(G,S,a){S.sw=0;a.hint(G,kneeRule(G))},
     play:function(G,S,a,id){var c=LH.C[id]||{};if((c.base||id)!=='c_step')return;S.sw=(S.sw||0)+1;
-      if(S.sw>FLOOD){var D=G.u[0];S.sw=2;S.flood=(S.flood||0)+1;S.bed=G.turn+1;D.hp=Math.max(1,D.hp-4);
-        a.log(G,'The knee floods. "You don\'t bind a river in flood," says Maelis.','hurt');return [{k:'status',who:'a',t:'Flooded'}]}},
-    tended:function(G,S,a,u,t){if(t&&t.id==='D'&&S.sw>0){S.sw--;a.log(G,'Her two first fingers on the joint. The swelling comes down a little.','good')}},
+      if(S.sw>cap(G)){var D=G.u[0];S.sw=cap(G)-1;S.flood=(S.flood||0)+1;S.bed=G.turn+1;D.hp=Math.max(1,D.hp-4);S.hot=0;D.sore=true;
+        a.log(G,'The knee floods. "You don\'t bind a river in flood," says Maelis.','hurt');a.hint(G,kneeRule(G));return [{k:'status',who:'a',t:'Flooded'}]}
+      full(G,S,a)},
+    tended:function(G,S,a,u,t){if(t&&t.id==='D'){S.tendedAt=G.turn;if(S.sw>0){S.sw--;a.log(G,'Her two first fingers on the joint. The swelling comes down a little.','good')}full(G,S,a)}},
     clashEnd:function(G,S,a,K){if(K.d.hp<=0&&K.d.type==='hall1'){a.log(G,'He leaves the stick against the last cot.','good');a.hint(G,'Now without it. The leg tells harder here: Brace when it does, and mind the swelling.')}},
-    turn:function(G,S,a,t){var D=G.u[0];S.sw=Math.max(0,(S.sw||0)-1);
+    turn:function(G,S,a,t){var D=G.u[0],M=a.U(G,'M');S.sw=Math.max(0,(S.sw||0)-1);
+      /* nobody has asked her yet and the knee is still up: she comes down the hall anyway, once */
+      if(M&&a.up(M)&&M.tends>0&&!S.came&&S.tendedAt===undefined&&t>=3&&S.sw>=cap(G)-1){S.came=1;M.tends--;S.sw--;a.log(G,'Maelis comes down the hall with her candle. Her two first fingers on the joint: the swelling comes down a little. Next time, ask her: tap her, then him.','good')}
+      full(G,S,a);
       if(S.bed===t&&D.hp>0){D.attacked=true;D.moved=true;D.free=false;a.log(G,'A week on his back with his heel on a rolled blanket, letting the weight of the leg pull it straight.','hurt')}
       if(t===3)a.log(G,'From the next cot Hollis, still mostly drunk, offers commentary.','dimm')}
   },
@@ -128,9 +140,10 @@ CP.add({id:'c1',book:'Book I · The House of Menders',ch:'Chapter 1 · The Confe
     start:function(G,S,a){var sets=[[[1,1],[4,2]],[[0,1],[5,2]],[[1,1],[5,1]],[[0,1],[4,3]],[[1,1],[4,3]]],pick=sets[Math.abs(G.seed|0)%sets.length],i=0;
       G.u.forEach(function(u){if(u.type==='seeker'&&u.hp>0&&pick[i]){var q=pick[i++];if(!LH.at(G,q[0],q[1])||LH.at(G,q[0],q[1])===u){u.x=q[0];u.y=q[1]}}});
       a.hint(G,'Put the Third Man back out and the wicket shuts. Whoever stands beside him lends a shoulder to his hand; each turn the wicket stands open, another grey cloak puts one of them down. Wren runs for the tower door: tap her, then a tile. The bell rings two turns after she is there.')},
-    clashEnd:function(G,S,a,K){if(K.d.type==='doorman'&&K.d.hp<=0){S.shut=G.turn;a.log(G,'The wicket shuts on the third man\'s arm, the arm goes back out, and the bar goes across.','good')}},
+    clashEnd:function(G,S,a,K){shut(G,S,a)},
+    struck:function(G,S,a){shut(G,S,a)},   /* his own blow on their turn, held whole and struck back, puts him out too */
     turn:function(G,S,a,t){
-      var W=a.U(G,'W');
+      var W=a.U(G,'W');shut(G,S,a);
       /* the wicket: another shoulder in the gap, and one of the House goes down under it */
       if(!S.shut&&a.foe(G,'doorman')){var by=beside(G,a),b=by[0];
         if(b){b.hp=0;S.fell=(S.fell||0)+1;a.log(G,'Another grey cloak puts his shoulder in. '+b.n+' goes down under him, with a sound like a dropped sack.','hurt')}
@@ -162,6 +175,8 @@ CP.add({id:'c1',book:'Book I · The House of Menders',ch:'Chapter 1 · The Confe
 function onStair(u){return STAIR.some(function(q){return u.x===q[0]&&u.y===q[1]})}
 /* who is lending him a shoulder at the wicket, in the order they go down: the Gate-ward, the lay brother, then Rae */
 function beside(G,a){var D=G.u[0];return ['B','L','R'].map(function(id){return a.U(G,id)}).filter(function(u){return u&&u.hp>0&&a.dist(u,D)===1})}
+/* the third man put back out, however it happened: in his own hand, or by a guard that held and struck back on their turn */
+function shut(G,S,a){if(!S.shut&&!a.foe(G,'doorman')){S.shut=G.turn;a.log(G,'The wicket shuts on the third man\'s arm, the arm goes back out, and the bar goes across.','good')}}
 
 CP.add({id:'c2',book:'Book I · The House of Menders',ch:'Chapter 2 · The Grey Cot',n:'The Fourth Bell',place:"The infirmary hall, Saint Ysolde's",when:'After the night bell. No wind.',art:'saint-ysoldes',
   level:'Level 6 · Kindled',quote:'"Neither does the cold."',
@@ -367,7 +382,7 @@ CP.add({id:'c5c',book:'Book II · The Tempering Road',ch:'Chapter 5 · The Thorn
   finds:[{at:[5,2],n:'That stone',t:'From up here the whole slope can be read.',pool:[{card:'readline'},{card:'pinshot'},{card:'bellow'},{card:'closeup'},{heal:6}]}],
   on:{start:function(G,S,a){S.wave=3+Math.abs(G.seed|0)%2;a.hint(G,'The wall is cover: whoever stands in it takes less on their turn, and they must come to it. The one with the list makes the others strike harder. The lymer is quick and bites more than once. There are more on the shore road.')},
     turn:function(G,S,a,t){if(t!==S.wave)return;var xs=[0,5,1,4,2,3].filter(function(x){return !LH.at(G,x,0)}),n=0;if(Math.abs(G.seed|0)%3===0)xs.reverse();
-      xs.slice(0,2).forEach(function(x){if(a.spawn(G,'cloak',x,0))n++});if(n)a.log(G,(n>1?'Two more grey cloaks come':'Another grey cloak comes')+' up from the shore road.','hurt')}},
+      xs.slice(0,1).forEach(function(x){if(a.spawn(G,'cloak',x,0))n++});if(n)a.log(G,(n>1?'Two more grey cloaks come':'Another grey cloak comes')+' up from the shore road.','hurt')}},
   goal:function(G,S,a){return G.turn>(S.wave||3)&&!a.foes(G).length},
   win:{t:'The fold is held',s:'And the cart is on the mill tracks before dawn.'},
   lose:{any:{t:'They have a name off the list',s:'The first on it.'}},
@@ -411,6 +426,7 @@ CP.add({id:'c6',book:'Book II · The Tempering Road',ch:'Chapter 6 · The Weir',
     'She lies on the ice and waits for him to decide what she is.'],
   read:'Chapter 6, the climax'});
 
+var BLED=46;   /* what Ysra's blade left him on the stone */
 CP.add({id:'c6b',book:'Book II · The Tempering Road',ch:'Chapter 6 · The Weir',n:'The Forms Break',place:'The weir, and the near bank',when:'Noon. Blood on the glaze.',art:'the-lowmarch',
   level:'Level 9 · Kindled',quote:'"Technically…"',
   tall:'On the page the forms hold the four riders where they sit. Here they do not.',
@@ -429,27 +445,28 @@ CP.add({id:'c6b',book:'Book II · The Tempering Road',ch:'Chapter 6 · The Weir'
   finds:[{at:[4,4],n:'His stick, on the ice',t:'Whoever reaches it sends it skating back to him.',pool:[{card:'c_bar'},{card:'c_bar'},{card:'c_stick'},{card:'c_still3'}]}],
   marks:function(){return [[2,3,'keep']]},
   labels:[[2,3,'Stone']],
-  on:{start:function(G,S,a){G.u[0].hp=40;a.hint(G,'The ice costs two steps. Maelis can reach him in one move, and Wren\'s stones carry two tiles. The first rider gives the word: while he sits his horse the others strike harder. One wears mail, and small blows glance off it.')}},
+  on:{start:function(G,S,a){G.u[0].hp=BLED;a.hint(G,'The ice costs two steps. Maelis can reach him in one move, and Wren\'s stones carry two tiles. The first rider gives the word: while he sits his horse the others strike harder. One wears mail, and small blows glance off it.')}},
   goal:function(G,S,a){return !a.foes(G).length},
   win:{t:'The forms, such as they are',s:'Four riders go back the way they came, and one of them is leading her horse.'},
   lose:{any:{t:'Off the stone',s:'Without the stick, and with the river very loud under the glaze.'}},
-  stars:function(G,S,a){var D=G.u[0];return [['The riders sent back',true],['Nobody of the company down',a.mates(G).length>=6],['He ended with more than he began',D.hp>=40]]},
+  stars:function(G,S,a){var D=G.u[0];return [['The riders sent back',true],['Nobody of the company down',a.mates(G).length>=6],['He ended with more than he began',D.hp>=BLED]]},
   outro:['Maelis has her roll open on the ice beside him and her needle threaded before the last of them is across.',
     'Hollis stands at the oxen\'s heads with his fists at his sides, breathing like a bellows, and says a thing about the forms that Wren does not write down.',
     'On the page the four of them stayed where they were. The forms held.'],
   read:'Chapter 6, the climax (told there with the riders held)'});
 
+var PACES=5;   /* the paces behind him before the cart: a blow that gets through costs one */
 CP.add({id:'c7',book:'Book II · The Tempering Road',ch:'Chapter 7 · The Far Bank',n:'The Far Bank',place:'The mill bridge',when:'Night. The last cart is over.',art:'the-lowmarch',
   level:'Level 9 · Kindled',quote:'"Count it."',
   intro:['The bridge is barely wider than a cart. Rae has turned hers across the end of it, rail to rail, so that he is on the span with a wall at his back.',
     'The first of them comes onto the bridge. He wears mail under a surcoat whose colours have washed out past reading, and there is frost in his beard. His eyes are open, and there is nobody behind them.',
     'Wren is up on the cart with a lamp tied to the end of a hay-fork. While a flame burns, nothing on the bridge moves. Each lamp burns shorter than the last.'],
-  objective:function(G,S){return 'Hold the bridge for five turns. A blow that lands moves him back a pace: four, and they pass ('+(S.gave||0)+' given). '+((S.lamps===undefined?4:S.lamps)>0?'Lamps left: '+(S.lamps===undefined?4:S.lamps)+'.':'The lamps are out.')},
+  objective:function(G,S){return 'Hold the bridge for five turns. A blow that lands moves him back a pace: five, and they pass ('+(S.gave||0)+' given). '+((S.lamps===undefined?4:S.lamps)>0?'Lamps left: '+(S.lamps===undefined?4:S.lamps)+'.':'The lamps are out.')},
   top:function(G){return 'Turn '+G.turn+' of 5'},
   open:'He takes the stick in both hands and holds it crosswise, like a bar across a door, and the first man walks into it.',
   map:{name:'The Mill Bridge',theme:'bridge',rows:['~~b~~~','~~b~~~','~~b~~~','~.b.~~','..d...','......','......']},
   down:'lets go',idle:'The line stands, and stares.',insp:1,
-  say:[[/\bWounds\b/g,'Colds'],[/\bWound\b/g,'Cold'],[/\bwound\b/g,'cold'],[/Barbed/g,'The cold'],[/A blow of his that gets through leaves a Cold in the deck\./g,'A hand of theirs that gets through leaves Cold in the deck: a dead card.'],[/is still finding his feet\./g,'stands and stares at the flame.']],
+  say:[[/\bWounds\b/g,'Colds'],[/\bWound\b/g,'Cold'],[/\bwound\b/g,'cold'],[/Barbed/g,'The cold'],[/A blow (?:of his|from (?:him|her|it)) that gets through leaves a Cold in the deck\./g,'A hand of theirs that gets through leaves Cold in the deck: a dead card.'],[/is still finding his feet\./g,'stands and stares at the flame.']],
   party:{D:{at:[2,3],t:'foot',mov:0,hp:58,br:3,hn:5,throws:0,far:0,img:'darrow',deck:deck(rep('c_bar',3),rep('c_stick',2),['c_still3','c_ground3','c_breath2','c_mend4','c_eye4','c_seated2','c_seated2','c_soft1','c_hammer1','c_road1'])},
     W:{at:[1,3],still:1,deck:null,img:'wren',lend:'c_lamp'},
     R:{at:[3,3],still:1,img:'rae',lend:'lR'},
@@ -460,17 +477,17 @@ CP.add({id:'c7',book:'Book II · The Tempering Road',ch:'Chapter 7 · The Far Ba
     start:function(G,S,a){S.lamps=4;a.hint(G,'Wren, Rae and the Mender each lend a card. The Lamp halves a walker\'s answer and holds him where he stands. There are four.')},
     before:function(G,S,a){var w=a.U(G,'W');if(w)w.lend=S.lamps>0?'c_lamp':'lW'},
     engage:function(G,S,a,K){if(K.hand.indexOf('c_lamp')>=0||K.hand.indexOf('c_lamp2')>=0){S.lamps--;if(S.lamps===0)a.hint(G,'That was the last lamp.')}},
-    struck:function(G,S,a,e){if(e.target==='D'&&e.dmg>0){S.gave=(S.gave||0)+1;a.log(G,S.gave>=4?'He gives a fourth pace, and there is no more bridge behind him.':'He gives a pace. The bridge is a pace shorter.','hurt')}},
+    struck:function(G,S,a,e){if(e.target==='D'&&e.dmg>0){S.gave=(S.gave||0)+1;a.log(G,S.gave>=PACES?'He gives a fifth pace, and there is no more bridge behind him.':'He gives a pace. The bridge is a pace shorter.','hurt')}},
     turn:function(G,S,a,t){
       var line=['','','"Eleven breaths," says Wren. The flame shrinks, and goes blue, and goes out.','"Nine."','"Seven. It\'s getting shorter, Captain. Every one\'s shorter than the last."','"Five."'][t];if(line)a.log(G,line,'dimm');
       /* the cold off them grows: every turn each hand is a little heavier */
       a.foes(G).forEach(function(e){e.atk+=2;e.ans.forEach(function(x){x.d+=2})});G.tpl.walker.atk+=2;G.tpl.walker.ans.forEach(function(x){x.d+=2});
       if(t<=5&&a.foes(G).length<3)a.spawn(G,'walker',2,0)}
   },
-  fail:function(G,S){return (S.gave||0)>=4?'pass':''},
+  fail:function(G,S){return (S.gave||0)>=PACES?'pass':''},
   goal:function(G){return G.turn>=6},
   win:{t:'The biggest lamp in the hills',s:'Every face on the bridge turns to it, like one head.'},
-  lose:{pass:{t:'They pass',s:'A fourth pace, and the bridge is behind him.'},any:{t:'The stick comes down',s:'The cold comes down the wood like water, and his hands have stopped feeling like his own.'}},
+  lose:{pass:{t:'They pass',s:'A fifth pace, and the bridge is behind him.'},any:{t:'The stick comes down',s:'The cold comes down the wood like water, and his hands have stopped feeling like his own.'}},
   stars:function(G,S){var D=G.u[0],c=0;['draw','disc'].forEach(function(p){D.dk[p].forEach(function(id){if(id==='wound')c++})});return [['Held, and not beaten',true],['A lamp to spare',S.lamps>0],['Fewer than three Cold in his hands',c<3]]},
   outro:['"The lamps hold them," says the miller. "The lamps go out." "A big enough one wouldn\'t." He is not looking at the bridge any more. He is looking at his mill.',
     'The fire goes up through the mill floor by floor, and light goes out across the river, yellow and enormous. The hands open. The cold on the stick is only cold.',

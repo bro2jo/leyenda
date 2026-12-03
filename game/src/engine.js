@@ -180,13 +180,13 @@ function move(G,u,x,y){
 function canUnmove(G,u){return live(G)&&u.side===0&&u.hp>0&&u.moved&&!u.attacked&&!!u.from&&!at(G,u.from[0],u.from[1])}
 function unmove(G,u){if(!canUnmove(G,u))return false;u.x=u.from[0];u.y=u.from[1];u.from=null;u.moved=false;return true}
 function hold(G,u){if(!live(G)||!canAct(u)||u.attacked)return false;u.attacked=true;u.moved=true;u.free=false;u.from=null;u.guard+=4;return true}
-function tendTargets(G,u){if(!live(G)||!canAct(u)||u.attacked||!u.tend||u.tends<1)return [];return matesUp(G).filter(function(o){return o!==u&&dist(o,u)===1&&(o.hp<o.max||wounds(o)>0)})}
+function tendTargets(G,u){if(!live(G)||!canAct(u)||u.attacked||!u.tend||u.tends<1)return [];return matesUp(G).filter(function(o){return o!==u&&dist(o,u)===1&&(o.hp<o.max||wounds(o)>0||o.sore)})}
 function tend(G,u,t){
   if(tendTargets(G,u).indexOf(t)<0)return null;
   var h=Math.min(u.tend,t.max-t.hp),w=false;t.hp+=h;
   if(t.dk){var p=t.dk.disc.indexOf('wound')>=0?t.dk.disc:(t.dk.draw.indexOf('wound')>=0?t.dk.draw:null);if(p){p.splice(p.indexOf('wound'),1);w=true}}
   u.attacked=true;u.moved=true;u.free=false;u.from=null;u.fights++;u.tends--;
-  G.log=[[u.n+' tends '+t.n+': '+h+' mended'+(w?', a Wound set aside':'')+'.','good']];
+  G.log=[[u.n+' tends '+t.n+(h?': '+h+' mended':'')+(w?(h?',':':')+' a Wound set aside':'')+'.','good']];
   return {heal:h,wound:w};
 }
 /* A fight can be started within reach; Darrow, a few times a battle, can open one from two tiles with a throw. */
@@ -208,18 +208,18 @@ function preview(G,a,d){
   p.ans={b:base.b,d:base.d+bonus(G,d),n:base.n};
   p.lend=G.u.filter(function(o){return o.side===0&&o.hp>0&&o!==a&&(dist(o,a)===1||inRange(o,d))});
   p.en=Math.max(1,a.br+(p.tri<0?-1:0)+(p.mark?1:0)+a.bank-(p.far?(a.far||0):0));p.chips=[];
-  if(p.tri>0)p.chips.push([TREE[a.t]+' beats '+TREE[d.t]+': land a hit and his answer is halved','up']);
-  if(p.tri<0)p.chips.push([TREE[d.t]+' beats '+TREE[a.t]+': 1 less breath','dn']);
-  p.lend.forEach(function(o){p.chips.push([o.n+' is with you: a card lent'+(o.fights>=2?', risen':''),'up'])});
-  if(a.bank)p.chips.push(['Held breath: +'+a.bank,'up']);
-  if(p.mark)p.chips.push(['Marked: +1 breath','up']);
-  if(p.open)p.chips.push(['He has fought already: Open','up']);
-  if(p.wood)p.chips.push(['He is in the wood: '+T.woodBlock+' block','dn']);
-  if(d.tough)p.chips.push(['Tough: each hit deals '+d.tough+' less','dn']);
-  if(d.barbed&&p.can)p.chips.push(['Barbed: a blow that lands leaves a Wound','dn']);
-  if(rallied(G,d))p.chips.push(['Rallied by the banner: +'+T.rally,'dn']);
-  if(enraged(d))p.chips.push(['Enraged: +'+d.enrage,'dn']);
-  if(p.far)p.chips.push(['From two tiles: thrown cards only'+(a.far?', '+a.far+' less breath. Uses his throw for this battle':''),a.far?'dn':'']);
+  if(p.tri>0)p.chips.push([TREE[a.t]+' beats '+TREE[d.t]+': land a hit and his answer is halved','up','ahead']);
+  if(p.tri<0)p.chips.push([TREE[d.t]+' beats '+TREE[a.t]+': 1 less breath','dn','behind']);
+  p.lend.forEach(function(o){p.chips.push([o.n+' is with you: a card lent'+(o.fights>=2?', risen':''),'up',o.fights>=2?'risen':'lent'])});
+  if(a.bank)p.chips.push(['Held breath: +'+a.bank,'up','held']);
+  if(p.mark)p.chips.push(['Marked: +1 breath','up','marked']);
+  if(p.open)p.chips.push(['He has fought already: Open','up','open']);
+  if(p.wood)p.chips.push(['He is in the wood: '+T.woodBlock+' block','dn','cover']);
+  if(d.tough)p.chips.push(['Tough: each hit deals '+d.tough+' less','dn','tough']);
+  if(d.barbed&&p.can)p.chips.push(['Barbed: a blow that lands leaves a Wound','dn','barbed']);
+  if(rallied(G,d))p.chips.push(['Rallied by the banner: +'+T.rally,'dn','rally']);
+  if(enraged(d))p.chips.push(['Enraged: +'+d.enrage,'dn','enrage']);
+  if(p.far)p.chips.push(['From two tiles: thrown cards only'+(a.far?', '+a.far+' less breath. Uses his throw for this battle':''),a.far?'dn':'','far']);
   if(p.can&&p.ans.d*p.ans.n>=a.hp)p.chips.push(['This could put '+a.n+' down','dn']);
   p.txt=p.can?'He '+ansText(p.ans)+'.':'He cannot reach to answer.';
   p.worst=p.can?Math.max(0,a.hp-p.ans.d*p.ans.n):a.hp;p.cards=a.hn+a.st.drawUp+p.lend.length;
@@ -399,7 +399,7 @@ function enemyStep(G){
 function renown(G){return G.run.spoils+6*G.run.won+G.run.quick+2*(G.over&&G.over.done?matesUp(G).length-1:0)+Math.floor(G.u[0].hp/8)}
 function check(G){
   if(G.over)return;var cap=G.u.filter(function(u){return u.boss})[0];
-  if(G.u[0].hp<=0){G.over={lost:1,t:'The line is broken',s:'Darrow is carried back from the water. The run ends here.'};G.run.renown=renown(G)}
+  if(G.u[0].hp<=0){G.over={lost:1,t:'Darrow falls',s:'He is carried back from the water. A friend who falls misses the rest of a battle; when Darrow falls, the run is over.'};G.run.renown=renown(G)}
   else if(cap.hp<=0){
     fell(G,cap);G.run.won++;G.run.quick+=Math.max(0,T.par-G.turn);
     if(G.run.n<MAPS.length){G.over={win:1};G.camp={market:shuf(G,POOL).slice(0,T.market),bought:[]}}
@@ -429,13 +429,14 @@ function effects(G,u){
     if(u.fights>=2)out.push(E('risen','Risen','The card '+u.n+' lends has risen.','good'));
     if(u.throws>0)out.push(E('throw','A throw in hand'+(u.throws>1?' ×'+u.throws:''),'Once this battle '+u.n+' can open a fight from two tiles: thrown cards only, one less breath, and most foes cannot answer.','good',u.throws));
     if(u.attacked&&u.free)out.push(E('again','May still move','The Long Road: one more move this turn.','good'));
+    if(u.id==='D')out.push(E('life','The run rests on him','If Darrow falls, the run ends there, whatever is left of it. A friend who falls is out of this battle only, and back for the next.','plain'));
     if(t==='w')out.push(E('cover','In the wood','Blows on their turn deal '+T.woodCover+' less here.','good'));
   }else{
     if(u.pinned)out.push(E('pinned','Pinned','He will not move on his next turn.','good'));
     if(u.marked)out.push(E('marked','Marked','The next friend to fight him has 1 more breath.','good'));
     if(u.fought)out.push(E('open','Open','He has fought this turn. The next first hit on him lands for half again.','good'));
     if(u.tough)out.push(E('tough','Tough '+u.tough,'Each hit on him deals '+u.tough+' less. Few big blows beat many small ones.','bad',u.tough));
-    if(u.barbed)out.push(E('barbed','Barbed','A blow of his that gets through leaves a Wound in the deck.','bad'));
+    if(u.barbed)out.push(E('barbed','Barbed','A blow from him that gets through leaves a Wound in the deck.','bad'));
     if(u.rally)out.push(E('banner','Banner','While he stands, every other foe strikes '+T.rally+' harder.','bad'));
     if(rallied(G,u))out.push(E('rallied','Rallied +'+T.rally,'The banner is up: he strikes '+T.rally+' harder.','bad',T.rally));
     if(u.enrage)out.push(enraged(u)?E('enraged','Enraged +'+u.enrage,'At half health or less he strikes '+u.enrage+' harder.','bad',u.enrage):E('temper','Will enrage','At half health he will strike '+u.enrage+' harder.','plain'));
@@ -471,6 +472,49 @@ function clashEffects(G){
 
 /* ---------- what a card says, made from what it does ---------- */
 function times(n){return n===2?' twice':' '+n+' times'}
+/* How it plays: every word the screen uses, said once, with the rules' own numbers. In order: the triangle, a turn, a clash,
+   what can be on a foe, what can be on your side. A word's id is the id its chip or effect carries, so a tap can open it.
+   "He" is always the foe here (a mission that calls its foe "she" or "it" rewrites these words, never your fighter's). */
+function gloss(){function Y(id,n,t){return {id:id,n:n,t:t}}return [
+  {id:'tri',h:'The triangle',p:'Every fighter and every foe stands in one of three trees: Footing, Blade or Cast. The small mark at the top left of a token says which. Footing beats Blade, Blade beats Cast, Cast beats Footing.',items:[
+    Y('ahead','Ahead: Broken','Your tree beats the foe\'s. Land one hit that gets through his block, and he answers for half that hand.'),
+    Y('behind','Behind: Outmatched','His tree beats yours: 1 less breath for the hand.'),
+    Y('theirs','On their turn','A blow from a tree that beats yours lands 2 harder; from one yours beats, 2 lighter.'),
+    Y('same','The same tree','Neither side has the edge.'),
+    Y('colour','The cards','A card\'s colour is the kind of work it does. Only the fighter\'s own tree counts in the triangle.')]},
+  {id:'turn',h:'A turn',items:[
+    Y('move','Move','Tap one of the company, then a lit tile. Slow ground costs two steps.'),
+    Y('fight','Fight','Tap a foe in reach to see what the fight will cost, then Engage. Each fighter moves, then fights or holds, once a turn.'),
+    Y('hold','Hold here','Instead of fighting: 4 guard through their turn.'),
+    Y('reach','Their reach','The eye under the board lights every tile they can strike on their turn. Tap a foe to see his reach alone.'),
+    Y('end','End the turn','Then they move, and each strikes the weakest of yours he can reach.'),
+    Y('night','Nightfall','A battle not won by turn '+T.maxTurns+' is lost.')]},
+  {id:'clash',h:'A clash',items:[
+    Y('breath','Breath','Each card costs breath, and a fighter has only so much a hand. Play what you can, then End hand.'),
+    Y('answer','His answer','When the hand ends he answers, for the number shown over him. Out of reach, he cannot.'),
+    Y('block','Block','Soaks the answer at the end of the hand. What is left of it stays on as guard.'),
+    Y('guard','Guard','Soaks blows on their turn. A guard that holds a blow whole hits back.'),
+    Y('held','Held breath','Breath not spent is kept for that fighter\'s next hand, up to '+HELD_MAX+'.'),
+    Y('lent','A lent card','A friend beside the fighter, or one who can reach the foe, lends a card for the fight. It costs nothing and goes when the fight ends.'),
+    Y('risen','Risen','After two fights a friend\'s lent card comes back stronger.'),
+    Y('insp','A new hand','Darrow can spend an Inspiration on a fresh hand, once a fight.')]},
+  {id:'foe',h:'On a foe',items:[
+    Y('open','Open','He has fought already this turn. The next first hit on him lands for half again.'),
+    Y('pinned','Pinned','He will not move on his next turn. He still strikes whoever is in reach.'),
+    Y('marked','Marked','The next friend to fight him has 1 more breath.'),
+    Y('tough','Tough','Each hit on him deals that much less. One big blow beats two small ones.'),
+    Y('barbed','Barbed','A blow from him that gets through leaves a Wound in the deck.'),
+    Y('rally','Banner','While he stands, every other foe strikes '+T.rally+' harder. Send him off first.'),
+    Y('enrage','Enraged','At half health he strikes harder.'),
+    Y('flurry','Flurry','His answer comes as several small blows. Block soaks each in turn.'),
+    Y('holds','Holds his ground','A captain waits until someone comes within '+T.capHolds+' tiles, his men are thinned, or turn '+T.capPatience+' comes.')]},
+  {id:'yours',h:'On your side',items:[
+    Y('wound','Wound','A dead card in the deck until the battle ends. A tending hand, or the right card, sets one aside.'),
+    Y('cover','Cover','In the wood blows on their turn land '+T.woodCover+' lighter, and a foe there starts a fight with '+T.woodBlock+' block. Two steps to enter.'),
+    Y('far','From two tiles','Once a battle Darrow can open a fight from two tiles: thrown cards only, 1 less breath, and most foes cannot answer.'),
+    Y('tend','Tending','A mender does not fight. On her turn she mends a friend beside her and sets aside a Wound, a few times a battle.'),
+    Y('life','The run','On the road the run lasts as long as Darrow stands. A friend who falls is out of that battle only.'),
+    Y('spoils','Spoils and Renown','Foes put down leave spoils, to spend at the camp between battles. At the end, what the run did is its Renown.')]}]}
 function cardText(id,K){
   var c=C[id],s=[];
   if(c.dead)return 'Cannot be played. Gone after the battle.';
@@ -505,5 +549,5 @@ root.LH={T:T,SHEET:SHEET,W:W,H:H,MAPS:MAPS,FOES:FOES,TREE:TREE,BEAT:BEAT,C:C,POO
   newRun:newRun,nm:nm,byId:byId,at:at,ter:ter,ok:ok,cost:cost,ground:ground,labels:labels,COVER_T:COVER_T,dist:dist,inRange:inRange,tri:tri,canAct:canAct,reach:reach,path:path,fallBack:fallBack,fellBack:fellBack,dangerSet:dangerSet,foesUp:foesUp,matesUp:matesUp,
   move:move,canUnmove:canUnmove,unmove:unmove,hold:hold,canEngage:canEngage,tendTargets:tendTargets,tend:tend,targets:targets,preview:preview,engage:engage,hitList:hitList,cardDmg:cardDmg,playable:playable,play:play,redraw:redraw,intent:intent,nextIntent:nextIntent,ansText:ansText,
   endHand:endHand,pressOn:pressOn,leave:leave,closeClash:closeClash,endTurn:endTurn,enemyStep:enemyStep,rallied:rallied,enraged:enraged,holding:holding,wounds:wounds,
-  inCamp:inCamp,campBuy:campBuy,campMend:campMend,campRemove:campRemove,campHone:campHone,nextBattle:nextBattle,renown:renown,effects:effects,clashEffects:clashEffects,cardText:cardText};
+  inCamp:inCamp,campBuy:campBuy,campMend:campMend,campRemove:campRemove,campHone:campHone,nextBattle:nextBattle,renown:renown,effects:effects,clashEffects:clashEffects,cardText:cardText,gloss:gloss};
 })(typeof module!=='undefined'&&module.exports?module.exports:window);

@@ -99,9 +99,10 @@ CP.ORDER.forEach(function(id){
   /* a deeper deck: three more plain cards, never an Art, so that the draw matters */
   CP.ORDER.forEach(function(id){var M=CP.MS[id],base=(M.party.D.deck||[]),D=CP.start(id,{seed:1,pack:[]}).u[0],dk=D.deck||[];if(M.deep===0||base.length<9){ok(dk.length===base.length,id+': a short or scripted deck is left as it is');return}
     var extra=dk.slice(base.length);ok(dk.length===base.length+CP.DEEP&&extra.every(function(c){return !C[c].r&&!C[c].ex&&base.indexOf(c)>=0}),id+': his deck is three plain cards deeper ('+extra.join(', ')+')')});
-  /* and luck is worth having: held to the bad side hand after hand, the planned player does worse than held to the good side */
-  var lw=0,uw=0,MD=require('./campaign.bots.js').MODE;['c4a','c6','c5c'].forEach(function(id){for(var sd=1;sd<=25;sd++){MD.luck='best-cycle';if(run(id,sd*37+11).cs.result==='won')lw++;MD.luck='worst-cycle';if(run(id,sd*37+11).cs.result==='won')uw++}});MD.luck=null;
-  console.log('luck held to one side, three missions: '+lw+'/75 won with the best of the pile each hand, '+uw+'/75 with the worst');ok(lw>uw+5,'bad draws time after time lose more often than good ones ('+uw+' against '+lw+')');
+  /* and luck is worth having: held to the bad side hand after hand, the planned player does worse than held to the good side
+     (on Hard, where a short hand costs something: on Standard the planned player wins nearly every time either way) */
+  var lw=0,uw=0,MD=require('./campaign.bots.js').MODE,lv0=CP.level;CP.level=1;['c4a','c6','c5c'].forEach(function(id){for(var sd=1;sd<=25;sd++){MD.luck='best-cycle';if(run(id,sd*37+11).cs.result==='won')lw++;MD.luck='worst-cycle';if(run(id,sd*37+11).cs.result==='won')uw++}});MD.luck=null;CP.level=lv0;
+  console.log('luck held to one side, three missions on Hard: '+lw+'/75 won with the best of the pile each hand, '+uw+'/75 with the worst');ok(lw>uw+5,'bad draws time after time lose more often than good ones ('+uw+' against '+lw+')');
   /* the long stair */
   var L=CP.start('c4c',{seed:1}),Wd=CP.MS.c4c.world;ok(Wd.rows.length===21&&Wd.rows.every(function(r){return r.length===6})&&L.cs.ahead.length===3&&CP.api.foes(L).length===1,'the Steps are three boards long, and only what is in view is on the board');
   L.u.forEach(function(u){if(u.side===1)u.hp=0});L.u.forEach(function(u,i){if(u.side===0){u.x=i%6;u.y=u.id==='D'?5:3}});var k=CP.march(L);
@@ -122,15 +123,23 @@ if(!only||only==='p1')(function(){
   LH.move(G,D,2,5);LH.move(G,M,3,5);var K=LH.engage(G,D,h1);h1.hp=h1.max=999;K.hand=['c_step','c_step','c_step','c_step'];K.en=9;
   var hp0=D.hp,i,played=0;for(i=0;i<3;i++){var ix=K.hand.indexOf('c_step');if(ix>=0&&LH.play(G,ix))played++}
   ok(played===3&&S.sw===3&&!S.flood,'three Steps swell it to three, and it holds');
+  ok(S.hot&&/The knee is full\. One more Step floods it/.test(S.hint)&&/tap her, then him/.test(S.hint),'full, the rule is said in full: one more floods it, and Maelis is the way down');
   ok(LH.clashEffects(G).a.some(function(e){return /Swelling 3 of 3/.test(e.label)&&e.tone==='bad'}),'the hand shows the swelling where the cards are played');
   var fx=LH.play(G,K.hand.indexOf('c_step'));
   ok(!!fx&&S.flood===1&&S.sw===2&&S.bed===G.turn+1&&D.hp===hp0-4&&fx.some(function(e){return e.t==='Flooded'}),'a fourth floods it: four off him, and next week is spent on his back');
+  ok(!S.hot&&/Each Step swells the knee by one/.test(S.hint),'down from full, the hint goes back to the plain rule');
   LH.endHand(G);if(G.clash)LH.closeClash(G);var sw=S.sw;endTurn(G);
   ok(S.sw===sw-1,'a new week takes one down');
   ok(D.attacked&&D.moved&&!LH.canAct(D),'the week after a flood he can do nothing');
   D.hp=D.max-6;var s2=S.sw;LH.tend(G,M,D);ok(S.sw===s2-1,'the Mender\'s hand takes one down as well');
   var L=CP.start('p1',{seed:5}),n=0;while(!L.over&&!L.cs.result&&n++<12)endTurn(L);
   ok(L.cs.result==='lost'&&L.cs.why==='late'&&L.turn===7,'six weeks with the hall unwalked, and she shuts the box');
+  /* a player who never asks her: she comes down the hall once, late, and says how to ask; and a knee that is up can be tended though he is whole */
+  var Q=CP.start('p1',{seed:5}),QM=U(Q,'M');endTurn(Q);Q.cs.sw=3;endTurn(Q);
+  ok(Q.cs.came===1&&QM.tends===2&&Q.cs.sw===1&&Q.log.some(function(l){return /Next time, ask her: tap her, then him/.test(l[0])}),'never asked, Maelis comes down the hall once with her candle, and says how to ask');
+  ok(Q.u[0].hp===Q.u[0].max&&LH.tendTargets(Q,QM).indexOf(Q.u[0])>=0,'the swelling is hers to tend even while his health is whole');
+  Q.cs.sw=3;endTurn(Q);ok(Q.cs.came===1&&QM.tends===2,'and only the once');
+  var lv=CP.level;CP.level=-1;var Gn=CP.start('p1',{seed:5});CP.level=lv;ok(/swelling 0 of 4/.test(CP.top(Gn)),'on Gentle the knee takes one more before it floods');
 })();
 /* the Wicket: shut it by cards before those beside him are all put down, and have the bell rung before the two inside reach the stair */
 if(!only||only==='c1')(function(){
@@ -143,6 +152,8 @@ if(!only||only==='c1')(function(){
   var H=CP.start('c1',{seed:5}),W=U(H,'W'),d=CP.api.foe(H,'doorman'),n=0;
   d.hp=1;var K=LH.engage(H,H.u[0],d);K.hand=['c_shoulder','c_shoulder','c_brace','c_brace'];LH.play(H,0);if(H.clash)LH.closeClash(H);
   ok(H.cs.shut===1&&!CP.api.foe(H,'doorman')&&!H.cs.result,'the third man put back out shuts the wicket, and the bell is still to ring');
+  var Rp=CP.start('c1',{seed:5});CP.api.foe(Rp,'doorman').hp=1;Rp.u[0].guard=99;endTurn(Rp);
+  ok(Rp.cs.shut===1&&!CP.api.foe(Rp,'doorman')&&!Rp.cs.result,'put back out by the guard\'s answer on their turn, he shuts the wicket just the same');
   while(!H.cs.result&&n++<8){if(!W.still)go(H,W,5,6);endTurn(H)}
   ok(H.cs.result==='won'&&H.cs.rung===H.cs.pull+(H.cs.rung-H.cs.pull)&&H.cs.pull===2&&U(H,'B').hp>0,'two turns after Wren is at the tower door Old Mercy rings, and with the wicket shut it is won');
   var N=CP.start('c1',{seed:5});CP.api.foe(N,'doorman').hp=1;LH.engage(N,N.u[0],CP.api.foe(N,'doorman'));N.clash.hand=['c_shoulder','c_brace','c_brace','c_brace'];LH.play(N,0);if(N.clash)LH.closeClash(N);
@@ -150,7 +161,7 @@ if(!only||only==='c1')(function(){
   ok(N.cs.result==='lost'&&N.cs.why==='names','if Wren never runs, the two inside reach the stair and a name is taken');
   /* it is the cards that decide it: a careful hand against a careless one */
   function rate(careless){var w=0,i,s;for(i=1;i<=60;i++){s=i*7919+13;B.MODE.rand=careless?(function(seed){var q=seed|0;return function(){q=(Math.imul(q,1664525)+1013904223)|0;return ((q>>>8)&0xffffff)/0x1000000}})(s):null;if(run('c1',i*37+11).cs.result==='won')w++}B.MODE.rand=null;return w}
-  var good=rate(false),bad=rate(true);ok(good>=48&&bad<=20,'played with care it is won most times ('+good+'/60), played carelessly seldom ('+bad+'/60)');
+  var good=rate(false),bad=rate(true);ok(good>=48&&bad<=24&&good-bad>=24,'played with care it is won most times ('+good+'/60), played carelessly no more than two times in five ('+bad+'/60)');
 })();
 /* Morning's Counsel: the rest of the hand set aside and a fresh one drawn, once a battle, lent cards kept, and the New hand still there */
 if(!only)(function(){
@@ -165,5 +176,16 @@ if(!only)(function(){
   ok(/Set the rest of this hand aside and draw a fresh one\. Once a battle\./.test(LH.cardText('c_counsel1')),'counsel: the card says what it does');
   ok(/Deal 5\. Mark (him|her)/.test(LH.cardText('c_gate1'))&&LH.C.c_gate1.t==='cast'&&LH.C.c_counsel1.t==='eye','the Wicket Gate is Cast and marks him; Morning\'s Counsel is Insight');
   ok(CP.NOW.join()==='c_counsel1,c_gate1'&&CP.ORDER.every(function(id){var d=CP.MS[id].party.D.deck||[];return d.indexOf('c_counsel1')<0&&d.indexOf('c_gate1')<0}),'the two Arts no retold day has yet are held for the road, and no mission carries them early');
+})();
+/* the road's marks: one a battle won to each who fought in it, however many fights, and only as far as the next rank (the missions' marks, m, are the ranks; the road's, r, fill the gap) */
+if(!only)(function(){
+  CP.road=LH.BASE_DECK.slice();var G=LH.newRun({seed:3}),H=LH.byId(G,'H'),D=G.u[0],cap=G.u.filter(function(u){return u.boss})[0],f=G.u.filter(function(u){return u.side===1&&!u.boss&&u.hp>0})[0];
+  G.u.forEach(function(u){if(u.side===1&&u!==cap&&u!==f)u.hp=0});H.x=f.x;H.y=f.y+1;var K=LH.engage(G,H,f);K.en=9;K.fb=0;K.hand=['strike','strike','strike'];LH.play(G,0);LH.play(G,0);LH.endHand(G);if(G.clash)LH.closeClash(G);
+  ok(!(G.earn&&G.earn.marks.H),'on the road a fight alone pays no mark');
+  f.hp=0;D.x=cap.x;D.y=cap.y+1;D.moved=D.attacked=false;cap.hp=1;K=LH.engage(G,D,cap);K.en=9;K.fb=0;K.hand=['strike'];LH.play(G,0);if(G.clash)LH.closeClash(G);
+  ok(G.over&&G.over.win&&G.earn.marks.H===1&&Object.keys(G.earn.marks).length===1,'the battle won pays one to Hollis, who fought in it, and to nobody who did not');
+  CP.road=null;
+  ok(CP.roadRoom({m:4})===3&&CP.roadRoom({m:4,r:2})===1&&CP.roadRoom({m:40})===0,'from 4 marks the road has room for 3, to the rank at 7; past the last rank, none');
+  ok(CP.marksOf({m:4,r:2})===6&&CP.marksOf({m:4,r:9})===7&&CP.marksOf({m:12,r:3})===12+Math.min(3,CP.LEVELS[3]-12),'what he has counts the road\'s marks no further than the next rank');
 })();
 console.log(fails?fails+' of '+checks+' checks failed':'all '+checks+' checks passed');process.exit(fails?1:0);

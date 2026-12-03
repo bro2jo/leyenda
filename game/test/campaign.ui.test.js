@@ -99,14 +99,17 @@ let fails=0,checks=0;function ok(c,m){checks++;if(!c){fails++;console.log('  FAI
     await p.click('.cp.on [data-cplevel="1"]');ok(await p.evaluate(()=>__CP.P.level===1)&&await p.getAttribute('.cp.on [data-cplevel="1"]','aria-pressed')==='true','difficulty set from the menu');await p.click('.cp.on [data-cplevel="0"]');
     await p.click('.cp.on [data-cp="forget"]');ok(await p.evaluate(()=>Object.keys(__CP.P.done).length===9),'forgetting progress asks twice');await p.evaluate(()=>{__CP.title()});
     /* the road: the game itself, with his deck and the pack */
-    ok(await p.evaluate(()=>!document.querySelector('.cp-tile[data-cp="road"]').disabled),'the road is open once he is on the road');
-    await p.click('.cp-tile[data-cp="road"]');await p.waitForTimeout(150);
+    ok(await p.evaluate(()=>!document.querySelector('.cp-tile[data-cp="roadintro"]').disabled),'the road is open once he is on the road');
+    /* where it starts, the run says how it ends: with Darrow, and how marks come on the road */
+    await p.click('.cp-tile[data-cp="roadintro"]');await p.waitForTimeout(100);
+    ok(await p.evaluate(()=>{var t=document.querySelector('.cp.on').innerText;return __CP.scr==='roadintro'&&/If he falls, the run ends there/.test(t)&&/out of that battle only/.test(t)&&/as far as their next rank and no further/.test(t)&&!!document.querySelector('.cp.on [data-cp="setout"]')}),'before the road a sheet says the run ends when Darrow falls, and how far its marks go');
+    await p.click('.cp.on [data-cp="setout"]');await p.waitForTimeout(150);
     ok(await p.evaluate(()=>{var G=__LH.G,g=document.getElementById('game');return __CP.scr==='road'&&!G.ms&&G.map.name==='The Two Fords'&&G.run.deck.indexOf('c_stick')>=0&&G.run.deck.indexOf('callco')>=0&&!g.hasAttribute('data-cp')&&!g.hasAttribute('data-th')}),'it is a run of the game, on the game\'s first ground, with his campaign deck and the pack');
     ok(await p.evaluate(()=>__LH.LH.nm(__LH.G.u.filter(function(u){return u.boss})[0])==='the Captain')&&await p.locator('#m-rest .cp-quit[data-cp="quitroad"]').count()===1,'the game\'s own words stand, and there is a way back to the menu');
     await p.evaluate(()=>{var G=__LH.G;G.u[0].hp=0;G.over={lost:1,t:'The line is broken',s:''};G.run.renown=7;__CP.sweep()});await p.waitForTimeout(80);
     ok(await p.evaluate(()=>__CP.P.road&&__CP.P.road.best===7&&__CP.P.road.runs===1),'a run\'s Renown is kept as his best');
     await p.click('#m-rest .cp-quit');ok(await p.evaluate(()=>__CP.scr==='road'&&/Leave\?/.test(document.querySelector('#m-rest .cp-quit').textContent)),'leaving asks first');
-    await p.click('#m-rest .cp-quit');ok(await p.evaluate(()=>__CP.scr==='title'&&document.getElementById('game').getAttribute('data-cp')==='1'&&CP.road===null)&&/Best Renown 7/.test(await p.locator('.cp-tile[data-cp="road"]').innerText()),'leaving the road comes back to the menu, which remembers it');
+    await p.click('#m-rest .cp-quit');ok(await p.evaluate(()=>__CP.scr==='title'&&document.getElementById('game').getAttribute('data-cp')==='1'&&CP.road===null)&&/Best Renown 7/.test(await p.locator('.cp-tile[data-cp="roadintro"]').innerText()),'leaving the road comes back to the menu, which remembers it');
     await p.evaluate(()=>{__CP.begin('c6')});await p.waitForTimeout(100);ok(await p.evaluate(()=>__LH.G.ms==='c6'&&__LH.LH.nm(__LH.G.u.filter(function(u){return u.type==='ysra'})[0])==='Ysra Tal'),'and a mission after the road is a mission again');
     await p.evaluate(()=>{__CP.begin('c5b')});await p.waitForTimeout(100);
     ok(await p.evaluate(()=>document.getElementById('game').hasAttribute('data-co')&&getComputedStyle(document.querySelector('#m-rest .trio')).display!=='none'),'where the company fights, the triangle is drawn under the board');
@@ -121,7 +124,8 @@ let fails=0,checks=0;function ok(c,m){checks++;if(!c){fails++;console.log('  FAI
     ok(await p.locator('.prompt pre').count()>=16&&await p.locator('[data-copy]').count()>=16,'the page has prompts for the pictures still to make');
     /* growing by cards: marks are banked, a rank is his to place, and it is in the hand next time */
     await p.evaluate(()=>{__CP.begin('c5b')});await p.waitForTimeout(100);
-    await p.evaluate(()=>{var G=__LH.G;G.earn={marks:{H:4,W:1},bond:{Hollis:3,Maelis:1}};__CP.bank(G);__CP.company()});
+    /* the yard's fight above may have been kept as a board set down, and banked when the next began: start from no bonds */
+    await p.evaluate(()=>{var G=__LH.G,B=__CP.P.bond;for(var k in B)delete B[k];G.earn={marks:{H:4,W:1},bond:{Hollis:3,Maelis:1}};__CP.bank(G);__CP.company()});
     ok(await p.evaluate(()=>__CP.due('H')===1&&__CP.due('W')===0&&__CP.P.bond.Hollis===3)&&await p.locator('.cp.on [data-cp="grow:H"].act').count()===1,'four marks are a rank for Hollis to give, and the company screen says so');
     ok(/in the middle of a lesson/.test(await p.locator('.cp.on').innerText())&&/Fights together: 1 of 3/.test(await p.locator('.cp.on').innerText()),'three fights together are a bond, with its words from the page; one is a start');
     await p.click('.cp.on [data-cp="grow:H"].act');ok(await p.locator('.cp.on [data-cp^="rank:H:"]').count()===3,'the choice is among the cards of Hollis\'s own hand');
@@ -154,11 +158,14 @@ let fails=0,checks=0;function ok(c,m){checks++;if(!c){fails++;console.log('  FAI
      ok(await p.evaluate(()=>{var G=__LH.G,W=G.u.filter(function(u){return u.id==='W'})[0];var r=__LH.LH.reach(G,W);var k=Object.keys(r).filter(function(q){return q!==W.x+','+W.y})[0].split(',');return __LH.LH.move(G,W,+k[0],+k[1])&&__LH.LH.endTurn(G)}),'and it plays on');
      await p.evaluate(()=>{__CP.forgetBoard()})}
     /* the road set down: a battle won is kept at once with its marks banked, and picked up again it is the camp, at his difficulty */
-    {await p.evaluate(()=>{__CP.P.level=1;__CP.road()});await p.waitForTimeout(200);const m0=await p.evaluate(()=>(__CP.P.grow.H||{m:0}).m);
+    {await p.evaluate(()=>{__CP.P.level=1;__CP.road()});await p.waitForTimeout(200);
+     /* the road's marks are its own (r): they go only as far as the next rank the missions' marks (m) have not reached */
+     const g0=await p.evaluate(()=>{var g=__CP.P.grow.H||{m:0};return {m:g.m,r:g.r||0,room:CP.roadRoom(g)}}),want=g0.r+Math.min(2,g0.room);
      await p.evaluate(()=>{var G=__LH.G;G.earn={marks:{H:2},bond:{}};G.u.filter(function(u){return u.boss})[0].hp=0;G.run.won++;G.over={win:1};G.camp={market:[],bought:[]};__LH.after()});await p.waitForTimeout(150);
-     ok(await p.evaluate(m0=>{var s=__CP.suspended();return !!s&&!s.ms&&!!s.g.over&&!!s.g.over.win&&!s.g.earn.marks.H&&__CP.P.grow.H.m===m0+2},m0),'a road battle won is kept at once, its marks banked');
+     ok(await p.evaluate(([g0,want])=>{var s=__CP.suspended(),g=__CP.P.grow.H;return !!s&&!s.ms&&!!s.g.over&&!!s.g.over.win&&!s.g.earn.marks.H&&g.m===g0.m&&(g.r||0)===want},[g0,want]),'a road battle won is kept at once, its marks banked as the road\'s, no further than the next rank ('+g0.room+' to go)');
+     ok(await p.evaluate(()=>{var n=document.querySelector('#scr-camp .cp-roadnote');return !!n&&/mark comes for each battle won/.test(n.textContent)}),'the camp says what the crossing paid, and how marks come on the road');
      await p.evaluate(()=>{__LH.prefs.level=0;__CP.title()});await p.click('.cp.on [data-cp="resume"]');await p.waitForTimeout(300);
-     ok(await p.evaluate(m0=>__CP.scr==='road'&&!document.getElementById('scr-camp').hidden&&__LH.prefs.level===1&&__CP.P.grow.H.m===m0+2,m0),'picked up again it is the camp, at his difficulty, and nothing is counted twice');
+     ok(await p.evaluate(([g0,want])=>__CP.scr==='road'&&!document.getElementById('scr-camp').hidden&&__LH.prefs.level===1&&__CP.P.grow.H.m===g0.m&&(__CP.P.grow.H.r||0)===want,[g0,want]),'picked up again it is the camp, at his difficulty, and nothing is counted twice');
      await p.evaluate(()=>{__CP.title();__CP.intro('c1')});await p.click('.cp.on [data-cp="go:c1"]');
      ok(await p.evaluate(()=>__CP.scr==='intro'&&/This drops the road run/.test(document.querySelector('.cp.on [data-cp="go:c1"]').innerText)&&!!__CP.suspended()),'a new board asks before it takes the place of one set down');
      await p.click('.cp.on [data-cp="go:c1"]');await p.waitForTimeout(200);
@@ -169,7 +176,7 @@ let fails=0,checks=0;function ok(c,m){checks++;if(!c){fails++;console.log('  FAI
     ok(await p.locator('.cp.on [data-cp^="pt:"]').count()===8&&await p.locator('.cp.on [data-pref^="rounds"]').count()===2,'Settings has a Playtest section');
     await p.evaluate(()=>{__CP.list()});const locked0=await p.locator('.cp-row.locked').count();await p.evaluate(()=>{__CP.settings()});
     await p.click('.cp.on [data-cp="pt:all:1"]');await p.evaluate(()=>{__CP.list()});ok(locked0>0&&await p.locator('.cp-row.locked').count()===0,'every mission can be opened');
-    await p.evaluate(()=>{__CP.title()});ok(await p.evaluate(()=>!document.querySelector('.cp-tile[data-cp="road"]').disabled)&&/Playtest switches are on/.test(await p.locator('.cp-menu').innerText()),'which opens the road too, and the menu says the switches are on');
+    await p.evaluate(()=>{__CP.title()});ok(await p.evaluate(()=>!document.querySelector('.cp-tile[data-cp="roadintro"]').disabled)&&/Playtest switches are on/.test(await p.locator('.cp-menu').innerText()),'which opens the road too, and the menu says the switches are on');
     await p.evaluate(()=>{__CP.settings()});await p.click('.cp.on [data-cp="pt:stars"]');await p.click('.cp.on [data-cp="pt:shelf:1"]');await p.click('.cp.on [data-cp="pt:marks"]');
     ok(await p.evaluate(()=>__CP.purse()===10&&__CP.shelf().length===CP.SHOP.length&&__CP.due('H')===1&&__CP.due('W')===1),'ten stars, every card at the fire, a rank for each fighter');
     await p.click('.cp.on [data-cp="pt:deck:1"]');await p.click('.cp.on [data-pref="rounds=3"]');ok(await p.evaluate(()=>__CP.roadDeck().length>=10+CP.SHOP.length&&__LH.prefs.rounds===3),'the road can be taken with every camp card, and with clashes of three rounds');
@@ -200,6 +207,19 @@ let fails=0,checks=0;function ok(c,m){checks++;if(!c){fails++;console.log('  FAI
      ok(await p.evaluate(()=>document.querySelectorAll('#m-terr .gb.n2').length===1&&document.querySelectorAll('#m-board .tile[data-g="slow"]').length===17),'a field of ice says once that it is slow going, not on every tile');
      await p.evaluate(()=>{__CP.begin('c7')});await p.waitForTimeout(150);
      ok(await p.evaluate(()=>document.querySelectorAll('#m-terr .rim').length>0&&document.querySelectorAll('#m-board .tile[data-g="deep"]').length>10&&!document.querySelector('#m-board .tile[data-g="wall"]')),'the river falls away from its banks');
+     /* How it plays speaks each mission's own words: the cold on the bridge, the leg in the hall, she in the yard of the Grace */
+     await p.click('#scr-map .scr-top .helpq');await p.waitForTimeout(150);
+     {const t=await p.locator('#gloss').innerText();ok(/\bCold\b/.test(t)&&!/\bWound/.test(t)&&/leaves Cold in the deck: a dead card/.test(t),'on the bridge How it plays says Cold where the game says Wound')}
+     await p.click('#gloss .gl-back');await p.evaluate(()=>{__CP.begin('p1')});await p.waitForTimeout(150);await p.evaluate(()=>{__LH.gloss('foe')});await p.waitForTimeout(150);
+     {const t=await p.locator('#gloss').innerText();ok(/It has fought already this turn/.test(t)&&/A blow from it that gets through/.test(t)&&!/\b(he|his|him)\b/.test(t.split('On your side')[0].split('A clash')[1]||'x'),'in the hall the foe is "it", and every line still reads')}
+     await p.evaluate(()=>{__LH.glossOff()});
+     /* a chip in the forecast leads to its own entry */
+     await p.evaluate(()=>{__CP.begin('c5b')});await p.waitForTimeout(150);
+     {const t=await p.evaluate(()=>{var G=__LH.G,LH=__LH.LH,d=G.u[0],f=G.u.filter(u=>u.side===1&&u.hp>0&&LH.tri(d,u)!==0)[0]||G.u.filter(u=>u.side===1&&u.hp>0)[0];G.u.forEach(u=>{if(u!==d&&u.x===f.x&&u.y===f.y+1)u.x=5});d.x=f.x;d.y=f.y+1;__LH.after();return [d.x,d.y,f.x,f.y]});
+      await tap(t[0],t[1]);await tap(t[2],t[3]);const chip=await p.$('#m-rest button.chip[data-gloss]');
+      if(!chip)ok(false,'the forecast has a chip that leads somewhere');else{const id=await chip.getAttribute('data-gloss');await chip.click();await p.waitForTimeout(200);
+       ok(await p.evaluate(id=>{var g=document.getElementById('gloss'),e=document.getElementById('gl-'+id);return !g.hidden&&!!e&&e.classList.contains('hl')&&e.getBoundingClientRect().top<innerHeight},id),'a chip in the forecast opens How it plays at its own entry ('+id+')');await p.click('#gloss .gl-back')}}
+     await p.evaluate(()=>{__CP.settings()});ok(/The rules/.test(await p.locator('.cp.on').innerText())&&await p.locator('.cp.on [data-gloss]').count()>=1,'Settings has the rules too');await p.evaluate(()=>{__CP.title()});
      await p.evaluate(()=>{__CP.begin('c5b')});await p.waitForTimeout(150);
      ok(await p.evaluate(()=>{var h=document.querySelectorAll('#m-board .tile[data-g="cover"]');return h.length===6&&document.querySelectorAll('#m-terr .gb:not(.n2)').length===6&&!document.querySelector('#m-board .tile[data-g="wall"],#m-board .tile[data-g="deep"]')}),'hay is cover he can stand in, and the yard has nothing he cannot walk on')}
     /* the newest Arts go with him on the road, and are found there */
