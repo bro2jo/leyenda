@@ -551,9 +551,30 @@ a.art-pic{cursor:zoom-in}
 .rel-top b{flex:0 0 auto} .rel-top .lbl{margin-left:auto;text-align:right}
 .seen{font-size:.92rem;color:var(--dim)} .seen .lbl{margin-right:6px}
 .rel p{font-size:.92rem}
-.facts{list-style:none;margin:0;padding:0;display:grid;gap:6px}
-.facts li{display:grid;gap:2px;font-size:.95rem;border-bottom:1px dotted var(--rule);padding-bottom:5px}
-.facts .src{font-size:.8rem;color:var(--faint)}
+.facts{list-style:none;margin:0;padding:0;display:grid}
+.facts li{font-size:.95rem;line-height:1.5;padding-block:7px;border-bottom:1px dotted var(--rule)}
+.facts li:last-child{border-bottom:0}
+/* a character's facts by chapter (facts_html): a fold per chapter in the story's order, its Book's colour down its edge and
+   its count on the closed row; inside, the facts under the scene that showed them. The open chapter's row stays at the top
+   of the screen (below the masthead while it shows) as its facts go by; a tap on it folds the chapter away. */
+.fchs{display:grid;border-top:1px solid var(--rule)}
+details.fch{border-top:0;padding:0;border-bottom:1px solid var(--rule);border-left:2px solid var(--book,var(--brass-dim))}
+details.fch>summary{min-height:48px;padding:7px 4px 7px 12px;gap:12px;color:var(--ink);font-family:var(--body);font-size:1rem;letter-spacing:0;background:var(--fch-bg,var(--night))}
+details.fch>summary::after{content:"";flex:none;width:8px;height:8px;margin:0 6px 4px 0;border-right:1.5px solid var(--brass);border-bottom:1.5px solid var(--brass);transform:rotate(45deg)}
+details.fch[open]>summary::after{content:"";transform:rotate(-135deg);margin:4px 6px 0 0}
+.fch-t{flex:1;min-width:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px;font-family:var(--body);font-weight:500;font-size:1rem;line-height:1.3}
+.fch-l{font-family:var(--label);font-weight:500;font-size:.78rem;letter-spacing:.08em;color:var(--dim)}
+.fch-n{flex:none;font-family:var(--label);font-size:.82rem;letter-spacing:.04em;color:var(--dim);text-align:right}
+@media (hover:hover){details.fch>summary:hover .fch-t{color:var(--brass)}}
+details.fch[open]>summary{position:sticky;top:var(--mast-h,104px);z-index:2;box-shadow:0 1px 0 var(--rule)}
+html.mast-away details.fch[open]>summary{top:0}
+details.fch[open]>summary .fch-t,details.fch[open]>summary .fch-n{color:var(--brass)}
+details.fch>summary:focus-visible{outline-offset:-3px}
+.fch-body{padding:0 2px 12px 14px}
+.fsc{margin-top:6px;font-family:var(--label);font-weight:500;font-size:.8rem;letter-spacing:.06em;line-height:1.3}
+.fsc a{display:inline-flex;align-items:center;min-height:40px;color:var(--dim)}
+.fsc a:hover{color:var(--brass);text-decoration:none}
+.panel details.fch>summary{--fch-bg:var(--plate)}
 .rk-card{border:1px solid var(--brass-dim);border-radius:6px;padding:12px 14px;display:grid;gap:8px;background:linear-gradient(180deg,rgba(207,166,95,.06),transparent)}
 /* a Reckoning the Eye has read: framed in the rank's metal, with the plate's rivets */
 .rk-card.framed{border-color:var(--metal-dim);padding:14px 16px;background:

@@ -177,6 +177,24 @@ Array.prototype.forEach.call(document.querySelectorAll("figure[data-pf]"), funct
     mark(i);
   });
 });
+/* a character's facts by chapter: one chapter open at a time (the folds share a name; this closes the others where a browser
+   does not), and the row tapped stays in sight, whether the chapter above it folded away or its own long list did */
+var fchs = document.querySelectorAll("details.fch");
+if (fchs.length) {
+  var fchTapped = null;
+  Array.prototype.forEach.call(fchs, function(d){
+    var s = d.querySelector(":scope > summary");
+    s.addEventListener("click", function(){ fchTapped = d; });
+    d.addEventListener("toggle", function(){
+      if (d.open) { Array.prototype.forEach.call(fchs, function(x){ if (x !== d && x.open) { x.open = false; } }); }
+      if (fchTapped !== d) { return; }
+      fchTapped = null;
+      var edge = mast && !root.classList.contains("mast-away") ? Math.max(0, mast.getBoundingClientRect().bottom) : 0;
+      var top = s.getBoundingClientRect().top;
+      if (top < edge - 1 || top > window.innerHeight - s.offsetHeight) { hold(); s.scrollIntoView({block: "start", behavior: "instant"}); }
+    });
+  });
+}
 /* name previews: a linked name in the story (data-pv-t) shows a small card with its picture, if it has one, and one
    line. Hover or keyboard focus on a desktop; on a touch screen the first tap shows the card and the second (or Open)
    follows the link. Without this file every name is a plain link. */

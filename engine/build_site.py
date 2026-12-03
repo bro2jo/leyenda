@@ -2957,6 +2957,48 @@ class Site:
         label = f"{n_present} scene{'s' if n_present != 1 else ''}" + (f" · named in {n_named}" if n_named else "")
         return label, f'<ul class="chron">{items}</ul>'
 
+    def facts_html(self, c, rel):
+        """(label, html): what the page has shown of a character, by chapter, in the story's order (the tales after the
+        chapters): a fold per chapter with its count on the closed row and its Book's colour down its edge, and inside it
+        the facts under the scene that showed them (the scene's line links to it, so no fact repeats its source). One fold
+        opens at a time: the current chapter's when they are in it (or their only one), every other shut, so the closed
+        rows are the way between chapters. An open chapter's row stays at the top of the screen while its facts go by, and
+        a tap on it folds it again (site.js keeps the row tapped in sight). A link to #facts-<chapter code> opens that chapter."""
+        facts = c.get("known_facts") or []
+        order = {ch["code"]: i for i, ch in enumerate(self.chapters + self.tales)}
+        groups = {}
+        for f in facts:
+            r = self.registry.get((str(f.get("chapter")), str(f.get("scene"))))
+            if not r:
+                continue  # load_characters has already said so
+            ch, s = r["chapter"], r["scene"]
+            scenes = groups.setdefault(ch["code"], (ch, {}))[1]
+            scenes.setdefault(ch["scenes"].index(s), (r, []))[1].append(f)
+        if not groups:
+            return "", '<p class="empty">Nothing yet.</p>'
+        cur = (self.current_chapter or {}).get("code")
+        n_ch = sum(1 for ch, _ in groups.values() if not ch.get("tale"))
+        n_tale = len(groups) - n_ch
+        parts = [f"{n_ch} chapter{'' if n_ch == 1 else 's'}" if n_ch else "", f"{n_tale} tale{'' if n_tale == 1 else 's'}" if n_tale else ""]
+        label = f"{len(facts)} · " + ", ".join(x for x in parts if x)
+        folds = []
+        for code in sorted(groups, key=lambda k: order.get(k, len(order))):
+            ch, scenes = groups[code]
+            n = sum(len(fs) for _, fs in scenes.values())
+            body = ""
+            for si in sorted(scenes):
+                r, fs = scenes[si]
+                s = r["scene"]
+                title = (s["label"] + " — " if s["label"] else "") + (s["title"] or "")
+                body += (f'<h4 class="fsc"><a href="{rel}{r["href"]}">{esc(title)}</a></h4>'
+                         '<ul class="facts">' + "".join(f'<li>{esc(f["fact"])}</li>' for f in fs) + "</ul>")
+            open_ = " open" if code == cur or len(groups) == 1 else ""
+            folds.append(f'<details class="fch" id="facts-{esc(code)}" name="facts"{open_}{book_tint(ch.get("book_n"))}>'
+                         f'<summary><h3 class="fch-t"><span class="fch-l">{esc(ch["label"])}</span> {esc(ch["title"] or "")}</h3>'
+                         f'<span class="fch-n num">{n}<span class="sr"> fact{"" if n == 1 else "s"}</span></span></summary>'
+                         f'<div class="fch-body">{body}</div></details>')
+        return label, f'<div class="fchs">{"".join(folds)}</div>'
+
     def character_sections(self, c, rel):
         """The sections of a character's page, in order, as dicts: title, label (the section head's right-hand note; most
         have none, the plate's one line of fine print covers them), meta (the closed row of a panel on Darrow's page),
@@ -2994,11 +3036,8 @@ class Site:
                             html=f'<ul class="rels">{"".join(rels)}</ul>' if rels else '<p class="empty">None on the page yet.</p>'))
         if c["id"] != "darrow":
             out.append(dict(key="reckoning", title="The Reckoning", html=self.reckoning_of(c, rel)))
-        facts = c.get("known_facts") or []
-        fl = '<ul class="facts">' + "".join(f'<li><span>{esc(f["fact"])}</span><span class="src">{self.scene_ref(f, rel)}</span></li>' for f in facts) + "</ul>"
-        out.append(dict(key="facts", title="Known facts", meta=str(len(facts)),
-                        html=details(f"What the page has shown ({len(facts)})", fl) if facts else '<p class="empty">Nothing yet.</p>',
-                        panel_html=fl if facts else '<p class="empty">Nothing yet.</p>'))
+        flabel, fl = self.facts_html(c, rel)
+        out.append(dict(key="facts", title="Known facts", label=flabel, meta=esc(flabel), html=fl))
         shelf, n_kept, n_pending = self.shelf_html(c, rel)
         if n_kept or n_pending or c["id"] == "darrow":
             meta = (f"{n_kept} kept" if n_kept else "nothing yet") + (f" · {n_pending} to come" if n_pending else "")
