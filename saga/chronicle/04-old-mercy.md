@@ -94,7 +94,7 @@ It was addressed to Brother Anselm, almoner, at the House of Menders at Saint Ys
 
 He knew the hand.
 
-He had seen it three times on the outside of folded paper, over blue wax, addressed to the Captain of the Ninth at the House of Menders: the same upright letters, the same long tail. Not Aldric's hand. Aldric wrote like a man falling downstairs. Whoever had written the direction on his brother's letters had written the direction on this one, and the man who had carried both up the Steps to the winch-house sat at a board on two kegs and never knelt.
+He had seen it three times on the outside of folded paper, over blue wax, addressed to the Captain of the Ninth at the House of Menders: the same upright letters, the same long tail. Not Aldric's hand, though he had taken it for Aldric's three times. Aldric set his letters down in a line too, but in all the years since they were boys he had never once put a tail on a y. Whoever had written the direction on his brother's letters had written the direction on this one, and the man who had carried both up the Steps to the winch-house sat at a board on two kegs and never knelt.
 
 "Rae." She had already turned for the kitchen. "This hand. Where have you seen it?"
 
