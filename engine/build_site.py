@@ -1533,6 +1533,9 @@ GLYPHS = {
     "hand": '<path d="M8 12 V7 M11 12 V5 M14 12 V6 M17 12 V8 M8 12 C8 16 10 21 15 21 H17 C19 21 20 19 20 17 V12 M8 14 L5 11"/>',
     "feet": '<path d="M7 3 H13 V14 C15 16 19 17 20 20 V21 H4 V18 L7 14 Z M13 14 H7"/>',
     "extra": '<path d="M6 10 C6 8 8 7 12 7 C16 7 18 8 18 10 L19 19 C19 20.5 16 21 12 21 C8 21 5 20.5 5 19 Z M9 7 V4.5 H15 V7 M6 11.5 H18"/>',
+    "lock": '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11 V8 A4 4 0 0 1 16 8 V11"/>',
+    "told": '<path d="M5 12.5 L9.5 17 L19 7.5"/>',
+    "waits": '<circle cx="12" cy="12" r="7.5" stroke-dasharray="2.6 2.6"/>',
     "side": '<circle cx="8" cy="6" r="2.2"/><circle cx="16" cy="6" r="2.2"/><path d="M4 21 V14 C4 11 6 10 8 10 C10 10 12 11 12 14 V21 M12 21 V14 C12 11 14 10 16 10 C18 10 20 11 20 14 V21"/>',
 }
 
@@ -4226,6 +4229,7 @@ class Site:
         head = [f'<p class="book-line">The tales</p>', f'<h1 class="ch-title"><span class="lbl">{esc(t["label"])}</span>{esc(t["title"])}</h1>']
         if t.get("when"):
             head.append(f'<p class="when">{inline(t["when"])}</p>')
+        head.append(f'<p class="tl-byline">{self.tale_by_html(t, self.tale_info(t), rel, 32)}</p>')
         state = ("told in full" if stt.get("done") else f'told in part: {stt.get("told", len(t["scenes"]))} of {stt.get("pieces", "?")} pieces, and the rest left untold'
                  if stt.get("rests") else f'{stt.get("told", len(t["scenes"]))} of {stt.get("pieces", "?")} pieces told; the rest is still to come')
         head.append(f'<p class="dim">{esc(state)}.</p>')
@@ -4255,22 +4259,139 @@ class Site:
         self.page(f"tales/{t['slug']}.html", f"{t['label']} — {t['title']}", page, rel, "Tales", "reader-page",
                                                       desc=f"{t['label']} of The Unkneeling: {t['title']}.")
 
+    TALE_WPM = 240  # words a minute, for a tale's "about N minutes"
+
+    @staticmethod
+    def plain_name(c):
+        """A character's name as a line names them in passing: no 'Ser', 'Brother' and the like, no 'of Edgemoor'."""
+        n = re.sub(r"^(Ser|Brother|Sister|Mother|Father|Confessor|Lady|Lord)\s+", "", c["name"])
+        return re.sub(r"\s+of\s+.*$", "", n) or c["name"]
+
+    def face(self, c, rel, size, cls=""):
+        """A character's round picture, or their sigil when they have none."""
+        sg = c.get("sigil") or {}
+        return self.avatar(c, rel, size, cls) or sigil(self.factions.get(sg.get("faction"), {}), sg.get("mark"), size)
+
+    def tale_info(self, t):
+        """What the Tales page and a tale's page show of a tale: its state (done, rests or now), pieces told of how many,
+        whose tale it is, who else is on its page, what it left. All of it from world.json → tales and the page itself."""
+        stt = self.tale_state.get(t["code"], {})
+        told = as_int(stt.get("told"))
+        told = len(t["scenes"]) if told is None else told
+        of = max(as_int(stt.get("pieces")) or 0, told, 1)
+        teller = self.chars.get(stt.get("of"))
+        cast = [c for c in self.chars.values() if any(str(a.get("chapter")) == t["code"] and not a.get("mention") for a in c.get("appearances") or [])]
+        others = [c for c in cast if not teller or c["id"] != teller["id"]]
+        names = [self.plain_name(c) for c in others]
+        with_ = " and ".join(filter(None, [", ".join(names[:-1]), names[-1]])) if names else ""
+        who = (f"{self.plain_name(teller)}\u2019s tale" if teller else "A tale") + (f" \u00b7 with {with_}" if with_ else "")
+        return {"state": "done" if stt.get("done") else "rests" if stt.get("rests") else "now", "told": told, "of": of,
+                "teller": teller, "others": others, "who": who, "keeps": [kp for kp in self.keepsakes if kp.get("tale") == t["code"]],
+                "mins": max(1, round((t.get("words") or 0) / self.TALE_WPM))}
+
+    def tale_by_html(self, t, info, rel, size=36):
+        """Whose tale it is, as faces and a line: the teller first, then whoever else the tale has on its page."""
+        people = ([info["teller"]] if info["teller"] else []) + info["others"]
+        faces = "".join(self.face(c, rel, size) for c in people[:3])
+        return f'<span class="tl-by"><span class="tl-stack">{faces}</span><span class="lbl">{esc(info["who"])}</span></span>'
+
+    @staticmethod
+    def tale_bars(told, of):
+        bars = "".join(f'<span class="pip{" on" if i < told else ""}"></span>' for i in range(of))
+        return f'<span class="pips bars" role="img" aria-label="{told} of {of} pieces told">{bars}</span>'
+
+    def tale_keep_html(self, info, wait_text):
+        """A tale's keepsake as a chip with its mark; a dashed one while the tale is still being told; nothing when it rests."""
+        if info["keeps"]:
+            return "".join(f'<span class="tl-keep">{shelf_mark(kp.get("mark") or "star", 16)}{esc(kp["name"])}</span>' for kp in info["keeps"])
+        if info["state"] == "now":
+            return f'<span class="tl-keep wait">{glyph("waits", 16)}{esc(wait_text)}</span>'
+        return ""
+
     def render_tales_index(self):
+        """The Tales page: how far the tales have come; the tale being told, its pieces and the latest a tap away; each
+        teller with their tales and what each left; and the company whose past is not yet told (only those the page has
+        with him: no tale is named before it begins)."""
         rel = "../"
-        items = []
+        infos = {t["code"]: self.tale_info(t) for t in self.tales}
+        n_told = sum(i["told"] for i in infos.values())
+        n_of = sum(i["of"] for i in infos.values())
+        n_keep = len(self.keepsakes)
+        stats = ""
+        if self.tales:
+            tiles = [(str(len(self.tales)), "", f"tale{'s' if len(self.tales) != 1 else ''} begun"),
+                     (str(n_told), f" of {n_of}", f"piece{'s' if n_of != 1 else ''} told"), (str(n_keep), "", f"keepsake{'s' if n_keep != 1 else ''}")]
+            stats = '<div class="tl-stats">' + "".join(f'<div class="tl-stat"><b>{v}<small>{esc(sub)}</small></b><span>{esc(k)}</span></div>' for v, sub, k in tiles) + "</div>"
+        tellers = {i["teller"]["id"] for i in infos.values() if i["teller"]}
+        untold = [c for c, _ in self.company() if c["id"] not in tellers]
+        note = ("Every one of them came to the Steps from somewhere. A tale is told a piece at a time, "
+                "and the last piece leaves something with the one who keeps it.")
+        body = ('<section class="plate tl-head"><p class="lbl">The tales</p><h1>The past, a piece at a time</h1>'
+                '<p class="dim">What came before the Steps: who they were, where they rode, what they kept.'
+                + ("" if untold else " Each tale is told a piece at a time, and the last piece leaves something with the one who keeps it.")
+                + f'</p>{stats}</section>')
+        if not self.tales:
+            body += '<p class="empty">No tale has begun yet.</p>'
+
+        # the tale being told: its pieces in a row, the latest a tap away
+        now = [t for t in reversed(self.tales) if infos[t["code"]]["state"] == "now"]
+        feats = []
+        for t in now:
+            i = infos[t["code"]]
+            href = f'{rel}tales/{t["slug"]}.html'
+            steps = "".join(f'<li><a class="tl-step on" href="{href}#{sc["anchor"]}"><span class="lbl">{esc(sc["label"] or f"Piece {k + 1}")}</span>'
+                            f'<b>{esc(sc["title"])}</b></a></li>' for k, sc in enumerate(t["scenes"]))
+            steps += "".join(f'<li><span class="tl-step lock"><span class="lbl">Piece {k + 1}</span><b>{glyph("lock", 15)}Not yet told</b></span></li>'
+                             for k in range(len(t["scenes"]), i["of"]))
+            last = t["scenes"][-1] if t["scenes"] else None
+            read = (f'<a class="btn" href="{href}#{last["anchor"]}">Read {esc((last["label"] + " \u00b7 " if last["label"] else "") + last["title"])}</a>'
+                    if last else "")
+            bg_c = next((c for c in i["others"] + [i["teller"]] if c and c.get("_portrait_md")), None)
+            bg = f'<img class="bg" src="{rel}{bg_c["_portrait_md"]}" alt="" loading="lazy" decoding="async">' if bg_c else ""
+            when = f'<p class="tl-when">{esc(t["when"])}.</p>' if t.get("when") else ""
+            feats.append(f'<article class="tl-feature">{bg}{self.tale_by_html(t, i, rel, 44)}'
+                         f'<h3><a href="{href}">{esc(t["title"])}</a></h3>{when}<ol class="tl-track">{steps}</ol>'
+                         f'<div class="tl-acts">{read}{self.tale_keep_html(i, "What it leaves: still to come")}</div></article>')
+        if feats:
+            t0 = now[0]
+            lab = (f'{t0["label"]} \u00b7 {infos[t0["code"]]["told"]} of {infos[t0["code"]]["of"]} pieces' if len(now) == 1 else f"{len(now)} tales")
+            body += sec("Being told", lab, "".join(feats))
+
+        # whose tales: each teller, their tales in order
+        groups = {}
         for t in self.tales:
-            stt = self.tale_state.get(t["code"], {})
-            pieces = "".join(f'<li><a href="{rel}tales/{t["slug"]}.html#{s["anchor"]}">{esc(s["label"] + " — " + s["title"])}</a></li>' for s in t["scenes"])
-            state = "told in full" if stt.get("done") else f'told in part, {stt.get("told", len(t["scenes"]))} of {stt.get("pieces", "?")}' if stt.get("rests") else f'{stt.get("told", len(t["scenes"]))} of {stt.get("pieces", "?")} told'
-            items.append(f'<li class="{"now" if not stt.get("done") else ""}"><a class="ch-link" href="{rel}tales/{t["slug"]}.html"><b>{esc(t["label"])} — {esc(t["title"])}</b></a>'
-                         f'<span class="m num">{esc(state)}' + (f' · {esc(t["when"])}' if t.get("when") else "") + f' · about {t["words"]:,} words</span>'
-                         f'<ul class="scenes">{pieces}</ul></li>')
-        n_done = sum(1 for t in self.tales if self.tale_state.get(t["code"], {}).get("done"))
-        body = ('<section class="plate"><p class="lbl">The tales</p><h1>The past, a piece at a time</h1>'
-                '<p class="dim">What came before the Steps: who they were, where they rode, what they kept. Each tale is told in pieces, '
-                'and what it leaves behind goes to the one who keeps it.</p></section>')
-        body += sec("Told so far", (f"{len(self.tales)} tale{'s' if len(self.tales) != 1 else ''}" + (f" · {n_done} in full" if n_done else "")) if self.tales else "",
-                    f'<ul class="chron">{"".join(items)}</ul>' if items else '<p class="empty">No tale has begun yet.</p>')
+            i = infos[t["code"]]
+            groups.setdefault(i["teller"]["id"] if i["teller"] else "", []).append(t)
+        blocks = []
+        for cid, ts in groups.items():
+            c = self.chars.get(cid)
+            rows = []
+            for t in ts:
+                i = infos[t["code"]]
+                pill = {"done": f'<span class="tl-pill done">{glyph("told", 13)}Told in full</span>',
+                        "now": f'<span class="tl-pill now">Being told \u00b7 {i["told"]} of {i["of"]}</span>',
+                        "rests": f'<span class="tl-pill">Told in part \u00b7 {i["told"]} of {i["of"]}</span>'}[i["state"]]
+                when = esc(t["when"]) + " \u00b7 " if t.get("when") else ""
+                rows.append(f'<a class="tl-row {i["state"]}" href="{rel}tales/{t["slug"]}.html"><span class="row"><span class="t">'
+                            f'<span class="n">{esc(t["label"])}</span>{esc(t["title"])}</span>{pill}</span>'
+                            f'<span class="when">{when}about {i["mins"]} minute{"s" if i["mins"] != 1 else ""}</span>'
+                            f'<span class="row">{self.tale_bars(i["told"], i["of"])}{self.tale_keep_html(i, "Its keepsake waits")}</span></a>')
+            kept = sum(1 for kp in self.keepsakes if kp.get("to") == cid)
+            meta = f'{len(ts)} tale{"s" if len(ts) != 1 else ""}' + (f' \u00b7 {kept} keepsake{"s" if kept != 1 else ""}' if kept else "")
+            top = (f'<a class="top" href="{rel}{self.char_href(cid)}">{self.face(c, rel, 56)}<span><b>{esc(c["name"])}</b>'
+                   f'<span class="lbl">{esc(meta)}</span></span></a>') if c else f'<div class="top"><span><b>Other tales</b><span class="lbl">{esc(meta)}</span></span></div>'
+            blocks.append(f'<div class="tl-person">{top}<div class="tl-rows">{"".join(rows)}</div></div>')
+        if blocks:
+            n = sum(1 for k in groups if k)
+            body += sec("Whose tales", f'{n} teller{"s" if n != 1 else ""} so far', "".join(blocks))
+
+        # the company whose past is not yet told: an invitation, never a title
+        if untold:
+            tiles = "".join(f'<li><a class="tl-u" href="{rel}{self.char_href(c["id"])}" aria-label="{esc(c["name"])}: not yet told">'
+                            f'<span class="ph">{self.face(c, rel, 48)}{glyph("lock", 14)}</span>'
+                            f'<span><b>{esc(c["name"])}</b><small>Still kept close.</small></span></a></li>' for c in untold)
+            body += sec("Not yet told", f'{len(untold)} of the company',
+                        f'<ul class="tl-untold">{tiles}</ul><p class="tl-note">{esc(note)}</p>')
         self.page("tales/index.html", "Tales", body, rel, "Tales", desc="The tales of The Unkneeling: the past, a piece at a time.")
 
     # ---------------------------------------------------------------- codex
