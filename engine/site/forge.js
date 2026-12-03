@@ -56,7 +56,7 @@ var place = function(info, card, t){  /* the reason opens under the row of the c
 var paint = function(pk){  /* one picker: what goes with the earlier steps, the one chosen, and why (the chosen, or the one last tapped) */
   var cat = pk.getAttribute("data-cat"), ci = at[cat], shown = 0, open = 0;
   each(pk.querySelectorAll("[data-id]"), function(b){
-    var id = b.getAttribute("data-id"), ok = goes(ci, id);
+    var id = b.getAttribute("data-id"), ok = goes(ci, id) || (peek[cat] === id && !pieces[cat][id].open);  /* a closed piece linked to is shown, greyed, with what opens it */
     b.hidden = !ok;
     if (ok) { shown += 1; open += pieces[cat][id].open ? 1 : 0; }
     b.setAttribute("aria-checked", String(state[cat] === id));
@@ -94,10 +94,27 @@ var toggle = function(pk){
   tray(pk, open);
   if (open) { paint(pk); reveal(pk); }
 };
+var makeRoom = function(cat, id){  /* a piece an earlier step hides (a pose with Ash while nobody is at his side): that step takes
+     the first piece he has that the piece goes with, and the Forge says so; returns what moved */
+  var ci = at[cat], k = cat + "." + id, moved = [];
+  for (var j = 0; j < ci; j += 1) {
+    var c = D.cats[j], alt = null;
+    if (!clash[k + "|" + c.id + "." + state[c.id]]) { continue; }
+    c.options.forEach(function(o){ if (!alt && o.open && !clash[k + "|" + c.id + "." + o.id] && fits(j, o.id)) { alt = o.id; } });
+    if (alt) { state[c.id] = alt; moved.push(c.label + ": " + pieces[c.id][alt].name); moved = moved.concat(settle(j + 1)); }
+  }
+  return moved;
+};
 var goTo = function(cat, id){  /* open a picker on a piece: from the stage's list, or a link from the Collection */
   var pk = document.querySelector('.pk[data-cat="' + cat + '"]');
   if (!pk) { return; }
-  if (id && pieces[cat][id]) { peek[cat] = id; }
+  if (id && pieces[cat][id]) {
+    peek[cat] = id;
+    if (!goes(at[cat], id)) {
+      var moved = makeRoom(cat, id), note = $("forge-fit");
+      if (moved.length) { note.textContent = "To show it: " + moved.join("; ") + "."; note.hidden = false; }
+    }
+  }
   if (pk.querySelector(".pk-row")) { each(pks, function(x){ tray(x, x === pk); }); }
   render();
   var card = id && $("piece-" + cat + "-" + id), shown = card && !card.hidden && card.offsetParent;
@@ -273,9 +290,11 @@ $("look-wear").addEventListener("click", function(){
     function(){ hint.textContent = "Copied. Send it to Claude, and this look goes on his page."; hint.hidden = false; }, "Copy it from below");
 });
 render();
-var deep = /^#piece-([a-z]+)-([\w-]+)$/.exec(location.hash);
-if (deep && pieces[deep[1]] && pieces[deep[1]][deep[2]]) {
+var deepLink = function(){ var m = /^#piece-([a-z]+)-([\w-]+)$/.exec(location.hash); return m && pieces[m[1]] && pieces[m[1]][m[2]] ? m : null; };
+var deep = deepLink();
+if (deep) {
   goTo(deep[1], deep[2]);
   window.addEventListener("load", function(){ goTo(deep[1], deep[2]); });
 }
+window.addEventListener("hashchange", function(){ var m = deepLink(); if (m) { goTo(m[1], m[2]); } });
 })();

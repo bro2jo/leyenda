@@ -3532,6 +3532,10 @@ class Site:
         if not ats or ats[0] != 0 or any(not isinstance(a, int) for a in ats) or ats != sorted(set(ats)) \
                 or not all(r.get("name") for r in col.get("ranks") or []) or not col.get("complete"):
             problem(f"{where}: collection needs ranks [{{at, name}}…] from at 0 upward, each at once, and a name for complete")
+        npieces = sum(len(c.get("options") or []) for c in w.get("categories") or [])
+        for r in col.get("ranks") or []:
+            if isinstance(r.get("at"), int) and r["at"] >= npieces:
+                problem(f"{where}: collection rank {r.get('name')!r} at {r['at']} is never shown: at {npieces}, every piece, the title is complete's")
 
     def collection_stats(self):
         """The Collection's count: the pieces he can wear (a hidden one counts once it opens) of every piece, the rank its
