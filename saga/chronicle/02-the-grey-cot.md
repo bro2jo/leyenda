@@ -126,6 +126,7 @@ That one Darrow could answer aloud. "Good night, Ser Benedek."
 
 > ⟦ THE RECKONING ⟧
 > Rank: **Kindled**.
+> Resolve 9 → 10
 > XP 1,003 → 1,068
 
 ### Between — Same Paper

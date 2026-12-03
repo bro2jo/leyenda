@@ -258,6 +258,7 @@ The lantern came a while after: down the track from the hamlet, swinging, with t
 
 > ⟦ THE RECKONING ⟧
 > Level 7 → 8 · Kindled
+> Art ranked up: **Warden's Eye** IV. *Read a weakness or a lie.*
 > Inspiration 1 → 2
 > XP 2,793 → 2,888
 
@@ -870,6 +871,7 @@ He laughed, because it was true and because she meant him to, and the dealer's l
 "Aye," said Rae. "Don't go saying it twice."
 
 > ⟦ THE RECKONING ⟧
+> Art learned: **The Measured Hand** II. *Whatever he throws lands where he means it to.*
 > XP 2,943 → 3,038
 > Ember Bright → Blazing
 

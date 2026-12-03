@@ -310,7 +310,7 @@ He did not move his foot.
 
 > ⟦ THE RECKONING ⟧
 > Art ranked up: **The Long Breath** II. *Endure where others tire.*
-> XP 2,223 → 2,283
+> XP 2,173 → 2,283
 
 ### Between — Her Mark
 
@@ -469,7 +469,7 @@ In the doorway from the chapel stood the Prior, with her hands in her sleeves an
 "What is the House for, Captain?"
 
 > ⟦ THE RECKONING ⟧
-> XP 2,293 → 2,393
+> XP 2,283 → 2,393
 > Inspiration 2 → 1
 
 **What does Darrow do?**
@@ -844,7 +844,7 @@ The kitchen went quiet. Wren's pencil stopped.
 
 > ⟦ THE RECKONING ⟧
 > Art ranked up: **The Seated Blade** II. *No penalty for being unable to move.*
-> XP 2,448 → 2,558
+> XP 2,438 → 2,558
 
 **What does Darrow do?**
 1. **"No."**

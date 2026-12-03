@@ -586,6 +586,7 @@ He closed the hand. When he looked up she was watching him, with the splice half
 Nobody on his bank had asked him that. The ones who wanted him on his knees had sent writs, and the ones who loved him had never asked, for fear of the answer. She asked it as she would ask what a load weighed, and she waited for the answer as she waited for everything.
 
 > ⟦ THE RECKONING ⟧
+> Vigor 11 → 12
 > The Tether: **a hand**.
 
 **What does Darrow say?**
@@ -1089,9 +1090,9 @@ The lamps burned on the ice. The cold ticked in the stones. Out past the ring th
 Four people and a dog stood with him in the lamplight, waiting to be told.
 
 **What does Darrow do?**
-1. **Tell the company, all of it, here at the ring, with Maelis's one word behind him.** *Maelis and Rae would. Wren would not: a truth everyone carries is a truth someone drops.*
-2. **Carry it alone until he knows what to do with it.** *Wren would. Maelis would not, and Rae would wait, which is worse.*
-3. **Tell them, and send it: the stones' words in his own hand down the Holloway by the salt-sack road, to every bell-house that will read it, before the Confessors can answer.** *Rae would, and pay for it. Wren, Maelis and Hollis would not.*
+1. **Tell the company, all of it, here at the ring, with Maelis's one word behind him.** *(Maelis and Rae would. Wren would not: a truth everyone carries is a truth someone drops.)*
+2. **Carry it alone until he knows what to do with it.** *(Wren would. Maelis would not, and Rae would wait, which is worse.)*
+3. **Tell them, and send it: the stones' words in his own hand down the Holloway by the salt-sack road, to every bell-house that will read it, before the Confessors can answer.** *(Rae would, and pay for it. Wren, Maelis and Hollis would not.)*
 
 ### Choice — Counting Breaths
 
@@ -1224,6 +1225,9 @@ Behind them the cart came on across the white river at an ox's pace, with Rae at
 He waited for the cart at the edge of the ice. When it came up, Hollis handed him down his stick, and Rae looked at him once, the way she looked at a load that had come over a bad road and arrived whole. That was all, and it was plenty.
 
 Then they went up off the river of the ford together, all of them at once, onto the far bank, where the trees began.
+
+> ⟦ THE RECKONING ⟧
+> The Binding: four Knots tied of seven.
 
 ---
 

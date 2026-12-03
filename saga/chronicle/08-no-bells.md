@@ -184,6 +184,8 @@ In the morning the loaf on the stump was gone, and the red cloth with it. In the
 
 > ⟦ THE RECKONING ⟧
 > Level 9 → 10 · Tempered
+> Resolve 11 → 12
+> Art ranked up: **Warden's Eye** V. *Read a weakness or a lie.*
 > Ember: Steady → Bright
 > Rank: **Tempered**.
 

@@ -125,6 +125,7 @@ On the far side he turned round.
 He looked past her, down the track toward Coldmere, as he had twice that morning. Hedge, and a strip of sky above it, and nothing on the sky yet.
 
 > ⟦ THE RECKONING ⟧
+> Art learned: **Overwall** I. *Over a shield, a wall or a crowd, and down behind it.*
 > XP 3,258 → 3,353
 > Inspiration 3 → 4
 
@@ -998,9 +999,9 @@ She lay on the ice and waited for him to decide what she was.
 > Inspiration 4 → 3
 
 **What does Darrow do?**
-1. **Spare her where she lies: have Maelis bind what the ice and the post have done, and let her men carry her off.** *Hollis would. Rae would say nothing, which is how she says no.*
-2. **Break her blade hand on the ice and leave her for her men, and take the north road tonight while the hunt has no head.** *Wren would. Maelis will not mend what he breaks on purpose, and will say so. Hollis would not.*
-3. **Let her up with a message for the man who sent her, in Darrow's own words: the ford as he saw it from the water. Then watch her walk to her horse.** *Maelis and Rae would. Wren would not: a message tells them which road, and what he knows.*
+1. **Spare her where she lies: have Maelis bind what the ice and the post have done, and let her men carry her off.** *(Hollis would. Rae would say nothing, which is how she says no.)*
+2. **Break her blade hand on the ice and leave her for her men, and take the north road tonight while the hunt has no head.** *(Wren would. Maelis will not mend what he breaks on purpose, and will say so. Hollis would not.)*
+3. **Let her up with a message for the man who sent her, in Darrow's own words: the ford as he saw it from the water. Then watch her walk to her horse.** *(Maelis and Rae would. Wren would not: a message tells them which road, and what he knows.)*
 
 ### Choice — Word for Word
 
