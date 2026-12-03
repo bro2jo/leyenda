@@ -868,7 +868,7 @@ He had never said it in order before, start to finish, and it came out fast, the
 
 Hollis had not moved.
 
-"I went under. When I came up I was facing the west bank. The Second was sitting its horses on it in good order, dry to the stirrup, watching. And Aldric's horse was already turned, Hollis. Turned and climbing. Not after it went. Before. One heartbeat before." He made himself finish. "And at the weir, the rider told me what she'd been told when they sent her after me. Everyone knew the Grace would be thin that morning. The Second was told to hold the west bank, and held it. Everyone in the Second knew."
+"I went under. A hand took me by the collar and hauled me out on the far shore, a clan woman's, red to the wrist, and she took my jaw and turned my head to the river and said *look*. I was facing the west bank. The Second was sitting its horses on it in good order, dry to the stirrup, watching. And Aldric's horse was already turned, Hollis. Turned and climbing. Not after it went. Before. One heartbeat before." He made himself finish. "And at the weir, the rider told me what she'd been told when they sent her after me. Everyone knew the Grace would be thin that morning. The Second was told to hold the west bank, and held it. Everyone in the Second knew."
 
 Then there was nothing left, and he stopped.
 
@@ -1168,6 +1168,10 @@ The woman from the bridge gave Maelis her wrist one more time, for no reason, an
 "Tell them at the villages what you saw," said Darrow. "The bridge. All of it. Tell it right."
 
 "Oh, we'll tell it," said the miller's wife. "We'll not be able to stop."
+
+Hollis gave the mule to the miller's boy. A mule would not go out on river ice for any captain living, he said, and he would not go into those trees on anything that argued. He stood a while with his hand on its neck first. Then he put the halter in the boy's fist.
+
+"Sixty men and a mule," he said. "The mule had the sense."
 
 They went off west into the reeds in a long line, with their carts and their flour and their children, and the miller's boy at the back singing the heron song, wrong, until the reeds closed over it.
 

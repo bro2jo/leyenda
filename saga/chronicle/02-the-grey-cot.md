@@ -584,7 +584,7 @@ Rae stayed down all day. Darrow went back to the hall, where Hollis still sat at
 
 She came up out of the cloud at the Elbow, a dark stitch on the white again, climbing now. Old Mercy began to ring the dusk while Rae was still on the Long Reach, and Rae did not hurry for it. She climbed the Last Hundred at the pace she had gone down it, came through the wicket on the bell's last stroke, and found Darrow waiting for her in the court.
 
-"The oxen are in the byre at the winch-house," she said. "A grey cloak's sat on a stool in the door, and Hob won't eat with him there." She pushed her hair back off her face with the heel of her hand, and it came straight forward again. "Their cart's got flour out of Coldmere for six men to the thaw and past it."
+"The oxen are in the byre at the winch-house," she said. "A grey cloak's sat on a stool in the door, and Hob won't eat with him there. Dun would eat in a fire." She pushed her hair back off her face with the heel of her hand, and it came straight forward again. "Their cart's got flour out of Coldmere for six men to the thaw and past it."
 
 "They mean to winter, then."
 
