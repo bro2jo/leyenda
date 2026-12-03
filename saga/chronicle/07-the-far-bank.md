@@ -1143,7 +1143,7 @@ Maelis opened her eyes.
 
 "Permitted," she said.
 
-He knew the word. He had waited a winter for it once already, in a warming room at the top of a mountain, and had not known where to put it then either.
+He knew the word. He had waited a whole autumn for it once already, in a warming room at the top of a mountain, and had not known where to put it then either.
 
 "On the flat," said Maelis, before he could do anything foolish with it. "Straight. Not fast. You stop the way I showed you, over steps, not on a heel. And if it says anything to you that it hasn't said walking, you walk." She stood up. "That's my count. Not the one your legs keep."
 

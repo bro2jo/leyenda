@@ -783,7 +783,7 @@ Hollis had stopped on the way too, at the taproom door, and stood looking at the
 
 Rae had her cloak on before Darrow asked. She had known he would.
 
-The dealer's yard was on the far side of the fair-ground, past the mill on the outflow, and the way to it was a quarter-mile of frozen ruts under no moon, with the mill-race talking to itself in the dark. Darrow took it slower than he wanted to. The last time he had seen her she had been going down at the shoulder in the brown water of the Wend, with his feet coming out of the stirrups, and he had not looked back for her, because there had been a hand coming up out of the river and a boy under it. He had had the whole winter on a cot to think about that, and he had used it.
+The dealer's yard was on the far side of the fair-ground, past the mill on the outflow, and the way to it was a quarter-mile of frozen ruts under no moon, with the mill-race talking to itself in the dark. Darrow took it slower than he wanted to. The last time he had seen her she had been going down at the shoulder in the brown water of the Wend, with his feet coming out of the stirrups, and he had not looked back for her, because there had been a hand coming up out of the river and a boy under it. He had had the whole autumn on a cot to think about that, and he had used it.
 
 Rae walked on his bad side and said nothing the whole way, which on her own ground was a thing he had stopped expecting of her.
 

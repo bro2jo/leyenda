@@ -94,7 +94,7 @@ It was addressed to Brother Anselm, almoner, at the House of Menders at Saint Ys
 
 He knew the hand.
 
-He had seen it three times on the outside of folded paper, over blue wax, addressed to the Captain of the Ninth at the House of Menders: the same upright letters, the same long tail. Not Aldric's hand, though he had taken it for Aldric's three times. Aldric set his letters down in a line too, but in all the years since they were boys he had never once put a tail on a y. Whoever had written the direction on his brother's letters had written the direction on this one, and the man who had carried both up the Steps to the winch-house sat at a board on two kegs and never knelt.
+He had seen it three times on the outside of folded paper, over blue wax, addressed to the Captain of the Ninth at the House of Menders: the same upright letters, the same long tail. Not Aldric's hand, though he had taken it for Aldric's three times. Aldric set his letters down in a line too, but in all the years since they were boys he had never once put a tail on a y. Whoever had written the direction on his brother's letters had written the direction on this one, and he sat at a board on two kegs at the winch-house and never knelt.
 
 "Rae." She had already turned for the kitchen. "This hand. Where have you seen it?"
 
@@ -438,7 +438,7 @@ He went down the terrace path into the dark and the rain took him.
 
 Wren was on the wall-walk with Pell's glass, where nobody had told her to be. She came down the gatehouse stair at a run and stopped at Darrow's elbow and did not, for once, say a number straight off.
 
-"Five fires," she said. "There's always been six. One of them went down the Steps before the bell, with a horse. He's not come back up."
+"Five fires," she said. "There were six last night. One of them went down the Steps before the bell, with a horse. He's not come back up."
 
 ---
 
@@ -1192,7 +1192,7 @@ She opened her eyes.
 
 "Permitted," she said.
 
-He had waited all winter for the word, and now it was in the room he did not know where to put it.
+He had waited all autumn for the word, and now it was in the room he did not know where to put it.
 
 "That's my count," she said, before he could do anything foolish with it. "Not the quiet's. Step by step, at my count, with a hand on the wall, and I'll be behind you to give it. The soft season's not done because a Knot is tied. It's done when I say so, and I've not said so."
 

@@ -276,7 +276,7 @@ The second letter had been folded small inside the first and sealed on its own, 
 
 *Answer me, or I will come myself.*
 
-At the head of the first, where Aldric dated everything like a clerk because he had been taught to and had never once forgotten, it said: *Calden, the third day before the snow.*
+At the head of the first, where Aldric dated everything like a clerk because he had been taught to and had never once forgotten, stood *Calden* and the day. He counted it forward against the House's bells: the third day before the snow.
 
 Darrow sat with that.
 
@@ -562,7 +562,7 @@ He looked at the wall.
 
 His own hand was on it, pale in the lamplight, and the stone under the hand was not smooth. He had felt it for four steps and taken it for the mason's chisel. It was not. It was cut. Beside the stair, at the height of his shoulder, a line of fine strokes and dots ran down the wall, angular, each one as deep as a thumbnail, keeping pace with the steps and going on down ahead of the lamp into the dark.
 
-He knew the hand. It was the script that came up over his own palms. Since the Steps it had come every few days, when it pleased, pale and gold and angular, strokes and dots hanging just above the skin. No one living had read that script in three hundred years, and when it came for him he could read it anyway, because it read itself to him. Here on the stone it did nothing of the kind. The same strokes, the same dots, cut into rock by somebody's hand, and they lay still under the lamp and waited, like letters on a slate for a boy who has not learned them.
+He knew the hand. It was the script that came up over his own palms. Since the first snow it had come every few days, when it pleased, pale and gold and angular, strokes and dots hanging just above the skin. No one living had read that script in three hundred years, and when it came for him he could read it anyway, because it read itself to him. Here on the stone it did nothing of the kind. The same strokes, the same dots, cut into rock by somebody's hand, and they lay still under the lamp and waited, like letters on a slate for a boy who has not learned them.
 
 "Eight," said Maelis. "You've stopped."
 
@@ -592,7 +592,7 @@ The last of that was for Wren, and it was not a prediction. It meant: not upstai
 
 Wren did not answer. Under his hand her shoulder had gone as hard as the wall.
 
-He stood between the two of them with the lamp on the lintel and put it together. A script no one living could read, over a door that three Priors had worn the key to, one after another, and never turned. Wren had read half of it aloud, like a child reading a sign over a shop, and had frightened herself silent; Maelis had finished it for her. And he had heard the second half of it before, in her cell, through pipe smoke, in newer words: the fire a man builds for himself, that *can't be poured* and *can't be taken*. So two people under this House could read a hand nobody had read in three hundred years, and he, who had that hand coming up over his own palms every few days, was neither of them.
+He stood between the two of them with the lamp on the lintel and put it together. A script no one living could read, over a door that three Priors had worn the key to, one after another, and never turned. Wren had read half of it aloud, like a child reading a sign over a shop, and had frightened herself silent; Maelis had finished it for her. And he had heard the second half of it before, in her cell, over the smell of her pipe, in newer words: the fire a man builds for himself, that *can't be poured* and *can't be taken*. So two people under this House could read a hand nobody had read in three hundred years, and he, who had that hand coming up over his own palms every few days, was neither of them.
 
 He had a joke for that, and let it go. He closed his hand once on Wren's shoulder and left it there, and said nothing, and after a moment she breathed out and the lamp moved again.
 
@@ -938,7 +938,7 @@ The hole was a hole in the living rock, a little wider than it was high, old as 
 
 It was black. That was the first of it: black the way the lad's chip had been black when Maelis had held it out to him in the cup of her hand, glass-black, with the lamp sliding on it and finding nothing to hold. The size of the last joint of a man's thumb. It did not sit on the rock; it stood up out of it a little, on end, as if it had been pushed into soft ground and the ground had set, and from its foot the frost ran out across the floor of the hole in lines, straight lines, like the lines a dropped stone draws in ice on a trough. Up the back of the hole they ran, and up the wall above it, and up through two spans of stone into a row of beds.
 
-He had seen a thing the size of this before, in a cup of Maelis's hand, and had called it a chip off a field-stone to keep it out of the hall. He had been wrong, and he had known he was wrong when he said it, and here was the rest of the stone.
+He had seen a thing like this before, a barleycorn of it, in the cup of Maelis's hand, and had called it a chip off a field-stone, and kept the word out of the hall. Here was the rest of the stone.
 
 "Wren." He did not look round. "Your satchel line. The day before the snow."
 
@@ -950,7 +950,7 @@ But a thumb-joint with that round it would.
 
 `[RESOLVE · DC 14]` d20 **17** +0 resolve +3 proficiency +3 Warden's Eye III +1 chapter 3 Hard-won = **24** — *Success*
 
-The pale script came up over his palms without being asked, there on the flags in the lamplight, and he read the hole by it the way he had read the ford from the water: not the parts, the shape. The mortar laid in one pass, by one hand, wet, in the dark. The slab in his lap the size of a satchel's flap. The thing stood on end because it had been *placed*, not dropped. The frost on the mortar's inside grown from the stone outward, so the stone had been cold before it was shut in. And the satchel that went down the cage with the House's letters the day before the snow and came up that same evening sitting like a stone, and was carried up the Last Hundred by whoever carries the House's letters, and across the hall, and down thirty-nine steps, and set in the wall under the row, and the flour swept and laid again before the dawn bell.
+The pale script came up over his palms without being asked, there on the flags in the lamplight, and he read the hole by it the way he had read the ford from the water: not the parts, the shape. The mortar laid in one pass, by one hand, wet, in the dark. The slab in his lap the size of a satchel's flap. The thing stood on end because it had been *placed*, not dropped. The frost on the mortar's inside grown from the stone outward, so the stone had been cold before it was shut in. And the satchel that went down the cage with the House's letters the day before the snow and came up that same evening sitting like a stone, and was carried up the Last Hundred by whoever carries the House's letters, and brought down by some way that turned no key and crossed no flour, and set in the wall under the row before the dawn bell.
 
 "It came up in the satchel," he said. "In the House's own bag, with the House's letters on top of it. Somebody at the bottom put it in, and somebody at the top carried it down here and shut it in with a trowel."
 
