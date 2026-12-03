@@ -56,13 +56,13 @@
       "x": 196,
       "y": 74,
       "on_page": true,
-      "visited": false,
+      "visited": true,
       "draw": false,
       "first_seen": {
         "chapter": "01",
         "scene": "climax"
       },
-      "description": "The grey below the House's gate where the springs steam: the law's ground and nobody's, Confessor Ivo Marrant said, and made his camp there in the snow with four grey cloaks, in sight of the gatehouse window. The first of their fires was built while the court was still standing in the snow."
+      "description": "The grey below the House's gate where the springs steam: the law's ground and nobody's, Confessor Ivo Marrant said, and made his camp there in the snow with four grey cloaks, in sight of the gatehouse window. The first of their fires was built while the court was still standing in the snow. The Captain came down to it on his own leg at dawn to speak to the Confessor by his censer before he left the mountain; and the morning a banner came up the Holloway the grey cloaks struck their tents and went down after their cart."
     },
     {
       "id": "winch-house",
@@ -334,7 +334,7 @@
       "x": 200,
       "y": 18,
       "on_page": true,
-      "visited": false,
+      "visited": true,
       "first_seen": {
         "chapter": "00",
         "scene": "II"
@@ -579,6 +579,30 @@
     [
       326,
       85
+    ],
+    [
+      331,
+      95
+    ],
+    [
+      337,
+      106
+    ],
+    [
+      341,
+      118
+    ],
+    [
+      343,
+      130
+    ],
+    [
+      335,
+      139
+    ],
+    [
+      324,
+      143
     ]
   ]
 }

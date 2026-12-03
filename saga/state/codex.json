@@ -123,16 +123,18 @@
         },
         {
           "name": "Hollis's leg",
-          "text": "the wooden leg the lay brothers made him: beech and a leather cup, fitting the way a boot fits someone else. The writ from Harrow Ford, folded and unread, now lies in its cup (Ch 1 Interlude).",
+          "text": "the wooden leg the lay brothers made him: beech and a leather cup, fitting the way a boot fits someone else. The writ from Harrow Ford, folded and unread, now lies in its cup (Ch 1 Interlude). The writ came out of the cup at the column's first camp on the north road, and was read (Ch 7 Interlude).",
           "sources": [
-            "import"
+            "import",
+            "ch07:interlude"
           ]
         },
         {
           "name": "The writ",
-          "text": "the order from command at Harrow Ford, the Sixth and the Ninth to clear the ford and the Second in reserve; Hollis broke its wax with his thumb without looking, kept it folded small inside his shirt, wax inward, until the morning the grey cloaks were seen, and then hid it in the cup of his wooden leg (Prologue; Ch 1 Interlude).",
+          "text": "the order from command at Harrow Ford, the Sixth and the Ninth to clear the ford and the Second in reserve; Hollis broke its wax with his thumb without looking, kept it folded small inside his shirt, wax inward, until the morning the grey cloaks were seen, and then hid it in the cup of his wooden leg (Prologue; Ch 1 Interlude). At the column's first camp on the north road, Hollis took it out of the cup at last and read it to the bottom, and fitted the two halves of the blue wax together by the fire: Aldric Vane's seal (Ch 7 Interlude).",
           "sources": [
-            "import"
+            "import",
+            "ch07:interlude"
           ]
         },
         {
@@ -551,10 +553,10 @@
         },
         {
           "name": "The crossroads stone",
-          "text": "A field-stone at the crossroads above Coldmere, on the Holloway. Ser Oswin of the Fourth kneels at every stone the road gives him and asked Darrow to kneel beside him at this one at first light (Ch 5 Sc 6). Ser Oswin knelt at it at first light with Darrow and Hollis watching from the road, and the frost went off it under his palms and off the ground under his knee; Darrow did not kneel (Ch 5 Sc 7).",
+          "text": "Ser Oswin knelt at it at first light with Darrow and Hollis watching from the road, and the frost went off it under his palms and off the ground under his knee; Darrow did not kneel (Ch 5 Sc 7). A field-stone at the crossroads above Coldmere, on the Holloway. Ser Oswin of the Fourth kneels at every stone the road gives him and asked Darrow to kneel beside him at this one at first light (Ch 5 Sc 6).",
           "sources": [
-            "ch05:s6",
-            "ch05:s7"
+            "ch05:s7",
+            "ch05:s6"
           ]
         },
         {
@@ -762,9 +764,10 @@
       "entries": [
         {
           "name": "The knucklebones rhyme",
-          "text": "chanted by whoever is losing: *Three for the knight who won't come down, / four for the bell and five for the hand.* (Hollis, losing the stone to Darrow, Ch 1 Between).",
+          "text": "chanted by whoever is losing: *Three for the knight who won't come down, / four for the bell and five for the hand.* (Hollis, losing the stone to Darrow, Ch 1 Between). The whole of it, as the Coldmere taproom sang it at him when he threw the stone on his first cast: *One for the stone and two for the crown, / three for the knight who won't come down, / four for the bell and five for the hand, / and the bones go to him who can stand.* (Ch 5 Sc 6).",
           "sources": [
-            "import"
+            "import",
+            "ch05:s6"
           ]
         },
         {

@@ -1124,10 +1124,17 @@ def map_label_box(p):
     return (x0 - 3, y - 11, x0 + w + 3, y + 4)
 
 
+# the river at the mill: down out of the hills through the weir below the mill, and on into the Wend above the ford
+MAP_MILL_RIVER = "M275 94 C277 99 275 104 278 108 C283 111 291 112 299 111 C303 110.6 306 111 309.5 112"
+
+
 def map_roads():
-    """What is drawn over any base: the river road, the Holloway and its bridge, the Steps, the stones at Harrow Ford."""
+    """What is drawn over any base: the river at the mill, the river road, the Holloway and its bridge, the Steps, the
+    stones at Harrow Ford."""
     rr = _curve_d(_open_curve(MAP_RIVER_ROAD))
-    return ('<path d="M298 99 v6 M297 108 v5 M316 98 v6 M317 107 v6" stroke="#B4BBC6" stroke-width="1.5" stroke-linecap="round"/>'
+    return (f'<path d="{MAP_MILL_RIVER}" fill="none" stroke="#0E1116" stroke-width="2.2" stroke-linecap="round" opacity=".55"/>'
+            f'<path d="{MAP_MILL_RIVER}" fill="none" stroke="#8FA8CC" stroke-width="1.1" stroke-linecap="round"/>'
+            '<path d="M298 99 v6 M297 108 v5 M316 98 v6 M317 107 v6" stroke="#B4BBC6" stroke-width="1.5" stroke-linecap="round"/>'
             f'<path d="{rr}" fill="none" stroke="#7A6440" stroke-width=".8" stroke-dasharray="2 2.2" stroke-linecap="round"/>'
             f'<path d="{MAP_HOLLOWAY}" fill="none" stroke="#0E1116" stroke-width="2.6" stroke-linecap="round"/>'
             f'<path d="{MAP_HOLLOWAY}" fill="none" stroke="#9A7D4C" stroke-width="1" stroke-dasharray="3 2.4" class="mp-road"/>'
