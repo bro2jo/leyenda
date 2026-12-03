@@ -481,6 +481,20 @@ a.art-pic{cursor:zoom-in}
 .mp-a{cursor:pointer}
 .mp-hit{fill:transparent}
 .map-places{margin-top:6px}
+/* the map, closer (site.js): its buttons in the bottom corner. At the whole map a drag scrolls the page and two fingers
+   pinch the map; close up, a drag moves it. A place reached with Tab rings its marker. */
+.map-view{position:relative}
+.map-view .map{touch-action:pan-y;-webkit-user-select:none;user-select:none}
+.map-view.close .map{touch-action:none;cursor:grab}
+.map-view.dragging .map{cursor:grabbing}
+.map-ctl{position:absolute;right:8px;bottom:8px;display:flex;border:1px solid var(--rule);border-radius:8px;background:rgba(15,18,23,.84);box-shadow:0 4px 14px rgba(0,0,0,.45)}
+.map-ctl button{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;border:0;background:transparent;color:var(--ink);font-family:var(--body);font-size:1.4rem;line-height:1;cursor:pointer}
+.map-ctl button+button{border-left:1px solid var(--rule)}
+.map-ctl button svg{width:15px;height:15px}
+.map-ctl button:disabled{color:var(--faint);opacity:.6;cursor:default}
+@media (hover:hover){.map-ctl button:not(:disabled):hover{color:var(--brass)}}
+.map-ctl button:focus-visible{outline:2px solid var(--brass);outline-offset:-4px;border-radius:8px}
+.mp-a:focus-visible .mp-hit{stroke:var(--brass);stroke-width:1.5}
 .mp-a:hover .mp-lbl,.mp-a:focus-visible .mp-lbl{fill:var(--brass)}
 .mp-a:focus-visible{outline:none}
 .mp-a:focus-visible .mp-lbl{text-decoration:underline}

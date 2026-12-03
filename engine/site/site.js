@@ -259,6 +259,128 @@ if (fchs.length) {
     });
   });
 }
+/* the map, closer: two fingers pinch it, the buttons in its corner step closer and farther and show the whole country
+   again, a drag moves it while it is close, and on a wide screen a pinch of the trackpad (or ctrl and the wheel) does
+   what the fingers do. The svg's viewBox does the work, so the painted country, the roads, the route, the names and
+   Darrow's marker move as one and stay sharp. At the whole map a drag is the page's scroll (site.css: touch-action);
+   a drag never follows the place it started on; a place reached with Tab comes into view. The closest it goes puts the
+   names about 30px tall, and never less than twice the whole. Without this file the map is the whole country. */
+Array.prototype.forEach.call(document.querySelectorAll(".map-view"), function(view){
+  var svg = view.querySelector("svg.map");
+  if (!svg || !window.PointerEvent) { return; }
+  var W = 400, H = 300, LABEL = 10.5, vb = {x: 0, y: 0, s: 1}, glide = 0;
+  var ctl = document.createElement("div");
+  ctl.className = "map-ctl";
+  ctl.innerHTML = '<button type="button" data-z="out" aria-label="Farther" title="Farther">−</button>' +
+    '<button type="button" data-z="in" aria-label="Closer" title="Closer">+</button>' +
+    '<button type="button" data-z="all" aria-label="The whole map" title="The whole map"><svg viewBox="0 0 16 16" aria-hidden="true">' +
+    '<path d="M1.5 5.5v-4h4M10.5 1.5h4v4M14.5 10.5v4h-4M5.5 14.5h-4v-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>';
+  view.appendChild(ctl);
+  var bOut = ctl.querySelector("[data-z=out]"), bIn = ctl.querySelector("[data-z=in]"), bAll = ctl.querySelector("[data-z=all]");
+  var maxS = function(){ return Math.max(2, Math.min(4, 30 / (LABEL * svg.getBoundingClientRect().width / W))); };
+  var clamp = function(){
+    vb.s = Math.min(maxS(), Math.max(1, vb.s));
+    vb.x = Math.min(W - W / vb.s, Math.max(0, vb.x)); vb.y = Math.min(H - H / vb.s, Math.max(0, vb.y));
+  };
+  var paint = function(){
+    clamp();
+    var r = function(v){ return Math.round(v * 100) / 100; };
+    svg.setAttribute("viewBox", [r(vb.x), r(vb.y), r(W / vb.s), r(H / vb.s)].join(" "));
+    var close = vb.s > 1.001;
+    view.classList.toggle("close", close);
+    bOut.disabled = bAll.disabled = !close;
+    bIn.disabled = vb.s >= maxS() - 0.001;
+  };
+  var toMap = function(cx, cy){  /* a point on the screen, in the map's units */
+    var b = svg.getBoundingClientRect();
+    return {x: vb.x + (cx - b.left) / b.width * W / vb.s, y: vb.y + (cy - b.top) / b.height * H / vb.s};
+  };
+  var zoomAt = function(s, m){  /* to scale s, the map point m staying where it is on the screen */
+    var k = vb.s / s;
+    vb.x = m.x - (m.x - vb.x) * k; vb.y = m.y - (m.y - vb.y) * k; vb.s = s;
+    paint();
+  };
+  var stepTo = function(s, m){  /* the buttons: a short glide, or a step when the reader asks for less motion */
+    var turn = ++glide, s0 = vb.s, t0 = 0;
+    s = Math.min(maxS(), Math.max(1, s));
+    if (lessMotion() || !window.requestAnimationFrame) { zoomAt(s, m); return; }
+    var frame = function(t){
+      if (turn !== glide) { return; }
+      if (!t0) { t0 = t; }
+      var p = Math.min(1, (t - t0) / 180), e = 1 - Math.pow(1 - p, 3);
+      zoomAt(s0 * Math.pow(s / s0, e), m);
+      if (p < 1) { window.requestAnimationFrame(frame); }
+    };
+    window.requestAnimationFrame(frame);
+  };
+  var middle = function(){ return {x: vb.x + W / vb.s / 2, y: vb.y + H / vb.s / 2}; };
+  bIn.addEventListener("click", function(){ stepTo(vb.s * 1.6, middle()); });
+  bOut.addEventListener("click", function(){ stepTo(vb.s / 1.6, middle()); });
+  bAll.addEventListener("click", function(){ stepTo(1, middle()); });
+  /* fingers and a held mouse: one moves the map while it is close, two pinch it, about the point between them */
+  var pts = {}, start = null, dragged = false;
+  var held = function(){ return Object.keys(pts).map(function(k){ return pts[k]; }); };
+  var begin = function(){  /* the gesture starts again from here each time a finger lands or lifts */
+    var h = held(), a = h[0], b = h[1];
+    if (!a) { start = null; return; }
+    var c = b ? {x: (a.x + b.x) / 2, y: (a.y + b.y) / 2} : {x: a.x, y: a.y};
+    start = {s: vb.s, m: toMap(c.x, c.y), d: b ? Math.hypot(a.x - b.x, a.y - b.y) : 0};
+  };
+  svg.addEventListener("pointerdown", function(e){
+    if (e.pointerType === "mouse" && e.button !== 0) { return; }
+    glide += 1;
+    if (!held().length) { dragged = false; }
+    pts[e.pointerId] = {x: e.clientX, y: e.clientY, x0: e.clientX, y0: e.clientY, mouse: e.pointerType === "mouse"};
+    begin();
+  });
+  svg.addEventListener("pointermove", function(e){
+    var p = pts[e.pointerId];
+    if (!p || !start) { return; }
+    p.x = e.clientX; p.y = e.clientY;
+    var h = held();
+    if (!dragged && (h.length > 1 || Math.hypot(p.x - p.x0, p.y - p.y0) > 6)) {
+      dragged = true;
+      view.classList.add("dragging");
+      if (p.mouse && svg.setPointerCapture) { try { svg.setPointerCapture(e.pointerId); } catch (err) { /* the mouse is already gone */ } }
+    }
+    if (!dragged || (h.length === 1 && vb.s <= 1.001)) { return; }  /* the whole map: a drag is the page's */
+    var a = h[0], b = h[1], b2 = svg.getBoundingClientRect();
+    var c = b ? {x: (a.x + b.x) / 2, y: (a.y + b.y) / 2} : {x: a.x, y: a.y};
+    var s = b && start.d ? start.s * Math.hypot(a.x - b.x, a.y - b.y) / start.d : vb.s;
+    vb.s = Math.min(maxS(), Math.max(1, s));
+    vb.x = start.m.x - (c.x - b2.left) / b2.width * W / vb.s;
+    vb.y = start.m.y - (c.y - b2.top) / b2.height * H / vb.s;
+    paint();
+    if (h.length === 1 && vb.s <= 1.001) { begin(); }
+    e.preventDefault();
+  });
+  var lift = function(e){
+    if (!pts[e.pointerId]) { return; }
+    delete pts[e.pointerId];
+    if (!held().length) { view.classList.remove("dragging"); }
+    begin();
+  };
+  ["pointerup", "pointercancel"].forEach(function(t){ svg.addEventListener(t, lift); });
+  svg.addEventListener("click", function(e){ if (dragged) { e.preventDefault(); e.stopPropagation(); dragged = false; } }, true);
+  svg.addEventListener("dragstart", function(e){ e.preventDefault(); });  /* a held mouse moves the map, not the link */
+  svg.addEventListener("wheel", function(e){
+    if (!e.ctrlKey && !e.metaKey) { return; }  /* a plain wheel scrolls the page */
+    e.preventDefault();
+    glide += 1;
+    zoomAt(Math.min(maxS(), Math.max(1, vb.s * Math.exp(-e.deltaY / 150))), toMap(e.clientX, e.clientY));
+  }, {passive: false});
+  view.addEventListener("focusin", function(e){  /* a place reached with Tab, while the map is close: into view (on the frame:
+     a focus listener on the svg itself would put the svg in the Tab order) */
+    var a = e.target.closest && e.target.closest("a");
+    if (!a || vb.s <= 1.001 || !a.getBBox) { return; }
+    var bb = a.getBBox(), w = W / vb.s, h = H / vb.s;
+    if (bb.x >= vb.x && bb.y >= vb.y && bb.x + bb.width <= vb.x + w && bb.y + bb.height <= vb.y + h) { return; }
+    vb.x = bb.x + bb.width / 2 - w / 2; vb.y = bb.y + bb.height / 2 - h / 2;
+    paint();
+  });
+  window.addEventListener("resize", paint);
+  paint();
+});
 /* name previews: a linked name in the story (data-pv-t) shows a small card with its picture, if it has one, and one
    line. Hover or keyboard focus on a desktop; on a touch screen the first tap shows the card and the second (or Open)
    follows the link. Without this file every name is a plain link. */

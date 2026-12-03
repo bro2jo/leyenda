@@ -4156,7 +4156,8 @@ class Site:
         book = as_int(w.get("book")) or 1
         legs = sum(r is None for r in self.route) + 1  # a leg is a Book's road: the last is this Book's, the ones before it the Books before
         tints = [book_colour(b) for b in range(book - legs + 1, book + 1)]
-        map_html = sec("The map", "", svg_map(self.places, self.route, self.current_place, rel, rel + base if base else None, tints)
+        # the map in a frame that site.js brings closer (pinch, its buttons, a drag); without it, the whole country
+        map_html = sec("The map", "", '<div class="map-view">' + svg_map(self.places, self.route, self.current_place, rel, rel + base if base else None, tints) + "</div>"
                        + '<p class="legend"><span><span class="lg ember">●</span> Darrow</span> <span><span class="lg brass">●</span> visited</span> <span><span class="lg faint">●</span> not yet</span> '
                        '<span><svg class="lg-route" width="22" height="6" aria-hidden="true"' + book_tint(book) + '><path d="M1 3 H21"/></svg> the road so far</span></p>'
                        + map_places(self.places, self.route, self.current_place, rel))
