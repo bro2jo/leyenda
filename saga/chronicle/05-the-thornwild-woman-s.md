@@ -436,7 +436,7 @@ Hollis spoke first. He had been silent since the field.
 
 "Somebody's been shaving him," he said. He was looking at the rise. "Somebody kept him a while. Shaved him, put rags in his boots. Somebody's mother." He looked away. "And he got up one morning and walked off east, and she's standing at a door somewhere with the razor."
 
-Nobody had anything to put after that. Darrow climbed back onto the cart, which he was allowed to do now that it was past noon and he did not want to.
+Nobody had anything to put after that. Darrow climbed back onto the cart. He was allowed to walk now that it was past noon, and he did not want to.
 
 "How many of them come through?" he said. "Walking east. Does anybody count?"
 
@@ -945,11 +945,11 @@ She came across the yard with her scarf up to her nose and her ledger under her 
 
 "First throw of the night," Hollis told her. "Straight in, soft as a kiss. I've never seen the like."
 
-"Ninth throw," said Wren. "The first one's at the bottom of the well with the bucket. I heard it go."
+"Fourth throw," said Wren. "The first one's at the bottom of the well with the bucket. I heard it go."
 
 "The first one was a sighting shot."
 
-"It was a bucket." She turned to Darrow. "Throws: nine. Buckets in the well: one. Buckets fetched: one, with language." Then she looked at the taproom shutters, and back at Hollis on his block, and said in exactly the same voice, "Times Ser Hollis has gone through that door tonight: none."
+"It was a bucket." She turned to Darrow. "Throws: four. Buckets in the well: one. Buckets fetched: one, with language." Then she looked at the taproom shutters, and back at Hollis on his block, and said in exactly the same voice, "Times Ser Hollis has gone through that door tonight: none."
 
 Hollis looked at her for a while.
 
@@ -1077,7 +1077,7 @@ The three at the end of the row. Darrow found he had put both hands flat on the 
 
 The carter looked at the coat and the stick and the face over them, and went back to his stew.
 
-"And the grey cloaks?" he said.
+"And the grey cloaks?" Darrow said.
 
 "Gone off the terrace." The carter wiped his mouth. "The morning the banner came up the Holloway, their cart went down to meet it, and the four on the terrace struck their tents and went down after it, and the one at the winch-house took his stool out of the byre door and went with them. The House shut its gate behind the lot and rang the dusk bell same as any night." He shrugged. "Their paper's on every post from here to the landing now. Up there it's a thing a man read out once at the gate."
 
@@ -1564,7 +1564,7 @@ A mill-cart was coming up the track toward them with a load of sacks and a man w
 
 They watched the mill-cart go on over the crossroads and down toward the tarn.
 
-Darrow's feet had already turned him toward the mill track. He felt them do it: the old speed, coming up through the cold like a hand on his back, saying *down there, two days, a long-legged horse, you could know by noon*. He stood where he was and let it go past him. Yesterday it had taken Hollis's hand on his ankle. This morning nobody held him.
+Darrow's feet had already turned him toward the mill track. He felt them do it: the old speed, coming up through the cold like a hand on his back, saying *down there, two days, a long-legged horse, you could know by noon*. He stood where he was and let it go past him. In the hay it had taken Hollis's hand on his ankle. This morning nobody held him.
 
 "Captain," said Hollis. He had straightened up, and he was looking at the track and not at Darrow. "You used my words last night. To the Fourth."
 
@@ -1610,7 +1610,7 @@ She was at the oxen, as he had known she would be, with her back to the kitchen 
 
 "I've everything to say in it. It's my name on the paper."
 
-"And it's my name in the book." She turned round. "You stood in the hay yesterday with Ser Hollis's hand on your ankle and let me talk to that sergeant for an hour, and you were right to. You looked at me at the reeve's gate and let me answer, and you were right to. *Your yard,* you said. *Your road.*" Her voice had not risen; it had gone flat and quick, the manifest voice, every word a line on it. "Well, this is my yard, and my road, and my uncle, and my book, and you'll stand where I put you tomorrow the same as you did yesterday, or you'll stand in the road and be read, and they'll take the Mender off you where she stands, and the old man, and the girl, and my oxen under the lot of you. Which is it?"
+"And it's my name in the book." She turned round. "You stood in the hay two days back with Ser Hollis's hand on your ankle and let me talk to that sergeant for an hour, and you were right to. You looked at me at the reeve's gate and let me answer, and you were right to. *Your yard,* you said. *Your road.*" Her voice had not risen; it had gone flat and quick, the manifest voice, every word a line on it. "Well, this is my yard, and my road, and my uncle, and my book, and you'll stand where I put you tomorrow the same as you did then, or you'll stand in the road and be read, and they'll take the Mender off you where she stands, and the old man, and the girl, and my oxen under the lot of you. Which is it?"
 
 "You brought a mule up eleven hundred steps for Hollis and never said a word of it," Darrow said. "You've fed my mare since the fair. You're not carrying me as well."
 
@@ -1679,7 +1679,7 @@ Rae put the goad to Hob's shoulder, and said the word from her belly, and the ox
 
 ---
 
-They went round the tarn the way they had come in, by the drove road under its walls, and were at the shepherds' hut on the north shore before the light was grey. Rae put the cart in the lee of the fold wall, where it had stood on the second night, and the oxen in the fold, and said no fire.
+They went round the tarn the way they had come in, by the drove road under its walls, and were at the shepherds' hut on the north shore before the light was grey. Rae put the cart in the lee of the fold wall, where it had stood on the first night, and the oxen in the fold, and said no fire.
 
 "A fire on this shore shows on that one," said Maelis, before anyone could ask. "I remember."
 
@@ -1729,7 +1729,7 @@ He did not step forward. He put both hands on the top of the fold wall, flat, an
 
 Maelis stood with her arms folded and her face to the water, and the only sign that she had heard her own name read to a village was that she stopped breathing for the length of it, and then went on.
 
-Then the Sixth's names, three of them, and the third was Garrow.
+Then the Sixth's names, three of them, and the first was Garrow.
 
 Hollis went for the gate.
 
@@ -1807,7 +1807,7 @@ They went before the dawn bell, as she had said: the cart out of the lee of the 
 
 Where the shore road met the drove road, Rae stopped the oxen.
 
-The way forked there. Left, the drove road ran on east along the river, the way the levies had gone, driving the farms' cattle ahead of them and the farms' people after; it was the open road, and there were people on it who would be glad of a cart and a company that did not run. Right, the mill tracks went up north between their hedges into the hill country, quiet, empty, a road a carter could lose a cart on for a week, the safe way for five people and a dog, three of whom a herald had just read out to a village.
+The way forked there. Right, the drove road ran on east along the river, the way the levies had gone, driving the farms' cattle ahead of them and the farms' people after; it was the open road, and there were people on it who would be glad of a cart and a company that did not run. Left, the mill tracks went up north between their hedges into the hill country, quiet, empty, a road a carter could lose a cart on for a week, the safe way for five people and a dog, three of whom a herald had just read out to a village.
 
 Rae sat on the box with the goad across her knees and looked at Darrow, and waited. This time it was his road.
 
@@ -1823,7 +1823,7 @@ Rae sat on the box with the goad across her knees and looked at Darrow, and wait
 
 He looked east first, because that was where the people were.
 
-The river road ran off along the water into the grey, and it had been used since the frost: the ruts cut fresh and deep, the verge trodden flat where cattle had gone along it and people after them, a child's shoe in the ditch with the ice closed over it. Somewhere down that road the farms the levies had emptied were walking. Rae had said so on the fold wall. She was saying it again now with her face, which was turned that way too.
+The river road ran off along the water into the grey, and it had been used since the frost: the ruts cut fresh and deep, the verge trodden flat where cattle had gone along it and people after them, a child's shoe in the ditch with the ice closed over it. Somewhere down that road the farms the levies had emptied were walking. Nobody had said so. Rae was saying it now with her face, which was turned that way too.
 
 Then he looked north, up between the hedges, where the mill tracks went into the hills and nothing had been along them since the frost but a fox.
 

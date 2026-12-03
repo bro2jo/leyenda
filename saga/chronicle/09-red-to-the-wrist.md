@@ -92,9 +92,9 @@ The old woman did not need it told. She had seen his face. She laughed, slow and
 
 "Near as I have it," said Rae, "she says the boar will be glad of you."
 
-They went back to the door end. Late, when the fire had sunk and the hall had settled down along its benches, he lay on the guest's bench with his eyes shut and his cold feet and his empty hands and the run in him already, four nights off. At the end of the bench Maelis sat up mending a glove by what little reached her of the fire. Down the hall two of the women of the hold were arguing over what the dog was called; he caught *corr*, and then another word, and then *corr* again, louder, and the dog asleep across both their feet did not care in the least. At the hearth the watch was talking low about the river line, and the war-leader, who was at it, and would be back tomorrow. They said her name with their voices lowered, the way a hall says the name of a person who is not in it and might as well be.
+They went back to the door end. Late, when the fire had sunk and the hall had settled down along its benches, he lay on the guest's bench with his eyes shut and his cold feet and his empty hands and the run in him already, four nights off. At the end of the bench Maelis sat up mending a glove by what little reached her of the fire. Down the hall two of the women of the hold were arguing over what the dog was called; he caught *corr*, and then another word, and then *corr* again, louder, and the dog asleep across both their feet did not care in the least. At the hearth the watch was talking low. He had none of it. Rae had her seven words, and he heard her say three of them over under her breath, the way a carter checks a load: the word for the river, the word for the one who leads, the word for tomorrow. With them went a name, said with lowered voices, the way a hall says the name of a person who is not in it and might as well be.
 
-"What do they call her?" he said into the dark.
+"What's the name?" he said into the dark.
 
 Rae was lying on the bench beyond Hollis. She was a long time answering.
 

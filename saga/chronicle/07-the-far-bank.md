@@ -837,7 +837,7 @@ The shape came before the parts, as it always did. *Ride wide today.* A horse al
 
 The cold under his breastbone went down into his stomach and sat there.
 
-"I know whose it is," Hollis said. "I've known three days. I've known what it says for a year." He folded his big hands over the paper, not to hide it. "At the House I told you if I looked I'd know whose, and then I'd have to be a man who knows. Well. I'm a man who knows." He breathed out. "What I don't know is what you saw. I was in the water, Captain, but I was under it. You came up. You looked at the bank."
+"I know whose it is," Hollis said. "I've known three days. I've known what it says since midsummer." He folded his big hands over the paper, not to hide it. "At the House I told you if I looked I'd know whose, and then I'd have to be a man who knows. Well. I'm a man who knows." He breathed out. "What I don't know is what you saw. I was in the water, Captain, but I was under it. You came up. You looked at the bank."
 
 He raised his eyes across the fire, and it was the face from the well at Coldmere: no insult on the way, nothing improved, nothing kind.
 
@@ -849,12 +849,12 @@ Darrow opened his mouth, and Hollis lifted one hand off the paper.
 
 Nobody moved. The wet wood spat. Wren had stopped counting, and Darrow could not remember the last time he had heard her stop. Rae's hands went on working the tallow into the halter, slowly, and she did not look up. He knew without looking that she was keeping what he had told her on the fold wall and at the second fire, carrying it unopened, because it was Hollis's to come to and not hers to give.
 
-He had carried it so long it had worn smooth. The three heartbeats, and the Grace going out of the whole ford at once. The Second sitting its horses on the west bank, dry. Aldric's horse already turned when the order came. And since the weir, the rider's words.
+He had carried it so long it had worn smooth. The three heartbeats, and the Grace going out of the whole ford at once. The Second sitting its horses on the west bank, dry. Aldric's horse already turned, a heartbeat before the Grace went. And since the weir, the rider's words.
 
 Hollis waited, with the paper on his knee and the leg across his lap and the third cart at his back.
 
 **What does Darrow say?**
-1. **All of it, at once, before Hollis has finished asking: the three heartbeats, the Second dry on its bank, the horse already turned when the order came.**
+1. **All of it, at once, before Hollis has finished asking: the three heartbeats, the Second dry on its bank, the horse already turned a heartbeat before the Grace went.**
 2. **The seal and the day, and not the heartbeat: spare him the one thing that cannot be unsaid.**
 3. **All of it, and then the paper out of his hand and into the fire, so nobody will ever read that seal against the Sixth's captain again.**
 
@@ -864,7 +864,7 @@ Darrow did not make him wait.
 
 "I saw the Second dry," he said.
 
-He had never said it in order before, start to finish, and it came out fast, the way he had gone into the water. "We knelt at the stones that morning, same as every season, and the stone was warm. Aldric said *ride wide today*. He'd never said a thing like that in his life. Then you brought the order up the bank and held it out, and I didn't read it, and we went in." He kept going. "First heartbeat, it thinned. Second, Thistle went down under me and the whole Ninth sagged in the saddle at once, every man, like a rope cut. Third, it was gone. Out of all of us. Out of the whole ford."
+He had never said it in order before, start to finish, and it came out fast, the way he had gone into the water. "Aldric said *ride wide today*. He'd never said a thing like that in his life. Then the bell, and we knelt at the stones, same as every season, and the stone was warm. Then you brought the order up the bank and held it out, and I didn't read it, and we went in." He kept going. "First heartbeat, it thinned. Second, Thistle went down under me and the whole Ninth sagged in the saddle at once, every man, like a rope cut. Third, it was gone. Out of all of us. Out of the whole ford."
 
 Hollis had not moved.
 
@@ -910,7 +910,7 @@ Hollis held out his hand across the fire, palm up.
 
 "Have you still got his letter, Captain? The little one."
 
-Darrow had. It had been inside his coat since the House, folded small against the summons: the last of the three letters Aldric had sent up the mountain, a small sheet in a faster hand. *Answer me, or I will come myself.* He gave it over. Hollis held it to the light beside the order on his knee, the two blue seals side by side, and read the one line twice, slowly, his lips moving, like a man reading a stranger's name off a stone.
+Darrow had. He had carried it since the House, folded small, and it lived inside his coat now against the summons: the last of the three letters Aldric had sent up the mountain, a small sheet in a faster hand. *Answer me, or I will come myself.* He gave it over. Hollis held it to the light beside the order on his knee, the two blue seals side by side, and read the one line twice, slowly, his lips moving, like a man reading a stranger's name off a stone.
 
 "He writes a good hand," he said. "Steady. That's a man who sleeps sound." He gave it back. "Keep it. You'll want it, the day you see his face."
 
@@ -942,7 +942,7 @@ He broke the seal, and knew the hand inside before he had read a line of it: qui
 
 *Elinor.*
 
-He read it twice. *That's a man who sleeps sound,* Hollis had said last night, with the steady hand held to the fire. Darrow thought of Aldric on a stair in Calden in the small hours, with his steady hand and nothing written; and found that of all the things he had wished on Aldric in a year, this was not one of them, and he did not know what to do with that.
+He read it twice. *That's a man who sleeps sound,* Hollis had said last night, with the steady hand held to the fire. Darrow thought of Aldric on a stair in Calden in the small hours, with his steady hand and nothing written; and found that of all the things he had wished on Aldric since the ford, this was not one of them, and he did not know what to do with that.
 
 He knew which road she meant: Rae's salt sack, and the mill, and the people at the end of that road who paid for what it knew. He folded the letter and put it back inside his coat, beside Aldric's. Its answer could wait. It had waited this long.
 

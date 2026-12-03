@@ -68,7 +68,7 @@ The wind came through the tops of the trees, a long way up, and didn't come down
 
 ---
 
-He had led them over the ice. It had been the best thing his legs had done in a year, and the joy of it was still in him under the cold, wanting to be used: there was a ridge to the north under the trees, an easy slope, the obvious line, and every habit he had ever had said go up it first and see.
+He had led them over the ice. It had been the best thing his legs had done since the ford, and the joy of it was still in him under the cold, wanting to be used: there was a ridge to the north under the trees, an easy slope, the obvious line, and every habit he had ever had said go up it first and see.
 
 He looked at Rae instead.
 
@@ -430,7 +430,7 @@ They walked all day, under guard, up the stream and then off it, along a track t
 
 When the sun got up into the tops of the trees the watch pushed back their furs, and Darrow saw what had been under them. Every one of them wore a black chip at the throat on a leather thong: glassy, no bigger than a thumbnail, the same as the one turning on the cold lamp at the river. The leader had two.
 
-Wren's lips were going. "Thirteen," she said, to the back of his coat. "Fourteen, counting his second. All of them."
+Wren's lips were going. "Twelve," she said, to the back of his coat. "Thirteen, counting his second. All of them."
 
 Maelis had seen them too. Her hand had gone to her coat, flat, over the place she kept a fold of linen, and stayed there for a mile.
 
@@ -725,7 +725,7 @@ His lip had begun to swell. He could taste the blood still. He stood in the yard
 
 He unwrapped it himself.
 
-Rae brought it off the cart from under the flour sack, where it had ridden since the river, and put it in his hands still in its oilcloth, and stepped back. He had the cloth off it in the yard with the whole hold watching: the plain old blade, dull, and near the hilt the one word cut in the steel that he had laughed at on the mountain, the first time Maelis put it in his hands. *Patience.* It had stopped being funny somewhere on the road.
+Rae brought it off the cart from under the flour sack, where it had ridden since the river, and put it in his hands still in its oilcloth, and stepped back. He had the cloth off it in the yard with the whole hold watching: the plain old blade, dull, and near the hilt the one word cut in the steel that he had laughed at on the mountain, the first time Maelis showed it to him. *Patience.* It had stopped being funny somewhere on the road.
 
 He took it by the blade below the guard, in his good hand, and held the hilt out to her.
 
