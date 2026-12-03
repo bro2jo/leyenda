@@ -45,9 +45,29 @@ if (mast) {
   mast.addEventListener("focusin", function(){ mastAway(false); });
 }
 var hold = function(){ if (mast) { mastAway(true); holdUntil = Date.now() + 1000; } };
+/* storage is only a convenience: blocked or full, the page works as built */
+var keep = function(area, k, v){ try { window[area].setItem(k, JSON.stringify(v)); } catch (e) { /* nothing kept */ } };
+var kept = function(area, k){ try { return JSON.parse(window[area].getItem(k) || "null"); } catch (e) { return null; } };
+/* the line at the top of a reading page's screen, below the masthead: the block it sits in (its index among them all, open
+   or folded), how far down it the screen's top edge falls, and where on the screen that is */
+var MARKS = ".reader > :not(section), .reader section > :not(details):not(.scene-body), .reader .fold > summary, .reader .scene-body > *";
+var topMark = function(){
+  var edge = mast ? Math.max(0, mast.getBoundingClientRect().bottom) : 0;
+  var els = document.querySelectorAll(MARKS);
+  for (var i = 0; i < els.length; i++) {
+    var r = els[i].getBoundingClientRect();
+    if (r.bottom > edge && r.height > 0) { return {el: els[i], i: i, frac: Math.min(1, Math.max(0, (edge - r.top) / r.height)), y: r.top + Math.max(0, edge - r.top)}; }
+  }
+  return null;
+};
+var toMark = function(m){
+  var r = m.el.getBoundingClientRect(), y = window.pageYOffset + r.top + m.frac * r.height - m.y;
+  holdUntil = Date.now() + 300;  /* the page moving under the reader is not the reader scrolling: the masthead stays */
+  window.scrollTo({top: Math.max(0, y), behavior: "instant"});
+};
 /* text size (chapters and tales): the AA opens a panel with a smaller and a larger A, one step down and two up from the
    default. It sets --rs on the reader (site.css scales the reader's text by it) and keeps the line at the top of the
-   screen where it was. Nothing is kept: a new page, or a refresh, starts at the default. */
+   screen where it was. The size is kept on this device for every reading page. */
 var ts = document.querySelector(".ts"), readers = document.querySelectorAll(".reader");
 if (ts && readers.length) {
   var TS = [{rs: 0.89, name: "Small"}, {rs: 1, name: "Default"}, {rs: 1.125, name: "Large"}, {rs: 1.25, name: "Largest"}];
@@ -63,28 +83,17 @@ if (ts && readers.length) {
   };
   var tsOpen = function(on){ tsPanel.hidden = !on; tsBtn.setAttribute("aria-expanded", String(on)); };
   tsClose = function(){ tsOpen(false); };
-  /* the block at the top of the screen, below the masthead, and how far down it the screen's top edge falls */
-  var tsMark = function(){
-    var edge = mast ? Math.max(0, mast.getBoundingClientRect().bottom) : 0;
-    var els = document.querySelectorAll(".reader > :not(section), .reader section > :not(details):not(.scene-body), .reader .fold > summary, .reader .scene-body > *");
-    for (var i = 0; i < els.length; i++) {
-      var r = els[i].getBoundingClientRect();
-      if (r.bottom > edge && r.height > 0) { return {el: els[i], frac: Math.min(1, Math.max(0, (edge - r.top) / r.height)), y: r.top + Math.max(0, edge - r.top)}; }
-    }
-    return null;
-  };
   var tsSet = function(i){
     if (i < 0 || i >= TS.length || i === tsAt) { return; }
-    var m = window.pageYOffset > 0 ? tsMark() : null;
+    var m = window.pageYOffset > 0 ? topMark() : null;
     tsAt = i;
     Array.prototype.forEach.call(readers, function(r){ r.style.setProperty("--rs", String(TS[i].rs)); });
-    if (m) {
-      var r = m.el.getBoundingClientRect(), y = window.pageYOffset + r.top + m.frac * r.height - m.y;
-      holdUntil = Date.now() + 300;  /* the page moving under the reader is not the reader scrolling: the masthead stays */
-      window.scrollTo({top: Math.max(0, y), behavior: "instant"});
-    }
+    if (m) { toMark(m); }
     tsPaint();
+    keep("localStorage", "unk.ts", i);
   };
+  var tsKept = kept("localStorage", "unk.ts");
+  if (typeof tsKept === "number" && TS[tsKept]) { tsSet(tsKept); }
   tsBtn.addEventListener("click", function(){ tsOpen(tsPanel.hidden); });
   tsDown.addEventListener("click", function(){ tsSet(tsAt - 1); });
   tsUp.addEventListener("click", function(){ tsSet(tsAt + 1); });
@@ -329,4 +338,59 @@ var moved = false;
 var settle = function(){ if (!moved && location.hash) { openTarget(); } };
 if (document.fonts && document.fonts.ready) { document.fonts.ready.then(settle); }
 window.addEventListener("load", settle);
+/* the reader's place. On a chapter or a tale, this tab remembers which blocks were open and the line at the top of the
+   screen, so a reload, or coming back, lands there again (a link to a block still wins). On a chapter, this device
+   remembers the furthest block read (a line of its prose at the top of the screen): Now and the Chronicle's index then
+   make that Continue reading while it is behind the newest, which keeps a button of its own. */
+var scenes = Array.prototype.slice.call(document.querySelectorAll(".reader > section.scene"));
+var reader = document.querySelector(".reader[data-ch]");
+if (scenes.length) {
+  var HERE = "unk.here:" + location.pathname;
+  var folds = scenes.map(function(s){ return s.querySelector(":scope > details.fold"); });
+  var save = function(){
+    var m = topMark();
+    if (!m) { return; }
+    keep("sessionStorage", HERE, {i: m.i, frac: m.frac, y: m.y, open: folds.map(function(d){ return d ? d.open : null; })});
+    var sc = m.el.closest(".scene-body") && m.el.closest(".reader > section.scene");
+    if (!reader || !sc || window.pageYOffset <= 0) { return; }
+    var ch = Number(reader.getAttribute("data-ch")), k = scenes.indexOf(sc), far = kept("localStorage", "unk.read");
+    if (far && (far.ch > ch || (far.ch === ch && far.k >= k))) { return; }
+    var t = document.querySelector(".ch-title"), lbl = t && t.querySelector(".lbl"), h = sc.querySelector(".scene-h");
+    var n = h && h.querySelector(".scene-n"), nt = n ? n.textContent : "";
+    var label = (lbl ? lbl.textContent : "") + (h ? " · " + (nt ? nt + " — " : "") + h.textContent.slice(nt.length) : "");
+    keep("localStorage", "unk.read", {ch: ch, k: k, href: location.pathname + "#" + sc.id, label: label});
+  };
+  var saveSoon = null;
+  window.addEventListener("scroll", function(){ clearTimeout(saveSoon); saveSoon = setTimeout(save, 400); }, {passive: true});
+  folds.forEach(function(d){ if (d) { d.addEventListener("toggle", function(){ clearTimeout(saveSoon); saveSoon = setTimeout(save, 400); }); } });
+  window.addEventListener("pagehide", save);
+  var navType = ((performance.getEntriesByType && performance.getEntriesByType("navigation")[0]) || {}).type
+    || ({1: "reload", 2: "back_forward"})[(performance.navigation || {}).type];
+  var was = location.hash ? null : kept("sessionStorage", HERE);
+  if (was && was.open && (navType === "reload" || navType === "back_forward")) {
+    if ("scrollRestoration" in history) { history.scrollRestoration = "manual"; }
+    folds.forEach(function(d, k){ if (d && typeof was.open[k] === "boolean") { d.open = was.open[k]; } });
+    var back = function(){
+      var el = !moved && document.querySelectorAll(MARKS)[was.i];
+      if (el) { if (window.pageYOffset > 0 || was.i > 0) { hold(); } toMark({el: el, frac: was.frac || 0, y: was.y || 0}); }
+    };
+    back();
+    if (document.fonts && document.fonts.ready) { document.fonts.ready.then(back); }
+    window.addEventListener("load", back);
+  }
+}
+var newest = document.querySelector(".btn-row[data-newest]"), far = newest && kept("localStorage", "unk.read");
+if (far && typeof far.href === "string" && /^\/[^\/]/.test(far.href) && far.label) {
+  var nw = newest.getAttribute("data-newest").split(":").map(Number);
+  if (far.ch < nw[0] || (far.ch === nw[0] && far.k < nw[1])) {
+    var go = newest.querySelector(".btn");
+    go.textContent = "The newest"; go.classList.add("ghost");
+    var row = document.createElement("div"), b = document.createElement("a"), note = document.createElement("a");
+    row.className = "btn-row"; b.className = "btn"; note.className = "btn-note";
+    b.href = note.href = far.href;
+    b.textContent = "Continue reading"; note.textContent = "Where you stopped: " + far.label;
+    row.appendChild(b); row.appendChild(note);
+    newest.parentNode.insertBefore(row, newest);
+  }
+}
 })();

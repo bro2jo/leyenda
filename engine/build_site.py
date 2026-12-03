@@ -2663,7 +2663,7 @@ class Site:
         nav += f'<a href="{rel}chronicle/{prev_ch["slug"]}.html"><span class="lbl">Previous</span>{esc(prev_ch["label"] + " — " + prev_ch["title"])}</a>' if prev_ch else '<span></span>'
         nav += f'<a class="next" href="{rel}chronicle/{next_ch["slug"]}.html"><span class="lbl">Next</span>{esc(next_ch["label"] + " — " + next_ch["title"])}</a>' if next_ch else f'<a class="next" href="{rel}index.html"><span class="lbl">The story continues</span>Back to Now</a>'
         nav += "</nav>"
-        page = f'<article class="reader"{book_tint(ch["book_n"])}>{"".join(head)}{"".join(body)}</article>{cast_html}{nav}'
+        page = f'<article class="reader" data-ch="{ch["number"]}"{book_tint(ch["book_n"])}>{"".join(head)}{"".join(body)}</article>{cast_html}{nav}'
         opening = excerpt(next((b[1] for sc in ch["scenes"] for b in sc["blocks"] if b[0] == "p"), ""), 140)
         self.page(f"chronicle/{ch['slug']}.html", f"{ch['label']} — {ch['title']}", page, rel, "Chronicle", "reader-page",
                                                            desc=f"{ch['label']} of The Unkneeling: {ch['title']}. {opening}".strip())
@@ -2717,7 +2717,8 @@ class Site:
             ch, target = done[-1], done[-1]["scenes"][-1]
         what = ch["label"] + " · " + (target["label"] + " — " if target["label"] else "") + target["title"]
         href = f'{rel}chronicle/{ch["slug"]}.html#{target["anchor"]}'
-        return (f'<div class="btn-row"><a class="btn" href="{href}">Continue reading</a>'
+        # data-newest: the newest block's chapter and place in it; site.js puts the reader's own place first when it is behind
+        return (f'<div class="btn-row" data-newest="{ch["number"]}:{ch["scenes"].index(target)}"><a class="btn" href="{href}">Continue reading</a>'
                 f'<a class="btn-note" href="{href}">{esc(what)}</a></div>')
 
     def render_chronicle_index(self):
