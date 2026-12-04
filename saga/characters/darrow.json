@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "09",
-    "scene": "4",
+    "scene": "5",
     "place": "the-thornwild",
-    "anchor": "chronicle/09-red-to-the-wrist.html#scene-4"
+    "anchor": "chronicle/09-red-to-the-wrist.html#scene-5"
   },
-  "last_seen_doing": "Asked Ilse to let Maelis look at the walker, then held his tongue while the clans burned him at noon; next morning took Hollis's stump and beat the lad with the first beard sitting down, and laughed with him.",
-  "now": "In the hold's yard on Hollis's stump with a stick of birch, having offered to teach the lad who tried him.",
+  "last_seen_doing": "Ran the boar down the frozen stream by torchlight, laughing; stood its charge on a planted spear and held; stopped the lad at the edge of the thin ice with haud, said right.",
+  "now": "On the ice at the bend by the dead boar, with the hold waiting to hear whose kill it is.",
   "story_so_far": "Over the Wend and into a forest with no bells, he let Rae choose the road and then found it was the dark's own. He ran for the first time in earnest, found himself ahead of everyone, and dropped back to run last beside Hollis. Turned back by the clans' watch and carried instead by Rae's grandmother's name, he gave the holdfast his own at its gate: captain of the Ninth, from the ford. He was struck in the mouth for it, stood still, was fed anyway, and stands now before the hall's door with the door-warden's hands held out for his sword.",
   "quote": {
     "text": "I was never much good at it anyway.",
@@ -2632,6 +2632,24 @@
       "evidence": "\"It is,\" said Darrow. \"Tell him I'll teach him.\""
     },
     {
+      "fact": "He ran the night hunt down the frozen stream and loved it.",
+      "chapter": "09",
+      "scene": "5",
+      "evidence": "He heard himself laughing. He could not have stopped."
+    },
+    {
+      "fact": "He stood the boar's charge on a planted spear and held, the knee taking the weight.",
+      "chapter": "09",
+      "scene": "5",
+      "evidence": "the leg took the weight and kept it, and the ice under his boot held too"
+    },
+    {
+      "fact": "He said haud from the belly, in front of the hold, and stopped the lad a step from the thin ice.",
+      "chapter": "09",
+      "scene": "5",
+      "evidence": "He said it from the belly, low and whole, as she had put his hand there and shown him."
+    },
+    {
       "fact": "As a boy of eleven he had walked at a horse's head since before he could argue, the way a horse-breeder's son is raised in the Edgemoor hills.",
       "chapter": "tale01",
       "scene": "p1",
@@ -3354,6 +3372,10 @@
     {
       "chapter": "09",
       "scene": "4"
+    },
+    {
+      "chapter": "09",
+      "scene": "5"
     },
     {
       "chapter": "tale01",

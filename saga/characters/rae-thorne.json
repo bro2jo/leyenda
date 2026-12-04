@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "09",
-    "scene": "4",
+    "scene": "5",
     "place": "the-thornwild",
-    "anchor": "chronicle/09-red-to-the-wrist.html#scene-4"
+    "anchor": "chronicle/09-red-to-the-wrist.html#scene-5"
   },
-  "last_seen_doing": "Stood in the byre door with Ilse, talking in the clans' tongue, and laughed out loud; stopped when Darrow looked.",
-  "now": "In the byre door with Ilse.",
+  "last_seen_doing": "Held a torch on the bank beside Ilse; heard him say haud right, and lifted the torch to him once.",
+  "now": "On the bank above the bend with a torch.",
   "story_so_far": "She led the company up a frozen stream by her grandmother's way, and read in the tracks that it was the road the dark walks, and said so once. With seven words of the clans' tongue she spoke for all of them, and at first light spent the one thing she had carried all her life, Oddny of Haskel's name, without asking him, because she knew he would have walked back. In the holdfast's yard she stopped a woman's blow with an open palm and a word.",
   "quote": {
     "text": "There's a lamp for every road, they say down there. I carry for the one on this road.",
@@ -1211,6 +1211,12 @@
       "evidence": "When he looked at them, they stopped."
     },
     {
+      "fact": "She heard him say haud right in front of the hold, and lifted her torch to him.",
+      "chapter": "09",
+      "scene": "5",
+      "evidence": "She lifted the torch, once, a hand's breadth, and held it there."
+    },
+    {
       "fact": "As a girl she rode the box of her grandmother's cart on the Holloway, and was let hold the lines on the straight.",
       "chapter": "tale02",
       "scene": "p1",
@@ -1671,6 +1677,10 @@
     {
       "chapter": "09",
       "scene": "4"
+    },
+    {
+      "chapter": "09",
+      "scene": "5"
     },
     {
       "chapter": "tale02",

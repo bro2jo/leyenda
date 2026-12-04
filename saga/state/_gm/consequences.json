@@ -2697,13 +2697,14 @@
           "what": "He promised Rae he would say haud right, from the belly, when it matters, in front of the hold: the moment it matters, he says it so, and she hears it.",
           "fits": "present.rae",
           "priority": 2,
-          "status": "pending",
+          "status": "fired@ch09:s5",
           "offered": 3,
           "offered_at": [
             "ch09:between-2",
             "ch09:s2",
             "ch09:s4"
-          ]
+          ],
+          "evidence": "He said it from the belly, low and whole, as she had put his hand there and shown him."
         }
       ]
     },

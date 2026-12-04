@@ -386,3 +386,60 @@ Wren had come up beside him with her ledger under her arm.
 "Were they?"
 
 "Technically, no." Wren looked at the byre door, where the two women had already turned away. "They stopped when you looked. That's worse."
+
+### Scene 5 — The Night Hunt
+
+There was no moon. There were torches instead, a long line of them stuck in the snow of both banks down the frozen stream below the hold, so that the stream ran between two strings of fire into the dark of the forest and the ice shone between them like a road somebody had laid down for the night and meant to take up again by morning.
+
+The whole hold had come out for it. They stood along the banks in their furs with their breath going up into the torchlight, the old on the young's backs and the children on everybody's shoulders, and the dogs going mad with it on their leashes; and the company stood among them, because they were not yet anybody's. Hollis had been brought down on a sledge by two of his clan boys and sat on it at the top of the bank like a man at a joust. Maelis stood beside him and looked at the ice, and then at the knee, and then at the ice again, and said nothing at all, which was its own instruction. Wren was counting the torches under her breath. Rae stood a little apart with a torch of her own, and Ilse beside her.
+
+The rule of it, as far as Rae could put it into Vaelish, was simple. Up in the thicket at the head of the stream, the hold's young would drive the boar out onto the ice. Below, on the flat, the guests would run it down the stream with the hold's spears until it turned or was turned, and whoever was standing where it turned had better be standing well.
+
+The lad with the first beard had taken his place down at the bend below, where the stream went round a shoulder of rock and the ice ran out thin over open water, with a torch in one hand and a spear in the other and two of his brothers beside him. He lifted the spear to Darrow when he saw him, half salute and half dare.
+
+Somebody put a spear in Darrow's hands: ash, heavy in the head, with a crossbar behind the blade to stop a boar running up the shaft. He held it high, in the thumb and two fingers, the other two along it.
+
+Up in the thicket a horn blew, and the dogs went silent all at once along both banks, and then the boar came out onto the ice.
+
+It came out like a cart that had lost its oxen, black and enormous in the torchlight, more shoulder than anything a pig had a right to, with the snow going up off it in a spray and its tusks yellow and its small eyes red with the fire. It hit the ice and slid and found its feet and ran, straight down the stream between the torches, and the hold roared, and Darrow ran after it.
+
+He could do this. He had been told he could do this, on the flat, straight, not fast, and the stream was the flattest, straightest thing in the Thornwild, and he did not need fast: the boar did the fast, and he did the long. His legs found it before he did. A stride and the next, the knee taking each one and handing it on, the cold going into his chest in great dry gulps, the torches going by on both sides, one and one and one, like the lamps on the river line in a dream where they meant only joy. He heard himself laughing. He could not have stopped. Behind him two of the hold's men were running too, and one of them was laughing as well, at the Vaelmark, at the boar, at the dark of the moon, and the banks were shouting a name he did not know, which might have been the boar's.
+
+At the bend the lad with the first beard was waiting with his torch.
+
+He swung it in the boar's face as it came, and his brothers swung theirs, and the boar shied from the fire as every beast does, and turned on the ice, the whole black weight of it coming round, and came back up the stream at the first thing it saw.
+
+Darrow stopped running. He did not turn; he slowed over three strides, four, as he had been taught, and stood. He set the butt of the spear in the snow on the ice behind his right foot, and put the head down at the height of a boar's chest, and his weight behind it, and stood still.
+
+`[MIGHT · DC 14]` d20 **17** +1 might +4 proficiency +3 Stillwater Stance III = **25** — *Success*
+
+It came onto the point.
+
+He felt it in his teeth before he heard it: the whole weight of the beast running up the shaft into his hands and his shoulders and his planted foot, and the ash bowing, and the crossbar taking it a hand's breadth from his fists. The boar screamed. It was a sound he would hear for days, high and furious and astonished, and the breath came out of it hot over his hands, and its tusk went past his hip close enough to tear the coat. He held. He did not know he could hold like that, with this knee, until he was doing it; the leg took the weight and kept it, and the ice under his boot held too.
+
+Then the lad came in from the side and put his own spear into the boar behind the shoulder, hard, both hands, and the beast went over on the ice between them with two shafts in it and its legs going. The blood came out black in the torchlight and steamed on the ice and spread. The smell of it was hot iron and something rank under it.
+
+It got up once more. It was dying and did not know it, and it lunged away from them both toward the bend, toward the open water black under its lip of ice, with the lad's spear dragging, and the lad went after it with his knife out and his blood up, three strides, four, out onto the grey ice at the edge where it was thin.
+
+"*Haud*."
+
+He said it from the belly, low and whole, as she had put his hand there and shown him. It went out across the ice in the torchlight before he had decided to say it, and it reached the lad before his hands could have.
+
+The lad stopped.
+
+He stopped dead, a step from the edge, with his knife in his hand and the boar in front of him, and in the quiet after the word the ice in front of his boots made a long soft cracking sound, like a sheet tearing, and a dark line ran across it where his next stride would have been.
+
+The boar lay down in the snow at the lip of the open water and died.
+
+Up on the bank the hold was silent, and then it was not, all of it at once. Darrow stood with his hands on a spear that had gone slack, his breath going out of him in clouds, the knee hot and holding and pleased with itself, and looked for her.
+
+Rae was at the top of the bank with her torch. She had heard it. He could see that from here. She lifted the torch, once, a hand's breadth, and held it there.
+
+Then the hold was down on the ice around them, and the lad was back from the edge with his knife put away, staring at Darrow, and somebody had the boar by the hind legs. Ilse came down through the crowd to the two spears and the dead beast between them, and looked at the shafts, his and the lad's, both in it, both bloody to the hand, and then at the two of them.
+
+"Whose?" she said, in rough Vaelish, so that he would understand it. And then, in her own tongue, for the hold, the same word; and the whole stream went quiet to hear him answer.
+
+**What does Darrow do?**
+1. **Give the kill to the lad who turned it.**
+2. **Take it: the hold needs to see the Vaelmark bleed for them.**
+3. **Give it to Ilse.**
