@@ -2,7 +2,6 @@
 
 One or two italic sentences close each log reply (rules: `.claude/skills/log/reply.md`, "The glimpse"). Texture only: no plot, no plants, no names the page has not spoken, nothing a later scene must honour. Newest last, one line each, `- YYYY-MM-DD · kind · text`; keep the last 20. The site never reads this file.
 
-- 2026-11-30 · house · Maelis has begun learning the hold's dogs by name and is up to eleven, though she suspects two of them are the same dog arriving by different doors.
 - 2026-11-30 · overheard · Overheard at the hearth: an old man telling a younger one that the cold this winter is nothing, nothing at all, and then moving closer to the fire to say it again.
 - 2026-11-30 · weather · The wind drops toward evening and the cold settles in its place, the kind that makes the snow squeak underfoot, and the lamps come on along the doors one after another down the yard.
 - 2026-11-30 · body · Late, warm through, he notices he has stopped counting the steps from the guest's bench to the fire. The leg goes there the way it goes anywhere now, without being asked twice.
@@ -22,3 +21,4 @@ One or two italic sentences close each log reply (rules: `.claude/skills/log/rep
 - 2026-12-03 · saying · Rae teaches Wren the carters' rule for naming a man, Call him what he does twice, and Wren tries it on Hollis and has eleven names for him before Rae makes her stop.
 - 2026-12-03 · overheard · From the kitchen end, a woman's laugh so sudden and so loud that half the hall turns to look, and she, unrepentant, does it again.
 - 2026-12-03 · weather · Frost held in the yard past noon. The well-rope came up stiff as a stick, and the boy sent for water stood blowing on his knuckles before he would touch it again.
+- 2026-12-03 · house · A shutter on the north side worked loose and banged half the night, until someone got up in the dark and wedged it shut with a boot. The boot is still there. Nobody will say whose it is.
