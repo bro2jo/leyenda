@@ -964,3 +964,47 @@ Reading:
 - Not asked or not relayed: the trainer's exercises · the glute and quad tests.
 
 What it changes: the clinic's decel run is the day's run, so no home walk-jog today; the walk-jog holds at session 1. **Saturday's single-leg pogos run assisted** (a hand on the rack). The walk-jog's step rule and the decel and drop-down doses are the master plan's. No measurements.
+
+---
+
+## 2026-12-03 (POD 101) — Visit 20 — PT (the note names no one; Nick on the calendar)
+
+Pasted by him on Fri 12/4.
+
+### Progress note
+
+```text
+Dynamometer Strength
+Right Quadriceps Strength (lbs): 90
+Left Quadriceps Strength (lbs): 75
+Quad Strength Limb Symmetry Index (%): 83.33
+Right Hamstring Strength (lbs): 84
+Left Hamstring Strength (lbs): 86
+Hamstring Strength Limb Symmetry Index(%): 102.38
+
+Therapeutic Exercise: 
+1: EFX (10/12) x6' for strengthening and endurance training.
+2: Quad and HS dynamometry completed.
+3: CLP (5) 7 plates done individually alt sets 3x10
+4: CLP (5) CP 7 plates x12, 9 plates 2x12
+7: 12" drop decel w/ mirror 2x10
+8: 12" drop jumps w/ mirror 2x5
+9: Resisted GJC 3 cone weave: x3 laps fwd, bwd and lat each way.
+```
+
+### Patient's account of the same visit
+
+None relayed yet.
+
+Reading:
+- **Quad: R 90, L 75 lb, LSI 83.3%** (the formal retest). Since 10/17 (R 77.2, L 69.8, 90.4%): the left +5.2 lb (+7%), the right +12.8 lb (+17%). The right is now 7.5% above its own pre-op 83.7, so the symmetry no longer flatters it: the left stands at 89.6% of the right's pre-op number and +27% on its own pre-op 58.9. **Under the Phase 5 exit's ~≥85% on the latest number.** The device and knee angle are not in the note (10/17: a torque monitor), and there is no body-weight-normalized number.
+- **Hamstring: R 84, L 86 lb, LSI 102.4%.** Both about 30% above 11/10 (65/65 on the dynamometer); the left at 109% of the right's pre-op 79. A jump that size in three weeks may be partly the set-up; the note does not say.
+- **New at the clinic:** the elliptical (EFX, settings 10/12, 6 min) · the single-leg leg press, 7 plates, 3 × 10 each leg, alternating sets (CLP seat 5) · a calf press on the leg press, 7 plates × 12, then 9 plates 2 × 12 (one leg or two not stated) · **a resisted 3-cone weave on the cord, 3 laps forward, backward and lateral each way: the day's run** (State §6), so the home walk-jog holds at session 1.
+- **Held:** 12" drop decels 2 × 10 and 12" drop jumps 2 × 5, with the mirror (as 11/30).
+- The note's numbering skips items 5 and 6.
+- About 30 landings plus the weave: **Friday's morning judges it.**
+- Abbreviations: EFX the clinic's elliptical; CLP the leg press (seat 5); CP calf press; HS hamstring; GJC the cord system.
+
+What it answers from the list (State §5): **the formal quad retest** (done: 83.3%; no device, angle or normalized number in the note). Not in the note: the home knee session's shape · the pivot foot · the knee extension's one-plate cap · what a normal landing looks like · the glute test · hopping in the pool · the trainer's exercises · front-of-knee pain after impact days.
+
+What it changes: the Phase 5 exit's quad criterion is open again (83.3% vs ~≥85%); the hamstring stands. The clinic's weave was the day's run. No change to the program in the note.

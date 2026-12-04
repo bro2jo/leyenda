@@ -2,7 +2,6 @@
 
 One or two italic sentences close each log reply (rules: `.claude/skills/log/reply.md`, "The glimpse"). Texture only: no plot, no plants, no names the page has not spoken, nothing a later scene must honour. Newest last, one line each, `- YYYY-MM-DD · kind · text`; keep the last 20. The site never reads this file.
 
-- 2026-11-30 · weather · The wind drops toward evening and the cold settles in its place, the kind that makes the snow squeak underfoot, and the lamps come on along the doors one after another down the yard.
 - 2026-11-30 · body · Late, warm through, he notices he has stopped counting the steps from the guest's bench to the fire. The leg goes there the way it goes anywhere now, without being asked twice.
 - 2026-11-30 · saying · "Road's the road," says Rae, when Wren asks her how long a guest stays a guest, and goes back to greasing her own cart's axle as though that settled it.
 - 2026-11-30 · verse · When the curtain at the door end is tied down for the night, Maelis says the Menders' dusk verse under her breath, out of old habit: Day's done and the door's shut, the blade stays below.
@@ -22,3 +21,4 @@ One or two italic sentences close each log reply (rules: `.claude/skills/log/rep
 - 2026-12-03 · weather · Frost held in the yard past noon. The well-rope came up stiff as a stick, and the boy sent for water stood blowing on his knuckles before he would touch it again.
 - 2026-12-03 · house · A shutter on the north side worked loose and banged half the night, until someone got up in the dark and wedged it shut with a boot. The boot is still there. Nobody will say whose it is.
 - 2026-12-03 · ledger · In the hold's tally for the week, in a cramped hand: two candles short. One ladle mended. A ewe's lamb come early, and living.
+- 2026-12-04 · overheard · From the kitchen, a long argument over whether snow tastes different on the river side of the hold, settled at last by nobody, and with soup.

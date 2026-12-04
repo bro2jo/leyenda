@@ -21,7 +21,7 @@
 - **PT:** Cleveland Clinic Rehabilitation & Sports Therapy.
   - Nick Immel PT oversees (treated 10/8; ran the quad test 10/17, his account). Cody Rardon PTA treats (10/15). Who treated 10/1: not recorded.
   - Twice a week since 11/16, from his appointment list: Cody (PTA) on most visits, Nick (PT) on some.
-  - **Last visit: Wed 11/25, PT 18 (PTA).** Next: **Cody Mon 11/30**, **Nick Thu 12/3**; nothing booked after (§6, the calendar).
+  - **Last visit: Thu 12/3, PT 20** (the quad and hamstring retest). Next: not on his list yet (§6, the calendar).
   - **Nick (10/9): progression is up to the master plan; his approval isn't needed; don't push through pain. Nick (10/28): the plan's criteria and minimum times decide, impact included; the drop vertical jump is cleared once its criteria are met.**
 - **Trainer:** programs the upper and whole-body sessions and the low days from 11/17 (his instructions: `real/visits/`, patient-reported). Add-on work only; what touches the left knee stays with the plan and the clinic (§5).
 - **Strength references:**
@@ -29,6 +29,7 @@
   - Left pre-op: quad 58.9 lb (LSI 70.4%), hamstring 55.8 lb (LSI 70.6%), extension −1°, flexion 144°.
   - **PT 11 (10/17), isometric quad peak on a torque monitor:** R 77.2 lb, L 69.8 lb (best of two rounds), **LSI 90.4%**; vs the right's pre-op 83.7 lb, 83.4%. The right is 7.8% below its own pre-op number.
   - **PT 13 (11/10), hamstring on the dynamometer:** R 65 lb, L 65 lb, **LSI 100%**; vs the right's pre-op 79 lb, 82%. The right is 18% below its own pre-op number (the left +16% on its 55.8). Flexion L 149°.
+  - **PT 20 (12/3), dynamometer:** quad R 90, L 75 lb, **LSI 83.3%** (the right now 7.5% above its own pre-op; the left 89.6% of the right's pre-op and +27% on its own) · hamstring R 84, L 86 lb, **LSI 102.4%** (both about 30% above 11/10). Device and knee angle not in the note.
 - **Body mass:** **starting weight 154.0 lb, Mon 9/28, 8:30 am fasted** (the nutrition guide's start; pre-injury 164, goal lean ~170; the guide's steps 154 → 160 → 164 → ~170). Weigh-ins are morning readings; the weekly average is the trend (each checkpoint; `recap`). Nutrition targets: `real/config.json → nutrition_targets` (3,000 kcal, 150–160 g protein; the Add-On's 1.6–2.0 g/kg is 115–145 g).
 - **Diet:** gluten-free (his word, Mon 11/23); now and then gluten by accident. How a food log handles both: the log skill, step 3.
 - **Calendar:**
@@ -55,10 +56,10 @@
 
 | Criterion | Status | Evidence / next step |
 |---|---|---|
-| Running progression well tolerated | **In progress** | Four clinic runs (11/19, 11/23, 11/25, 11/30's decel run on the cord), each next morning 0 so far; the home walk-jog held at session 1 while the clinic runs him; the step rule is the master plan's (Cody 11/30); ten sessions, then continuous easy running (§6, Running) |
+| Running progression well tolerated | **In progress** | Five clinic runs (11/19, 11/23, 11/25, 11/30's decel run, 12/3's cone weave on the cord), each next morning 0 so far; the home walk-jog held at session 1 while the clinic runs him; the step rule is the master plan's (Cody 11/30); ten sessions, then continuous easy running (§6, Running) |
 | No pain or effusion after running | **Clean so far (3 of 3; 11/30's judged Tue 12/1)** | Each run is judged by the next morning |
 | Full ROM maintained | **Holding** | Extension matches the right, flexion 149° (11/10); the Sunday check watches it |
-| Quad LSI ~≥85% | **Met on the last number: 90.4% (10/17)** | The formal retest's date is open (§5); ask for a body-weight-normalized number too (the right is 7.8% under its own pre-op) |
+| Quad LSI ~≥85% | **Not met on the latest number: 83.3% (12/3, PT 20)** | L 75 / R 90 lb. The left gained (+5.2 lb since 10/17), the right more (+12.8, now above its pre-op), so 10/17's 90.4% was flattered; the left is 89.6% of the right's pre-op number. Still to ask: the device and angle, a body-weight-normalized number, and what the clinic wants from the home sessions for the quad (§5) |
 | Basic hop and landing work tolerated | **In progress: tolerated at the clinic** | The clinic now runs it twice a week (PT 17–18: 12" box jumps 2 × 10, 12" single-leg decel drops, a 6" single-leg drop on the left, Bulgarian split-squat jumps 2 × 10, big pogos), every next morning 0; the home impact block (§6, Impact) has not started (Session B not run since 10/30) |
 | Good single-leg control | **Watched; improving with feedback** | PT 18 (11/25): squat and jump symmetry improved with cues on the force plates (no numbers); the Sunday squat test (10 of 10 on 11/8; the left's ascent not yet smooth); the hip drop on the step-down; PT 19 (11/30): the hip shifted onto the right on the landings, evened out through the sets with a mirror |
 
@@ -121,13 +122,13 @@
 
 ### For the next visits
 
-**Thu 12/3, Nick (PT):**
+**Next visit (Nick, or Cody):** asked of Nick on 12/3 unless his account answers; not in PT 20's note.
 - **The home knee session (added 11/29):** Session B has not run on a Saturday since 10/30 (four times), while the clinic runs the impact work twice a week (12" box jumps, single-leg decel drops, split-squat jumps). Does the home session still need its full impact block, or should it be the strength parts (the RDL, the hip thrust, the calf, the curl, the isometrics) on a day that holds?
 - **Throwing:** does the pivot foot matter (right-handed: the conventional pivot is the left, the surgical knee; on 11/18 he planted the right and stepped with the left), and are step-out throws OK yet?
 - **The left knee extension's one-plate cap:** tied to the graft's window through ~11/16; does it lift now, or stay until he says?
 - **Front-of-knee (graft-site) pain after impact days:** record it separately in the morning check? What next-day response means hold, and what means a rung back.
 - **What a normal landing looks like** before the walk-jog moves past session 1 (PT 16: stiff on the left; Cody 11/30: keep working on it), and how he judges it when he runs at home.
-- **The glute test and the formal quad retest: when.** For the quad: the same device and knee angle as 10/17 (the written note from 10/17 is not on record), and a body-weight-normalized number (Nm/kg) beside the symmetry, since the right is 7.8% under its own pre-op number and flatters the LSI. A hop test's date (Knot V).
+- **The quad (retested 12/3: LSI 83.3%, L 75 / R 90 lb):** the device and knee angle, a body-weight-normalized number, and what the clinic wants from the home sessions for the left's quad before the next test. **The glute test: when.** A hop test's date (Knot V).
 - **The trainer's exercises:** which kinds should come to the clinic first as his program grows (crawling, lunging, jumping, rotation on a planted foot).
 - **Hopping in the pool (added 11/30):** at his first pool visit he ran single-leg pogo hops in water about belly-button deep, about 20 each foot in three directions (vertical, lateral, backward), and skips forward, backward and sideways. Does the water count as the assistance single-leg pogos need, and may lateral and backward hops run there? The swim plan counts any landing on the pool floor as impact, outside "in water".
 
@@ -448,7 +449,7 @@ Swelling **graded** and not up vs the previous morning · nothing reported off (
 ## 9. Patterns and concerns
 
 1. **Joint tolerance stays high.** Every graded morning of the weeks of 11/15 and 11/22 was 0, through the clinic's impact stepping up twice a week (box jumps, single-leg drops, split-squat jumps) and three clinic runs. The last trace: Mon 11/9, the morning after Session A. No flare since 9/11–12.
-2. **Strength:** quad LSI 90.4% (10/17; 83.4% vs the pre-op right); hamstring LSI 100% (11/10). **The right is below its own pre-op numbers** (quad −7.8%, hamstring −18%), which flatters the symmetry: the right's mirrored work keeps progressing (healthy-leg criteria), and the retest asks for a body-weight-normalized number.
+2. **Strength:** quad LSI **83.3%** (12/3: L 75, R 90), down from 90.4% on 10/17 because the right came back past its pre-op number (+17% since 10/17) while the left gained 7%; hamstring LSI 102.4% (12/3). The quad is the gap now, and the test most tied to reinjury: the right's mirrored work keeps progressing on its own terms, and the left's quad work is where the Phase 5 exit waits.
 3. **Extension is done:** it matched the right at the clinic (11/10); the heel prop, the photo, the SLR lag and the heel slide retired 11/16, each back if a morning shows its problem.
 4. **The home days are the ones lost; the clinic days hold.** Every planned visit of the last three weeks ran, while Session B has not run since 10/30 (four Saturdays), no upper has run since 11/9, throwing ran 1 of 7 since 11/8, and conditioning 1 of 4 last week. Session length is part of it: a clinic day in full is about 3 h (§7). The tools are the upper's tiers (§7) and the knee sessions' minimums (§6); the home session's shape is Nick's question on 12/3 (§5).
 5. **More when it feels good.** Loads go past the plan when a set feels easy: the 10/21 recalibration; impact past the dose 10/30; the back squat's first day at 45/65/75 past the empty bar (11/8); the incline at 95 for 90 (11/9). The knee tolerated all of it; the one-variable rule and the next-morning verdict carry the progression.
@@ -467,7 +468,7 @@ Swelling **graded** and not up vs the previous morning · nothing reported off (
 
 - [x] **Phase 4 complete; Knot IV tied Mon 11/16** (the surgeon and the PT cleared the running gate)
 - [x] **Mon 11/30, Cody (PT 19):** the decel run on the cord was the day's run · the step rule and the home impact doses are the master plan's; single-leg pogos at home assisted; no force-plate numbers to be had · [ ] the first merged Upper A, timed
-- [ ] **Thu 12/3, Nick:** walk-jog session 1 at home after the clinic (unless the clinic runs him) · the home knee session's shape · the pivot foot · the knee extension's cap · what a normal landing looks like · the dates of the quad retest, the glute test and a hop test (§5) · Upper B
+- [x] **Thu 12/3, PT 20:** the quad and hamstring retest (quad LSI 83.3%, hamstring 102.4%) · the clinic's cone weave was the day's run · [ ] the rest of the list (§5): not in the note
 - [ ] **Sat 12/5:** Session B (the barbell RDL 105, the hip thrust, the seated calf; the box drop-down, the short decels; single-leg pogos assisted)
 - [ ] **Upper:** Block 1's weeks from 11/29 → the deload the week of 12/20 at the earliest → Block 2 once two of its weeks run 2 of 2
 - [ ] The walk-jog progression through session 10, then continuous easy running

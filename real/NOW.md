@@ -11,11 +11,13 @@ Program: `real/state/recovery_state.md`: `python3 engine/darrow.py doc state "we
 - **This week (the calendar's, 11/29):** **Sun:** rest · the full check + squat test · **the swim home routine starts** (3 this week) · **Mon 11/30 high:** PTA (Cody) → walk-jog session 1 if the clinic does not jog him → **Upper A** (B if 11/23's ran) · **the first pool visit** (his call: a high day, with a buddy and the lifeguard; the plan places the pool on low days, so Tuesday's morning judges PT 19 and the pool together) · **Tue low:** zone 2, 50 min (+ short throw) · **Wed low:** zone 2, 50 min (a pool day, if he names it) · **Thu 12/3 high:** PT (Nick) → **walk-jog session 1** if the clinic does not run him (Monday's run was the clinic's) → **Upper B** · **Fri low:** intervals 4 × 3 min (+ the long throw) · **Sat 12/5 high:** **Session B** if it did not run 11/28, else A; **single-leg pogos assisted**, a hand on the rack (Cody 11/30). The throws are his to cut.
 - **Upper (State §7):** **A ran Mon 11/30** (the must-do tier, 31 min: bench 115 × 7, 6, 6; pull-up 6, 5, 5), so Thu B; Block 1 repeats. **The deload counts only weeks with an upper session** (his call, 11/29): this week is week 1, so the next deload is the week of 12/20 at the earliest.
 - **Low days: the trainer's conditioning and the throwing** (never on a high day): zone 2 (50 min this week, building to 60) or his aerobic power intervals (4 × 3 min Fri, **paced to the high end of his Morpheus strap's green zone**, which moves with its recovery score). The bike intervals are retired in Phase 5: the running is the hard conditioning. **Throwing is Phase 5 now** (game-tempo pivots, max-intent long throws, one dial a week); the first session back (Wed 11/18) held the Phase 4 footwork.
-- **Running: cleared Mon 11/16** (PT 15; Knot IV). The master plan's ten walk-jog sessions (State §6, Running), on high days only, never on consecutive days; each moves on after a clean morning (no increased swelling, no meaningful pain increase, no loss of extension) **and normal-looking running**. The home walk-jog holds at session 1: the clinic ran him at all four visits (11/19, 11/23, 11/25, and 11/30's decel run on the cord), each the day's run; every next morning 0 so far (11/30's is judged Tuesday). It repeats until the left lands softly (PT 16; Cody 11/30: keep working on it). **The step rule is the master plan's** (Cody 11/30: as much as the plan says while the knee recovers well and shows no overuse pain).
+- **Running: cleared Mon 11/16** (PT 15; Knot IV). The master plan's ten walk-jog sessions (State §6, Running), on high days only, never on consecutive days; each moves on after a clean morning (no increased swelling, no meaningful pain increase, no loss of extension) **and normal-looking running**. The home walk-jog holds at session 1: the clinic ran him at all five visits (11/19, 11/23, 11/25, 11/30's decel run, 12/3's cone weave on the cord), each the day's run; every next morning 0 so far (12/3's is judged Friday). It repeats until the left lands softly (PT 16; Cody 11/30: keep working on it). **The step rule is the master plan's** (Cody 11/30: as much as the plan says while the knee recovers well and shows no overuse pain).
 - **Daily minimum (every day): the swelling grade and last night's sleep in minutes** (the morning check) + creatine. **Sleep targets: 480 min a night, 3,360 a week.** On the morning after (or of) a run or a home knee session, also say if pain is up or extension is short. **Sundays, the full check:** swelling grade · pain and where · extension vs the right · wellness 1–5 · anything new · the weigh-in · the single-leg squat test, filmed.
 - **Nutrition:** 3,000 kcal · 150–160 g protein · carbs ~350–400 g · fat ~85–100 g · creatine daily. **Last week averaged 3,495** (Thanksgiving week: Thu, and Saturday's leftovers at 4,865); protein 157. **Fixes:** land on 3,000, not over it; **the fish meal twice** (canned salmon or tuna counts); a fruit with breakfast and lunch (vit C, and carbs); plain starches over the buttered and creamed ones.
 
-## Last PT visit · **Mon 11/30, PT 19** (PTA) · before it **Wed 11/25, PT 18** · next: **Thu 12/3, Nick**
+## Last PT visit · **Thu 12/3, PT 20** (PT) · before it **Mon 11/30, PT 19** · next: not on his list yet
+
+**PT 20 (`pt_notes.md`, 2026-12-03): the retest.** **Quad R 90, L 75 lb, LSI 83.3%** (10/17: 90.4%): the left gained 5.2 lb, the right 12.8 and is now above its pre-op, so the old number was flattered; **the Phase 5 exit's quad criterion (~≥85%) is open again.** **Hamstring R 84, L 86 lb, LSI 102.4%.** New at the clinic: the elliptical 6 min, the single-leg leg press 7 plates 3 × 10 each, a calf press 7–9 plates × 12, **a resisted cone weave on the cord (forward, backward, lateral): the day's run** · held: the 12" drop decels and drop jumps with the mirror. Nothing else from the list in the note. **PT 20 outranks the State until the checkpoint folds it in.**
 
 **PT 19 (`pt_notes.md`, 2026-11-30):** **the decel run on the cord, 2 × 10, was the day's run** (no home walk-jog; it holds at session 1) · **new: 12" sprinter jumps, the left alone, 2 × 8** (driving off the left on a 12" box) · **a mirror as feedback** on the 12" drop decels 2 × 10 and the 12" drop jumps 2 × 5 · held: band walks, sprinter knee drives, Shuttle kickbacks, the bike at level 8 · no single-leg pogos, box jumps or single-leg decel drops today · about 46 landings and 20 decel runs: Tuesday's morning judges it. **His account:** 45 min, RPE 9; pain about 2 on the jumps, more discomfort than pain (Cody: an okay range); landings decent, but **the hip shifted onto the right**, evened out through the sets. **PT 19 outranks the State until the checkpoint folds it in.**
 
@@ -31,12 +33,12 @@ Program: `real/state/recovery_state.md`: `python3 engine/darrow.py doc state "we
 
 PT 13 (`pt_notes.md`, 2026-11-10): **hamstring 65 vs 65 lb, LSI 100%** · **flexion 149°** · **extension normal** · the quad not tested (90.4% from 10/17 stands) · **approved: the elliptical, and slow form work for running**. PT 14 (11/12): pain 0, gait normal, no measurements; three new clinic items (tidal-tank "around the world", continuous-tension lunge off a 4" box, single-leg calf press).
 
-**For Thursday 12/3, Nick (State §5):** the home knee session (Session B has not run on a Saturday since 10/30 while the clinic runs the impact twice a week) · whether the pivot foot matters for the throwing · the knee extension's one-plate cap · **what a normal landing looks like** before the walk-jog moves past session 1 (Cody: keep working on it) · the glute test and the formal quad retest: when · which of the trainer's exercises come to the clinic first · **hopping in the pool:** does water count as the assistance for single-leg pogos, and which directions (11/30, about belly-button deep: about 20 each foot vertical, lateral and backward, plus skips).
+**Still open for the clinic (State §5; not in PT 20's note, his account may answer):** the home knee session (Session B has not run on a Saturday since 10/30 while the clinic runs the impact twice a week) · whether the pivot foot matters for the throwing · the knee extension's one-plate cap · **what a normal landing looks like** before the walk-jog moves past session 1 (Cody: keep working on it) · the quad: the device and angle, a normalized number, and what the home sessions should do for it · the glute test: when · which of the trainer's exercises come to the clinic first · **hopping in the pool:** does water count as the assistance for single-leg pogos, and which directions (11/30, about belly-button deep: about 20 each foot vertical, lateral and backward, plus skips).
 
 ## Gate · Before Running **cleared Mon 11/16 by the surgeon and the PT; Knot IV tied** · next: Phase 5 exit (Knot V, the plan's "Before Higher Plyometrics/Agility")
 
 - **Phase 4 exit, as it stood at the clearance:** full extension ✓ · flexion ✓ (149°) · no or trace effusion ✓ · normal gait ✓ · quad LSI ✓ (90.4%, 10/17) · hamstring LSI ✓ (100%, 11/10) · 10 controlled single-leg squats ✓ · good landings ✓ (11/10) · single-leg pogos under the clinic's eye (assisted, 3 × 8 each leg, 11/16) · **rehab team agrees ✓ (11/16)**. The glute test was never run; the clearance stands without it (the PT outranks the State).
-- **Phase 5 exit (master plan):** running progression well tolerated · no pain or effusion after running · full ROM maintained · quad LSI ~≥85% (90.4% on 10/17; retest date open) · basic hop and landing work tolerated · good single-leg control.
+- **Phase 5 exit (master plan):** running progression well tolerated · no pain or effusion after running · full ROM maintained · quad LSI ~≥85% (**83.3% on 12/3: not met**; 90.4% on 10/17) · basic hop and landing work tolerated · good single-leg control.
 
 ## Flags and notes for the week
 
@@ -51,13 +53,13 @@ PT 13 (`pt_notes.md`, 2026-11-10): **hamstring 65 vs 65 lb, LSI 100%** · **flex
 
 - **The swim program (set up Fri 11/27; starts today, **Sun 11/29**):** the plan is `real/plan/swim_plan.md` (`doc swim`), the ladder `python3 engine/darrow.py swim`, the first session `swim next`. **The pool is cleared:** his PT said anything in water is okay (relayed 11/27, `pt_notes.md`; recorded in the engine). **The first visit: Mon 11/30** (his call, a high day, after PT 19; the plan places the pool on a low day or Sunday). Later visits: a low day or Sunday, his to name. **The home routine: three times a week**, listed under Still open in `today` like the morning check until the week has its three (`swim home`). Also open: which pool and its depths, the buddy, goggles and deck sandals, the first lesson (`doc swim 11`).
 
-- **Running:** cleared 11/16; the home walk-jog holds at session 1 while the clinic runs him (four visits; every morning 0 so far), and the PT's decels and drop-downs ride in Saturday's B (State §6). Answered 11/30 (Cody): the step rule and the home doses are the master plan's; single-leg pogos at home assisted. Open: what a normal landing looks like (Nick, 12/3).
+- **Running:** cleared 11/16; the home walk-jog holds at session 1 while the clinic runs him (five visits; every morning 0 so far), and the PT's decels and drop-downs ride in Saturday's B (State §6). Answered 11/30 (Cody): the step rule and the home doses are the master plan's; single-leg pogos at home assisted. Open: what a normal landing looks like (Nick, 12/3).
 - **The sport plan's month check (end of week 4):** seven ratings 1–5 and seven questions; answers go in a checkpoint's Sport section.
 - **For the sport plan:** how many discs you have (a solo long-throw test needs about 10), and your shoes for pivoting on grass and on the net's floor.
 - **Tape girths:** next set about four weeks after 11/9, by his guide (`doc tape`), the thigh and the calf on both legs.
 
 <!-- engine:start -->
-_Engine block, regenerated by `sync` · as of Thu 2026-12-03 · POD 101 · post-op week 15 · Phase 5_
+_Engine block, regenerated by `sync` · as of Fri 2026-12-04 · POD 102 · post-op week 15 · Phase 5_
 
 ### This week (Sun 11/29 – Sat 12/5)
 
@@ -67,7 +69,7 @@ _Engine block, regenerated by `sync` · as of Thu 2026-12-03 · POD 101 · post-
 | Mon 11/30 | upper, pt, swim | 3,137 | 159 | 167.2 | ✔ | 7h13 | ✔✔ | ✔ |  | ✔ | upperA |  |  | 20m |  |
 | Tue 12/1 | cond, sport | 2,948 | 161 | 165.2 | ✔ | 6h55 | ✔✔ | ✔ |  |  |  | 20m |  |  |  |
 | Wed 12/2 | cond | 2,619 | 177 |  | ✔ | 6h20 | ✔✔ | ✔ |  |  |  | 50m |  |  |  |
-| Thu 12/3 | cond, upper, pt | 2,280 | 163 | 167.4 | ✔ | 8h32 | ✔✔ | ✔ |  |  |  |  |  |  |  |
+| Thu 12/3 | upper, pt | 2,280 | 163 | 167.4 | ✔ | 8h32 | ✔✔ | ✔ |  | ✔ |  |  |  |  |  |
 | Fri 12/4 | cond, sport | | | | | | | | | | | | | | |
 | Sat 12/5 | knee | | | | | | | | | | | | | | |
 
@@ -75,10 +77,10 @@ _Engine block, regenerated by `sync` · as of Thu 2026-12-03 · POD 101 · post-
 **Weigh-ins:** 4/3 · avg 166.6 lb · last week 165.2 (4 readings) · +1.3 lb
 **Morning swelling grades:** Sun 0 · Mon 0 · Tue 0 · Wed 0 · Thu 0
 **Sleep:** 2,310 min of the week's 3,360 · avg 7h42 over 5 nights (target 8h00) · at target 2 · close 0
-**Sessions (through Thu):** upper 1/2 · pt 1/1 · swim 1/1 · cond 2/3 · sport 0/1 · floor full 5/5 · graded morning checks 5/5
+**Sessions (through Fri):** upper 1/2 · pt 2/2 · swim 1/1 · cond 2/3 · sport 0/2 · floor full 5/6 · graded morning checks 5/6
 **Swim:** milestones 0 of 20 · stage 1 (Underwater confidence) 0/4 · ready to work on: Submerge my head without pinching my nose; Exhale gently through my nose underwater; Feel comfortable with my ears underwater; Float on my back with assistance · this week: pool 1 (20 min) · home routine 2 of 3
 
-**Latest measured:** extension L +2° (10/8) · flexion L 149° (11/10) · quad LSI 90.4% (10/17) · hamstring LSI 100.0% (11/10) · SL leg press LSI 64.3% (10/8) · SL squat L 10 reps (11/8)
+**Latest measured:** extension L +2° (10/8) · flexion L 149° (11/10) · quad LSI 83.3% (12/3) · hamstring LSI 102.4% (12/3) · SL leg press LSI 64.3% (10/8) · SL squat L 10 reps (11/8)
 
 **Project:** Clean up the home gym · 2/3 done · next: 3. Organize and spot-clean for the overall look (by Sat Nov 28) · overdue since Sat 11/28
 <!-- engine:end -->

@@ -629,13 +629,14 @@
     {
       "date": "2026-12-03",
       "drop": [
-        "sport"
+        "sport",
+        "cond"
       ],
       "add": [
         "pt"
       ],
       "source": "the trainer's week, 11/19 (patient-reported): real/visits/2026-11-19_trainer_instruction.md; his plan of 11/19 (State §6); the visits from his appointment list, Wed 11/4",
-      "why": "High day: PT (Nick), the walk-jog (cond), the upper session next in the rotation"
+      "why": "High day: PT (Nick), the walk-jog (cond), the upper session next in the rotation. 12/3 (PT 20): the clinic's resisted cone weave on the cord was the day's run (State §6), so the home walk-jog comes off the day"
     },
     {
       "date": "2026-12-04",

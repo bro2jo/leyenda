@@ -1,10 +1,10 @@
 {
-  "asof": "2026-12-03",
+  "asof": "2026-12-04",
   "name": "Ser Darrow of Edgemoor",
   "level": 10,
   "rank": "Tempered",
   "level_reached": "2026-11-23",
-  "xp": 5385,
+  "xp": 5415,
   "xp_this_level": 4500,
   "xp_next_level": 5500,
   "proficiency": 4,
@@ -15,7 +15,7 @@
       "raw": 13,
       "cap": null,
       "mod": 1,
-      "temper": 70,
+      "temper": 71,
       "next_at": 75,
       "fell": 15,
       "banked": false
@@ -31,12 +31,12 @@
       "banked": false
     },
     "finesse": {
-      "score": 11,
-      "raw": 11,
+      "score": 12,
+      "raw": 12,
       "cap": 14,
-      "mod": 0,
-      "temper": 49,
-      "next_at": 50,
+      "mod": 1,
+      "temper": 50,
+      "next_at": 72,
       "fell": 18,
       "banked": false
     },
@@ -52,9 +52,9 @@
     }
   },
   "ember": {
-    "value": 95,
-    "tier": "Blazing",
-    "effect": "+1 to every check"
+    "value": 92,
+    "tier": "Bright",
+    "effect": "+1 to Vigor checks"
   },
   "inspiration": 4,
   "inspiration_cap": 4,
@@ -244,7 +244,7 @@
       "tree": "Footing",
       "rank": 2,
       "banked_rank": 0,
-      "practice": 8,
+      "practice": 9,
       "next_at": 15,
       "sealed_until_knot": null,
       "sealed_by_first": false,
@@ -282,7 +282,7 @@
       "tree": "Footing",
       "rank": 0,
       "banked_rank": 2,
-      "practice": 10,
+      "practice": 11,
       "next_at": 15,
       "sealed_until_knot": 5,
       "sealed_by_first": false,
@@ -339,7 +339,7 @@
       "tree": "Blade",
       "rank": 0,
       "banked_rank": 1,
-      "practice": 2,
+      "practice": 3,
       "next_at": 6,
       "sealed_until_knot": 6,
       "sealed_by_first": false,
@@ -591,8 +591,8 @@
   },
   "chapter_now": {
     "week_start": "2026-11-29",
-    "through": "2026-12-03",
-    "tier_so_far": "Triumph",
+    "through": "2026-12-04",
+    "tier_so_far": "Hard-won",
     "chapter": 9
   },
   "fell": {

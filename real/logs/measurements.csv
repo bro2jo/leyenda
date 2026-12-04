@@ -45,3 +45,7 @@ pre-op,clinic,ham_lb,R,79,lb,dynamometer,,the strength target
 2026-11-10,PT,flex_deg,L,149,deg,clinic (method not stated),2026-11-10_PT13,"Nick; extension the same visit: matches the right, normal (no number)"
 2026-11-10,PT,ham_lb,R,65,lb,dynamometer,2026-11-10_PT13,Nick; 79 pre-op (-18%)
 2026-11-10,PT,ham_lb,L,65,lb,dynamometer,2026-11-10_PT13,Nick; LSI 100%; 82% vs the right pre-op 79; pre-op left 55.8
+2026-12-03,PT,quad_lb,L,75,lb,dynamometer,2026-12-03_PT20,the clinic LSI 83.33%; device and knee angle not in the note
+2026-12-03,PT,quad_lb,R,90,lb,dynamometer,2026-12-03_PT20,above the right pre-op 83.7
+2026-12-03,PT,ham_lb,L,86,lb,dynamometer,2026-12-03_PT20,the clinic LSI 102.38%
+2026-12-03,PT,ham_lb,R,84,lb,dynamometer,2026-12-03_PT20,above the right pre-op 79
