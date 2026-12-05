@@ -38,5 +38,5 @@ ARTS · The Seated Blade II · Hammerfall I · Stillwater Stance III · The Long
 SEALED (practice banked) · Thunderstep (Knot V) · Anchor (Knot V) · The Turning Blade (Knot VI) · The Quiet Under (its first) · Swan's Feet (its first)
 ```
 
-**Chapter 9, so far (on what's logged):** Hard-won
+**Chapter 9, so far (on what's logged):** Triumph
 <!-- engine:end -->
