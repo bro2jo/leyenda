@@ -2,7 +2,6 @@
 
 One or two italic sentences close each log reply (rules: `.claude/skills/log/reply.md`, "The glimpse"). Texture only: no plot, no plants, no names the page has not spoken, nothing a later scene must honour. Newest last, one line each, `- YYYY-MM-DD · kind · text`; keep the last 20. The site never reads this file.
 
-- 2026-11-30 · saying · "Road's the road," says Rae, when Wren asks her how long a guest stays a guest, and goes back to greasing her own cart's axle as though that settled it.
 - 2026-11-30 · verse · When the curtain at the door end is tied down for the night, Maelis says the Menders' dusk verse under her breath, out of old habit: Day's done and the door's shut, the blade stays below.
 - 2026-11-30 · house · Ash has worked out which of the hold's children drops the most at supper, and sits beside that one at the fire with the air of a dog who has always belonged to them.
 - 2026-12-01 · weather · Before light the cold is the dry, cracking kind: the logs in the hall's long fire pop like knuckles, and somebody's dog answers every one of them.
@@ -22,3 +21,4 @@ One or two italic sentences close each log reply (rules: `.claude/skills/log/rep
 - 2026-12-03 · ledger · In the hold's tally for the week, in a cramped hand: two candles short. One ladle mended. A ewe's lamb come early, and living.
 - 2026-12-04 · overheard · From the kitchen, a long argument over whether snow tastes different on the river side of the hold, settled at last by nobody, and with soup.
 - 2026-12-04 · body · His hands have learned the cold of this place. They go stiff at the first frost and loosen by the third bucket drawn, and he has stopped minding which kind of morning it is.
+- 2026-12-04 · overheard · Two women at the wash-trough, neither looking up. "He said he'd mend it by the thaw." "Which thaw?" "That's what I asked him."
