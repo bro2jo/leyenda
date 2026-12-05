@@ -2,7 +2,6 @@
 
 One or two italic sentences close each log reply (rules: `.claude/skills/log/reply.md`, "The glimpse"). Texture only: no plot, no plants, no names the page has not spoken, nothing a later scene must honour. Newest last, one line each, `- YYYY-MM-DD · kind · text`; keep the last 20. The site never reads this file.
 
-- 2026-12-02 · house · Hollis has declared the hall's fire the first honest one he has sat at since the mountain, and to prove it has his one boot off, and is being asked, politely, by three separate people, to put it back on.
 - 2026-12-02 · weather · A clear, hard night: the stars over the yard so thick the lamps look shy of them, and every breath at the door hangs long enough to read.
 - 2026-12-02 · overheard · Overheard from the yard: a man explaining to an ox, at length and very reasonably, why it cannot come into the hall, and the ox, by the sound of it, not persuaded.
 - 2026-12-02 · body · Out in the yard he is warm enough to forget his coat hangs open, until a grandmother on her way past does it up for him and tells him off for it in two languages.
@@ -22,3 +21,4 @@ One or two italic sentences close each log reply (rules: `.claude/skills/log/rep
 - 2026-12-05 · body · He wakes warm for once, the cold already gone out of his hands before he has reached for the fire, and lies a moment longer just to have it.
 - 2026-12-05 · weather · A false thaw: all morning the eaves dripped, and by afternoon every icicle had frozen back where it hung, only a little longer than before.
 - 2026-12-05 · saying · Someone says the frost will hold another week. A carter by the fire only grunts, "Kneel to that," which in the Lowmarch is yes, and the driest yes there is.
+- 2026-12-05 · house · The dogs have claimed the strip of floor where the chimney runs warm behind the wall. Everyone in the long room has to step over them, and the dogs know it.
