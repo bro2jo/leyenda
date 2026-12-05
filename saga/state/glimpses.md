@@ -2,7 +2,6 @@
 
 One or two italic sentences close each log reply (rules: `.claude/skills/log/reply.md`, "The glimpse"). Texture only: no plot, no plants, no names the page has not spoken, nothing a later scene must honour. Newest last, one line each, `- YYYY-MM-DD · kind · text`; keep the last 20. The site never reads this file.
 
-- 2026-12-01 · ledger · Wren's tally of the hold's snow shovels: 6. Of people who will lend her one: none. Of people who have lent Hollis one, unasked, and then done the shovelling for him: four.
 - 2026-12-01 · body · Midmorning, and his hands are warm without the fire for once. He notices it the way you notice a noise that has stopped, and flexes them twice to be sure.
 - 2026-12-02 · house · Hollis has declared the hall's fire the first honest one he has sat at since the mountain, and to prove it has his one boot off, and is being asked, politely, by three separate people, to put it back on.
 - 2026-12-02 · weather · A clear, hard night: the stars over the yard so thick the lamps look shy of them, and every breath at the door hangs long enough to read.
@@ -22,3 +21,4 @@ One or two italic sentences close each log reply (rules: `.claude/skills/log/rep
 - 2026-12-04 · house · The bread-oven door has a crack someone stopped with clay. Every baking it opens a hair wider, and every baking someone stops it again, and no one has ever been seen doing it.
 - 2026-12-05 · ledger · Against the week's end, in the steward's book: one barrel of salt herring opened early, for cause. The cause is not written down.
 - 2026-12-05 · body · He wakes warm for once, the cold already gone out of his hands before he has reached for the fire, and lies a moment longer just to have it.
+- 2026-12-05 · weather · A false thaw: all morning the eaves dripped, and by afternoon every icicle had frozen back where it hung, only a little longer than before.
