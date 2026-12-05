@@ -33,11 +33,11 @@
       }
     },
     "hearth_banner": {
-      "value": -6,
+      "value": -7,
       "left": "Hearth",
       "right": "Banner",
       "moved": {
-        "left": 9,
+        "left": 10,
         "right": 3
       },
       "rungs": {
@@ -292,6 +292,12 @@
       "why": "c09.3",
       "date": "2026-12-03",
       "axis": "mercy_flint",
+      "delta": -1
+    },
+    {
+      "why": "c09.4",
+      "date": "2026-12-05",
+      "axis": "hearth_banner",
       "delta": -1
     }
   ],

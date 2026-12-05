@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "09",
-    "scene": "5",
+    "scene": "6",
     "place": "the-thornwild",
-    "anchor": "chronicle/09-red-to-the-wrist.html#scene-5"
+    "anchor": "chronicle/09-red-to-the-wrist.html#scene-6"
   },
-  "last_seen_doing": "Ran the boar down the frozen stream by torchlight, laughing; stood its charge on a planted spear and held; stopped the lad at the edge of the thin ice with haud, said right.",
-  "now": "On the ice at the bend by the dead boar, with the hold waiting to hear whose kill it is.",
+  "last_seen_doing": "Gave the boar to the lad, pulled his own spear and left the lad's in; was made household at the hearth; took the lad's tusk and his ask; heard Ilse's price; heard the company argue it; went after Rae to the byre and stayed.",
+  "now": "Household of the hold now, sleeping at the hearth end, with the boar's tusk on a thong at his chest. Ilse will tell him why she pulled him out at the fire the night after tomorrow, if he tells first what he saw from the west bank. Late, in the byre with Rae.",
   "story_so_far": "Over the Wend and into a forest with no bells, he let Rae choose the road and then found it was the dark's own. He ran for the first time in earnest, found himself ahead of everyone, and dropped back to run last beside Hollis. Turned back by the clans' watch and carried instead by Rae's grandmother's name, he gave the holdfast his own at its gate: captain of the Ninth, from the ford. He was struck in the mouth for it, stood still, was fed anyway, and stands now before the hall's door with the door-warden's hands held out for his sword.",
   "quote": {
     "text": "I was never much good at it anyway.",
@@ -2650,6 +2650,30 @@
       "evidence": "He said it from the belly, low and whole, as she had put his hand there and shown him."
     },
     {
+      "fact": "He gave the kill to the lad: pulled his own spear out of the boar and left the lad's in it.",
+      "chapter": "09",
+      "scene": "6",
+      "evidence": "He stood it upright in the snow beside the beast, butt down, and left the lad's where it was"
+    },
+    {
+      "fact": "The old woman made him brann, household, and the company came up the hall to the hearth with him.",
+      "chapter": "09",
+      "scene": "6",
+      "evidence": "This time she said only the one word, *brann*, with her hand flat on the warm stone of the hearth"
+    },
+    {
+      "fact": "He wears the boar's tusk the lad gave him with the open hand, and owes him lessons in fighting seated.",
+      "chapter": "09",
+      "scene": "6",
+      "evidence": "It was one of the boar's tusks, cut out clean and scraped, yellow as old bone and as long as Darrow's hand"
+    },
+    {
+      "fact": "Ilse's price for telling him why she pulled him out is what he saw from the west bank before he crossed, told first, at the fire.",
+      "chapter": "09",
+      "scene": "6",
+      "evidence": "What you saw from the west bank before you crossed."
+    },
+    {
       "fact": "As a boy of eleven he had walked at a horse's head since before he could argue, the way a horse-breeder's son is raised in the Edgemoor hills.",
       "chapter": "tale01",
       "scene": "p1",
@@ -3376,6 +3400,10 @@
     {
       "chapter": "09",
       "scene": "5"
+    },
+    {
+      "chapter": "09",
+      "scene": "6"
     },
     {
       "chapter": "tale01",

@@ -1,10 +1,10 @@
 {
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "name": "Ser Darrow of Edgemoor",
   "level": 10,
   "rank": "Tempered",
   "level_reached": "2026-11-23",
-  "xp": 5480,
+  "xp": 5485,
   "xp_this_level": 4500,
   "xp_next_level": 5500,
   "proficiency": 4,
@@ -52,7 +52,7 @@
     }
   },
   "ember": {
-    "value": 92,
+    "value": 93,
     "tier": "Bright",
     "effect": "+1 to Vigor checks"
   },
@@ -591,8 +591,8 @@
   },
   "chapter_now": {
     "week_start": "2026-11-29",
-    "through": "2026-12-04",
-    "tier_so_far": "Triumph",
+    "through": "2026-12-05",
+    "tier_so_far": "Hard-won",
     "chapter": 9
   },
   "fell": {

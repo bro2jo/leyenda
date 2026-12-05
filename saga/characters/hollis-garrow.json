@@ -34,12 +34,12 @@
   },
   "last_seen": {
     "chapter": "09",
-    "scene": "5",
+    "scene": "6",
     "place": "the-thornwild",
-    "anchor": "chronicle/09-red-to-the-wrist.html#scene-5"
+    "anchor": "chronicle/09-red-to-the-wrist.html#scene-6"
   },
-  "last_seen_doing": "Watched the hunt from a sledge at the top of the bank.",
-  "now": "On a sledge at the top of the bank.",
+  "last_seen_doing": "Asked on the bank why he hadn't taken the kill; said nothing at all when the company argued what to give Ilse.",
+  "now": "At the hearth with a piece of birch he has stopped shaping.",
   "story_so_far": "He rode the tailboard as luggage with opinions, held a lamp behind the cart while something followed them up the stream, and shouted at the Captain to run on. On the holdfast's wall the clans sang a slow song about the ford to the tune the Sixth marched into the water singing, and he sang one line of it and grieved Orrin in another. He would not see the Captain walk unarmed into a hall that sings it.",
   "quote": {
     "text": "I'm right about most things. Nobody pays me for it.",
@@ -1036,6 +1036,12 @@
       "chapter": "09",
       "scene": "2",
       "evidence": "He had heard all of the ford at the fire, the night of the seal"
+    },
+    {
+      "fact": "He said nothing when the company argued what Darrow should give Ilse.",
+      "chapter": "09",
+      "scene": "6",
+      "evidence": "Hollis went on saying nothing, steadily, for as long as Darrow looked at him."
     }
   ],
   "relationships": [
@@ -1548,6 +1554,10 @@
     {
       "chapter": "09",
       "scene": "5"
+    },
+    {
+      "chapter": "09",
+      "scene": "6"
     }
   ]
 }

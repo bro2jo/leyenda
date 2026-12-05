@@ -25,12 +25,12 @@
   },
   "last_seen": {
     "chapter": "09",
-    "scene": "5",
+    "scene": "6",
     "place": "the-thornwild",
-    "anchor": "chronicle/09-red-to-the-wrist.html#scene-5"
+    "anchor": "chronicle/09-red-to-the-wrist.html#scene-6"
   },
-  "last_seen_doing": "Came down to the kill and asked whose it was, for him and then for the hold.",
-  "now": "On the ice by the dead boar, waiting on his answer.",
+  "last_seen_doing": "Dressed the boar in the smoke-shed and named her price: she will tell him why at the fire after tomorrow, for his telling of what he saw from the west bank; late, said something to Rae across the fire.",
+  "now": "At the hearth with the old woman. She will tell him at the fire the night after tomorrow, if he tells first.",
   "story_so_far": "She stood at the front of the clan line at Harrow Ford, knee-deep in the shallows with her hands painted red, and looked at Darrow and no one else before calling something across the water in her own tongue that the river took. Darrow read the line she stood in as drawn up wrong, carts and old people and children where reserves should have been, warriors looking over their shoulders into the trees, and believed the clans were not coming at the lances but through them. When the Grace went out of the Ninth midstream and the knee went, a hand closed in Darrow's collar and hauled him east, away from his own bank, onto the gravel among the standing stones; it was her. She turned his head toward the river and told him in rough Vaelish to look and remember, and when he turned back from what he had seen, she was gone.",
   "quote": {
     "text": "Look at it. Look. Remember it.",
@@ -112,6 +112,18 @@
       "chapter": "09",
       "scene": "5",
       "evidence": "\"Whose?\" she said, in rough Vaelish, so that he would understand it."
+    },
+    {
+      "fact": "She will tell him why she pulled him out of the river at the fire, the night after tomorrow.",
+      "chapter": "09",
+      "scene": "6",
+      "evidence": "\"I tell you why.\""
+    },
+    {
+      "fact": "Her price is his own telling of what he saw from his bank before he crossed at the ford.",
+      "chapter": "09",
+      "scene": "6",
+      "evidence": "\"You look. At the ford. From your bank.\""
     }
   ],
   "relationships": [
@@ -163,6 +175,10 @@
     {
       "chapter": "09",
       "scene": "5"
+    },
+    {
+      "chapter": "09",
+      "scene": "6"
     }
   ]
 }

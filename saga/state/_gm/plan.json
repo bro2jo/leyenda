@@ -4,9 +4,9 @@
     "book": 3,
     "chapter": 9,
     "beat": "b3.2",
-    "next_scene": 6,
+    "next_scene": 7,
     "stage": "scene",
-    "last_written": "ch09:s5",
+    "last_written": "ch09:s6",
     "rank_on_page": "Tempered"
   },
   "book_question": "What is the Grace, really? (Book II; Darrow fights on his feet but cannot run: every fight held, not chased)",
@@ -135,7 +135,11 @@
             },
             null
           ],
-          "default": 1
+          "default": 1,
+          "answer": {
+            "option": 1,
+            "by": "darrow"
+          }
         },
         "challenge": null,
         "invite": null,
@@ -156,8 +160,8 @@
         "challenge": null,
         "invite": null,
         "device_allowed": false,
-        "status": "next",
-        "wrote": null
+        "status": "written",
+        "wrote": "ch09:s6"
       },
       {
         "n": 7,
@@ -179,7 +183,7 @@
           "if_ignored": "she writes it in the ledger and tells nobody, and it waits there"
         },
         "device_allowed": true,
-        "status": "planned",
+        "status": "next",
         "wrote": null
       }
     ],
@@ -574,29 +578,7 @@
     }
   },
   "quest_summary": "Confessor Ivo Marrant is coming up the Holloway with five grey cloaks (six in all), a cart, a censer, and a writ naming the Faithless at Saint Ysolde's. Darrow's name is first; Hollis is second. Rae Thorne, the carter who heard the list read, is in the House; her cart and oxen wait at the winch-house below, where one of the six will stay; the rest camp on the lower terrace under the gate.",
-  "open_micro": {
-    "slot": 5,
-    "chapter": 9,
-    "scene": "5",
-    "opened": "2026-12-04",
-    "axis": "hearth_banner",
-    "ask": "The boar is dead on the ice between his spear and the lad's, and the hold wants to know whose kill it is. What does Darrow do?",
-    "options": [
-      "Give the kill to the lad who turned it.",
-      "Take it: the hold needs to see the Vaelmark bleed for them.",
-      "Give it to Ilse."
-    ],
-    "bearing": [
-      {
-        "hearth": 1
-      },
-      {
-        "banner": 1
-      },
-      null
-    ],
-    "default": 1
-  },
+  "open_micro": null,
   "temptation": {
     "planted": [
       {

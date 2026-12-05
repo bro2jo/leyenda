@@ -2739,6 +2739,30 @@
         "Hold his tongue: their river, their fire, their law.",
         "Stand the watch over it himself until noon, so someone from the Vaelmark is with him at the end."
       ]
+    },
+    {
+      "id": "c09.4",
+      "made": {
+        "chapter": 9,
+        "scene": "5",
+        "date": "2026-12-03"
+      },
+      "chose": "On the ice after the night hunt, gave the boar to the lad who turned it, in front of the hold.",
+      "now": {
+        "approval": {
+          "rae": 0,
+          "hollis": 3,
+          "wren": 1
+        },
+        "bearing": {
+          "hearth": 1
+        }
+      },
+      "due": [],
+      "declined": [
+        "Take it: the hold needs to see the Vaelmark bleed for them.",
+        "Give it to Ilse."
+      ]
     }
   ],
   "rules": [

@@ -33,12 +33,12 @@
   },
   "last_seen": {
     "chapter": "09",
-    "scene": "5",
+    "scene": "6",
     "place": "the-thornwild",
-    "anchor": "chronicle/09-red-to-the-wrist.html#scene-5"
+    "anchor": "chronicle/09-red-to-the-wrist.html#scene-6"
   },
-  "last_seen_doing": "Counted the torches on the banks.",
-  "now": "On the bank among the hold.",
+  "last_seen_doing": "Wrote down the lad's lessons; argued him out of giving what he saw before Ilse says what she wants with it; went quiet at Hollis's silence.",
+  "now": "At the hearth with her ledger.",
   "story_so_far": "She ruled off the column for bells, counted lamps instead, and counted the holdfast's children back across the top of their wall until they were counting together. She asked what was in the trees and was told not at night, and after the burned clearing stopped counting for an afternoon. At the hall's door she held his sleeve and told him to keep the sword.",
   "quote": {
     "text": "Next time you mean to be brave, tell me first. So I don't run.",
@@ -943,6 +943,12 @@
       "chapter": "09",
       "scene": "2",
       "evidence": "Nine horses, and one with nobody on it."
+    },
+    {
+      "fact": "She argued that what he saw is the only thing he has to give, and not to pay before he knows the price.",
+      "chapter": "09",
+      "scene": "6",
+      "evidence": "\"Nobody pays before they've seen the stall.\""
     }
   ],
   "relationships": [
@@ -1392,6 +1398,10 @@
     {
       "chapter": "09",
       "scene": "5"
+    },
+    {
+      "chapter": "09",
+      "scene": "6"
     }
   ]
 }

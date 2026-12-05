@@ -103,15 +103,16 @@
       "truth": "T5",
       "feeds": "Ilse, T5",
       "status": "open",
-      "who_knows": "Darrow; the reader. The hold calls her Ilse (09:s2); Hollis knows her from Darrow's telling of the ford. Her reason is not yet told.",
-      "note": "09:s2: named Ilse on the page; she will show him tomorrow.",
+      "who_knows": "Darrow; the reader. The hold calls her Ilse (09:s2); Hollis knows her from Darrow's telling of the ford. Her reason is not yet told: she will tell it at the fire for his telling of what he saw from the west bank (09:s6).",
+      "note": "Paid at b3.2's climax.",
       "on_page": [
         "00:I",
         "07:s1",
         "08:s5",
         "08:s7",
         "09:s1",
-        "09:s2"
+        "09:s2",
+        "09:s6"
       ]
     },
     {
@@ -314,6 +315,7 @@
         "09:between-2",
         "09:s4",
         "09:s5",
+        "09:s6",
         "tale02:p1",
         "tale02:p2",
         "tale02:p3"

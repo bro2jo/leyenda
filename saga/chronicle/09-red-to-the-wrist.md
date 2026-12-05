@@ -443,3 +443,185 @@ Then the hold was down on the ice around them, and the lad was back from the edg
 1. **Give the kill to the lad who turned it.**
 2. **Take it: the hold needs to see the Vaelmark bleed for them.**
 3. **Give it to Ilse.**
+
+### Scene 6 — A Telling for a Telling
+
+He put his boot on the boar's shoulder and pulled his own spear out.
+
+It took both hands and his back, and it came free with a sound he felt in his teeth. He stood it upright in the snow beside the beast, butt down, and left the lad's where it was, in behind the shoulder to the crossbar. Then he looked at Ilse, and pointed at the lad.
+
+Nobody needed it put into anything.
+
+The lad's brothers reached him first, and then half the hold, and the lad went up off the ice onto their shoulders with his knife still in his fist and his mouth open on a shout that had no words in it. Somebody started a song. Both banks took it up, and the boar went up the bank behind him on two poles, upside down, its tusks dragging furrows in the snow.
+
+Ilse had not moved. She looked at the spear standing in the snow, and then at him, for a long moment, and her face gave him nothing at all. Then she turned and went up the bank after the song.
+
+Hollis was on his sledge at the top, where his clan boys had left him to go and shout.
+
+"Could've had that," he said, as Darrow came up past him with the spear on his shoulder. "Whole hold watching."
+
+"The lad turned it."
+
+"So he did." Hollis looked at him a while longer in the torchlight. Then he bawled for his boys to come back and pull, and called them a word that made the one who had been learning Vaelish from him all week go scarlet to the ears.
+
+That night in the hall the old woman sent for him again. This time she said only the one word, *brann*, with her hand flat on the warm stone of the hearth; and then she put the hand flat on the bench beside her, and waited.
+
+He went up the hall and sat. The bench was warm. Down at the door end the guest's bench stood empty under the draught with his blanket still on it, and a girl of the hold went the whole length of the hall to fetch the blanket up to him, and the company came up after it, because the old woman flapped a hand at them as a hall waves in a man's dogs.
+
+"We've come up as his dogs," said Wren, settling on the hearthstones with her ledger.
+
+Ash, who had come up as his dog, lay down across his feet with a groan of pure content.
+
+---
+
+He woke cold.
+
+He woke at the hearth end, for the first time since the door, with the fire banked a yard from his head and the household asleep along the benches round him, and he was cold all the same. The hunt had gone out of him in the night. The knee was stiff and sulking under the blanket, the rest of him was slow, and he lay a while and listened to the hall wake up without him.
+
+The lad came at breakfast.
+
+He came down the hall with something shut in his fist and sat on the bench beside Darrow, close, as the household sat, and put it on the bench between them. It was one of the boar's tusks, cut out clean and scraped, yellow as old bone and as long as Darrow's hand, with a hole bored through the root and a thong through the hole. Then the lad laid his own hand on the bench beside it, palm up and empty, and said something, and looked out through the open door at Hollis's stump in the yard, and back.
+
+"He's done it proper," said Rae. She was across the hearth with a strap of Hob's harness over her knees, mending it, and had heard every word while seeming to hear none. "That's the gift. That's the open hand. Now that's the ask."
+
+"What's he asking?"
+
+"You told Hollis to tell him you'd teach him the cheat."
+
+Darrow picked up the tusk. It was heavier than it looked, and warm from the lad's fist. He put the thong over his head. Then he laid his own hand on the bench beside the lad's, palm up, because it was the only answer he had in that tongue. The lad looked at the two hands and grinned, the first night's grin with something else in it now, and got up and went off up the hall to tell his brothers.
+
+"You owe him lessons," said Wren, sliding into the lad's warm place with her ledger already open. "I've written it down. One boar, one tusk, lessons, number of, not specified." She wrote. "You should always specify the number."
+
+---
+
+Ilse sent for him before noon.
+
+The door-warden brought the word, the woman with the cropped grey head who had taken Patience into her hands at the door. She said, "Ilse," and tipped her head at the yard, and waited for him. On the way out they passed the pegs inside the door, where the sword hung among the hold's spears and knives with the lamp beside it. He looked at it once and kept walking.
+
+Rae was already at the door with her hood up. Nobody had sent for her.
+
+"You'll want the words," she said.
+
+The boar hung head down from a beam in the smoke-shed behind the hall, split from throat to tail and opened like a door, steaming in the cold. Ilse was in it to the elbows.
+
+She had her sleeves pushed up and a short knife in one hand, and the red of her hands went on past the wrists now, wet and bright over the old dull paint, to the elbow. She went on working when they came in. She cut something loose inside the boar and lifted it out and laid it in a bowl a child held up for it, and the child ran off with the bowl in both arms, and only then she looked at Darrow: at the tusk on its thong at his chest, and then at his face. One corner of her mouth moved.
+
+"Good," she said, in rough Vaelish.
+
+Then she went back to the boar.
+
+"At the fire," she said, to the boar, or to him. "After tomorrow. In the night." The knife went in, and along. "I tell you why."
+
+He had carried that why since the shallows.
+
+"Why you pulled me out," he said.
+
+"Why I pull you out." She said the rest in her own tongue, slow, and at length, and she said it to Rae with the knife still going; and Rae stood with her hands in her sleeves and her eyes on the floor of the shed and put it into Vaelish a piece at a time, as it came.
+
+"A telling at the fire is asked for like anything else here. With *tal*. You bring a gift and lay it down, and then you ask, and then she tells." Rae listened again. "The one who asks brings it. That's you."
+
+"I've nothing to bring." He heard how it sounded and let it stand. "She knows where my sword is. Tell her that."
+
+Ilse needed no telling. She laughed, slowly, as the whole hold laughed at the Vaelmark, and wiped the knife on the boar's own bristle.
+
+"Not sword." She put two red fingers to her own eyes, and then turned them on his. "You look. At the ford. From your bank." The fingers went west, through the wall of the shed, toward the river. "Before you come over."
+
+Then a few words more in her own tongue, to Rae, and Rae was quiet a moment before she gave them to him.
+
+"She says you'll have hers when she's had yours. What you saw from the west bank before you crossed. All of it, at the fire, before she says a word of her own." Rae looked at him then, straight. "A telling for a telling. She says she's naming it now, so you've two days to know what it costs."
+
+He knew what was on the west bank. The clans drawn up wrong on the far side of the water: a screen of spears at the edge, and behind it, where the reserves should have been, the carts. The bedding piled on the carts. The old people sitting on the bedding. He had seen all of it from the saddle, with the mist tearing off the water, and he had taken the Ninth in.
+
+"Tell her I heard," he said.
+
+Ilse understood it without Rae, and smiled her slow smile, and put her arm back into the boar.
+
+---
+
+They argued it at the hearth that afternoon, with the hall's work going on round them and nobody of the hold able to follow a word, which Wren said was the only privacy in the Thornwild.
+
+"Don't," said Wren.
+
+She had her ledger shut on her knee with a finger in it to keep the place, which meant she meant it.
+
+"You've got one thing. One." The finger came out and stood up. "The sword's on a peg. You can't fight here, you can't trade, you've no coin and about four words. You've got what you saw. And she's asked you to hand it over first, before she's said what she'll do with it. That's not a gift. That's a deposit." She pointed the finger at him. "Nobody pays before they've seen the stall."
+
+"It's their custom."
+
+"Technically it's their custom for asking. You didn't ask. She sent for you. Which means she wants something, and she hasn't said what, and you want to give her the only thing you've got before she does." Wren was going faster, and knew it, and could not stop. "And once it's said at a fire, it's hers. She can say it at any fire she likes, in the Vaelmark's own captain's words. Have you thought what that's worth to her? Because I have, and I haven't got to the end of the number."
+
+At the end of the bench Maelis was taking the stitches out of a child's chin, a boy of the hold who held still for her with both fists in his lap. She did not look up.
+
+"It's true, what he saw?"
+
+"Yes," said Darrow.
+
+"Then it's worth no less for being said." She drew a thread out, slow, and the boy breathed again. "Who are you keeping it for?"
+
+"For when she's named her price," said Wren.
+
+"She has named it. A telling for a telling." Maelis looked at the chin, and then, for the first time, at Wren. "I've opened a great many things men kept. Kept things go bad. I'd sooner he said it, and knew what it was when it was out."
+
+"That's a wound," said Wren. "This is a market."
+
+"Everything's a wound," said Maelis, "kept long enough," and sent the boy off with two fingers.
+
+Darrow looked at Hollis.
+
+Hollis was on the bench across the hearth with the beech leg out to the fire and a piece of birch in his hands that he had been shaping all morning into something for the boys, and he had stopped shaping it. He had heard every word. He met Darrow's eyes when Darrow looked at him, and Darrow waited for the oath, the insult, the joke that would say what he thought in three words and one nobody's mother should hear.
+
+Hollis said nothing.
+
+"Captain," said Darrow.
+
+Hollis looked at the fire. His thumb went along the grain of the birch once, slowly, and stopped. And Darrow remembered, then, who else had been on the west bank that morning, and what had been in his hand.
+
+Hollis went on saying nothing, steadily, for as long as Darrow looked at him.
+
+Wren had stopped talking. She looked from one of them to the other, and the finger came out of her ledger, and she did not open it.
+
+"He's not saying anything," she said, low.
+
+"No," said Darrow.
+
+---
+
+Late, when the hall had eaten and the fire was the only light, Ilse came and sat at the hearth by the old woman and said something to Rae.
+
+It was not much. A few words in the clans' tongue, low, across the fire, and there was no amusement anywhere in her face when she said them. Rae went still with the strap across her knees. She said one word back. Ilse said one more, and looked into the fire, and was done.
+
+Rae put the strap down on the bench, and got up, and went down the hall toward the door.
+
+"What did she say?" said Darrow, as she passed him.
+
+"That one doesn't go into Vaelish," said Rae, and went out.
+
+He gave it the count of ten. Then he got up and went after her, with Ash at his heel and the whole hearth watching him go, and Ilse not watching at all.
+
+The wind was out of the north and had been all evening, and the smoke of every roof in the hold lay over the same way under it, south, as if it had been told. There was a lamp at the byre door, as there was at every door. Inside it was dark and close and warm with the breath of beasts, and it smelled of dung and hay and wet hide, and Rae was at Hob's head in the far stall with her hand flat on the ox's neck where he could feel it.
+
+She knew his step. She kept her hand where it was.
+
+"She said a thing to you," he said.
+
+"Aye."
+
+"Are you going to tell me?"
+
+"No."
+
+He stood in the door with the wind at his back. Hob turned his great head and looked at him, and turned it back.
+
+"Was it about me?"
+
+She gave it real thought, which he had not expected, with her hand on the ox. "Not all of it."
+
+He laughed, out loud, in the byre, and she looked round at the sound, and he saw her face in the lamplight from the door. Whatever Ilse had said, it was in her yet, the whole weight of it, and she let him look.
+
+"I'm keeping it," she said. "It's mine to keep." And then, a beat late: "You can stay."
+
+He came in and pulled the door to on the wind, and Ash lay down in the straw by it with a sigh. He sat on the edge of the manger beside Rae, close, because the stall was narrow and she did not move along. He was aware of all of her that was against him, which was a shoulder and a hip and the side of one knee, and of the heat of the ox, and that he would have liked a good deal more of the first and could have done without the second.
+
+He did not ask her again. After a while she let her weight come against him, a little at a time, as a load settles on a long road.
+
+In the stall Hob put his head down into the hay, and ate.
