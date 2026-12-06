@@ -1195,6 +1195,7 @@ HABITS = (  # (label, pattern, allowed per 1,000 words, at least this many befor
      "once a chapter at most: trust the line to carry itself"),
     ("dialogue opening on 'That's…'", r"\"That's\b", 1.0, 3, "let the voice start the line: a name, a verb, the thing itself"),
     ("'at once'", r"\bat once\b", 0.5, 3, "say what happened in its order; 'at once' twice in a block is a habit"),
+    ("'a long moment' (looked at him a long moment…)", r"\ba long moment\b", 0.0, 2, "say what the look did, or cut it: the pause is in the line that follows"),
     # the stock phrases (style.md, When stuck): their one home is here, so the guide and the reread cannot disagree
     ("stock phrases (once a Book at most)", r"(?i)\ba testament to\b|\blittle did (?:he|she|they) know\b|\bin that moment\b|\ba dance of\b|\bthe weight of the world\b"
      r"|\bbreath (?:he|she|they) (?:didn't|did not) know\b|\bsomething shifted\b|\bsteeled (?:himself|herself|themselves)\b|\beyes? (?:that )?sparkl"
@@ -1205,9 +1206,104 @@ HABITS = (  # (label, pattern, allowed per 1,000 words, at least this many befor
 )
 
 
-def reread_notes(text, kind, prev_text=None):
+REPEAT_STOP = set("""a an the and or but if then so of to in on at by for with from into onto over under up down out off as is was were be been being
+had has have he she it they them him her his hers its their there here this that these those who whom which what when where why how not no nor all
+any each one some more most own same than too very can could would should will shall may might must do did does done i you we me my your our us said
+says say just like back again once only even still also yet about after before through while""".split())
+REPEAT_LONG = 7      # a run this long shared with any earlier block is a retelling, or a deliberate echo the writer keeps on purpose
+REPEAT_SHORT = 5     # a shorter run is named only when it has turned up in REPEAT_SPREAD earlier blocks: a tag in the making
+REPEAT_SPREAD = 3
+REPEAT_IN_BLOCK = 6  # a run this long said twice inside the block itself
+REPEAT_SHOWN = 5
+
+
+def _repeat_segments(text):
+    """The block's prose as runs of lowercase words for the repeat check: no dice lines, Reckoning or script boxes, headings,
+    choice lists or rules, and no italics (a verse sung twice, a word of the clans, a thought: an echo there is the song's,
+    not the prose's). A segment ends at a line break or an italic span, so a run never bridges them."""
+    keep = []
+    for line in (text or "").splitlines():
+        s = line.strip()
+        if s.startswith(("`[", ">", "#", "**What does", "---")) or re.match(r"^\d+\.\s", s):
+            continue
+        keep.append(s)
+    body = re.sub(r"\*[^*\n]+\*", "\n", "\n".join(keep)).replace("’", "'").lower()
+    return [ws for ws in (re.findall(r"[a-z]+(?:'[a-z]+)?", seg) for seg in body.split("\n")) if ws]
+
+
+def _repeat_grams(segs, n):
+    """{n-word run: count} over the segments, keeping only runs with two words that carry meaning."""
+    out = {}
+    for ws in segs:
+        for i in range(len(ws) - n + 1):
+            k = tuple(ws[i:i + n])
+            if sum(1 for w in k if w not in REPEAT_STOP) >= 2:
+                out[k] = out.get(k, 0) + 1
+    return out
+
+
+def _repeat_runs(segs, keep, n):
+    """The maximal runs of the block whose every n-word window is in `keep`, as phrases, in page order."""
+    out = []
+    for ws in segs:
+        i = 0
+        while i <= len(ws) - n:
+            if tuple(ws[i:i + n]) in keep:
+                j = i
+                while j + 1 <= len(ws) - n and tuple(ws[j + 1:j + 1 + n]) in keep:
+                    j += 1
+                out.append((i, j, " ".join(ws[i:j + n]), [tuple(ws[x:x + n]) for x in range(i, j + 1)]))
+                i = j + n
+            else:
+                i += 1
+    return out
+
+
+def repeat_notes(text, earlier):
+    """The reread's repeat check (style.md §2, 'a beat … told again'; §4.7, the cut): runs of words this block shares with
+    the blocks before it (`earlier`: [(key, text)], the chapter so far and the one before), and runs it says twice itself.
+    A long shared run is named wherever it was; a short one only once it has turned up in several blocks, where it is
+    becoming a tag. Advice, never a refusal: a deliberate echo stays, a retelling goes."""
+    segs = _repeat_segments(text)
+    notes = []
+    if earlier:
+        grams_of = [(key, _repeat_grams(_repeat_segments(t), REPEAT_SHORT)) for key, t in earlier]
+        mine = _repeat_grams(segs, REPEAT_SHORT)
+        where = {k: [key for key, g in grams_of if k in g] for k in mine}
+        where = {k: v for k, v in where.items() if v}
+        found = {}
+        for _, _, phrase, windows in _repeat_runs(segs, where, REPEAT_SHORT):
+            keys = sorted({key for w in windows for key in where[w]}, key=lambda k: [x for x, _ in earlier].index(k))
+            if (len(phrase.split()) >= REPEAT_LONG or len(keys) >= REPEAT_SPREAD) and phrase not in found:
+                found[phrase] = keys
+        ranked = sorted(found.items(), key=lambda kv: (-len(kv[0].split()), -len(kv[1])))
+        if ranked:
+            notes.append(f"habit: said before ×{len(ranked)} (a phrase that points back is enough; keep a deliberate echo, cut a retelling):")
+            for phrase, keys in ranked[:REPEAT_SHOWN]:
+                notes.append(f"  \"{phrase}\" ({', '.join(keys[:4])}{' …' if len(keys) > 4 else ''})")
+            if len(ranked) > REPEAT_SHOWN:
+                notes.append(f"  (+{len(ranked) - REPEAT_SHOWN} more)")
+    twice = {k for k, c in _repeat_grams(segs, REPEAT_IN_BLOCK).items() if c >= 2}
+    inside = list(dict.fromkeys(p for _, _, p, _ in _repeat_runs(segs, twice, REPEAT_IN_BLOCK)))
+    if inside:
+        notes.append("habit: said twice in this block: " + " · ".join(f"\"{p}\"" for p in inside[:3]) + (f" (+{len(inside) - 3} more)" if len(inside) > 3 else ""))
+    return notes
+
+
+def earlier_blocks(ch, idx, blocks):
+    """[(key, text)] for the repeat check: the previous chapter's blocks, then this chapter's before block `idx`."""
+    out = []
+    prev = R.chapter_files().get(ch - 1)
+    if prev:
+        out += [(R.make_key(ch - 1, k), t) for k, _, t in R.blocks_of(prev)]
+    out += [(R.make_key(ch, k), t) for k, _, t in blocks[:idx]]
+    return out
+
+
+def reread_notes(text, kind, prev_text=None, earlier=None):
     """Plain notes for the reread (style.md §4): the length (information only), the habits above
-    their rate, and the opening and closing lines. Advice for the writer's eye; nothing here refuses a block."""
+    their rate, the runs said before (`earlier`: [(key, text)]) or twice in the block, and the opening and closing lines.
+    Advice for the writer's eye; nothing here refuses a block."""
     body = "\n".join(l for l in (text or "").splitlines() if not l.startswith(("`[", ">", "**What does")) and not re.match(r"^\d+\.\s", l))
     words = len(re.findall(r"[A-Za-z0-9'’-]+", body))
     out = [f"length: {words:,} words (information, never a target: does every paragraph earn its place, and is anything the scene needs missing?)"]
@@ -1230,7 +1326,8 @@ def reread_notes(text, kind, prev_text=None):
         both = sorted((mine & theirs) - {"aye"})
         if both:
             out.append(f"habit: the block before used {', '.join(repr(b) for b in both)} too: a line that lands once becomes a tic the second time running")
-    paras = [p.strip() for p in body.split("\n\n") if p.strip() and p.strip() != "---"]
+    out += repeat_notes(text, earlier)
+    paras =[p.strip() for p in body.split("\n\n") if p.strip() and p.strip() != "---"]
     if paras:
         first = re.split(r"(?<=[.!?])\s", paras[0])[0]
         out.append(f"opens: {short(first, 140)}")
@@ -4803,22 +4900,38 @@ def role_phrases(names, texts):
     return [(pat, cid) for _, pat, cid in out]
 
 
-def people_in(texts, names, by_word):
+def people_in(texts, names, by_word, how=None):
     """Character ids the texts name, text by text, in the order of first mention: a role an alias gives them
-    (`role_phrases`, its words then spent), or a word of their name or an alias (`people_index`)."""
+    (`role_phrases`, its words then spent), or a word of their name or an alias (`people_index`). `how`, when given a
+    dict, is filled with {id: {"role", "name"}}: how each was named, so a caller can tell a role ("the farrier") that may
+    mean somebody else from a name that means this one."""
     roles = role_phrases(names, texts)
     out = []
     for text in texts:
         text = str(text or "").replace("\u2019", "'")
         hits = []
         for pat, cid in roles:
-            hits += [(m.start(), cid) for m in re.finditer(pat, text, re.I)]
+            hits += [(m.start(), cid, "role") for m in re.finditer(pat, text, re.I)]
             text = re.sub(pat, lambda m: " " * len(m.group(0)), text, flags=re.I)
         for m in re.finditer(r"[A-Z][a-z]{2,}", text):
-            hits += [(m.start(), cid) for cid in sorted(by_word.get(m.group(0), ()))]
-        for _, cid in sorted(hits, key=lambda h: h[0]):
+            hits += [(m.start(), cid, "name") for cid in sorted(by_word.get(m.group(0), ()))]
+        for _, cid, via in sorted(hits, key=lambda h: h[0]):
+            if how is not None:
+                how.setdefault(cid, set()).add(via)
             if cid not in out:
                 out.append(cid)
+    return out
+
+
+def role_only_elsewhere(ids, how, names, place):
+    """The ids named only by a role ("the farrier", "Rae's uncle") whose page last saw them somewhere other than `place`:
+    the role most likely means someone else there (a new face the plan has not named), so a brief leaves them out of
+    the people in the room and the record, and names them in one line in case they really are coming."""
+    out = []
+    for cid in ids:
+        seen = ((names.get(cid) or {}).get("last_seen") or {}).get("place")
+        if how.get(cid) == {"role"} and seen and place and seen != place:
+            out.append(cid)
     return out
 
 
@@ -5333,8 +5446,11 @@ def cmd_brief(args):
     # the people the block names, in the order of first mention with the turn read first, so the person the turn is built around
     # leads. Every one of them prints: the depth lines for the first PEOPLE_FULL and for everyone the turn names, the core lines
     # past them. The company the block does not name (a Between, a climax) fills what room is left, and is named past it.
-    named = [cid for cid in people_in(texts, names, by_word) if cid != "darrow"]
-    turn_ids = set(people_in([slot.get("turn")], names, by_word)) if mode == "slot" else set()
+    how = {}
+    named = [cid for cid in people_in(texts, names, by_word, how) if cid != "darrow"]
+    elsewhere = [] if mode == "between" else role_only_elsewhere(named, how, names, loc.get("place"))
+    named = [cid for cid in named if cid not in elsewhere]
+    turn_ids = (set(people_in([slot.get("turn")], names, by_word)) - set(elsewhere)) if mode == "slot" else set()
     comps = [cid for cid in names if cid.split("-")[0] in (world.get("companions") or {}) and (world["companions"][cid.split("-")[0]].get("present") is not False)]
     company = [cid for cid in comps if cid not in named and cid != "darrow"] if mode in ("between", "climax") else []
     named = ["darrow"] + named
@@ -5348,6 +5464,10 @@ def cmd_brief(args):
         L += person_brief(cid, names[cid], world, cast, thr_rows, facts_n=2, others=others, depth=cid in full, book=pos["book"])
     if company[room:]:
         L.append("(the rest of the company, not named here: " + ", ".join(names[x].get("name") or x for x in company[room:]) + "; `saga.py history --person <id>`)")
+    for cid in elsewhere:
+        seen = (names[cid].get("last_seen") or {}).get("place")
+        L.append(f"(the plan's role words also fit {names[cid].get('name') or cid}, last seen at {(known_places().get(seen) or {}).get('name') or seen}, not here: "
+                 f"left out of the room and the record; if the block really brings them, `saga.py history --person {cid}` and add them to the record)")
     L.append("each arrives with an agenda of their own for this block (what they want today, from whom), not only what they want in life: name it before writing and let it rub against Darrow's. "
              "The lines above are material to choose from, never a list to show: a trait shown in every block becomes the whole person")
     section(f"MAY: threads ({n_open} open; `saga.py threads` for all)")
@@ -5821,7 +5941,7 @@ def cmd_record(args):
     if r.returncode:
         sys.exit(r.returncode)
     idx = [b[0] for b in blocks].index(sk)
-    notes = reread_notes(btext, kind, blocks[idx - 1][2] if idx else None)
+    notes = reread_notes(btext, kind, blocks[idx - 1][2] if idx else None, earlier_blocks(ch, idx, blocks))
     if notes:
         print("reread notes (advice, never a refusal; `saga.py reread` again after a revision, `record --force` to re-record):")
         print("\n".join("  " + n for n in notes))
@@ -5867,7 +5987,8 @@ def cmd_reread(args):
             if not got:
                 die(f"{path.name} has no piece {tk[1]}")
             print(f"{args.key} · {got[0]}")
-            print("\n".join("  " + n for n in reread_notes(got[1], "tale")))
+            before = [(f"{args.key.split(':')[0]}:p{k}", txt) for k, _, txt in R.pieces_of(path) if k < tk[1]]
+            print("\n".join("  " + n for n in reread_notes(got[1], "tale", earlier=before)))
             return
         parsed = R.parse_key(args.key)
         if not parsed:
@@ -5892,7 +6013,7 @@ def cmd_reread(args):
     if idx is None:
         die(f"{path.name} has no block {sk}")
     print(f"{R.make_key(ch, sk)} · {blocks[idx][1]}")
-    print("\n".join("  " + n for n in reread_notes(blocks[idx][2], kind, blocks[idx - 1][2] if idx else None)))
+    print("\n".join("  " + n for n in reread_notes(blocks[idx][2], kind, blocks[idx - 1][2] if idx else None, earlier_blocks(ch, idx, blocks))))
     if ch == int(plan["position"]["chapter"]):
         tones = [f"{s_.get('n')}:{s_.get('tone') or '—'}" for s_ in sorted(plan["chapter"].get("slots", []), key=lambda x: float(x.get("n") or 0))]
         if tones:

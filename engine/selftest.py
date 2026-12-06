@@ -853,6 +853,25 @@ def main():
                          "any('growth narrated' in l or 'stock phrases' in l for l in b))"], tmp)
         check(code == 0 and out.strip().endswith("True True False"), "the reread names narrated growth and a model's stock phrase, and leaves plain prose alone", out[-300:])
         code, out = run(["-c", "import sys; sys.path.insert(0, 'engine'); import saga; "
+                         "old = [('ch01:s1', 'The song had a turn in the middle that went down where you expected it to go up. *Hold your mouths till the iron goes by.*')]; "
+                         "a = saga.repeat_notes('Then the hall sang it, the tune with a turn in the middle that went down where you expected it to go up.', old); "
+                         "b = saga.repeat_notes('The children sang: *Hold your mouths till the iron goes by.* He kept his seat.', old); "
+                         "c = saga.repeat_notes('She set the loaf on the cut stump by the lamp. Later she set the loaf on the cut stump by the lamp again.', []); "
+                         "d = saga.reread_notes('She looked at him a long moment. He looked back a long moment.', 'scene'); "
+                         "print(any('said before' in l for l in a), any('ch01:s1' in l for l in a), b == [], any('said twice in this block' in l for l in c), "
+                         "any(l.startswith('habit') and 'a long moment' in l for l in d))"], tmp)
+        check(code == 0 and out.strip().endswith("True True True True True"),
+              "the reread names a run said in an earlier block and one said twice in the block, leaves a verse sung again alone, and counts 'a long moment'", out[-400:])
+        code, out = run(["-c", "import sys; sys.path.insert(0, 'engine'); import saga; "
+                         "names = {'smith': {'name': 'Brother Smith', 'aliases': ['the farrier'], 'last_seen': {'place': 'the-house'}}}; by = {'Smith': {'smith'}}; "
+                         "r = []\n"
+                         "for t, place in [('A farrier from the high holds shoes the ponies; the farrier kneels.', 'the-forest'), "
+                         "('Brother Smith, the farrier, comes up the road.', 'the-forest'), ('The farrier is at his forge.', 'the-house')]:\n"
+                         "    how = {}; ids = saga.people_in([t], names, by, how); r.append(saga.role_only_elsewhere(ids, how, names, place))\n"
+                         "print(r)"], tmp)
+        check(code == 0 and out.strip().endswith("[['smith'], [], []]"),
+              "a brief leaves out a person named only by a role while the page has them elsewhere, and keeps one named by name or there", out[-400:])
+        code, out = run(["-c", "import sys; sys.path.insert(0, 'engine'); import saga; "
                          "print(saga.tone_notes([{'n': 1, 'tone': 'warm'}, {'n': 2, 'tone': 'warm'}, {'n': 3, 'tone': ''}], {'tone': ''}))"], tmp)
         check(code == 0 and "no tone" in out and "climax has no tone" in out and "neighbouring" in out, "a week's tones draw notes, never a refusal", out[-400:])
         code, out = run(["-c", "import sys; sys.path.insert(0, 'engine'); import saga; print(isinstance(saga.gm_drift_notes(saga.State()), list))"], tmp)
