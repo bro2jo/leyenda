@@ -672,11 +672,11 @@ There was a second pot of coals at the watchman's feet a pace along, banked unde
 
 His hand shook. He watched it shake and could not stop it, and the coal touched the wick and slid off, and touched again. Something came through the gap between the stakes below the lamp and took hold of his wrist.
 
-There was no grip in it, at first. It was only cold: the whole of the river's cold in five fingers, closing, and his hand went white and then went away from him altogether, as if he had left it somewhere. He left the wrist where it was. He held the coal where it was, against the wick, with a hand he could no longer feel, and breathed out, long and slow, and kept the coal there.
+There was no grip in it, at first. It was only cold: the whole of the river's cold in five fingers, closing, and his hand went white and then went away from him altogether, as if he had left it somewhere. He left the wrist in its grip. He held the coal against the wick with a hand he could no longer feel, and breathed out, long and slow, and kept it there.
 
 The wick caught.
 
-Light came up out of the lamp onto the stakes and through them, onto a face a foot from his: a man's face, young, with frost in a short beard and frost on the lashes, lifted to the flame. They had no interest in him at all. They went to the light and stayed there, and the fingers on his wrist opened, one at a time, and let go.
+Light came up out of the lamp onto the stakes and through them, onto a face a foot from his: a man's face, young, with frost in a short beard and frost on the lashes, lifted to the flame. The eyes had no interest in him at all. They went to the light and stayed there, and the fingers on his wrist opened, one at a time, and let go.
 
 The man stood in the lamplight on the far side of the stakes, looking into it, and stayed.
 
