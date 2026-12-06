@@ -2270,7 +2270,7 @@ CHECKPOINT_SKELETON = """# Checkpoint — Sun {sun} · week Sun {ws} – Sat {we
 
 ## Rehab
 
-<!-- Loaded days and their mornings, floor, the swelling trend, sessions vs plan, progressions made and whether each kept the one-change rule. -->
+<!-- Loaded days and their mornings, floor, the swelling trend, sessions vs plan, progressions made and the mornings after them. -->
 
 ## Add-on and conditioning
 

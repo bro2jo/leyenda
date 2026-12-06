@@ -5,6 +5,7 @@ How the rehab runs: definitions, load and pain rules, clearance, red flags, chec
 **This file holds no dates, doses, counts, or statuses.** Current facts live in the Recovery State; `real/README.md` says where each fact lives. This file changes only when a rule changes.
 
 **Revision history:**
+- 12/6 (PT 20, Nick 12/3, patient-reported; `pt_notes.md`, 2026-12-06): **progression goes as far as comfortable.** The master plan's one-major-variable-at-a-time rule and its load steps are gone on every exercise, the home impact ladder, the walk-jog and the throwing pivot work; so are the depth rule's one step at a time and the left knee extension's one-plate cap. The pain rule, the effort rule, mechanics ending the set, the next-morning verdict and its reversal, the plan's impact dose and the gates stand (load rules 3, 5, 9)
 - 11/29 (repo, his call): the high day's upper session is tailored to the day by the Add-On's tiers (its rule 10), no longer capped
 - 11/23 (repo, his call): **the ring's sleep comes in by itself and waits for his word**: RingConn writes each night to Health Connect, and the repo files it as pending (`real/inbox.json`); it becomes `sleep_min` only when he confirms it, and his own number wins when he gives another. The number is the minutes asleep (light, deep and REM), not the time in bed; a night goes to the day he woke; naps are left out
 - 11/19 (repo, his call with the trainer; Phase 5): the weekly rhythm is high days and low days. High days hold the clinic visit or the home knee session, the walk-jog when one is due, and the upper session (the trainer moved the uppers onto the PT days); low days hold easy conditioning and the throwing. Runs go on high days only. Conditioning's text follows Phase 5
@@ -73,8 +74,8 @@ How the rehab runs: definitions, load and pain rules, clearance, red flags, chec
 
 1. **Pre-session check gates every home loading session and run:** swelling graded and not up vs the previous morning · and nothing reported off (extension side by side, pain ≤2, no hard or painful sticking: he looks, and reports them only when off). If it fails: last clean doses, 2 sets, no changes, or daily minimum only.
 2. **No back-to-back loaded days by design.** A forced back-to-back (a PT reschedule) is acceptable. Don't schedule one on purpose.
-3. **Progression is response-driven, inside the master plan.**
-   - Sources: PT 9/20 and 9/30; surgeon 9/25 ("ramp up strength while the knee stays quiet"); Nick 10/8 and 10/9 ("up to the master plan, no approval needed, don't push through pain").
+3. **Progression is response-driven, inside the master plan's phases and gates, as far as comfortable.**
+   - Sources: PT 9/20 and 9/30; surgeon 9/25 ("ramp up strength while the knee stays quiet"); Nick 10/8 and 10/9 ("up to the master plan, no approval needed, don't push through pain"); Nick 12/3 (PT 20, patient-reported: as far as comfortable, in place of the master plan's one-variable rule and its load steps).
    - PT doses are the starting point, not the ceiling.
 4. **Pain rule (plan pain guide + Nick).** Never push through pain to finish a set.
    - In-session 0–2: fine.
@@ -84,11 +85,10 @@ How the rehab runs: definitions, load and pain rules, clearance, red flags, chec
 5. **Progression mechanics:**
    - **Effort:** working sets end with 2–3 clean reps left (RPE 7–8) once that exercise has produced a clean morning at its current dose. New exercises and new loads start at 3–4 in reserve. Never to failure (plan Phase 3).
    - **Mechanics end the set before effort does:** knee drifting in, hip dropping, rushed lowering, compensation onto the right.
-   - **The master plan's rule ("Progress one major variable at a time"):** on any one exercise, raise one of load, reps, sets, range, speed, impact or complexity at a time, never several together. **Any number of exercises may progress in the same session**, and an exercise may change on every set, when all its target reps were completed with excellent technique and the knee stayed quiet (plan: "Increasing Load").
-   - **Load steps (plan: ~2.5–10%):** one DB increment, one cable plate, or ≤10%; small isolation lifts take the smaller jumps (plan). No first-exposure jumps.
-   - **New exercises** start at bodyweight or a light load, 3–4 reps in reserve. Several may start in one session. PT items run at the PT's dose.
-   - **Ladders** for every exercise live in the Recovery State §6; each rung is one variable.
-   - **Impact (the plan's Phase 4 sequence):** the plan's dose (2 exercises, 2–3 sets, 5–8 contacts a set; stop while mechanics are still excellent), fresh, before the lifts. Each impact exercise moves one variable at a time (sets, contacts, or on to the next rung). Landings quiet, knee over the foot.
+   - **As far as comfortable (Nick, PT 20, 12/3, patient-reported):** on any exercise, raise any of load, reps, sets, range, speed, impact or complexity, together if comfortable, by any step, when its target reps were completed with excellent technique and the knee stayed quiet. **Any number of exercises may progress in the same session**, and an exercise may change on every set. It replaces the master plan's "Progress one major variable at a time" and its load steps (~2.5–10%); the pain rule (4), the effort line above and the next morning (6, 8) are its bounds.
+   - **New exercises** start at a load that leaves 3–4 reps in reserve. Several may start in one session. PT items run at the PT's dose.
+   - **Ladders** for every exercise live in the Recovery State §6: the path, not the pace; a session goes along one as far as comfortable.
+   - **Impact (the plan's Phase 4 sequence):** the plan's dose (2 exercises, 2–3 sets, 5–8 contacts a set; stop while mechanics are still excellent), fresh, before the lifts. Each impact exercise moves as far as comfortable (sets, contacts, the next rung), inside the plan's dose. Landings quiet, knee over the foot.
    - A morning that isn't clean reverses **every** change from the previous session, **the impact block first** (back one rung; on the first rung, out until a clean morning).
 6. **Progress only after a clean morning.** A slightly-up morning holds the dose.
 7. **Reduce in this order when yellow** (plan: volume → load → range/impact/complexity):
@@ -100,7 +100,7 @@ How the rehab runs: definitions, load and pain rules, clearance, red flags, chec
 9. **Response drives dosing, not graft loading.**
    - Swelling and pain report joint irritation, not graft strength.
    - The graft is at its weakest at roughly weeks 6–12 (dates in the Recovery State §1).
-   - Impact, running, rotation and pivoting, and anything from a later phase stay gated by the plan's criteria, its minimum healing time, and its own clearance steps: impact prep begins "when basic strength, control, and knee response permit" and climbs the plan's sequence a rung at a time (rule 5); the drop vertical jump "only when appropriately cleared" (Nick 10/28: cleared once the rungs before it are clean); running needs week 13 and "rehabilitation team agrees". Nick's 10/9 and 10/28 instructions put the plan's criteria and minimum times in charge; they do not remove them.
+   - Impact, running, rotation and pivoting, and anything from a later phase stay gated by the plan's criteria, its minimum healing time, and its own clearance steps: impact prep begins "when basic strength, control, and knee response permit" and climbs the plan's sequence as far as comfortable (rule 5); the drop vertical jump "only when appropriately cleared" (Nick 10/28: cleared once the rungs before it are clean); running needs week 13 and "rehabilitation team agrees". Nick's 10/9 and 10/28 instructions put the plan's criteria and minimum times in charge; they do not remove them.
    - A quiet knee is not evidence that they can come forward.
 10. **Missed sessions are not repaid.** A missed or partial session is gone; the next one runs at its planned dose, never doubled or crammed onto the next day. The week is judged by:
     - loaded days (3)
@@ -139,7 +139,7 @@ How the rehab runs: definitions, load and pain rules, clearance, red flags, chec
 **Other structure rules:**
 - **PT items replace plan equivalents rather than stacking.** The current mapping is in the Recovery State §6.
 - **Height rule:** step height (step-up, heel tap, step-down) goes up only when the current height is fully unassisted with clean control.
-- **Depth rule:** a squat pattern goes no deeper than the deepest pattern that has already produced a clean morning, one step at a time.
+- **Depth rule:** a squat pattern goes deeper as far as comfortable (load rule 5); the next morning judges the new depth.
 - **The plan's exercises are tools; the gates are the program.** Being handed a later-phase exercise doesn't change the phase. The response-based gates hold a phase open, not the calendar.
 - **Right leg** mirrors the left's single-leg strength work inside the knee sessions, so the right-side strength reference doesn't drift down and flatter the symmetry number.
 - **Throwing** (disc skills) runs on its own plan, `sport_plan.md`: three sessions a week plus film, on **low days**, never on a high day (Add-On §2–3). It is an add-on session, not a loaded day. The knee's part is the footwork: feet planted or slight pivots on the planted foot (Cody 10/15, "within reason"); step-out throws, throwing on the move and marking wait for the PT's OK per drill. The pivot foot is logged every session. It never replaces the morning check.

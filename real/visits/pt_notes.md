@@ -994,7 +994,7 @@ Therapeutic Exercise:
 
 ### Patient's account of the same visit
 
-None relayed yet.
+One instruction relayed Sun 12/6, in its own entry below (progression: as far as comfortable). The rest not relayed yet.
 
 Reading:
 - **Quad: R 90, L 75 lb, LSI 83.3%** (the formal retest). Since 10/17 (R 77.2, L 69.8, 90.4%): the left +5.2 lb (+7%), the right +12.8 lb (+17%). The right is now 7.5% above its own pre-op 83.7, so the symmetry no longer flatters it: the left stands at 89.6% of the right's pre-op number and +27% on its own pre-op 58.9. **Under the Phase 5 exit's ~≥85% on the latest number.** The device and knee angle are not in the note (10/17: a torque monitor), and there is no body-weight-normalized number.
@@ -1008,3 +1008,24 @@ Reading:
 What it answers from the list (State §5): **the formal quad retest** (done: 83.3%; no device, angle or normalized number in the note). Not in the note: the home knee session's shape · the pivot foot · the knee extension's one-plate cap · what a normal landing looks like · the glute test · hopping in the pool · the trainer's exercises · front-of-knee pain after impact days.
 
 What it changes: the Phase 5 exit's quad criterion is open again (83.3% vs ~≥85%); the hamstring stands. The clinic's weave was the day's run. No change to the program in the note.
+
+
+---
+
+## 2026-12-06 (POD 104) — Patient-reported verbal PT instruction from PT 20 (Nick, Thu 12/3): progression as far as comfortable (no visit)
+
+Relayed by him in the repo thread on Sun 2026-12-06. Patient-reported, carries PT priority. Said by Nick at PT 20 (Thu 12/3), by his word; not in that visit's written note.
+
+```text
+PROGRESSION
+"The one variable per is outdated, I no longer need that, instead I go as far as comfortable. Approved by PT."
+```
+
+His answers the same day, on its reach: Nick, PT 20 (Thu 12/3) · it covers the lifts, the home jump ladder, the walk-jog steps and the throwing pivot work · the step sizes go too, the left knee extension's one-plate cap included.
+
+Reading:
+- **Gone:** the master plan's "Progress One Major Variable at a Time" and its load steps (~2.5–10%), as the Working Rules applied them (load rule 5: one variable per exercise; one DB step, one cable plate or ≤10%; no first-exposure jumps; the depth rule's one step at a time) · the Add-On's load steps (+5 lb on the bar, the smallest DB step, one cable plate) · the impact ladder's one variable per exercise · the running rules' "avoid increasing two variables at once", duration before pace and the ≤10% weekly rule · the sport plan's one-variable order for the pivot work · **the left knee extension's one-plate cap** (State §5's question: answered).
+- **In its place:** each exercise, impact drill, walk-jog session and pivot drill goes as far as comfortable: any number of variables together (load, reps, sets, range, speed, impact, complexity), any step size, a ladder's rows passed as fast as comfort allows.
+- **What it does not touch (each stands):** the pain rule (0–2 fine, 3–4 hold, ≥5 reduce or stop; the front of the knee watched most) · mechanics end the set · effort: working sets end with 2–3 reps left, never to failure; new exercises and new loads start with 3–4 left · the next morning is the verdict, and a morning that isn't clean reverses the previous session's changes, the impact block first · the plan's impact dose (2 exercises, 2–3 sets, 5–8 contacts a set) · the walk-jog moves on only after a clean next morning and normal-looking running, on high days only, never on consecutive days · the gates and the clearances still owed (Knot V; step-out throws, throwing on the move, marking; the trainer's knee-touching exercises) · the throwing volume's one dial a week (the ultimate guide's rule for the arm, not a knee rule).
+- **The cost, named:** with several changes in one session, an unclean morning cannot say which one did it; the reversal takes back all of them, as it already did.
+- Folded in the same day: the Working Rules (load rules 3, 5, 9; the depth rule), the State (§5, §6, §7, §9), the Add-On (§4, §7), the sport plan (§3), NOW.

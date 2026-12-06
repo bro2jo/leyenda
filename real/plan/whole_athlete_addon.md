@@ -22,6 +22,7 @@ The **design** of everything around the knee: upper body, the right leg, conditi
 - 11/19 (Cody, PT 16, patient-reported): kneeling on the left is cleared to comfort, never pushed: rule 3 and §6 follow; the trainer's all-fours hold and half-kneeling either side are in
 
 - 11/29 (repo, his call, after the week's review): the merged upper session runs as written (~80 min at his measured pace) in three tiers he tailors to the day: must, recommended, less critical (rule 10; §2). The 45-minute cap is gone. Rule 9: a week counts toward the deload only if an upper session ran in it
+- 12/6 (PT 20, Nick 12/3, patient-reported): progression goes as far as comfortable: §4's load steps (+5 lb, the smallest DB step, one cable plate) and §7's one-variable wording are gone; §4's when (clean reps, steady bar speed, 2+ in reserve, the knee untroubled) stands
 
 **Source priority:** latest PT/surgeon instruction → rehab plan → Recovery State → **this file** → logs.
 This file never changes a left-knee item. Anything here that touches the left knee and isn't in the rehab plan goes to the PT first (section 7).
@@ -195,7 +196,7 @@ Follows the off-season plan's upper sequence (its Phases 1–4). Calendar dates 
 | 3 Power | 3 weeks + deload | Heavy pull 4 × 3–5, push 3 × 3–5 | 3 × 6–8 | Landmine punch or push press if standing work is back · plyo push-up · max-intent throws |
 
 - **A block advances** only if upper ran 2 of 2 in at least two of its weeks; otherwise it repeats.
-- **Load goes up when** all reps are clean, bar speed is steady, 2+ reps remain in reserve, and nothing about the setup bothered the knee. Then: +5 lb on the barbell, the smallest DB step, or one cable plate. With a velocity device: stop strength sets at ~20% velocity loss, power sets at ~10%.
+- **Load goes up when** all reps are clean, bar speed is steady, 2+ reps remain in reserve, and nothing about the setup bothered the knee. Then as far as comfortable (Nick, PT 20, 12/3). With a velocity device: stop strength sets at ~20% velocity loss, power sets at ~10%.
 - **Unlocks:**
   - standing options and the chest pass: upper session 3
   - Saturday power & mobility: after two weeks of 2 of 2
@@ -236,12 +237,12 @@ Nick (10/9): progression is up to the master plan. A plan exercise progressed al
 | # | Item | Status |
 |---|---|---|
 | 1 | **BFR for the left quad** | Not in the plan; needs the clinic's cuff and pressure setup. **Ask the PT** if wanted. It is the direct answer to quad strength lagging the joint |
-| 2 | **Loaded bridge → bilateral hip thrust** | **In-plan** (load on the plan's bridge). Add load once the SL bridge reaches 3 × 10 clean; one variable at a time |
+| 2 | **Loaded bridge → bilateral hip thrust** | **In-plan** (load on the plan's bridge). Add load once the SL bridge reaches 3 × 10 clean, as far as comfortable |
 | 3 | **Seated calf raise, left, loaded** (soleus) | **In-plan from Phase 4** (plan Phase 4, Session B: 3–4 × 10–15) |
 | 4 | **Spanish squat isometric** | Not in the plan. The off-season tissue block's patellar-tendon item; loads the harvest site directly. **Ask the PT** |
 | 5 | **Reverse sled drag** | Not in the plan; no sled at home. Parked |
-| 6 | **Slow-eccentric tempo (3–4 s lowering)** on the split squat, RDL, step-up | **In-plan** (speed variable). As that exercise's one variable for the session (the plan's rule); several exercises may take it at once. This is the off-season Phase 1 strength emphasis |
-| 7 | **Calf/Achilles isometric hold** | **In-plan** (a hold on the plan's calf raise). Straight-knee single-leg hold at mid-range, 3 × 30 s, as the calf slot's one change. The bent-knee (soleus) version waits for Phase 4 |
+| 6 | **Slow-eccentric tempo (3–4 s lowering)** on the split squat, RDL, step-up | **In-plan** (speed variable). Alone or with other changes, as far as comfortable (PT 20); several exercises may take it at once. This is the off-season Phase 1 strength emphasis |
+| 7 | **Calf/Achilles isometric hold** | **In-plan** (a hold on the plan's calf raise). Straight-knee single-leg hold at mid-range, 3 × 30 s, in the calf slot. The bent-knee (soleus) version waits for Phase 4 |
 
 ---
 
