@@ -2,7 +2,6 @@
 
 One or two italic sentences close each log reply (rules: `.claude/skills/log/reply.md`, "The glimpse"). Texture only: no plot, no plants, no names the page has not spoken, nothing a later scene must honour. Newest last, one line each, `- YYYY-MM-DD · kind · text`; keep the last 20. The site never reads this file.
 
-- 2026-12-03 · weather · Frost held in the yard past noon. The well-rope came up stiff as a stick, and the boy sent for water stood blowing on his knuckles before he would touch it again.
 - 2026-12-03 · house · A shutter on the north side worked loose and banged half the night, until someone got up in the dark and wedged it shut with a boot. The boot is still there. Nobody will say whose it is.
 - 2026-12-03 · ledger · In the hold's tally for the week, in a cramped hand: two candles short. One ladle mended. A ewe's lamb come early, and living.
 - 2026-12-04 · overheard · From the kitchen, a long argument over whether snow tastes different on the river side of the hold, settled at last by nobody, and with soup.
@@ -22,3 +21,4 @@ One or two italic sentences close each log reply (rules: `.claude/skills/log/rep
 - 2026-12-06 · weather · Clear and bitter at first light. The frost on the well-cover is so fine it looks like fur, and the first hand laid on it leaves a print that stays till noon.
 - 2026-12-06 · overheard · A carter at the gate, to nobody in particular: "Cold enough to split a stone." His mate, not looking up: "Then split one and get warm."
 - 2026-12-06 · body · Somewhere since the river his hands stopped aching in the cold. He only notices when Hollis curses his own fingers at the fire, and has the sense not to mention it.
+- 2026-12-06 · house · Ash has decided the warmest stone by the hearth is his by right, and nobody argues it any more. They just sit with their backs against him, which he allows.

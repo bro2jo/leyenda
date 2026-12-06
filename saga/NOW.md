@@ -31,7 +31,7 @@ FINESSE  12 (+1)   the Knight Who Fell: 18
 RESOLVE  12 (+1)   the Knight Who Fell: 12
 
 THE BINDING · Knots tied IV of VII
-THE TETHER · II of V · a hand
+THE TETHER · III of V · a road
 WORKS · 2 finished
 ARTS · The Seated Blade II · Hammerfall I · Stillwater Stance III · The Long Breath III · The Mender's Patience V · Warden's Eye V · Morning's Counsel II · Groundbreaker III · Soft Landing II · The Long Road II · The Measured Hand II · The Wicket Gate I · Overwall I · The Far Cast I
 SEALED (practice banked) · Thunderstep (Knot V) · Anchor (Knot V) · The Turning Blade (Knot VI) · The Quiet Under (its first) · Swan's Feet (its first)
