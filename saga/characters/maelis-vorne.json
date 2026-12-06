@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "09",
-    "scene": "climax",
+    "scene": "choice",
     "place": "the-thornwild",
-    "anchor": "chronicle/09-red-to-the-wrist.html#climax"
+    "anchor": "chronicle/09-red-to-the-wrist.html#choice"
   },
-  "last_seen_doing": "Held his wrist to the light and looked at the print a long time; watched him and nothing else when Ilse waited.",
-  "now": "At his left on the bench, her eyes on him.",
+  "last_seen_doing": "Bound the walker's print on his wrist with linen from her roll and told him to keep it covered.",
+  "now": "At his left on the household bench, her roll beside her.",
   "story_so_far": "Shut out by the hold's mender, she read a watchman's frozen arm at the river line and asked to look at a walker before the clans burned it, and found a slow cold beat in it and nobody behind the eyes. She argued that a true thing kept goes bad and he should say it. On the river line she warmed his gripped hand inside her coat, and at the fire looked long at the print it left.",
   "quote": {
     "text": "The slow way, Captain. Every time. Or I'll have Wren count your steps and read me the number at every bell.",
@@ -1305,6 +1305,10 @@
     {
       "chapter": "09",
       "scene": "climax"
+    },
+    {
+      "chapter": "09",
+      "scene": "choice"
     }
   ]
 }

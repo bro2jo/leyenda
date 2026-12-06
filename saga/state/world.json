@@ -8,7 +8,7 @@
   "scenes": [],
   "location": {
     "place": "the-thornwild",
-    "detail": "the long hall of the holdfast, at the hearth end, with the whole hold listening",
+    "detail": "the long hall of the holdfast, on the household bench at the hearth end",
     "_about": "place is an id from saga/state/places.json; detail is a short phrase, where in the place he is (the site prints it after the place's name). Weather is season's, events are last_beat's"
   },
   "season": "deep winter at the Wend: snow over the river ice, and old forest beyond it",
@@ -18,10 +18,10 @@
     "_about": "on_the_page is what the site shows and must be supported by the chronicle; the GM's own summary lives in saga/state/_gm/plan.json (quest_summary). One job: the quest itself (who wants what, what stands in the way, the price), not the latest scene (last_beat) or what he is fighting (current_struggle)"
   },
   "current_struggle": "The hall's fire: Ilse's open hand on the bench across it, and the whole hold waiting for what he saw from the west bank.",
-  "last_beat": "Ilse sat back on her bench and laid one red hand on the wood beside her, palm up, open and empty, and left it there; the hall waited for what the Vaelmark's captain would give back.",
+  "last_beat": "Rae, sitting close at his shoulder on the crowded bench, said under the hall's talk, for him: \"Not like butter.\"",
   "companions": {
     "maelis": {
-      "approval": 66,
+      "approval": 72,
       "present": true,
       "note": "has told him what she dared, and not where she learned it; the Confessor's eyes found her at the gate; she approved his name at the bars in her own coin"
     },
@@ -31,12 +31,12 @@
       "note": "second on the list, read at the bars; dry, and has told Darrow so; saw him move at his name, and called him Captain when he gave it"
     },
     "wren": {
-      "approval": 9,
+      "approval": 4,
       "present": true,
       "note": "afraid; hides it with numbers; ran for the bell on his word; made him promise to tell her first next time"
     },
     "rae": {
-      "approval": 69,
+      "approval": 75,
       "present": true,
       "note": "the carter of the last cart; came up the Steps with his letter in her shirt and calls him Darrow, not Ser, not Captain; her stake sits beside his on NOBODY in the kitchen's book, and he owes her an aye; goes down to her oxen at the winch-house and comes up when she is owing"
     },
@@ -292,6 +292,16 @@
       "text": "Give the kill to the lad who turned it.",
       "date": "2026-12-05",
       "ledger": "c09.4",
+      "by": "darrow"
+    },
+    {
+      "chapter": 9,
+      "scene": "climax",
+      "kind": "climax",
+      "option": 1,
+      "text": "Give her what he saw from the west bank, now, all of it, before he knows her price.",
+      "date": "2026-12-06",
+      "ledger": "c09.6",
       "by": "darrow"
     }
   ],

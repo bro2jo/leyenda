@@ -4,15 +4,15 @@
 
 **BOOK III — THE RUNNING DARK · Chapter 10 — Water Is a Wall**
 
-- **Where:** The Thornwild; the long hall of the holdfast, at the hearth end, with the whole hold listening.
+- **Where:** The Thornwild; the long hall of the holdfast, on the household bench at the hearth end.
 - **The quest:** *Over the River.* Over the frozen Wend and under a clan roof at last: household at a hearth in the Thornwild, his sword on the door-warden's pegs and the print of a walker's hand on his wrist. He has the ford from the far side of it now, told at the fire by the woman who pulled him out. Below the hold the grey ones come out onto the river ice at night, and what the Vaelmark's captain gives the clans back is his to decide.
 - **What Darrow is fighting right now:** The hall's fire: Ilse's open hand on the bench across it, and the whole hold waiting for what he saw from the west bank.
-- **With him:** Maelis Vorne (At his left on the bench, her eyes on him.) · Ser Hollis Garrow (On the bench nearest the coals, looking at the fire.) · Wren Ashdown (On the hearthstones with both hands flat on her shut ledger.) · Rae Thorne (At his right shoulder, with nothing left to put into Vaelish.) · Ash (Under the bench at the hearth end.)
-- **Also here:** Ilse (Held his wrist up to the hall as tal already laid down, named herself Ilse of Corrach, and told first: why her people ran for the ford, and…)
+- **With him:** Maelis Vorne (At his left on the household bench, her roll beside her.) · Ser Hollis Garrow (On the bench nearest the coals, sober, his hand flat on his good knee.) · Wren Ashdown (On the hearthstones with her arms round her knees, watching the fire instead of him.) · Rae Thorne (Sitting close at his shoulder on the household bench.) · Ash (Under the bench at the hearth end.)
+- **Also here:** Ilse (Told him the word she called across the Wend at the ford, Behind, to the one who was looking; then closed her open hand on the bench.)
 - **The tales:** Tale 1 — Where Not to Stand (told in full) · Tale 2 — Road's the Road (told in full) · Tale 3 — Two Boys Holding Horses (2 of 3 told)
-- **Against him:** Ilse has told him why; the whole hold waits on what the Vaelmark's captain gives back.
-- **Next:** Darrow answers Ilse's open hand.
-- **Open choice (the climax of Chapter 9):** What does Darrow do? 1. Give her what he saw from the west bank, now, all of it, before he knows her price. / 2. Hold it until he knows what she wants for it. / 3. Tell her, and swear to carry it: his seeing and hers together to the Lowmarch under his own name, a witness sworn standing.
+- **Against him:** The grey ones on the river ice by night, and what Corrach will make of the Vaelmark captain's telling.
+- **Next:** First light after the fire, at Corrach's hearth.
+- **Open choice:** none.
 
 *The records behind this page: `saga.py history`, `saga.py threads` (GM), `saga.py brief` before writing. Open threads and the GM's plan live under `saga/state/_gm/` and never appear here.*
 

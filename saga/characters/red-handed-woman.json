@@ -26,12 +26,12 @@
   },
   "last_seen": {
     "chapter": "09",
-    "scene": "climax",
+    "scene": "choice",
     "place": "the-thornwild",
-    "anchor": "chronicle/09-red-to-the-wrist.html#climax"
+    "anchor": "chronicle/09-red-to-the-wrist.html#choice"
   },
-  "last_seen_doing": "Held his wrist up to the hall as tal already laid down, named herself Ilse of Corrach, and told first: why her people ran for the ford, and why she pulled him out.",
-  "now": "Sitting across the fire with her hand open on the bench, waiting for what he gives back.",
+  "last_seen_doing": "Told him the word she called across the Wend at the ford, Behind, to the one who was looking; then closed her open hand on the bench.",
+  "now": "Across the fire beside the old woman, her hand closed in her lap: she has his telling.",
   "story_so_far": "She came in off the river line at dusk and the hall named her Ilse; she told Darrow to sit, and the next day showed him the walkers held in the lamps and burned one at noon. She asked whose the boar was, named her price for a telling, and put him at the stakes beside her for a night. At the fire she held up the print on his wrist as paid, named herself Ilse of Corrach, and told him: her people ran from the grey ones to the ford, and she pulled out the one Vaelmark face that looked at the trees.",
   "quote": {
     "text": "Look at it. Look. Remember it.",
@@ -155,6 +155,12 @@
       "chapter": "09",
       "scene": "climax",
       "evidence": "You were the one looking."
+    },
+    {
+      "fact": "At the ford she called 'Behind' across the water to the one Vaelmark captain who was looking, and the river took it before he heard.",
+      "chapter": "09",
+      "scene": "choice",
+      "evidence": "You were looking. So I call to the one who looks."
     }
   ],
   "relationships": [
@@ -228,6 +234,10 @@
     {
       "chapter": "09",
       "scene": "climax"
+    },
+    {
+      "chapter": "09",
+      "scene": "choice"
     }
   ]
 }

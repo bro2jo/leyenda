@@ -2779,6 +2779,57 @@
       },
       "due": [],
       "auto": true
+    },
+    {
+      "id": "c09.6",
+      "made": {
+        "chapter": 9,
+        "scene": "climax",
+        "date": "2026-12-06"
+      },
+      "chose": "At Corrach's hearth, with Ilse's hand open on the bench, gave her what he saw from the west bank, all of it, before he knew her price.",
+      "now": {
+        "approval": {
+          "maelis": 6,
+          "rae": 6,
+          "wren": -5,
+          "ilse": 6
+        },
+        "bearing": {
+          "candor": 2
+        },
+        "flags": {
+          "ilse_told": true
+        }
+      },
+      "due": [
+        {
+          "id": "c09.6a",
+          "when": "later",
+          "at": "later",
+          "weight": "scene",
+          "what": "What he gave at the fire is Corrach's now: Ilse says it again in her own hall, in his words, when it serves her people, and what he saw is heard as what he did.",
+          "fits": "flags.ilse_told",
+          "priority": 2,
+          "status": "pending",
+          "offered": 1,
+          "offered_at": [
+            "ch09:choice"
+          ]
+        },
+        {
+          "id": "c09.6b",
+          "when": "next",
+          "at": "ch10:s1",
+          "weight": "scene",
+          "what": "Downstream of `ilse_told` (b3.3): open what follows the way the arc's Downstream line for this choice says (`saga.py arc b3.3`); fire where it is honoured, void with a reason if the story made it moot",
+          "status": "pending"
+        }
+      ],
+      "declined": [
+        "Hold it until he knows what she wants for it.",
+        "Tell her, and swear to carry it: his seeing and hers together to the Lowmarch under his own name, a witness sworn standing."
+      ]
     }
   ],
   "rules": [

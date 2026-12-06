@@ -34,12 +34,12 @@
   },
   "last_seen": {
     "chapter": "09",
-    "scene": "climax",
+    "scene": "choice",
     "place": "the-thornwild",
-    "anchor": "chronicle/09-red-to-the-wrist.html#climax"
+    "anchor": "chronicle/09-red-to-the-wrist.html#choice"
   },
-  "last_seen_doing": "Heard, through Rae, the clans' words to the tune the Sixth sang going into the water, and covered his eyes until it was done.",
-  "now": "On the bench nearest the coals, looking at the fire.",
+  "last_seen_doing": "Put his hand to the top of the beech leg's cup while Darrow told the order, passed the hall's skin on without drinking, and told Darrow he had left out the mule.",
+  "now": "On the bench nearest the coals, sober, his hand flat on his good knee.",
   "story_so_far": "Given the old men's chair and an ancient clansman to hold, he found the thing in the hold he still does best and taught three clan boys to fight a seated man from a chopping block. He gave the Captain his stump and watched the hunt from a sledge. When the company argued what Darrow should give the red-handed woman, he said nothing at all. At the fire he heard the clans' words to the tune the Sixth sang going into the water.",
   "quote": {
     "text": "I'm right about most things. Nobody pays me for it.",
@@ -1048,6 +1048,12 @@
       "chapter": "09",
       "scene": "climax",
       "evidence": "Hollis heard her, and shut his mouth, and leaned forward on his good knee to hear the rest."
+    },
+    {
+      "fact": "Handed the hall's skin of something hot, he passed it on to the old man beside him without drinking.",
+      "chapter": "09",
+      "scene": "choice",
+      "evidence": "passed it to the old man beside him, the one who had shared his chair, without drinking"
     }
   ],
   "relationships": [
@@ -1572,6 +1578,10 @@
     {
       "chapter": "09",
       "scene": "climax"
+    },
+    {
+      "chapter": "09",
+      "scene": "choice"
     }
   ]
 }

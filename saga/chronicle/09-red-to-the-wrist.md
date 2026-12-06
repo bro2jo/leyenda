@@ -815,3 +815,73 @@ He had what he had seen from the west bank: the screen of spears, the carts behi
 1. **Give her what he saw from the west bank, now, all of it, before he knows her price.** *(Maelis and Rae approve; Wren does not.)*
 2. **Hold it until he knows what she wants for it.** *(Wren approves; Rae does not.)*
 3. **Tell her, and swear to carry it: his seeing and hers together to the Lowmarch under his own name, a witness sworn standing.** *(Maelis approves; Wren and Hollis do not.)*
+
+### Choice — Behind
+
+"I saw your carts," Darrow said.
+
+He said it standing, across the fire to Ilse, and Rae stood at his shoulder and said it again in the clans' tongue, a breath behind him and no softer. The hall heard its own carts come back to it out of a Vaelmark mouth.
+
+"From the west bank, while the mist was still on the river. Your spears were at the edge of the water. Behind them, where the reserve should stand, you had carts." He made himself say what had been on them. "Bedding. Old people sitting up on the bedding. A goat. Children, and somebody with a hand over a child's mouth."
+
+Rae followed him line by line. When she came to the children the hall looked at her, as a room looks at whoever is speaking; then it remembered, and looked at him. Up on the sleeping-shelves the hold's children lay with their chins on their fists and held their mouths.
+
+"Your fighters kept turning round," he said. "Every one of them, looking back over their shoulders into the trees. I took it for fear of us."
+
+Rae said it. Across the fire Ilse's hand lay open on the bench where she had left it.
+
+"There was an order to clear the ford." This part came out of him smooth as a report, and he heard how smooth. "I never read it. I'd no need to. I looked at your carts, and then I looked at your spears, because a row of spears is a line, and I knew what to do with a line. The carts were a question. I thought I'd ask it from your bank." He breathed. "I took the Ninth in."
+
+On the bench by the coals, Hollis's hand had gone down to the beech leg, to the top of the cup where the leather met the wood, and stayed there. Darrow kept his eyes on Ilse.
+
+Rae gave the hall that too, in the voice she had used for the carts, and this time nobody looked at her. Three down on the left sat the woman who had hit him in the yard, and the man who had put his arm round her after. She watched him say it all the way to the end.
+
+"One thing more." He had not known he would say it until it was out of him. "There was a woman in the shallows with her hands red to the wrist. She was looking at me. Not the banners; me. She called something across the water, and the river had it before it got to me." He looked at Ilse. "I've wondered since what it was."
+
+Rae drew breath to put it over. Ilse lifted one finger off the bench, and Rae let the breath go.
+
+Ilse said a word in her own tongue, quietly, to him. Somebody on the floor said it after her, very low. Then she gave it to him in Vaelish.
+
+"Behind."
+
+It landed low in him, under the ribs, where Rae had laid his hand in the byre.
+
+"I call it to you," said Ilse. "*Behind.* You were looking. So I call to the one who looks."
+
+"I didn't hear it."
+
+"No," said Ilse. "The river."
+
+She closed the open hand on the bench, slowly, on nothing, and took it back into her lap.
+
+---
+
+He sat. The knee had stood long enough to want a word about it, and he gave it one under his breath. "Not now, you bastard."
+
+The hall began to talk again. Not to him: to itself, low, along the benches and up the shelves, in the clans' tongue. The skin of something hot came along from hand to hand and reached Hollis, and Hollis held it a moment with the steam coming off its neck, and passed it to the old man beside him, the one who had shared his chair, without drinking. The old man drank for both of them and said something that made his neighbours snort.
+
+"You left out the mule," Hollis said, low. He was looking at the coals.
+
+"The mule wasn't on my horse."
+
+Hollis took his hand off the leg and laid it flat on his good knee.
+
+Wren had twisted round on the hearthstones and was speaking past Darrow's knees to Rae, as if he were part of the bench.
+
+"Did you make it any kinder?"
+
+"No," said Rae.
+
+"You could have. Nobody here would've known."
+
+"I'd have known."
+
+Wren turned back to the fire and sat with her arms round her knees, and watched it instead of him.
+
+Maelis had his wrist in her lap again. She took a strip of linen off her roll and wound it over the print, firm, two turns and a third, and tied it off with her teeth.
+
+"Keep it covered," she said, and gave him back his hand.
+
+Rae had sat down at his shoulder. On the crowded bench she was close enough that he felt her draw breath before she spoke, and she spoke under the hall, for him.
+
+"Not like butter."

@@ -515,7 +515,7 @@
     "millers_sent": false,
     "stones_told": true,
     "sword_yielded": true,
-    "ilse_told": false,
+    "ilse_told": true,
     "word_carried": false,
     "elspeth_written": false,
     "stayed_thaw": false,
@@ -601,7 +601,7 @@
         "flint",
         "banner"
       ],
-      "approval_pending": 0
+      "approval_pending": 6
     }
   },
   "quest_summary": "Confessor Ivo Marrant is coming up the Holloway with five grey cloaks (six in all), a cart, a censer, and a writ naming the Faithless at Saint Ysolde's. Darrow's name is first; Hollis is second. Rae Thorne, the carter who heard the list read, is in the House; her cart and oxen wait at the winch-house below, where one of the six will stay; the rest camp on the lower terrace under the gate.",
@@ -652,19 +652,7 @@
       "bound": "2026-11-10"
     }
   ],
-  "open_choice": {
-    "chapter": 9,
-    "scene": "climax",
-    "ask": "What does Darrow do?",
-    "options": [
-      "Give her what he saw from the west bank, now, all of it, before he knows her price.",
-      "Hold it until he knows what she wants for it.",
-      "Tell her, and swear to carry it: his seeing and hers together to the Lowmarch under his own name, a witness sworn standing."
-    ],
-    "default": 1,
-    "opened": "2026-12-06",
-    "carries": 2
-  },
+  "open_choice": null,
   "saga": {
     "finale_book": 6,
     "chapters_per_book": 4

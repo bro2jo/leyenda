@@ -38,7 +38,7 @@
       "truth": "T3",
       "feeds": "T3",
       "status": "open",
-      "who_knows": "Hollis has looked (07:interlude) and laid it before Darrow and the company (07:s6): blue wax, Vane's seal, on the order he carried; Darrow has now seen it; Rae, Wren, Maelis saw the paper on his knee; the reader.",
+      "who_knows": "Hollis has looked (07:interlude) and laid it before Darrow and the company (07:s6): blue wax, Vane's seal, on the order he carried; Darrow has now seen it; Rae, Wren, Maelis saw the paper on his knee; the reader. Corrach's hall heard from Darrow (09:choice) that there was an order to clear the ford he never read; he did not say who carried it.",
       "note": "07:s6: shown at the fire.",
       "on_page": [
         "00:I",
@@ -51,7 +51,8 @@
         "07:s5",
         "07:interlude",
         "07:s6",
-        "07:s7"
+        "07:s7",
+        "09:choice"
       ]
     },
     {
@@ -81,7 +82,7 @@
       "truth": "T4",
       "feeds": "T4",
       "status": "open",
-      "who_knows": "Darrow saw the grey figures at the ford and has joined them, by himself, to the Hollowed knight walking east and Rae's grandmother's grey country; at the river line he held a lamp over one and it took his wrist; at the fire Ilse said the ones behind the carts were in mail and were the Vaelmark's (09:climax). What makes them is not on the page.",
+      "who_knows": "Darrow saw the grey figures at the ford and has joined them, by himself, to the Hollowed knight walking east and Rae's grandmother's grey country; at the river line he held a lamp over one and it took his wrist; at the fire Ilse said the ones behind the carts were in mail and were the Vaelmark's (09:climax), and told him that at the ford she called Behind across the water to him (09:choice). What makes them is not on the page.",
       "note": "Planted again at 09:climax ('In mail. Yours.'; the young Lowmarch face at the stakes).",
       "on_page": [
         "00:I",
@@ -97,6 +98,7 @@
         "09:s4",
         "09:s7",
         "09:climax",
+        "09:choice",
         "tale02:p2"
       ]
     },

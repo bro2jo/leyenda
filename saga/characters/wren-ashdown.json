@@ -33,12 +33,12 @@
   },
   "last_seen": {
     "chapter": "09",
-    "scene": "climax",
+    "scene": "choice",
     "place": "the-thornwild",
-    "anchor": "chronicle/09-red-to-the-wrist.html#climax"
+    "anchor": "chronicle/09-red-to-the-wrist.html#choice"
   },
-  "last_seen_doing": "Wrote a long column in her ledger, slowly, checked it twice, shut the book and kept her hands on it.",
-  "now": "On the hearthstones with both hands flat on her shut ledger.",
+  "last_seen_doing": "Asked Rae past Darrow whether she had made the telling kinder, and turned back to the fire when she had not.",
+  "now": "On the hearthstones with her arms round her knees, watching the fire instead of him.",
   "story_so_far": "She counted the hold's stores aloud until she was walked out of the store-room, counted riders, torches and lamps, and noticed that Rae and the war-leader stopping when he looked was worse than laughing. She argued hard that he should not give his telling before he knew the price. After a night counting lamps on the river line she wrote a long column in her ledger, and has not said what it is.",
   "quote": {
     "text": "Next time you mean to be brave, tell me first. So I don't run.",
@@ -967,6 +967,12 @@
       "chapter": "09",
       "scene": "climax",
       "evidence": "the pen going back up the column twice to check it"
+    },
+    {
+      "fact": "She thought Rae could have made his telling kinder and nobody in the hall would have known.",
+      "chapter": "09",
+      "scene": "choice",
+      "evidence": "You could have. Nobody here would've known."
     }
   ],
   "relationships": [
@@ -1428,6 +1434,10 @@
     {
       "chapter": "09",
       "scene": "climax"
+    },
+    {
+      "chapter": "09",
+      "scene": "choice"
     }
   ]
 }
