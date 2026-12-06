@@ -625,3 +625,76 @@ He came in and pulled the door to on the wind, and Ash lay down in the straw by 
 He did not ask her again. After a while she let her weight come against him, a little at a time, as a load settles on a long road.
 
 In the stall Hob put his head down into the hay, and ate.
+
+### Scene 7 — A Small Dark
+
+The household stood the river line in turn, and that night the turn was his.
+
+The door-warden told him so with a spear. She put it into his hands at dusk, the same ash shaft with the same crossbar, cleaned, and Ilse stood in the gate with the rest of the night's watch and waited for him. The company came because he went. Hollis would have come too, on his sledge, if the old woman had not planted herself in front of it and said three words to the clan boys on the ropes, after which the boys let go of the ropes, and Hollis said several words of his own, and the old woman laughed at every one of them.
+
+Snow had begun at dusk, the fine dry kind that would not pack. The hold's children had spent the last of the light trying to make it into something, and had come away with red hands and a grievance, which they brought to the gate to show the watch going out.
+
+They went down the valley in the dark with the snow coming down through the lamps they carried. Nobody talked. An hour of it, and the track came out of the trees onto the flat, and there was the line: the stakes going away into the snow in both directions, the lamps on their posts above them every ten paces like a string of beads somebody had dropped in the dark and left lying, and the watch on the walk behind, awake now, every one.
+
+Ilse put him at the stakes beside her. Wren went along the walk to where she could see the most lamps at once and began, under her breath, to count them. Maelis stood behind him with her hands in her coat. Rae was further down the line with the watch, where she could put an order into Vaelish if one came; she had kept her own counsel on the road, and he had let her. Ash lay down at his feet with her nose between her paws and her eyes open on the ice.
+
+Beyond the stakes the Wend lay white under the falling snow, and on the far bank the trees were black, and nothing moved in them.
+
+He did not hear them come. That was the first thing.
+
+There was no sound on the ice at all: no crunch of a foot through the crust, no ring of mail, no breath. One moment the edge of the lamplight on the river was empty, and then a man was standing at it. He stood where the light gave out, with his arms at his sides and his face toward the lamps, and snow settled on his shoulders and did not melt.
+
+Then there were two. Then a dozen. They came out of the dark the way frost comes on a window, a little at a time and then all of it, and stood along the edge of the light in a line as long as the palisade, and stopped there, and waited.
+
+Along the walk the watch lowered their spears through the gaps in the stakes, all together, without an order. Somebody's breath shook going out, and was stopped.
+
+He knew that stillness. He had seen it from the west bank of Harrow Ford with the mist going off the water: under the trees, behind the carts, a line of grey shapes that did not turn their heads while the river screamed. At the ford the clansmen at the water had kept looking back over their shoulders into those trees, the whole time the Lances were forming. He had taken it, then, for fear of the Lances.
+
+He was on their side of the water now.
+
+At the far end of the line, a lamp went out.
+
+It went out as if someone had pinched the wick: there, and then gone. There was no wind. A man of the watch went running along the walk toward it with a firepot swinging on its chain, and the spears either side of the dark place came down level, and the lamp was lit again inside the space of twenty breaths. On the ice beyond it, where the dark had been, a grey shape stood a few paces nearer than the rest.
+
+Then the next lamp went. Then one in the middle.
+
+All night it went on like that. A lamp went out, and the pot ran, and the spears came down, and the lamp was lit, and when it was lit there was always one of them standing a little nearer than before. Wren's lips moved along the walk. Once, round the middle of the night, they stopped moving, and he looked along at her, and she was standing with her ledger shut against her chest, looking at the ice. Then she began again.
+
+He stood. The cold came off the river in a way the winter's cold never had, as if the ice had been opened somewhere upstream and was breathing out. It went into his feet and his knees and the stiff one first, and then into his hands on the spear, and he let it, because there was nowhere on the line to go out of it. Ilse stood beside him the whole time, with her spear grounded and her red hands bare on the shaft, and looked at him looking at the ice more than she looked at it herself.
+
+Toward the end of the night, the lamp above his own head went out.
+
+The dark came down on that piece of the line like a hand over a face. The firepot was at the far end; he could see it swinging there, small and far off. In the dark beyond the stakes, an arm's length from him, something stood up close against the wood. He felt it before he could see anything: a cold off it like the cold off a cellar door, and the snow had stopped falling on the stakes in front of him because something was in the way of it.
+
+There was a second pot of coals at the watchman's feet a pace along, banked under ash for the long hours, with a pair of tongs hung on its rim. He went for it, slowly, without taking his eyes off the place in the dark, and raked the ash back with his slow fingers, and lifted a coal out in the tongs, and reached up over the stakes to the wick.
+
+`[RESOLVE · DC 15]` d20 **3** +1 resolve +4 proficiency +5 The Mender's Patience V = **13** — *Partial: success at a cost*
+
+His hand shook. He watched it shake and could not stop it, and the coal touched the wick and slid off, and touched again. Something came through the gap between the stakes below the lamp and took hold of his wrist.
+
+There was no grip in it, at first. It was only cold: the whole of the river's cold in five fingers, closing, and his hand went white and then went away from him altogether, as if he had left it somewhere. He left the wrist where it was. He held the coal where it was, against the wick, with a hand he could no longer feel, and breathed out, long and slow, and kept the coal there.
+
+The wick caught.
+
+Light came up out of the lamp onto the stakes and through them, onto a face a foot from his: a man's face, young, with frost in a short beard and frost on the lashes, lifted to the flame. They had no interest in him at all. They went to the light and stayed there, and the fingers on his wrist opened, one at a time, and let go.
+
+The man stood in the lamplight on the far side of the stakes, looking into it, and stayed.
+
+Darrow brought his arm back over the stakes. He had to look to see whether the hand on the end of it still held the tongs. It did. Maelis took the tongs out of it, and then she took the hand, and opened her coat, and put his hand inside it against her ribs, under her arm, and shut the coat on it, and held it there with both of hers from outside.
+
+On the back of his wrist, white on white in the lamplight, were four fingers and a thumb.
+
+Ilse had seen it, all of it, from a pace away, with her spear grounded.
+
+At first light they went.
+
+They did not hurry, and they did not run. Between one look and the next the edge of the light was empty again, and the ice was grey and flat and trodden nowhere, and the trees on the far bank stood black and ordinary in the dawn with the snow on their branches. The man held in the lamp above Darrow's head was gone with the rest. Nobody had seen him go.
+
+Along the walk somebody laughed, once, high and short, at nothing. Then the watch put up their spears and began to stamp their feet, and someone began a song, low, a few words of it, and someone else told him to shut up, and he did.
+
+Walking back up the valley in the grey light, Ilse fell into step beside him on the packed track. The feeling was coming back into his hand in the warm of his coat, and it hurt like a burn, so that he walked with his teeth shut. The mark on his wrist had gone pink at the edges. Maelis had looked at it twice already and said nothing about it twice.
+
+"At the ford," said Ilse, in her rough Vaelish, looking ahead up the track and not at him. "You looked." She walked a while. "Back. Into the trees." She lifted one red hand an inch, toward the river behind them, and let it fall. "The others look at the spears."
+
+> ⟦ THE RECKONING ⟧
+> Level 10 → 11 · Tempered

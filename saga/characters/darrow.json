@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "09",
-    "scene": "6",
+    "scene": "7",
     "place": "the-thornwild",
-    "anchor": "chronicle/09-red-to-the-wrist.html#scene-6"
+    "anchor": "chronicle/09-red-to-the-wrist.html#scene-7"
   },
-  "last_seen_doing": "Gave the boar to the lad, pulled his own spear and left the lad's in; was made household at the hearth; took the lad's tusk and his ask; heard Ilse's price; heard the company argue it; went after Rae to the byre and stayed.",
-  "now": "Household of the hold now, sleeping at the hearth end, with the boar's tusk on a thong at his chest. Ilse will tell him why she pulled him out at the fire the night after tomorrow, if he tells first what he saw from the west bank. Late, in the byre with Rae.",
+  "last_seen_doing": "Stood his first night on the river line as household, beside Ilse; watched the grey figures come out onto the ice and wait at the edge of the light; relit the lamp above him with one of them at the stakes, and it took him by the wrist.",
+  "now": "Walking back to the hold at dawn with the print of a hand on his wrist and the feeling coming back into his hand. Ilse tells him at the fire tonight, if he tells first.",
   "story_so_far": "Over the Wend and into a forest with no bells, he let Rae choose the road and then found it was the dark's own. He ran for the first time in earnest, found himself ahead of everyone, and dropped back to run last beside Hollis. Turned back by the clans' watch and carried instead by Rae's grandmother's name, he gave the holdfast his own at its gate: captain of the Ninth, from the ford. He was struck in the mouth for it, stood still, was fed anyway, and stands now before the hall's door with the door-warden's hands held out for his sword.",
   "quote": {
     "text": "I was never much good at it anyway.",
@@ -2674,6 +2674,24 @@
       "evidence": "What you saw from the west bank before you crossed."
     },
     {
+      "fact": "He stood the river line's night watch beside Ilse, his turn as household.",
+      "chapter": "09",
+      "scene": "7",
+      "evidence": "The household stood the river line in turn, and that night the turn was his."
+    },
+    {
+      "fact": "He knew the stillness of the grey figures on the ice for what he had seen behind the carts at the ford.",
+      "chapter": "09",
+      "scene": "7",
+      "evidence": "He knew that stillness."
+    },
+    {
+      "fact": "He relit the lamp above him with a walker at the stakes, and it took him by the wrist and left the print of a hand there.",
+      "chapter": "09",
+      "scene": "7",
+      "evidence": "On the back of his wrist, white on white in the lamplight, were four fingers and a thumb."
+    },
+    {
       "fact": "As a boy of eleven he had walked at a horse's head since before he could argue, the way a horse-breeder's son is raised in the Edgemoor hills.",
       "chapter": "tale01",
       "scene": "p1",
@@ -3404,6 +3422,10 @@
     {
       "chapter": "09",
       "scene": "6"
+    },
+    {
+      "chapter": "09",
+      "scene": "7"
     },
     {
       "chapter": "tale01",

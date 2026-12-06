@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "09",
-    "scene": "6",
+    "scene": "7",
     "place": "the-thornwild",
-    "anchor": "chronicle/09-red-to-the-wrist.html#scene-6"
+    "anchor": "chronicle/09-red-to-the-wrist.html#scene-7"
   },
-  "last_seen_doing": "Put Ilse's price into Vaelish in the smoke-shed; would not put into Vaelish what Ilse said to her at the fire, went out to the byre, and let him stay.",
-  "now": "In the byre at Hob's stall, keeping what Ilse said to her, with Darrow beside her.",
+  "last_seen_doing": "Stood the line further down with the watch to put orders into Vaelish; kept her own counsel on the road.",
+  "now": "Walking back from the river line.",
   "story_so_far": "She led the company up a frozen stream by her grandmother's way, and read in the tracks that it was the road the dark walks, and said so once. With seven words of the clans' tongue she spoke for all of them, and at first light spent the one thing she had carried all her life, Oddny of Haskel's name, without asking him, because she knew he would have walked back. In the holdfast's yard she stopped a woman's blow with an open palm and a word.",
   "quote": {
     "text": "There's a lamp for every road, they say down there. I carry for the one on this road.",
@@ -1697,6 +1697,10 @@
     {
       "chapter": "09",
       "scene": "6"
+    },
+    {
+      "chapter": "09",
+      "scene": "7"
     },
     {
       "chapter": "tale02",

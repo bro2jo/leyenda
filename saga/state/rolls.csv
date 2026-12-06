@@ -56,3 +56,4 @@ when,label,stat,dc,d20,d20_b,mode,mods,total,result,note
 2026-11-29T13:02:48,ch08-door-warden,resolve,20,18,,,+1 resolve +4 proficiency +5 Warden's Eye V +1 chapter 8 Hard-won +1 Ember Blazing,30,SUCCESS,
 2026-12-03T15:11:39,ch09-s4-stump,finesse,13,8,,,+0 finesse +4 proficiency +2 The Seated Blade II +1 Ember Blazing,15,SUCCESS,
 2026-12-04T22:43:38,ch09-s5-boar,might,14,17,,,+1 might +4 proficiency +3 Stillwater Stance III,25,SUCCESS,
+2026-12-06T03:23:26,ch09-s7-the-lamp,resolve,15,3,,,+1 resolve +4 proficiency +5 The Mender's Patience V,13,PARTIAL (success at a cost),

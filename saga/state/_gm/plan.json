@@ -4,9 +4,9 @@
     "book": 3,
     "chapter": 9,
     "beat": "b3.2",
-    "next_scene": 7,
+    "next_scene": 8,
     "stage": "scene",
-    "last_written": "ch09:s6",
+    "last_written": "ch09:s7",
     "rank_on_page": "Tempered"
   },
   "book_question": "What is the Grace, really? (Book II; Darrow fights on his feet but cannot run: every fight held, not chased)",
@@ -183,8 +183,8 @@
           "if_ignored": "she writes it in the ledger and tells nobody, and it waits there"
         },
         "device_allowed": true,
-        "status": "next",
-        "wrote": null
+        "status": "written",
+        "wrote": "ch09:s7"
       }
     ],
     "world_moves": [
@@ -632,7 +632,7 @@
   },
   "tallies": {
     "chased": 2,
-    "held": 13
+    "held": 14
   },
   "tallies_log": [
     {
@@ -752,6 +752,14 @@
       "name": "held",
       "delta": 1,
       "why": "09:s4: held his tongue while the clans burned the walker, after asking that Maelis look",
+      "book": 3,
+      "chapter": 9
+    },
+    {
+      "date": "2026-12-05",
+      "name": "held",
+      "delta": 1,
+      "why": "09:s7: held the coal to the wick with a walker's hand on his wrist",
       "book": 3,
       "chapter": 9
     }

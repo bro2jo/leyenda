@@ -67,11 +67,19 @@
         "2026-12-04"
       ],
       "written": "2026-12-05"
+    },
+    {
+      "scene": 7,
+      "title": "A Small Dark",
+      "covers": [
+        "2026-12-05"
+      ],
+      "written": "2026-12-05"
     }
   ],
   "location": {
     "place": "the-thornwild",
-    "detail": "in the hold's byre at Hob's stall, late, sitting on the manger's edge beside Rae",
+    "detail": "on the track up the valley from the river line to the hold at dawn, beside Ilse",
     "_about": "place is an id from saga/state/places.json; detail is a short phrase, where in the place he is (the site prints it after the place's name). Weather is season's, events are last_beat's"
   },
   "season": "deep winter at the Wend: snow over the river ice, and old forest beyond it",
@@ -81,7 +89,7 @@
     "_about": "on_the_page is what the site shows and must be supported by the chronicle; the GM's own summary lives in saga/state/_gm/plan.json (quest_summary). One job: the quest itself (who wants what, what stands in the way, the price), not the latest scene (last_beat) or what he is fighting (current_struggle)"
   },
   "current_struggle": "A watch he cannot see, and a door he has wronged without knowing it.",
-  "last_beat": "Rae said she was keeping what Ilse had told her, and that he could stay; he sat by her in the stall and did not ask again, and Hob put his head down into the hay and ate.",
+  "last_beat": "Walking back up the valley at dawn, Ilse said in her rough Vaelish: at the ford he looked back into the trees; the others look at the spears.",
   "companions": {
     "maelis": {
       "approval": 66,

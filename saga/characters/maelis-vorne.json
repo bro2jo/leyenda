@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "09",
-    "scene": "6",
+    "scene": "7",
     "place": "the-thornwild",
-    "anchor": "chronicle/09-red-to-the-wrist.html#scene-6"
+    "anchor": "chronicle/09-red-to-the-wrist.html#scene-7"
   },
-  "last_seen_doing": "Took the stitches out of a child's chin and argued him into telling it.",
-  "now": "At the hearth.",
+  "last_seen_doing": "Stood behind him at the stakes; warmed his gripped hand inside her coat; looked at the mark twice and said nothing.",
+  "now": "Walking back from the river line.",
   "story_so_far": "She checked his foot every night and his knee after the run, in front of strangers. She offered the salt she keeps for wounds at the holdfast's gate, and in the night held a clan child's frost-white hand against her own ribs until it was warmer; the mother stayed all night to watch, and in the morning spoke for the company. She would have him lay the sword down.",
   "quote": {
     "text": "The slow way, Captain. Every time. Or I'll have Wren count your steps and read me the number at every bell.",
@@ -841,6 +841,12 @@
       "chapter": "09",
       "scene": "6",
       "evidence": "Kept things go bad."
+    },
+    {
+      "fact": "She warmed his hand inside her coat against her ribs after the walker let go.",
+      "chapter": "09",
+      "scene": "7",
+      "evidence": "put his hand inside it against her ribs, under her arm"
     }
   ],
   "relationships": [
@@ -1285,6 +1291,10 @@
     {
       "chapter": "09",
       "scene": "6"
+    },
+    {
+      "chapter": "09",
+      "scene": "7"
     }
   ]
 }

@@ -34,12 +34,12 @@
   },
   "last_seen": {
     "chapter": "09",
-    "scene": "6",
+    "scene": "7",
     "place": "the-thornwild",
-    "anchor": "chronicle/09-red-to-the-wrist.html#scene-6"
+    "anchor": "chronicle/09-red-to-the-wrist.html#scene-7"
   },
-  "last_seen_doing": "Asked on the bank why he hadn't taken the kill; said nothing at all when the company argued what to give Ilse.",
-  "now": "At the hearth with a piece of birch he has stopped shaping.",
+  "last_seen_doing": "Was kept from the night watch by the old woman, who stood in front of his sledge.",
+  "now": "At the hold.",
   "story_so_far": "He rode the tailboard as luggage with opinions, held a lamp behind the cart while something followed them up the stream, and shouted at the Captain to run on. On the holdfast's wall the clans sang a slow song about the ford to the tune the Sixth marched into the water singing, and he sang one line of it and grieved Orrin in another. He would not see the Captain walk unarmed into a hall that sings it.",
   "quote": {
     "text": "I'm right about most things. Nobody pays me for it.",
@@ -1558,6 +1558,10 @@
     {
       "chapter": "09",
       "scene": "6"
+    },
+    {
+      "chapter": "09",
+      "scene": "7"
     }
   ]
 }
