@@ -705,6 +705,75 @@
       ],
       "source": "the 12/6 checkpoint (State §6, the week of 12/6: the standing shape until the clinic days come)",
       "why": "Sunday rest (from 11/15): the checkpoint, the swim home routine"
+    },
+    {
+      "date": "2026-12-07",
+      "add": [
+        "pt"
+      ],
+      "source": "his word, Sun 12/6: the clinic visits are Mon 12/7 and Thu 12/10; the week's shape from the 12/6 checkpoint (State §6, the week of 12/6); the trainer's week, 11/19 (real/visits/2026-11-19_trainer_instruction.md)",
+      "why": "High day: the clinic, the walk-jog (cond) only if the clinic does not run him and the morning is clean, then Upper B (the next in the rotation)"
+    },
+    {
+      "date": "2026-12-08",
+      "drop": [
+        "knee"
+      ],
+      "add": [
+        "cond",
+        "sport"
+      ],
+      "cond_min": 50,
+      "source": "his word, Sun 12/6: the clinic visits are Mon 12/7 and Thu 12/10; the week's shape from the 12/6 checkpoint (State §6, the week of 12/6); the trainer's week, 11/19 (real/visits/2026-11-19_trainer_instruction.md)",
+      "why": "Low day: zone 2 for 50 min and the short throw (the first back: feet planted or slight pivots)"
+    },
+    {
+      "date": "2026-12-09",
+      "drop": [
+        "sport"
+      ],
+      "add": [
+        "cond",
+        "swim"
+      ],
+      "cond_min": 50,
+      "source": "his word, Sun 12/6: the clinic visits are Mon 12/7 and Thu 12/10; the week's shape from the 12/6 checkpoint (State §6, the week of 12/6); the trainer's week, 11/19 (real/visits/2026-11-19_trainer_instruction.md)",
+      "why": "Low day: zone 2 for 50 min; the pool visit placed here by the checkpoint (a low day, never a high day); his to move to another low day or Sunday"
+    },
+    {
+      "date": "2026-12-10",
+      "drop": [
+        "sport"
+      ],
+      "add": [
+        "pt"
+      ],
+      "source": "his word, Sun 12/6: the clinic visits are Mon 12/7 and Thu 12/10; the week's shape from the 12/6 checkpoint (State §6, the week of 12/6); the trainer's week, 11/19 (real/visits/2026-11-19_trainer_instruction.md)",
+      "why": "High day: the clinic, the walk-jog (cond) on the same terms, then Upper A (at least 2 days after B)"
+    },
+    {
+      "date": "2026-12-11",
+      "drop": [
+        "pt"
+      ],
+      "add": [
+        "cond",
+        "sport"
+      ],
+      "source": "his word, Sun 12/6: the clinic visits are Mon 12/7 and Thu 12/10; the week's shape from the 12/6 checkpoint (State §6, the week of 12/6); the trainer's week, 11/19 (real/visits/2026-11-19_trainer_instruction.md)",
+      "why": "Low day: the trainer's aerobic power intervals 4 x 3 min (paced by his Morpheus strap's green zone) and the long throw"
+    },
+    {
+      "date": "2026-12-12",
+      "drop": [
+        "cond",
+        "sport"
+      ],
+      "add": [
+        "knee"
+      ],
+      "source": "his word, Sun 12/6: the clinic visits are Mon 12/7 and Thu 12/10; the week's shape from the 12/6 checkpoint (State §6, the week of 12/6); the trainer's week, 11/19 (real/visits/2026-11-19_trainer_instruction.md)",
+      "why": "The home high day: Session B (not next to a clinic day); it may run on another day that holds, never beside a clinic day"
     }
   ],
   "plan_changes_about": "A session a PT, surgeon or trainer moved or cancelled, by date: drop removes one planned code from that day (upperB, knee, cond, pt, sport, ...), add puts one in. A plan-directed change is never a miss. cond_min (optional) is the ride length that day's instruction prescribes, when it is longer than conditioning.cap_min: that day pays to it. Log it the day the instruction comes (the /log and /ingest skills), with its source.",
@@ -737,7 +806,7 @@
   "rehab": {
     "current_phase": 5,
     "phase_entered": "2026-11-16",
-    "next_gate": "Phase 5 exit -> Phase 6 (master plan, Phase 5 Exit Criteria; Knot V: Before Higher Plyometrics/Agility): running progression well tolerated, no pain or effusion after running, full ROM maintained, quad LSI ~>=85% (90.4% on 10/17; retest date open), basic hop/landing work tolerated, good single-leg control. Phase 5 entered Mon 11/16 (Knot IV: the surgeon and the PT cleared the running gate, PT 15); running from week 13 (Tue 11/17), the master plan's return-to-running progression (session 1: walk 5 / jog 1 x 5) and running rules; short decels and box drop-downs added by the PT 11/16.",
+    "next_gate": "Phase 5 exit -> Phase 6 (master plan, Phase 5 Exit Criteria; Knot V: Before Higher Plyometrics/Agility): running progression well tolerated, no pain or effusion after running, full ROM maintained, quad LSI ~>=85% (83.3% on 12/3, PT 20: not met; 90.4% on 10/17), basic hop/landing work tolerated, good single-leg control. Phase 5 entered Mon 11/16 (Knot IV: the surgeon and the PT cleared the running gate, PT 15); running from week 13 (Tue 11/17), the master plan's return-to-running progression (session 1: walk 5 / jog 1 x 5) and running rules; short decels and box drop-downs added by the PT 11/16.",
     "knots": [
       {
         "knot": 1,

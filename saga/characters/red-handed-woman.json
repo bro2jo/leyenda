@@ -7,8 +7,8 @@
     "the war-leader",
     "Ilse of Corrach"
   ],
-  "epithet": "The woman at the front of the clan line at Harrow Ford",
-  "tier": "minor",
+  "epithet": "War-leader of Corrach",
+  "tier": "major",
   "faction": "thornwild-clans",
   "status": "alive",
   "sigil": {
@@ -160,8 +160,13 @@
   "relationships": [
     {
       "to": "darrow",
-      "label": "the knight she pulled from the Wend",
-      "note": "She looked at him and no one else across the water before the charge, dragged him to the far bank when the Ninth fell, and made him look at the river before she was gone."
+      "label": "the Vaelmark captain she pulled from the Wend",
+      "note": "She watched every face of the Ninth come down at her people and pulled out the one that looked past them at the trees. When he came to her hold she told him to sit, showed him the river line and what the lamps hold there, asked him before the hold whose the boar was, and stood a pace off while a walker took him by the wrist. At her fire she told him why she went into the river, and laid her hand open on the bench for what he gives back."
+    },
+    {
+      "to": "rae-thorne",
+      "label": "the carter who has the clans' tongue",
+      "note": "Rae has the clans' words from her grandmother, and puts Ilse's into Vaelish for the company. The two of them stood laughing in the byre door in that tongue, and stopped when Darrow looked. Late at the fire Ilse said a thing to her that Rae would not put into Vaelish."
     }
   ],
   "reckoning": {

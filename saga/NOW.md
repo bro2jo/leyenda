@@ -5,8 +5,8 @@
 **BOOK III — THE RUNNING DARK · Chapter 9 — Red to the Wrist · the night after the river line, by the hall's fire**
 
 - **Where:** The Thornwild; the long hall of the holdfast, at the hearth end, with the whole hold listening.
-- **The quest:** *Over the River.* Over the frozen Wend and in under the trees of the Thornwild, the clans' country, with what the stones say and the grey cloaks' smoke behind him on the causeway. He wants a roof among people who have every reason to refuse him one, and the truth of the ford from the far side of it.
-- **What Darrow is fighting right now:** A watch he cannot see, and a door he has wronged without knowing it.
+- **The quest:** *Over the River.* Over the frozen Wend and under a clan roof at last: household at a hearth in the Thornwild, his sword on the door-warden's pegs and the print of a walker's hand on his wrist. He has the ford from the far side of it now, told at the fire by the woman who pulled him out. Below the hold the grey ones come out onto the river ice at night, and what the Vaelmark's captain gives the clans back is his to decide.
+- **What Darrow is fighting right now:** The hall's fire: Ilse's open hand on the bench across it, and the whole hold waiting for what he saw from the west bank.
 - **Just happened (Climax):** *The Open Hand.* Ilse sat back on her bench and laid one red hand on the wood beside her, palm up, open and empty, and left it there; the hall waited for what the Vaelmark's captain would give back.
 - **Earlier today, in order:** *A Small Dark* (Scene): Walking back up the valley at dawn, Ilse said in her rough Vaelish: at the ford he looked back into the trees; the others look at the spears.
 - **With him:** Maelis Vorne (At his left on the bench, her eyes on him.) · Ser Hollis Garrow (On the bench nearest the coals, looking at the fire.) · Wren Ashdown (On the hearthstones with both hands flat on her shut ledger.) · Rae Thorne (At his right shoulder, with nothing left to put into Vaelish.) · Ash (Under the bench at the hearth end.)

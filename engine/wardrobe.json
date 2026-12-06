@@ -125,6 +125,7 @@
       {"id": "pouches", "name": "Belt pouches", "prompt": "two small leather pouches on his belt"},
       {"id": "bones", "name": "A pouch of knucklebones", "quote": "Hollis had the knucklebones out when Darrow came back to the hall that afternoon, five yellow sheep's knuckles on the blanket", "prompt": "a small pouch at his belt with five yellow sheep's knucklebones spilling from it", "unlock": {"page": "01:between-3"}},
       {"id": "wrapped", "name": "Linen-wrapped fingers", "quote": "the ends of his right-hand fingers wrapped in Maelis's linen, so that the hand would not quite close", "prompt": "the ends of the fingers of his right hand wrapped in clean linen", "unlock": {"page": "04:1"}},
+      {"id": "tusk", "name": "A boar's tusk on a thong", "quote": "He put the thong over his head.", "prompt": "a boar's tusk as long as a hand, yellow as old bone, hung on a leather thong at his chest", "unlock": {"page": "09:6"}},
       {"id": "satchel", "name": "Leather satchel", "prompt": "a leather satchel on a strap across his chest", "unlock": {"level": 9}},
       {"id": "gloves", "name": "Riding gloves", "prompt": "worn leather riding gloves", "unlock": {"level": 11}},
       {"id": "quiver", "name": "Quiver of arrows", "prompt": "a quiver of arrows at his hip", "unlock": {"level": 13}},
@@ -140,7 +141,7 @@
   ],
   "sets": [
     {"id": "ash", "name": "Ash's Company", "about": "Every piece that keeps the grey hound at his side.", "pieces": ["side.ash", "pose.hound", "pose.boot", "pose.left-hand", "pose.fifth-bone"]},
-    {"id": "page", "name": "Worn on the Page", "about": "What the story itself put on him, a scene at a time.", "pieces": ["clothing.ford", "clothing.linen", "cloak.blanket", "extra.bones", "extra.wrapped", "hand.stick", "hand.wooden-sword", "pose.ready", "pose.stick-arm", "clothing.drover"]},
+    {"id": "page", "name": "Worn on the Page", "about": "What the story itself put on him, a scene at a time.", "pieces": ["clothing.ford", "clothing.linen", "cloak.blanket", "extra.bones", "extra.wrapped", "hand.stick", "hand.wooden-sword", "pose.ready", "pose.stick-arm", "clothing.drover", "extra.tusk"]},
     {"id": "feet", "name": "On His Feet", "about": "A man walking, standing and climbing again.", "pieces": ["pose.walking", "pose.square", "pose.folded", "pose.post", "pose.stair", "pose.over-shoulder", "pose.forms"]},
     {"id": "road", "name": "The Open Road", "about": "The road at speed: running, leaping, over the walls.", "pieces": ["pose.running", "pose.leap", "pose.vault", "pose.long-throw"]},
     {"id": "field", "name": "Back in the Field", "about": "Fighting on his feet, and the face that goes with it.", "pieces": ["pose.turning", "pose.guard", "pose.battle", "pose.charge", "expression.grim", "expression.war-cry"]},

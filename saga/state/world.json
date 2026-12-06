@@ -91,10 +91,10 @@
   "season": "deep winter at the Wend: snow over the river ice, and old forest beyond it",
   "current_quest": {
     "name": "Over the River",
-    "on_the_page": "Over the frozen Wend and in under the trees of the Thornwild, the clans' country, with what the stones say and the grey cloaks' smoke behind him on the causeway. He wants a roof among people who have every reason to refuse him one, and the truth of the ford from the far side of it.",
+    "on_the_page": "Over the frozen Wend and under a clan roof at last: household at a hearth in the Thornwild, his sword on the door-warden's pegs and the print of a walker's hand on his wrist. He has the ford from the far side of it now, told at the fire by the woman who pulled him out. Below the hold the grey ones come out onto the river ice at night, and what the Vaelmark's captain gives the clans back is his to decide.",
     "_about": "on_the_page is what the site shows and must be supported by the chronicle; the GM's own summary lives in saga/state/_gm/plan.json (quest_summary). One job: the quest itself (who wants what, what stands in the way, the price), not the latest scene (last_beat) or what he is fighting (current_struggle)"
   },
-  "current_struggle": "A watch he cannot see, and a door he has wronged without knowing it.",
+  "current_struggle": "The hall's fire: Ilse's open hand on the bench across it, and the whole hold waiting for what he saw from the west bank.",
   "last_beat": "Ilse sat back on her bench and laid one red hand on the wood beside her, palm up, open and empty, and left it there; the hall waited for what the Vaelmark's captain would give back.",
   "companions": {
     "maelis": {

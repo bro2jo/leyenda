@@ -64,7 +64,7 @@
       "title": "Clean up the home gym",
       "status": "live",
       "opened": "2026-11-10",
-      "due": "2026-11-28",
+      "due": "2026-12-12",
       "done": null,
       "late": false,
       "tasks": [
@@ -80,10 +80,16 @@
         },
         {
           "n": 3,
-          "text": "Organize and spot-clean for the overall look (by Sat Nov 28)",
+          "text": "Organize and spot-clean for the overall look (by Sat Dec 12)",
           "done": null
         }
-      ]
+      ],
+      "deferred": {
+        "date": "2026-12-06",
+        "from_due": "2026-11-28",
+        "why": "his call at the 12/6 checkpoint: kept, the last task re-dated to Sat 12/12",
+        "resumes": "2026-12-06"
+      }
     }
   ]
 }
