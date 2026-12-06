@@ -2,7 +2,6 @@
 
 One or two italic sentences close each log reply (rules: `.claude/skills/log/reply.md`, "The glimpse"). Texture only: no plot, no plants, no names the page has not spoken, nothing a later scene must honour. Newest last, one line each, `- YYYY-MM-DD · kind · text`; keep the last 20. The site never reads this file.
 
-- 2026-12-02 · body · Out in the yard he is warm enough to forget his coat hangs open, until a grandmother on her way past does it up for him and tells him off for it in two languages.
 - 2026-12-02 · ledger · Wren's count, chalked on the bench end under yesterday's: lamps lit at dusk, 41; lamps still burning at dawn, 41; her own candle, out by midnight, 1.
 - 2026-12-03 · weather · Snow again before dawn, small and dry and endless, the kind that does not so much fall as hang about the yard, deciding.
 - 2026-12-03 · saying · Rae teaches Wren the carters' rule for naming a man, Call him what he does twice, and Wren tries it on Hollis and has eleven names for him before Rae makes her stop.
@@ -22,3 +21,4 @@ One or two italic sentences close each log reply (rules: `.claude/skills/log/rep
 - 2026-12-05 · house · The dogs have claimed the strip of floor where the chimney runs warm behind the wall. Everyone in the long room has to step over them, and the dogs know it.
 - 2026-12-05 · overheard · From the kitchen: "Who put the good knife in with the onions?" A silence. "Nobody, then. The knife walked there on its own."
 - 2026-12-05 · weather · Snow by dusk, the fine dry kind that will not pack. The children tried anyway, and came in with nothing to show for it but red hands and a grievance.
+- 2026-12-05 · ledger · In the stores book the week's lamp oil comes out a jar over what it should be, and beside the sum someone has written only: good.
