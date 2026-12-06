@@ -2,7 +2,6 @@
 
 One or two italic sentences close each log reply (rules: `.claude/skills/log/reply.md`, "The glimpse"). Texture only: no plot, no plants, no names the page has not spoken, nothing a later scene must honour. Newest last, one line each, `- YYYY-MM-DD · kind · text`; keep the last 20. The site never reads this file.
 
-- 2026-12-03 · weather · Snow again before dawn, small and dry and endless, the kind that does not so much fall as hang about the yard, deciding.
 - 2026-12-03 · saying · Rae teaches Wren the carters' rule for naming a man, Call him what he does twice, and Wren tries it on Hollis and has eleven names for him before Rae makes her stop.
 - 2026-12-03 · overheard · From the kitchen end, a woman's laugh so sudden and so loud that half the hall turns to look, and she, unrepentant, does it again.
 - 2026-12-03 · weather · Frost held in the yard past noon. The well-rope came up stiff as a stick, and the boy sent for water stood blowing on his knuckles before he would touch it again.
@@ -22,3 +21,4 @@ One or two italic sentences close each log reply (rules: `.claude/skills/log/rep
 - 2026-12-05 · weather · Snow by dusk, the fine dry kind that will not pack. The children tried anyway, and came in with nothing to show for it but red hands and a grievance.
 - 2026-12-05 · ledger · In the stores book the week's lamp oil comes out a jar over what it should be, and beside the sum someone has written only: good.
 - 2026-12-06 · house · The smallest child in the hold has taken to following the farrier about all morning, carrying nothing in both hands, very carefully.
+- 2026-12-06 · weather · Clear and bitter at first light. The frost on the well-cover is so fine it looks like fur, and the first hand laid on it leaves a print that stays till noon.
