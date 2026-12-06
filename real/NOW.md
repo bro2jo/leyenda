@@ -2,18 +2,18 @@
 
 *Real numbers only. Nothing from the story appears on this page. Claude keeps the top section to what stands until something changes: the plan in force, the next PT visit, the gate, flags, open items. The engine owns every count and date in the block at the bottom, regenerated on every `sync`. Map of every file: `real/README.md`. History: `real/checkpoints/`. PT notes: `real/visits/pt_notes.md`. Measurements: `python3 engine/darrow.py measures`.*
 
-## Plan in force · **Phase 5 (entered Mon 11/16, Knot IV)** · State of Thu 11/19, reviewed and updated Sun 11/29
+## Plan in force · **Phase 5 (entered Mon 11/16, Knot IV)** · State of Thu 11/19, reviewed and updated Sun 12/6
 
 Program: `real/state/recovery_state.md`: `python3 engine/darrow.py doc state "week's shape"`, `"this week"`, `"running"`, `"session a"` / `"session b"`, then `doc state 7` (the merged upper sessions). Rules: `real/plan/working_rules.md` (`doc rules "load rules"`, `"program structure"`); the add-on design: `doc addon 1`, `doc addon 2`. The week's review: `real/checkpoints/2026-11-29.md`. The Phase 4 State: `real/state/archive/recovery_state_2026-10-18.md`.
 
-- **The week of 11/22 closed:** high days 2 of 3 logged (Mon PT 17, Wed PT 18; **Sat Session B not logged**, the fourth Saturday since 10/30); mornings 0 all week; floor 7/7; 4 weigh-ins; both runs were the clinic's; **upper 0 of 2 logged**; conditioning 1 of 4 (Fri intervals, 24 min); throwing 0 of 2.
+- **The week of 11/29 closed:** PT 2 of 2, mornings 0 after both (both runs the clinic's); **Session B not logged** (the fifth Saturday since 10/30); upper 1 of 2 (A Mon); conditioning 2 of 3; throwing 0 of 2; the first pool visit (Mon, 20 min); swim home 2 of 3; quad LSI 83.3% on 12/3; 5 weigh-ins, 166.7 avg, +1.4 (`real/checkpoints/2026-12-06.md`).
 - **The shape: high days and low days.** High = a clinic day or the home knee session's day: the clinic or the session → the walk-jog when due → the upper session (merged with the trainer's exercises; **~80 min as written, in three tiers he tailors to the day:** must ~30, recommended to ~60, less critical to ~80; State §7). Low = zone 2 on the bike and the throwing. Sunday rest. High days never back to back; runs on high days only.
-- **This week (the calendar's, 11/29):** **Sun:** rest · the full check + squat test · **the swim home routine starts** (3 this week) · **Mon 11/30 high:** PTA (Cody) → walk-jog session 1 if the clinic does not jog him → **Upper A** (B if 11/23's ran) · **the first pool visit** (his call: a high day, with a buddy and the lifeguard; the plan places the pool on low days, so Tuesday's morning judges PT 19 and the pool together) · **Tue low:** zone 2, 50 min (+ short throw) · **Wed low:** zone 2, 50 min (a pool day, if he names it) · **Thu 12/3 high:** PT (Nick) → **walk-jog session 1** if the clinic does not run him (Monday's run was the clinic's) → **Upper B** · **Fri low:** intervals 4 × 3 min (+ the long throw) · **Sat 12/5 high:** **Session B** if it did not run 11/28, else A; **single-leg pogos assisted**, a hand on the rack (Cody 11/30). The throws are his to cut.
-- **Upper (State §7):** **A ran Mon 11/30** (the must-do tier, 31 min: bench 115 × 7, 6, 6; pull-up 6, 5, 5), so Thu B; Block 1 repeats. **The deload counts only weeks with an upper session** (his call, 11/29): this week is week 1, so the next deload is the week of 12/20 at the earliest.
+- **This week (12/6), the standing shape; the clinic days are not on his list yet** (send them and the high days move): **Sun** rest · swim home · **two clinic days (high):** the clinic → the walk-jog only if the clinic does not run him → **Upper B**, then **Upper A** at the second · **Session B** on a third high day, not next to a clinic day (Saturday by default) · **low days:** zone 2 50 min twice, the intervals once, throwing short and long (the first back on planted feet) · **the pool** once on a low day (`swim next`: going under, ears under) · swim home 3 (State §6, "this week").
+- **Upper (State §7):** A ran Mon 11/30 (the must-do tier); **B Thu 12/3 not logged**, so **B next**, then A; Block 1 repeats, week 2 toward the deload (the next at the week of 12/20 at the earliest). The pull-up stops each set at ~2 left.
 - **Low days: the trainer's conditioning and the throwing** (never on a high day): zone 2 (50 min this week, building to 60) or his aerobic power intervals (4 × 3 min Fri, **paced to the high end of his Morpheus strap's green zone**, which moves with its recovery score). The bike intervals are retired in Phase 5: the running is the hard conditioning. **Throwing is Phase 5 now** (game-tempo pivots, max-intent long throws, one dial a week); the first session back (Wed 11/18) held the Phase 4 footwork.
 - **Running: cleared Mon 11/16** (PT 15; Knot IV). The master plan's ten walk-jog sessions (State §6, Running), on high days only, never on consecutive days; each moves on after a clean morning (no increased swelling, no meaningful pain increase, no loss of extension) **and normal-looking running**. The home walk-jog holds at session 1: the clinic ran him at all five visits (11/19, 11/23, 11/25, 11/30's decel run, 12/3's cone weave on the cord), each the day's run; every next morning 0 so far (12/3's is judged Friday). It repeats until the left lands softly (PT 16; Cody 11/30: keep working on it). **The step rule is the master plan's** (Cody 11/30: as much as the plan says while the knee recovers well and shows no overuse pain).
 - **Daily minimum (every day): the swelling grade and last night's sleep in minutes** (the morning check) + creatine. **Sleep targets: 480 min a night, 3,360 a week.** On the morning after (or of) a run or a home knee session, also say if pain is up or extension is short. **Sundays, the full check:** swelling grade · pain and where · extension vs the right · wellness 1–5 · anything new · the weigh-in · the single-leg squat test, filmed.
-- **Nutrition:** 3,000 kcal · 150–160 g protein · carbs ~350–400 g · fat ~85–100 g · creatine daily. **Last week averaged 3,495** (Thanksgiving week: Thu, and Saturday's leftovers at 4,865); protein 157. **Fixes:** land on 3,000, not over it; **the fish meal twice** (canned salmon or tuna counts); a fruit with breakfast and lunch (vit C, and carbs); plain starches over the buttered and creamed ones.
+- **Nutrition: 2,850 kcal from Sun 12/6** (the guide's rule after a second week over 1 lb/week; was 3,000) · 150–160 g protein · carbs ~350–400 g · fat ~85–100 g · creatine daily. Last week averaged 3,051, protein 155, with fat 139. **Fixes:** the chicken-rice-cheddar-spicy-mayo bowl (five days of seven) with half the mayo and more rice; a handful of candied pecans, not the bag; fish twice.
 
 ## Last PT visit · **Thu 12/3, PT 20** (PT) · before it **Mon 11/30, PT 19** · next: not on his list yet
 
@@ -42,21 +42,21 @@ PT 13 (`pt_notes.md`, 2026-11-10): **hamstring 65 vs 65 lb, LSI 100%** · **flex
 
 ## Flags and notes for the week
 
-- **Weight: +2.2 lb on the week** (165.2 avg on 4 mornings vs 163.1). The guide's rule reads +2.18 lb/week, over 1: reduce ~150–200 kcal if it persists after the initial rebound. **The target stays at 3,000 this week:** intake averaged ~500 over in a holiday week, with sodium near double (water as well). If the gain holds over 1 lb/week with intake on target, the cut applies at the 12/6 checkpoint. No weight-loss flag.
-- **Mon 11/30 carried the most impact yet:** PT 19 (about 46 landings, 20 decel runs, RPE 9), then at the pool single-leg pogo hops, about 20 each foot in three directions, and skips (off-plan: the swim plan counts landings on the pool floor as impact, and the home dose is 2 × 5 assisted). **Tuesday's morning judges it all:** the grade, the front of the knee, extension. A morning that isn't clean reverses the impact first (load rule 5), and the next pool visit drops the push-offs and the hard kicks (the swim plan).
-- **Session B, Saturday 11/28, was not logged**, so it is the fourth Saturday since 10/30, and the home impact block has not started at home; the clinic now runs the impact twice a week, every morning 0. No lesson in it: the question goes to Nick on 12/3.
-- **The flags this week are the holiday table:** fat 175, sat fat 52, sodium 4,822, sugar 109; carbs under every day; omega-3 with no fish day; vit C 3 of 7.
-- **Not logged and asked:** Upper A (Mon) and B (Wed), Session B (Sat), zone 2 Tue and Thu, both throws, creatine Thu and Sat. If any ran, say so and it goes in.
+- **Weight: +1.4 lb on the week** (166.7 avg on 5 mornings vs 165.2), the second week over 1 lb/week with intake on target, so **the target is 2,850 from 12/6** (the old 3,000 stays on record through 12/5; no past day rescored). If still over 1 lb/week at 2,850 on 12/13, the guide's other 50. No weight-loss flag.
+- **The pool's first visit ran on a clinic day** (Mon 11/30, after PT 19): Tuesday's morning was 0, and the plan's rule stands (a low day or Sunday). The pogo hops on the pool floor are landings: on the PT list.
+- **Session B, Saturday 12/5, was not logged** (the fifth since 10/30), while the clinic runs the impact twice a week, every morning 0. No lesson in it: the question to the PT stands (not in PT 20's note), and B may run on any high day not next to a clinic day.
+- **The flags last week:** fat 139, sat fat 42, sodium 4,158, sugar 114, carbs under (299); fiber, potassium and magnesium low; omega-3 in range 2 of 7 days.
+- **Not logged last week:** Upper B (Thu), the intervals (Fri), both throws, Session B (Sat), creatine Sat. If any ran, say so and it goes in. **His account of PT 20 (Thu 12/3)** is not in yet.
 - **The sport plan's month check (week 4) is still owed:** his 1–5 ratings and the seven review questions.
 
 ## Open items
 
-- **The swim program (set up Fri 11/27; starts today, **Sun 11/29**):** the plan is `real/plan/swim_plan.md` (`doc swim`), the ladder `python3 engine/darrow.py swim`, the first session `swim next`. **The pool is cleared:** his PT said anything in water is okay (relayed 11/27, `pt_notes.md`; recorded in the engine). **The first visit: Mon 11/30** (his call, a high day, after PT 19; the plan places the pool on a low day or Sunday). Later visits: a low day or Sunday, his to name. **The home routine: three times a week**, listed under Still open in `today` like the morning check until the week has its three (`swim home`). Also open: which pool and its depths, the buddy, goggles and deck sandals, the first lesson (`doc swim 11`).
+- **The swim program (from 11/29):** first visit Mon 11/30 (20 min; not under yet), home routine 2 of 3, 0 of 20 milestones; the pool day is his to name (a low day or Sunday). The plan `doc swim`, the ladder `darrow.py swim`, the next visit `swim next` (going under without pinching his nose; ears under).
 
 - **Running:** cleared 11/16; the home walk-jog holds at session 1 while the clinic runs him (five visits; every morning 0 so far), and the PT's decels and drop-downs ride in Saturday's B (State §6). Answered 11/30 (Cody): the step rule and the home doses are the master plan's; single-leg pogos at home assisted. Open: what a normal landing looks like (Nick, 12/3).
 - **The sport plan's month check (end of week 4):** seven ratings 1–5 and seven questions; answers go in a checkpoint's Sport section.
 - **For the sport plan:** how many discs you have (a solo long-throw test needs about 10), and your shoes for pivoting on grass and on the net's floor.
-- **Tape girths:** next set about four weeks after 11/9, by his guide (`doc tape`), the thigh and the calf on both legs.
+- **Tape girths: due this week** (about four weeks after 11/9, around 12/7), by his guide (`doc tape`), the thigh and the calf on both legs.
 
 <!-- engine:start -->
 _Engine block, regenerated by `sync` · as of Sun 2026-12-06 · POD 104 · post-op week 15 · Phase 5_
@@ -65,7 +65,7 @@ _Engine block, regenerated by `sync` · as of Sun 2026-12-06 · POD 104 · post-
 
 | Day | Plan | kcal | P (g) | Wt | Cr | Sleep | Floor | Check | Knee | PT | Add-on | Cond | Sport | Pool | Together |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Sun 12/6 | knee | 705 | 38 |  |  | 8h55 | ✔✔ | ✔ |  |  |  |  |  |  |  |
+| Sun 12/6 | floor | 705 | 38 |  |  | 8h55 | ✔✔ | ✔ |  |  |  |  |  |  |  |
 | Mon 12/7 | cond, upper | | | | | | | | | | | | | | |
 | Tue 12/8 | knee | | | | | | | | | | | | | | |
 | Wed 12/9 | sport | | | | | | | | | | | | | | |
@@ -73,11 +73,11 @@ _Engine block, regenerated by `sync` · as of Sun 2026-12-06 · POD 104 · post-
 | Fri 12/11 | pt | | | | | | | | | | | | | | |
 | Sat 12/12 | cond, sport | | | | | | | | | | | | | | |
 
-**Nutrition:** avg 705 kcal (target 3,000) · avg 38 g protein (target 150-160) · at kcal target 0/1 days · at protein target 0/1 days
+**Nutrition:** avg 705 kcal (target 2,850) · avg 38 g protein (target 150-160) · at kcal target 0/1 days · at protein target 0/1 days
 **Weigh-ins:** 0/3 · last week 166.7 (5 readings)
 **Morning swelling grades:** Sun 0
 **Sleep:** 535 min of the week's 3,360 · avg 8h55 over 1 night (target 8h00) · at target 1 · close 0
-**Sessions (through Sun):** knee 0/1 · floor full 1/1 · graded morning checks 1/1
+**Sessions (through Sun):** none planned yet · floor full 1/1 · graded morning checks 1/1
 **Swim:** milestones 0 of 20 · stage 1 (Underwater confidence) 0/4 · ready to work on: Submerge my head without pinching my nose; Exhale gently through my nose underwater; Feel comfortable with my ears underwater; Float on my back with assistance · this week: pool 0 · home routine 0 of 3
 
 **Latest measured:** extension L +2° (10/8) · flexion L 149° (11/10) · quad LSI 83.3% (12/3) · hamstring LSI 102.4% (12/3) · SL leg press LSI 64.3% (10/8) · SL squat L 10 reps (11/8)

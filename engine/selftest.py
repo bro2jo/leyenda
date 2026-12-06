@@ -79,7 +79,7 @@ def main():
         marker = "== TEMPLATE" if mode == ["--chapter"] else "== RECORD"
         check(code == 0 and marker in out and len(out) <= budget, f"brief {' '.join(mode) or '(next slot)'} prints within {budget:,} chars (got {len(out):,})", out[-300:])
         if mode == ["--climax"]:
-            check("use DC" in out or "odds: the DCs are set once" in out, "brief --climax prints the dice odds for the tier (or says the tier is not frozen yet)", out[-400:])
+            check("use DC" in out or "roll sets DC" in out or "odds: the DCs are set once" in out, "brief --climax prints the dice odds for the tier (or says the tier is not frozen yet)", out[-400:])
     code, out = run(["engine/saga.py", "now"], ROOT)
     check(code == 0 and len(out.splitlines()) <= 30, "now stays within 30 lines", out[-200:])
     # the dice's odds: the same rule as the die, exactly (deterministic: no die is cast)
@@ -204,7 +204,7 @@ def main():
 
         b0 = jload(tmp / "saga/state/bearing.json")
         v0 = b0["axes"]["hearth_banner"]["value"]
-        code, out = bearing_move("hearth", max(1, 5 + v0) if v0 > -5 else 1)
+        code, out = bearing_move("hearth", 5 + v0 if v0 > -5 else 0)  # to the lean (−5); one already there stays, short of the name
         b = jload(tmp / "saga/state/bearing.json")
         kins = b["names"].get("Hearth.lean")
         # the move never gives an epithet (only a climax or a Choice block that speaks it does); with none given yet the

@@ -577,11 +577,11 @@ def mark_overshoot(facts, cfg, rules):
 
 
 # ---------------------------------------------------------------- scoring
-def day_fuel(f, cfg, rules):
+def day_fuel(f, cfg, rules, day=None):
     if f["kcal"] is None:
         return None
     e = rules["ember"]
-    t = cfg["nutrition_targets"]
+    t = targets_for(cfg, day)
     kr = min(1.0, (f["kcal"] or 0) / t["kcal"]) ** e["exponent"]
     pr = min(1.0, (f["protein"] or 0) / t["protein_g"]) ** e["exponent"]
     return e["kcal_weight"] * kr + e["protein_weight"] * pr
@@ -661,7 +661,7 @@ def deeds_for_day(date, f, cfg, rules):
         add("weigh_in")
     if f["creatine"]:
         add("creatine")
-    t = cfg["nutrition_targets"]
+    t = targets_for(cfg, date)
     if f["kcal"] is not None:
         r = f["kcal"] / t["kcal"]
         if r >= 1:
@@ -682,6 +682,18 @@ def deeds_for_day(date, f, cfg, rules):
     if f["closed"] and f["logged"]:  # a day holding only `together` earns nothing: the Tether is never scored
         add("day_closed")
     return out
+
+
+def targets_for(cfg, day=None):
+    """The nutrition targets in force on a date: the nutrition_targets_history entry that covers it (each a full copy
+    of the targets with the last date it applied, `until`), else the current ones. A target the guide's rule moves
+    never rescores the days before it."""
+    if day is not None:
+        key = day if isinstance(day, str) else day.isoformat()
+        for t in sorted(cfg.get("nutrition_targets_history", []), key=lambda x: x["until"]):
+            if key <= t["until"]:
+                return t
+    return cfg["nutrition_targets"]
 
 
 def template_for(cfg, day):
@@ -794,7 +806,7 @@ def week_score(ws, upto, facts, cfg, rules):
         red = bool(f and f["light"] == "red")
         if red:
             excused.append(day.isoformat())
-            red_fuel += day_fuel(f, cfg, rules) or 0
+            red_fuel += day_fuel(f, cfg, rules, day) or 0
             red_ledger += 1 if f["logged"] else 0
         else:
             counted += 1
@@ -808,7 +820,7 @@ def week_score(ws, upto, facts, cfg, rules):
         floor_full_nonred += 1 if f["floor"] == "full" else 0
         checks += 1 if f["check"] else 0
         ledger += 1 if f["logged"] else 0
-        fu = day_fuel(f, cfg, rules)
+        fu = day_fuel(f, cfg, rules, day)
         fuel += fu or 0
         if f["knee"] and not f["knee_unpaid"]:  # a back-to-back session is logged, never counted as the plan's
             done["knee"] += 1
@@ -835,7 +847,7 @@ def week_score(ws, upto, facts, cfg, rules):
         planned["pt"] = min(planned["pt"], done["pt"] + pt_missed)
         if not planned["pt"]:
             del planned["pt"]
-    need_w = cfg["nutrition_targets"]["weighins_per_week"]
+    need_w = targets_for(cfg, days[0] if days else None)["weighins_per_week"]
     total_planned = sum(planned.values())
     sess_done = sum(min(done[k], v) for k, v in planned.items())
     if counted == 0:
@@ -872,7 +884,7 @@ def ember_at(day, facts, cfg, rules):
     for i in range(first, first + 7):
         f = facts.get((day - dt.timedelta(i)).isoformat())
         if f:
-            fu = day_fuel(f, cfg, rules)
+            fu = day_fuel(f, cfg, rules, day - dt.timedelta(i))
             if fu is not None:
                 vals.append(fu)
     if not vals:
@@ -1468,7 +1480,7 @@ def grades_line(ws, upto, rows):
 
 def real_week_table(st, cfg, rules, ws, summary=True):
     facts = st["facts"]
-    t = cfg["nutrition_targets"]
+    t = targets_for(cfg, ws)
     lines = ["| Day | Plan | kcal | P (g) | Wt | Cr | Sleep | Floor | Check | Knee | PT | Add-on | Cond | Sport | Pool | Together |",
              "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
     kc, pr = [], []
@@ -1528,7 +1540,7 @@ def cmd_today(args, cfg, rules):
     st = compute(cfg, rules)
     day = d(args.date) if args.date else st["asof"]
     f = st["facts"].get(day.isoformat())
-    t = cfg["nutrition_targets"]
+    t = targets_for(cfg, day)
     print(f"# {dow(day)} {day.isoformat()} · POD {pod(cfg, day)} · post-op week {post_op_week(cfg, day)} · "
           f"Phase {cfg['rehab']['current_phase']}")
     tpl = template_for(cfg, day)
@@ -2027,9 +2039,10 @@ NUT_LABEL = {"kcal": "kcal", "protein_g": "protein g", "carbs_g": "carbs g", "fa
              "vit_c_mg": "vit C mg", "vit_d_mcg": "vit D mcg", "omega3_mg": "omega-3 mg"}
 
 
-def nutrient_bounds(cfg):
-    """Per nutrient: min/max and how to print it. Targets from nutrition_targets, references from nutrition_reference."""
-    t = cfg["nutrition_targets"]
+def nutrient_bounds(cfg, day=None):
+    """Per nutrient: min/max and how to print it. Targets from nutrition_targets (those in force on `day`: targets_for),
+    references from nutrition_reference."""
+    t = targets_for(cfg, day)
     b = {"kcal": {"min": t["kcal"], "show": fmt(t["kcal"]), "ref": False},
          "protein_g": {"min": t["protein_g"], "show": f"{t['protein_g']}–{t['protein_g_max']}", "ref": False}}
     for k in ("carbs_g", "fat_g"):
@@ -2068,7 +2081,7 @@ def recap_text(st, cfg, rules, ws):
     we = ws + dt.timedelta(6)
     upto = min(we, asof)
     days = [ws + dt.timedelta(i) for i in range(7) if ws + dt.timedelta(i) <= upto]
-    t = cfg["nutrition_targets"]
+    t = targets_for(cfg, ws)
 
     def fx(day):  # facts is a defaultdict; .get never creates an entry
         return facts.get(day.isoformat()) or {}
@@ -2086,7 +2099,7 @@ def recap_text(st, cfg, rules, ws):
     partial_today = upto == asof and asof.isoformat() in nut
     out += [f"**Nutrition** · {len(nrows)} of {len(days)} days with totals" + (" (today's is partial)" if partial_today else ""),
             "", "| Nutrient | Avg | Target / ref | Days in range | |", "|---|---|---|---|---|"]
-    bounds = nutrient_bounds(cfg)
+    bounds = nutrient_bounds(cfg, ws)
     off, low, high = [], [], []
     for k in NUTRIENTS:
         vals = [v for v in (num(r.get(k)) for r in nrows) if v is not None]
@@ -2912,7 +2925,7 @@ def cmd_chapter_close(args, cfg, rules):
             why = f"nothing is logged for {dow(week_end)} {last}"
         elif kcal is None:
             why = f"no food is logged for {dow(week_end)} {last}"
-        elif kcal < 0.6 * cfg["nutrition_targets"]["kcal"] and "dinner" not in meals:
+        elif kcal < 0.6 * targets_for(cfg, last)["kcal"] and "dinner" not in meals:
             why = f"{dow(week_end)} {last} shows {int(kcal):,} kcal and no dinner"
         if why:
             sys.exit(f"not frozen: {why}. If anything from that day is still to come, log it first (the Sunday "

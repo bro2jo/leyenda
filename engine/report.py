@@ -182,10 +182,10 @@ def family_counts(rules, recs):
 def week_records(cfg, rules, facts, recs, asof):
     by_date = {r["date"]: r for r in recs}
     first = E.d(recs[0]["date"])
-    t = cfg["nutrition_targets"]
     out = []
     ws = E.week_start(first)
     while ws <= asof:
+        t = E.targets_for(cfg, ws)
         upto = min(ws + dt.timedelta(6), asof)
         sc = E.week_score(ws, upto, facts, cfg, rules)
         days = [by_date[(ws + dt.timedelta(i)).isoformat()] for i in range((upto - ws).days + 1)
@@ -268,7 +268,7 @@ def collect(asof=None):
     first = dated[0] if dated else asof
     recs = [day_record(cfg, rules, facts, rows, first + dt.timedelta(i)) for i in range((asof - first).days + 1)]
     today = recs[-1]
-    t = cfg["nutrition_targets"]
+    t = E.targets_for(cfg, asof)
     reh = cfg["rehab"]
     pt_days = [r["date"] for r in recs if r["pt"]]
     return {

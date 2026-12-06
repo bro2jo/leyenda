@@ -92,7 +92,7 @@ real/
 | The swim program: the plan, the pool day, the home routine, the knee's rules for the pool | `plan/swim_plan.md` (the pool day also in the State §6 and `config.json → weekly_template` once it has one) |
 | Swim milestones: what each is, its drills, what is done, the next session | `swim.json` (`darrow.py swim`, `swim next`); the plan's last section prints it |
 | The PT's word on the pool | The note: `pt_notes.md`; the engine's copy: `swim.json → cleared` (`darrow.py swim cleared`) |
-| Nutrition targets | `config.json → nutrition_targets` (from the nutrition guide) |
+| Nutrition targets | `config.json → nutrition_targets` (from the nutrition guide); the targets a change replaced stay in `nutrition_targets_history`, each with its `until` date, so a change never rescores the days before it |
 | The week's work (a goal outside the knee) and its tasks | `projects.json` (`project show`); only its count reaches the sheet |
 | The ring's sleep before he confirms it | `inbox.json` (`darrow.py inbox`); once confirmed, `daily_log.csv → sleep_min` |
 | Patterns and tendencies | State §9 |

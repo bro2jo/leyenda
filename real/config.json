@@ -14,7 +14,7 @@
   "chronicle_start": "2026-10-04",
   "week_starts": "Sun",
   "nutrition_targets": {
-    "kcal": 3000,
+    "kcal": 2850,
     "protein_g": 150,
     "protein_g_max": 160,
     "carbs_g": [
@@ -28,8 +28,28 @@
     "weighins_per_week": 3,
     "creatine_daily": true,
     "shake_is_target": false,
-    "source": "nutrition_guide.md; shake dropped as a target 10/8"
+    "source": "nutrition_guide.md (Daily Targets, Calories: consistently >1 lb/week after the initial rebound -> reduce ~150-200 kcal); cut 150 at the 12/6 checkpoint: +2.2 then +1.4 lb/week with the week of 11/29 averaging 3,051 kcal (real/checkpoints/2026-12-06.md); shake dropped as a target 10/8; the 3,000 target through 12/5 is in nutrition_targets_history"
   },
+  "nutrition_targets_history": [
+    {
+      "kcal": 3000,
+      "protein_g": 150,
+      "protein_g_max": 160,
+      "carbs_g": [
+        350,
+        400
+      ],
+      "fat_g": [
+        85,
+        100
+      ],
+      "weighins_per_week": 3,
+      "creatine_daily": true,
+      "shake_is_target": false,
+      "source": "nutrition_guide.md; shake dropped as a target 10/8",
+      "until": "2026-12-05"
+    }
+  ],
   "sleep_targets": {
     "_about": "His own targets, set 11/18: minutes asleep a night and across the week (Sun-Sat, each night logged on the day he woke). The plan's line is 8-9 h a night (whole_athlete_addon.md section 9; offseason_program_24_week.md section 13): 480 is its lower bound. The engine reads these; what a night or a week pays is engine/rules.json.",
     "min_per_night": 480,
@@ -677,6 +697,14 @@
       ],
       "source": "his call Thu 11/5: tired and run-down",
       "why": "Upper A (session 9) from Thu 11/5; Saturday's optional power & mobility gives way; if still run-down Saturday, it is skipped and Monday's upper runs as planned"
+    },
+    {
+      "date": "2026-12-06",
+      "drop": [
+        "knee"
+      ],
+      "source": "the 12/6 checkpoint (State §6, the week of 12/6: the standing shape until the clinic days come)",
+      "why": "Sunday rest (from 11/15): the checkpoint, the swim home routine"
     }
   ],
   "plan_changes_about": "A session a PT, surgeon or trainer moved or cancelled, by date: drop removes one planned code from that day (upperB, knee, cond, pt, sport, ...), add puts one in. A plan-directed change is never a miss. cond_min (optional) is the ride length that day's instruction prescribes, when it is longer than conditioning.cap_min: that day pays to it. Log it the day the instruction comes (the /log and /ingest skills), with its source.",

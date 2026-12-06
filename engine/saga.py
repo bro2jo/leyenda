@@ -1042,7 +1042,9 @@ def colour_for(day):
         if not str(nut.get("kcal") or "").strip() and food:
             kcal = sum(float(f.get("kcal") or 0) for f in food)
             prot = sum(float(f.get("protein_g") or 0) for f in food)
-        t = load_json(P["config"])["nutrition_targets"]
+        cfg_ = load_json(P["config"])
+        t = next((h for h in sorted(cfg_.get("nutrition_targets_history", []), key=lambda x: x["until"])
+                  if day <= h["until"]), cfg_["nutrition_targets"])
         fuel_ok = kcal >= 0.9 * t["kcal"] and prot >= 0.9 * t["protein_g"]
     except Exception:
         fuel_ok = False
