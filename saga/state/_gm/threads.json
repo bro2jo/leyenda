@@ -80,8 +80,8 @@
       "truth": "T4",
       "feeds": "T4",
       "status": "open",
-      "who_knows": "Darrow saw the grey figures at the ford and has joined them, by himself, to the Hollowed knight walking east and Rae's grandmother's grey country; at the river line he has seen them come onto the ice by night, silent, and wait at the lamps (09:s7); the reader; the company.",
-      "note": "Second plant in Book III (09:s3 by day, 09:s7 by night); the telling at the climax may say what they are.",
+      "who_knows": "Darrow saw the grey figures at the ford and has joined them, by himself, to the Hollowed knight walking east and Rae's grandmother's grey country; at the river line he held a lamp over one and it took his wrist; at the fire Ilse said the ones behind the carts were in mail and were the Vaelmark's (09:climax). What makes them is not on the page.",
+      "note": "Planted again at 09:climax ('In mail. Yours.'; the young Lowmarch face at the stakes).",
       "on_page": [
         "00:I",
         "05:s3",
@@ -95,6 +95,7 @@
         "09:s3",
         "09:s4",
         "09:s7",
+        "09:climax",
         "tale02:p2"
       ]
     },
@@ -104,8 +105,8 @@
       "truth": "T5",
       "feeds": "Ilse, T5",
       "status": "open",
-      "who_knows": "Darrow; the reader. The hold calls her Ilse (09:s2); Hollis knows her from Darrow's telling of the ford. Her reason is not yet told: she will tell it at the fire for his telling of what he saw from the west bank (09:s6).",
-      "note": "Paid at b3.2's climax.",
+      "who_knows": "Darrow, the hall and the reader: Ilse of Corrach pulled him out because one from the Vaelmark had to see, and he was the face that looked past the spears at the trees (09:climax). What she wants done with his seeing is not yet said.",
+      "note": "Paid at 09:climax. Her want (a witness who speaks it in the Vaelmark) rides on his answer.",
       "on_page": [
         "00:I",
         "07:s1",
@@ -114,7 +115,8 @@
         "09:s1",
         "09:s2",
         "09:s6",
-        "09:s7"
+        "09:s7",
+        "09:climax"
       ]
     },
     {

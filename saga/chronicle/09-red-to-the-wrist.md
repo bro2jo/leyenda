@@ -698,3 +698,120 @@ Walking back up the valley in the grey light, Ilse fell into step beside him on 
 
 > ⟦ THE RECKONING ⟧
 > Level 10 → 11 · Tempered
+
+## Climax — The Open Hand
+
+The whole hold came to the hall for it.
+
+They came in out of the snow when the last meal was done, every soul of them, carrying their lamps, and hung the lamps from hooks along the roof-beams until the long hall was lit from the hearth to the door and smelled of tallow, wet wool and dog. They filled the benches, and then the floor between the benches, and the children went up onto the sleeping-shelves along the walls and lay there in rows on their stomachs with their chins on their fists, to see over the grown heads. The door-warden barred the door on the wind. A skin of something hot went along the benches hand to hand, and somebody's baby went along after it, lap to lap, toward the fire, and the old woman sat in her place at the hearth with her hands on her knees and let all of it go on round her until it was done.
+
+The company had the hearth end, as household. Hollis had the bench nearest the coals, by the old woman's order, with the beech leg out to the warmth and the eldest of his clan boys sitting against his good knee, which Hollis allowed, and called him names for. Maelis sat on Darrow's left with his wrist in her lap, turned to the light. The print on it had gone the colour of a scald, and the fingers were still plain, four and a thumb. She looked at it a long time and gave it back to him. Ash lay across his boots under the bench, with her chin on Maelis's foot, which was her idea of keeping everyone where she could find them.
+
+Wren had the hearthstones, with her ledger open on her knee. She was writing in it, and in a hand he had never seen her use for the company's accounts: slowly, a long column of something, the pen going back up the column twice to check it. Then she blotted it with her sleeve, and shut the book, and laid both hands flat on the cover. She saw him see. She gave him a small bright smile that was no use to anybody, and turned it on the fire.
+
+He would ask her after, he thought.
+
+Rae sat on his right, close, with her hood down and her hands in her sleeves, and whatever Ilse had said to her at the fire still in her face.
+
+Ilse came last.
+
+She came up the hall from the door end, where she had eaten with the night's watch, and the people on the floor made way for her and closed again behind. She had washed the boar off her arms. The red on her hands was the old red again, dull, to the wrist and no further. She sat down across the hearth from him, beside the old woman, and the old woman said one word, and the hall went quiet from the fire outward, bench by bench, all the way to the door.
+
+"This is where you lay it down," said Rae, at his ear. "Stand up. Say it to her, not to me. I'll put it over."
+
+He stood. The knee had stood the river line all night and told him so. He had had two days to know what the telling would cost, and he knew it; what would come out of him first, he had still not settled. Ilse got up off her bench before he could find out, and came round the fire, and took him by the arm.
+
+She did it without hurry. She pushed his sleeve back to the elbow with one red hand and lifted his wrist with the other, up into the light, high, so that the whole hall could see the print on it; and she turned it slowly from the hearth to the door and back, and said something in her own tongue that carried to the far wall.
+
+The hall made a sound. It went along the benches low, from the fire to the door, all of them at once, and he felt it come up through the floor into his boots.
+
+"She says you've paid," said Rae. Her voice was not quite steady, and she steadied it. "She says the river line had your *tal* off you at the stakes. One of them took you by the wrist and you lit the lamp anyway, and she stood a pace off and saw it. She says nobody here asks a man twice for a thing he's already laid down." She listened. "She tells first."
+
+Ilse let go of his wrist. She put her own hand flat on her breastbone.
+
+"Ilse," she said, in Vaelish, to him. "Of Corrach."
+
+The hall said the last word with her, under its breath.
+
+"Darrow," he said. "Of Edgemoor."
+
+"I know," said Ilse, and the hall laughed, slowly, the whole length of it, and she went back round the fire to her bench and sat.
+
+---
+
+"First the ford's song," said Rae. "A telling of the ford starts with it, here. Sit down."
+
+He sat. Up at the door end an old man of the watch began it alone, in a cracked voice that knew exactly where it was going: the slow tune, with the turn in the middle that went down where you expected it to go up. The hall came in under him on the second line, and then all of it, the benches and the floor and the shelves.
+
+Across the fire Hollis had gone still at the first note, as he had on the wall. His mouth opened on the Sixth's words, the ones he had sung going into the water. Then Rae began to put the real ones into Vaelish, a line behind the hall, low and plain and without the tune, pitched for the hearth; and Hollis heard her, and shut his mouth, and leaned forward on his good knee to hear the rest.
+
+*Midsummer, and the carts at the water,* said Rae. *The old on the bedding and the bedding on the carts. Nothing behind us to go back to.*
+
+*The spears to the water. The faces to the trees.*
+
+*Out of the white came the iron.*
+
+That was the mist going off the Wend, and the Ninth coming down out of it at the walk, then the trot, with the sun on the lance-heads. He had been at the front of it. He had heard this tune that morning from the saddle, across the water, and taken it for a war-song.
+
+Then the children on the shelves came in by themselves, high and serious, all of them, even the smallest, who could not have been born that summer and had every word.
+
+*Hold your mouths, little ones,* said Rae, a line behind them. *Hold your mouths. Hold your mouths till the iron goes by.*
+
+`[RESOLVE · DC 18]` d20 **3** +1 resolve +4 proficiency +5 The Mender's Patience V +3 chapter 9 Triumph = **16** — *Partial: success at a cost*
+
+He held. He sat with his hands on his knees and let it come at him from the far bank, verse on verse: the iron in the river to the girths, and the water going the wrong colour, and the carts, and the bedding, and the children on the shelves singing at him to hold his mouth till the iron went by. He kept his seat. He kept his hands still. And somewhere in the children's verse he found that he was looking at the floor.
+
+At the rushes between his boots: a split hazelnut shell, a dog's hair, a drip of tallow gone hard. He could not have said for how long. He made himself lift his head, and when he did, Ilse was watching him across the fire.
+
+She had seen it. At dawn she had given him the one thing about him that was worth the river, and tonight she had sat across a fire from him and watched him look at the floor. Her face gave him nothing at all.
+
+The song came to its end, slow. Hollis had a hand over his eyes. When the last of the tune had gone up into the roof he took the hand down and laid it on the beech leg, and kept it there, and looked at the coals.
+
+---
+
+Then Ilse told it.
+
+She told it in her own tongue, to the hall and the fire and to him, and Rae put it over a piece at a time, as it came, with her eyes on the floor of the hall and her hands in her sleeves. Every so often Ilse broke off and said a thing herself, in her rough Vaelish, straight at him, and Rae was quiet and let her.
+
+"That spring the grey ones came out of the deep wood," said Rae. "Further than any spring before. Into the holds up the high valleys, at night, and the lamps went out, and in the morning the holds were empty. So the holds below them ran. All of them, Corrach and the rest. The old on the carts, and the beasts, and the children told to hold their mouths, and the spears walking behind with their faces turned back." She listened. "West, to the river, and over it. The grandmothers say water stops them."
+
+"In summer," said Ilse. "Water is a wall."
+
+He had watched them walk out onto the ice last night, a dozen at a time, without a sound.
+
+"Behind us in the trees, that morning," said Ilse. "You see them. From your bank." She lifted one red hand and let it fall. "In mail. *Yours.*"
+
+There had been a face at the stakes last night, a foot from his own in the lamplight: a young man's, with frost in a short beard, that might have come out of any village in the Lowmarch. He had kept from thinking whose it was. He thought about it now.
+
+"We had to be over by dark," said Rae, for Ilse. "The spears stood at the edge of the water, but the thing they were watching was behind. Then out of the white came the iron. In front of us the iron and behind us the grey ones, and the river between, and us on the stones in the middle of it." Ilse said the next part again, harder, and Rae gave it to him in the same words. "Us in the middle of it."
+
+"And the river took your iron in the middle. And I went in." Ilse lifted her chin at him across the fire. "I watch you all, coming down. Every face on us. Every one. One looks over us. At the trees." The red hand came up again, two fingers to her own eyes, and turned them on his. "That one, I pull out."
+
+"Why?" he said. It came out rougher than he meant, and the hall heard it.
+
+"One of you must see," said Ilse. "One. From the Vaelmark. Else it is only our song." She looked at him a long moment. "You were the one looking."
+
+He looked back at her, as he had learned to look at the bars and in the court, for the thing under the thing.
+
+`[RESOLVE · DC 18]` d20 **7** +1 resolve +4 proficiency +5 Warden's Eye V +3 chapter 9 Triumph = **20** — *Success*
+
+The script came up behind his palms, pale in the firelight, and for once it gave him all of a person at a single look.
+
+> *Ilse of Corrach · Level 7 · Kindled*
+> *Might 12 · Vigor 13 · Finesse 12 · Resolve 15*
+> *Stillwater Stance III · Iron Grip II*
+
+There was no lie in her anywhere. Every word she had said at the fire was true as far as it went. The fire in her was banked low, for a long winter, and had been banked for more winters than this one; the stance was a stone in a river, and the grip was the hand in his collar in the Wend. And under all of it, steady as the cold off the ice, there was a shape the script could find the edges of and no more: something she wanted. She had told him why she pulled him out. What his telling was for, she had kept.
+
+Ilse sat back on her bench. She laid one red hand on the wood beside her, palm up, open and empty, and left it there.
+
+The hall waited. Up on the shelves a child sneezed, and was hushed.
+
+Wren had both hands flat on her shut ledger. Maelis had her eyes on him and nothing else. Hollis was looking at the coals. Rae, at his shoulder, had nothing to put into Vaelish, and kept still.
+
+He had what he had seen from the west bank: the screen of spears, the carts behind it, the old on the bedding, the children with their mouths held shut; and his own horse going into the water at the head of the Ninth. That part of the telling was his.
+
+**What does Darrow do?**
+1. **Give her what he saw from the west bank, now, all of it, before he knows her price.** *(Maelis and Rae approve; Wren does not.)*
+2. **Hold it until he knows what she wants for it.** *(Wren approves; Rae does not.)*
+3. **Tell her, and swear to carry it: his seeing and hers together to the Lowmarch under his own name, a witness sworn standing.** *(Maelis approves; Wren and Hollis do not.)*

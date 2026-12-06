@@ -35,13 +35,13 @@
   },
   "last_seen": {
     "chapter": "09",
-    "scene": "7",
+    "scene": "climax",
     "place": "the-thornwild",
-    "anchor": "chronicle/09-red-to-the-wrist.html#scene-7"
+    "anchor": "chronicle/09-red-to-the-wrist.html#climax"
   },
-  "last_seen_doing": "Stood his first night on the river line as household, beside Ilse; watched the grey figures come out onto the ice and wait at the edge of the light; relit the lamp above him with one of them at the stakes, and it took him by the wrist.",
-  "now": "Walking back to the hold at dawn with the print of a hand on his wrist and the feeling coming back into his hand. Ilse tells him at the fire tonight, if he tells first.",
-  "story_so_far": "Over the Wend and into a forest with no bells, he let Rae choose the road and then found it was the dark's own. He ran for the first time in earnest, found himself ahead of everyone, and dropped back to run last beside Hollis. Turned back by the clans' watch and carried instead by Rae's grandmother's name, he gave the holdfast his own at its gate: captain of the Ninth, from the ford. He was struck in the mouth for it, stood still, was fed anyway, and stands now before the hall's door with the door-warden's hands held out for his sword.",
+  "last_seen_doing": "Stood to lay down his telling; was stopped by Ilse, who held up the print on his wrist as already paid; held his seat through the ford's song, and looked at the floor at the children's verse; read Ilse whole with the script.",
+  "now": "At the hearth with the whole hold waiting, Ilse's open hand on the bench across the fire. He has heard why she pulled him out, and what he saw from the west bank is still his to give.",
+  "story_so_far": "Taken in on the guest's bench of a clan hold, he found a cart in the yard like the ones behind the spears at the ford, and was shown the river line, where lamps hold the grey walkers off the ice. He held his tongue while the clans burned one, ran a boar down a frozen stream laughing and gave the kill to the lad who turned it, and was made household. He stood a night on the river line, and one of the walkers took him by the wrist and left the print of its hand. At the fire the red-handed woman told him why she pulled him out of the Wend, and waits now for what he gives back.",
   "quote": {
     "text": "I was never much good at it anyway.",
     "chapter": "00",
@@ -2692,6 +2692,18 @@
       "evidence": "On the back of his wrist, white on white in the lamplight, were four fingers and a thumb."
     },
     {
+      "fact": "At the children's verse of the ford's song he found himself looking at the floor, and Ilse saw it.",
+      "chapter": "09",
+      "scene": "climax",
+      "evidence": "somewhere in the children's verse he found that he was looking at the floor"
+    },
+    {
+      "fact": "His Warden's Eye read Ilse whole and found no lie in her, and something she wants that she has kept back.",
+      "chapter": "09",
+      "scene": "climax",
+      "evidence": "There was no lie in her anywhere."
+    },
+    {
       "fact": "As a boy of eleven he had walked at a horse's head since before he could argue, the way a horse-breeder's son is raised in the Edgemoor hills.",
       "chapter": "tale01",
       "scene": "p1",
@@ -3426,6 +3438,10 @@
     {
       "chapter": "09",
       "scene": "7"
+    },
+    {
+      "chapter": "09",
+      "scene": "climax"
     },
     {
       "chapter": "tale01",

@@ -35,13 +35,13 @@
   },
   "last_seen": {
     "chapter": "09",
-    "scene": "7",
+    "scene": "climax",
     "place": "the-thornwild",
-    "anchor": "chronicle/09-red-to-the-wrist.html#scene-7"
+    "anchor": "chronicle/09-red-to-the-wrist.html#climax"
   },
-  "last_seen_doing": "Stood behind him at the stakes; warmed his gripped hand inside her coat; looked at the mark twice and said nothing.",
-  "now": "Walking back from the river line.",
-  "story_so_far": "She checked his foot every night and his knee after the run, in front of strangers. She offered the salt she keeps for wounds at the holdfast's gate, and in the night held a clan child's frost-white hand against her own ribs until it was warmer; the mother stayed all night to watch, and in the morning spoke for the company. She would have him lay the sword down.",
+  "last_seen_doing": "Held his wrist to the light and looked at the print a long time; watched him and nothing else when Ilse waited.",
+  "now": "At his left on the bench, her eyes on him.",
+  "story_so_far": "Shut out by the hold's mender, she read a watchman's frozen arm at the river line and asked to look at a walker before the clans burned it, and found a slow cold beat in it and nobody behind the eyes. She argued that a true thing kept goes bad and he should say it. On the river line she warmed his gripped hand inside her coat, and at the fire looked long at the print it left.",
   "quote": {
     "text": "The slow way, Captain. Every time. Or I'll have Wren count your steps and read me the number at every bell.",
     "chapter": "02",
@@ -847,6 +847,12 @@
       "chapter": "09",
       "scene": "7",
       "evidence": "put his hand inside it against her ribs, under her arm"
+    },
+    {
+      "fact": "She looked a long time at the print on his wrist at the fire.",
+      "chapter": "09",
+      "scene": "climax",
+      "evidence": "She looked at it a long time and gave it back to him."
     }
   ],
   "relationships": [
@@ -1295,6 +1301,10 @@
     {
       "chapter": "09",
       "scene": "7"
+    },
+    {
+      "chapter": "09",
+      "scene": "climax"
     }
   ]
 }

@@ -34,13 +34,13 @@
   },
   "last_seen": {
     "chapter": "09",
-    "scene": "7",
+    "scene": "climax",
     "place": "the-thornwild",
-    "anchor": "chronicle/09-red-to-the-wrist.html#scene-7"
+    "anchor": "chronicle/09-red-to-the-wrist.html#climax"
   },
-  "last_seen_doing": "Was kept from the night watch by the old woman, who stood in front of his sledge.",
-  "now": "At the hold.",
-  "story_so_far": "He rode the tailboard as luggage with opinions, held a lamp behind the cart while something followed them up the stream, and shouted at the Captain to run on. On the holdfast's wall the clans sang a slow song about the ford to the tune the Sixth marched into the water singing, and he sang one line of it and grieved Orrin in another. He would not see the Captain walk unarmed into a hall that sings it.",
+  "last_seen_doing": "Heard, through Rae, the clans' words to the tune the Sixth sang going into the water, and covered his eyes until it was done.",
+  "now": "On the bench nearest the coals, looking at the fire.",
+  "story_so_far": "Given the old men's chair and an ancient clansman to hold, he found the thing in the hold he still does best and taught three clan boys to fight a seated man from a chopping block. He gave the Captain his stump and watched the hunt from a sledge. When the company argued what Darrow should give the red-handed woman, he said nothing at all. At the fire he heard the clans' words to the tune the Sixth sang going into the water.",
   "quote": {
     "text": "I'm right about most things. Nobody pays me for it.",
     "chapter": "06",
@@ -1042,6 +1042,12 @@
       "chapter": "09",
       "scene": "6",
       "evidence": "Hollis went on saying nothing, steadily, for as long as Darrow looked at him."
+    },
+    {
+      "fact": "He heard the clans' words to the tune the Sixth marched into the water to, and listened to all of them.",
+      "chapter": "09",
+      "scene": "climax",
+      "evidence": "Hollis heard her, and shut his mouth, and leaned forward on his good knee to hear the rest."
     }
   ],
   "relationships": [
@@ -1562,6 +1568,10 @@
     {
       "chapter": "09",
       "scene": "7"
+    },
+    {
+      "chapter": "09",
+      "scene": "climax"
     }
   ]
 }

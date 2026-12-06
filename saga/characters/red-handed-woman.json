@@ -4,7 +4,8 @@
   "aliases": [
     "the red-handed woman",
     "the woman with red hands",
-    "the war-leader"
+    "the war-leader",
+    "Ilse of Corrach"
   ],
   "epithet": "The woman at the front of the clan line at Harrow Ford",
   "tier": "minor",
@@ -25,13 +26,13 @@
   },
   "last_seen": {
     "chapter": "09",
-    "scene": "7",
+    "scene": "climax",
     "place": "the-thornwild",
-    "anchor": "chronicle/09-red-to-the-wrist.html#scene-7"
+    "anchor": "chronicle/09-red-to-the-wrist.html#climax"
   },
-  "last_seen_doing": "Led the night's watch and put him at the stakes beside her; watched him all night; at dawn told him he had looked back into the trees at the ford.",
-  "now": "Walking back up the valley to the hold. She tells at the fire tonight.",
-  "story_so_far": "She stood at the front of the clan line at Harrow Ford, knee-deep in the shallows with her hands painted red, and looked at Darrow and no one else before calling something across the water in her own tongue that the river took. Darrow read the line she stood in as drawn up wrong, carts and old people and children where reserves should have been, warriors looking over their shoulders into the trees, and believed the clans were not coming at the lances but through them. When the Grace went out of the Ninth midstream and the knee went, a hand closed in Darrow's collar and hauled him east, away from his own bank, onto the gravel among the standing stones; it was her. She turned his head toward the river and told him in rough Vaelish to look and remember, and when he turned back from what he had seen, she was gone.",
+  "last_seen_doing": "Held his wrist up to the hall as tal already laid down, named herself Ilse of Corrach, and told first: why her people ran for the ford, and why she pulled him out.",
+  "now": "Sitting across the fire with her hand open on the bench, waiting for what he gives back.",
+  "story_so_far": "She came in off the river line at dusk and the hall named her Ilse; she told Darrow to sit, and the next day showed him the walkers held in the lamps and burned one at noon. She asked whose the boar was, named her price for a telling, and put him at the stakes beside her for a night. At the fire she held up the print on his wrist as paid, named herself Ilse of Corrach, and told him: her people ran from the grey ones to the ford, and she pulled out the one Vaelmark face that looked at the trees.",
   "quote": {
     "text": "Look at it. Look. Remember it.",
     "chapter": "00",
@@ -130,6 +131,30 @@
       "chapter": "09",
       "scene": "7",
       "evidence": "\"The others look at the spears.\""
+    },
+    {
+      "fact": "She named herself to him as Ilse of Corrach.",
+      "chapter": "09",
+      "scene": "climax",
+      "evidence": "The hall said the last word with her, under its breath."
+    },
+    {
+      "fact": "She held the walker's print on his wrist up to the hall as payment already made, so that she told first.",
+      "chapter": "09",
+      "scene": "climax",
+      "evidence": "She says nobody here asks a man twice for a thing he's already laid down."
+    },
+    {
+      "fact": "Her people came to the ford running from the grey ones in the trees behind them, and the Lances came at them out of the mist in front.",
+      "chapter": "09",
+      "scene": "climax",
+      "evidence": "In front of us the iron and behind us the grey ones, and the river between"
+    },
+    {
+      "fact": "She pulled him out of the Wend because one of the Vaelmark had to see, and of every face coming down at them his was the one that looked past them at the trees.",
+      "chapter": "09",
+      "scene": "climax",
+      "evidence": "You were the one looking."
     }
   ],
   "relationships": [
@@ -140,13 +165,12 @@
     }
   ],
   "reckoning": {
-    "unread": true,
     "fire": {
       "kind": "ember",
       "state": "banked"
     },
-    "level": 4,
-    "rank": "Bound",
+    "level": 7,
+    "rank": "Kindled",
     "attributes": {
       "might": 12,
       "vigor": 13,
@@ -155,11 +179,17 @@
     },
     "arts": [
       {
+        "name": "Stillwater Stance",
+        "rank": 3
+      },
+      {
         "name": "Iron Grip",
         "rank": 2
       }
     ],
-    "deeper": []
+    "deeper": [
+      "Has kept back what his telling is for."
+    ]
   },
   "appearances": [
     {
@@ -189,6 +219,10 @@
     {
       "chapter": "09",
       "scene": "7"
+    },
+    {
+      "chapter": "09",
+      "scene": "climax"
     }
   ]
 }

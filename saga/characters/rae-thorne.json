@@ -35,13 +35,13 @@
   },
   "last_seen": {
     "chapter": "09",
-    "scene": "7",
+    "scene": "climax",
     "place": "the-thornwild",
-    "anchor": "chronicle/09-red-to-the-wrist.html#scene-7"
+    "anchor": "chronicle/09-red-to-the-wrist.html#climax"
   },
-  "last_seen_doing": "Stood the line further down with the watch to put orders into Vaelish; kept her own counsel on the road.",
-  "now": "Walking back from the river line.",
-  "story_so_far": "She led the company up a frozen stream by her grandmother's way, and read in the tracks that it was the road the dark walks, and said so once. With seven words of the clans' tongue she spoke for all of them, and at first light spent the one thing she had carried all her life, Oddny of Haskel's name, without asking him, because she knew he would have walked back. In the holdfast's yard she stopped a woman's blow with an open palm and a word.",
+  "last_seen_doing": "Told him when to stand, and put Ilse's words, the ford's song and the telling into Vaelish at his ear.",
+  "now": "At his right shoulder, with nothing left to put into Vaelish.",
+  "story_so_far": "She put the hold's words into Vaelish for him all week, taught him haud from the belly in the byre, and laughed in the byre door with the red-handed woman in the clans' tongue. She would not put into Vaelish a thing the war-leader said to her at the fire, kept it, and let him stay beside her with the ox. At the telling she gave him the ford's song a line behind the hall.",
   "quote": {
     "text": "There's a lamp for every road, they say down there. I carry for the one on this road.",
     "chapter": "06",
@@ -1229,6 +1229,12 @@
       "evidence": "\"I'm keeping it,\" she said. \"It's mine to keep.\""
     },
     {
+      "fact": "She put the ford's song into Vaelish for him line by line, a line behind the hall.",
+      "chapter": "09",
+      "scene": "climax",
+      "evidence": "Then Rae began to put the real ones into Vaelish, a line behind the hall"
+    },
+    {
       "fact": "As a girl she rode the box of her grandmother's cart on the Holloway, and was let hold the lines on the straight.",
       "chapter": "tale02",
       "scene": "p1",
@@ -1701,6 +1707,10 @@
     {
       "chapter": "09",
       "scene": "7"
+    },
+    {
+      "chapter": "09",
+      "scene": "climax"
     },
     {
       "chapter": "tale02",

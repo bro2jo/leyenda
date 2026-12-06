@@ -2763,6 +2763,22 @@
         "Take it: the hold needs to see the Vaelmark bleed for them.",
         "Give it to Ilse."
       ]
+    },
+    {
+      "id": "c09.5",
+      "made": {
+        "chapter": 9,
+        "scene": "auto:invite-7",
+        "date": "2026-12-06"
+      },
+      "chose": "Let wren-ashdown's problem pass: to tell the Captain the count she kept all night at the palisade: how many lamp…",
+      "now": {
+        "approval": {
+          "wren": -2
+        }
+      },
+      "due": [],
+      "auto": true
     }
   ],
   "rules": [

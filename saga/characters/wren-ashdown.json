@@ -33,13 +33,13 @@
   },
   "last_seen": {
     "chapter": "09",
-    "scene": "7",
+    "scene": "climax",
     "place": "the-thornwild",
-    "anchor": "chronicle/09-red-to-the-wrist.html#scene-7"
+    "anchor": "chronicle/09-red-to-the-wrist.html#climax"
   },
-  "last_seen_doing": "Counted the lamps on the line all night, going out and relit; stopped once, in the middle of the night, and started again.",
-  "now": "Walking back from the river line with her ledger.",
-  "story_so_far": "She ruled off the column for bells, counted lamps instead, and counted the holdfast's children back across the top of their wall until they were counting together. She asked what was in the trees and was told not at night, and after the burned clearing stopped counting for an afternoon. At the hall's door she held his sleeve and told him to keep the sword.",
+  "last_seen_doing": "Wrote a long column in her ledger, slowly, checked it twice, shut the book and kept her hands on it.",
+  "now": "On the hearthstones with both hands flat on her shut ledger.",
+  "story_so_far": "She counted the hold's stores aloud until she was walked out of the store-room, counted riders, torches and lamps, and noticed that Rae and the war-leader stopping when he looked was worse than laughing. She argued hard that he should not give his telling before he knew the price. After a night counting lamps on the river line she wrote a long column in her ledger, and has not said what it is.",
   "quote": {
     "text": "Next time you mean to be brave, tell me first. So I don't run.",
     "chapter": "02",
@@ -961,6 +961,12 @@
       "chapter": "09",
       "scene": "7",
       "evidence": "she was standing with her ledger shut against her chest, looking at the ice"
+    },
+    {
+      "fact": "Before the telling she wrote a long column in her ledger, checked it twice, and shut it without a word.",
+      "chapter": "09",
+      "scene": "climax",
+      "evidence": "the pen going back up the column twice to check it"
     }
   ],
   "relationships": [
@@ -1418,6 +1424,10 @@
     {
       "chapter": "09",
       "scene": "7"
+    },
+    {
+      "chapter": "09",
+      "scene": "climax"
     }
   ]
 }

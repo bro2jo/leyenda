@@ -35,13 +35,13 @@
   },
   "last_seen": {
     "chapter": "09",
-    "scene": "7",
+    "scene": "climax",
     "place": "the-thornwild",
-    "anchor": "chronicle/09-red-to-the-wrist.html#scene-7"
+    "anchor": "chronicle/09-red-to-the-wrist.html#climax"
   },
-  "last_seen_doing": "Lay at his feet at the stakes all night with her eyes open on the ice.",
-  "now": "Walking back from the river line.",
-  "story_so_far": "She ate a gift of bread at the clans' lamp and turned to face the trees before anyone; the watch named her a watcher and offered to keep her. The holdfast's children took her as their own, and she went in through its gate ahead of all of them.",
+  "last_seen_doing": "Lay across his boots under the bench with her chin on Maelis's foot.",
+  "now": "Under the bench at the hearth end.",
+  "story_so_far": "In the hold she slept across the feet of women arguing over her name and attached herself to whichever child dropped the most at supper. She came up the hall as his dog when he was made household, lay at his feet all night on the river line with her eyes on the ice, and at the telling kept everyone where she could find them.",
   "quote": null,
   "known_facts": [
     {
@@ -386,6 +386,10 @@
     {
       "chapter": "09",
       "scene": "7"
+    },
+    {
+      "chapter": "09",
+      "scene": "climax"
     }
   ]
 }
