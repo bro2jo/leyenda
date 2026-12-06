@@ -59,9 +59,9 @@
       "title": "The clan line was drawn up wrong: carts, old people, children; warriors looking behind them into the trees",
       "truth": "T5",
       "feeds": "T5",
-      "status": "open",
-      "who_knows": "Darrow suspects they were fleeing; Hollis heard it and dismissed it; the reader",
-      "note": "06:s7: by first light a dozen carts at the mill bridge's far side, drawn up the same wrong way, everyone looking back.",
+      "status": "paid",
+      "who_knows": "Darrow, the company, the hall and the reader, from Ilse's telling and the ford's song (09:climax): the holds ran from the grey ones that spring, the old on the carts and the spears walking behind with their faces turned back, and the iron came out of the white in front of them. Not on the page: who sent the Lances, and what the sender knew.",
+      "note": "Paid at 09:climax, a beat early (the Triumph telling gave the hall's whole account). What b3.3 still owes T5 is his own eyes on it, and the question of who sent the Lances knowing (threads 1 and 2 carry that).",
       "on_page": [
         "00:I",
         "00:II",
@@ -71,7 +71,8 @@
         "06:s7",
         "06:climax",
         "07:s1",
-        "07:s2"
+        "07:s2",
+        "09:climax"
       ]
     },
     {
@@ -104,7 +105,7 @@
       "title": "The red-handed woman pulled Darrow out and said *\"Look. Remember it.\"*",
       "truth": "T5",
       "feeds": "Ilse, T5",
-      "status": "open",
+      "status": "paid",
       "who_knows": "Darrow, the hall and the reader: Ilse of Corrach pulled him out because one from the Vaelmark had to see, and he was the face that looked past the spears at the trees (09:climax). What she wants done with his seeing is not yet said.",
       "note": "Paid at 09:climax. Her want (a witness who speaks it in the Vaelmark) rides on his answer.",
       "on_page": [
