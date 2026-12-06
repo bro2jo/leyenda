@@ -1196,6 +1196,8 @@ HABITS = (  # (label, pattern, allowed per 1,000 words, at least this many befor
     ("dialogue opening on 'That's…'", r"\"That's\b", 1.0, 3, "let the voice start the line: a name, a verb, the thing itself"),
     ("'at once'", r"\bat once\b", 0.5, 3, "say what happened in its order; 'at once' twice in a block is a habit"),
     ("'a long moment' (looked at him a long moment…)", r"\ba long moment\b", 0.0, 2, "say what the look did, or cut it: the pause is in the line that follows"),
+    ("swearing reported, not quoted (he swore, something filthy, a word his mother…)", r"\b(?:swore|cursed)\b(?! (?:an? |the |his |her )?oath)|\bsomething (?:filthy|unrepeatable|obscene)\b|\ba word (?:his|her|their) mother\b|\b(?:a great deal of|some|choice) language\b", 0.0, 2,
+     "quote the oath, in the speaker's voice (style.md §2, the hard edge), or cut the report; keep it only when the report is the joke"),
     # the stock phrases (style.md, When stuck): their one home is here, so the guide and the reread cannot disagree
     ("stock phrases (once a Book at most)", r"(?i)\ba testament to\b|\blittle did (?:he|she|they) know\b|\bin that moment\b|\ba dance of\b|\bthe weight of the world\b"
      r"|\bbreath (?:he|she|they) (?:didn't|did not) know\b|\bsomething shifted\b|\bsteeled (?:himself|herself|themselves)\b|\beyes? (?:that )?sparkl"

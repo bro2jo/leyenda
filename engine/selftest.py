@@ -863,6 +863,11 @@ def main():
         check(code == 0 and out.strip().endswith("True True True True True"),
               "the reread names a run said in an earlier block and one said twice in the block, leaves a verse sung again alone, and counts 'a long moment'", out[-400:])
         code, out = run(["-c", "import sys; sys.path.insert(0, 'engine'); import saga; "
+                         "a = saga.reread_notes('Hollis swore at the gate and said something filthy about the cold. ' * 2, 'scene'); "
+                         "b = saga.reread_notes('\"Bells take the gate,\" said Hollis. \"And the bloody cold with it.\" He swore an oath to the Sixth. ' * 2, 'scene'); "
+                         "print(any(l.startswith('habit: swearing reported') for l in a), any(l.startswith('habit: swearing reported') for l in b))"], tmp)
+        check(code == 0 and out.strip().endswith("True False"), "the reread names swearing reported instead of quoted, and leaves a quoted oath and a sworn one alone", out[-300:])
+        code, out = run(["-c", "import sys; sys.path.insert(0, 'engine'); import saga; "
                          "names = {'smith': {'name': 'Brother Smith', 'aliases': ['the farrier'], 'last_seen': {'place': 'the-house'}}}; by = {'Smith': {'smith'}}; "
                          "r = []\n"
                          "for t, place in [('A farrier from the high holds shoes the ponies; the farrier kneels.', 'the-forest'), "
