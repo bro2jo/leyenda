@@ -4,7 +4,7 @@
   "level": 11,
   "rank": "Tempered",
   "level_reached": "2026-12-05",
-  "xp": 5675,
+  "xp": 5685,
   "xp_this_level": 5500,
   "xp_next_level": 6600,
   "proficiency": 4,
@@ -595,7 +595,7 @@
   "chapter_now": {
     "week_start": "2026-12-06",
     "through": "2026-12-06",
-    "tier_so_far": "Hard-won",
+    "tier_so_far": "Triumph",
     "chapter": 10
   },
   "fell": {

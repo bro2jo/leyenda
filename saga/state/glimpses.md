@@ -2,7 +2,6 @@
 
 One or two italic sentences close each log reply (rules: `.claude/skills/log/reply.md`, "The glimpse"). Texture only: no plot, no plants, no names the page has not spoken, nothing a later scene must honour. Newest last, one line each, `- YYYY-MM-DD · kind · text`; keep the last 20. The site never reads this file.
 
-- 2026-12-03 · ledger · In the hold's tally for the week, in a cramped hand: two candles short. One ladle mended. A ewe's lamb come early, and living.
 - 2026-12-04 · overheard · From the kitchen, a long argument over whether snow tastes different on the river side of the hold, settled at last by nobody, and with soup.
 - 2026-12-04 · body · His hands have learned the cold of this place. They go stiff at the first frost and loosen by the third bucket drawn, and he has stopped minding which kind of morning it is.
 - 2026-12-04 · overheard · Two women at the wash-trough, neither looking up. "He said he'd mend it by the thaw." "Which thaw?" "That's what I asked him."
@@ -22,3 +21,4 @@ One or two italic sentences close each log reply (rules: `.claude/skills/log/rep
 - 2026-12-06 · body · Somewhere since the river his hands stopped aching in the cold. He only notices when Hollis curses his own fingers at the fire, and has the sense not to mention it.
 - 2026-12-06 · house · Ash has decided the warmest stone by the hearth is his by right, and nobody argues it any more. They just sit with their backs against him, which he allows.
 - 2026-12-06 · saying · "Feed the far end first," the House's novices are told. Wren has taken to saying it before any hard job, and the company has taken to groaning whenever she does.
+- 2026-12-06 · ledger · Wren's count of the hold's dogs, in the margin: nine, or eleven, depending on whom you ask. Beneath it, smaller: Ash counts himself twice.
