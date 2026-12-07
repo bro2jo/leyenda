@@ -676,6 +676,13 @@ def main():
         code, out = run(["engine/report.py"], tmp)
         check(code == 0 and (tmp / "real/trends.html").exists() and "trends:" in out and "<title>The Ledger</title>" in (tmp / "real/trends.html").read_text(encoding="utf-8"),
               "the trends page builds from the copy's logs", out[-300:])
+        trends = (tmp / "real/trends.html").read_text(encoding="utf-8")
+        check('data-tab="wrapped"' in trends and 'id="tab-wrapped"' in trends and '"wrapped":{"year":' in trends and "@font-face" in trends
+              and not re.search(r"""(?:src|href)=["']https?:|url\(["']?https?:|@import""", trends),
+              "the trends page carries the year's sheets (the Wrapped view) with their fonts inside it, and still asks the network for nothing")
+        code, out = run(["engine/report.py", "--year", "1999", "--out", str(tmp / "no-year.html")], tmp)
+        check(code == 0 and "no wrapped yet" in out and 'data-tab="wrapped"' not in (tmp / "no-year.html").read_text(encoding="utf-8"),
+              "a year with nothing logged has no Wrapped view, and the page still builds", out[-300:])
         code, out = run(["engine/build_site.py"], tmp)
         page = page_of(tmp / "docs/darrow/index.html")
         check(code == 0 and 'class="slot pending"' in page and 'class="told"' in page and ("Nothing kept yet" in page or 'class="slot kept"' in page),

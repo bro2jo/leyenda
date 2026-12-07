@@ -16,15 +16,22 @@ What it shows, mobile first (he reads it on his phone):
 A range control (2, 4, 8 weeks, all) scopes every chart and count below it. Every chart has a table twin.
 Gaps stay gaps: an unlogged day is empty, never zero; the day still open is marked and kept out of averages.
 
+Three views: Trends (the above), Days (a month of what each day carried, and one day in full) and Wrapped: the
+year so far as a set of drawing sheets, "As Built" (engine/wrapped.py holds its counting rules, its styles and its
+drawing code; engine/fonts/ its four typefaces, embedded in the page). Like the rest it is rebuilt from the logs on
+every run, so the newest log is in it; a sheet with nothing behind it is left out.
+
 Streaks: consecutive days with the habit done, ending today or, while today is still open, yesterday. A red-light
 day (the plan said rest) is skipped: it neither breaks nor extends a streak. An unlogged day breaks it (golden
 rule 5: not reported, not done). "Done" is the engine's own reading of the day: the morning check needs a swelling
 grade, the heel prop the day's full round count (config.json -> daily_minimum), food a kcal total.
 
-Usage: python3 engine/report.py [--out PATH] [--date D]
-  Run it when he asks for the trends (CLAUDE.md routes "trends" here); `ship` does not run it, so the page shows
+Usage: python3 engine/report.py [--out PATH] [--date D] [--year Y] [--open trends|days|wrapped]
+  --year: the year the Wrapped view covers (default: this year from December on, else the last year with logs).
+  --open: the view this build opens on (default: the one he last looked at).
+  Run it when he asks for the trends or his year (CLAUDE.md routes "trends" and "wrapped" here); `ship` does not run it, so the page shows
   the logs as of its last build (the footer says when) and the next ship commits that build. The page needs no
-  network: no fonts, scripts, styles or images from anywhere; open the file and it works, JavaScript on or off
+  network: no fonts, scripts, styles or images from anywhere (the Wrapped view's fonts travel inside it); open the file and it works, JavaScript on or off
   (off: the streaks, the measured numbers and this week's table still show).
 Standard library only (Python 3.9+).
 """
@@ -39,6 +46,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import darrow as E  # noqa: E402  (the engine: one reader of the logs, one set of definitions)
+import wrapped as WR  # noqa: E402  (the year in review: its numbers, its styles, its drawing code)
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "real" / "trends.html"
@@ -259,7 +267,7 @@ def now_stamp(cfg):
     return now.strftime("%a %Y-%m-%d %H:%M")
 
 
-def collect(asof=None):
+def collect(asof=None, year=None):
     cfg, rules = E.load_json(E.P["config"]), E.load_json(E.P["rules"])
     st = E.compute(cfg, rules, asof=asof)
     facts, asof = st["facts"], st["asof"]
@@ -288,6 +296,7 @@ def collect(asof=None):
                      "closed": sum(1 for r in recs if r["closed"]), "red": sum(1 for r in recs if r["light"] == "red")},
         "week_weights": rules["week_score"]["weights"],
         "week_table": E.real_week_table(st, cfg, rules, E.week_start(asof), summary=False),
+        "wrapped": WR.collect(cfg, rules, facts, recs, asof, streak, year),
     }
 
 
@@ -395,6 +404,11 @@ def render(data):
         "{{FOOD_MIX}}": esc(f'{data["food"]["items"]} food items since {md_of(data["food"]["from"])}: {mix_txt}' if data["food"]["from"] else "no itemised food yet"),
         "{{GENERATED}}": esc(data["generated"]),
         "{{DATA}}": payload,
+        "{{WR_TAB}}": ('<button type="button" role="tab" data-tab="wrapped" aria-selected="false" aria-controls="tab-wrapped">'
+                       "Wrapped</button>") if data["wrapped"] else "",
+        "{{WR_FONTS}}": WR.font_css() if data["wrapped"] else "",
+        "{{WR_CSS}}": WR.CSS,
+        "{{WR_JS}}": WR.JS,
     }.items():
         page = page.replace(k, v)
     return page
@@ -679,6 +693,8 @@ noscript .scroll { margin-top: 10px; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 @media print { .bar { position: static; } .tip { display: none !important; } }
 </style>
+<style id="wr-fonts">{{WR_FONTS}}</style>
+<style>{{WR_CSS}}</style>
 </head>
 <body>
 <div class="wrap">
@@ -697,6 +713,7 @@ noscript .scroll { margin-top: 10px; }
     <div class="tabs" role="tablist" aria-label="View">
       <button type="button" role="tab" data-tab="trends" aria-selected="true" aria-controls="tab-trends">Trends</button>
       <button type="button" role="tab" data-tab="days" aria-selected="false" aria-controls="tab-days">Days</button>
+      {{WR_TAB}}
     </div>
     <div id="range-row">
       <div class="seg" role="group" aria-label="Range">
@@ -815,6 +832,8 @@ noscript .scroll { margin-top: 10px; }
       <div id="m-day"></div>
     </section>
   </div>
+
+  <div id="tab-wrapped" role="tabpanel" hidden class="wr"></div>
 
   <noscript><section><div class="sec-h"><div class="eyebrow">This week</div><h2>The week's table</h2><p>The charts and the day view need JavaScript; the week's rows are here.</p></div>{{WEEK_TABLE}}</section></noscript>
 
@@ -1398,18 +1417,23 @@ noscript .scroll { margin-top: 10px; }
     return a;
   }
 
-  // ---- the two views
+{{WR_JS}}
+  // ---- the three views
   var TABS = Array.prototype.slice.call(document.querySelectorAll('.tabs button'));
-  var tab = (location.hash === '#days' || location.hash === '#trends') ? location.hash.slice(1) : (load('ledger.tab') || 'trends');
+  var tab = /^#(days|trends|wrapped)$/.test(location.hash) ? location.hash.slice(1) : (DATA.open || load('ledger.tab') || 'trends');
+  if (tab === 'wrapped' && !DATA.wrapped) tab = 'trends';
   function showTab(name, byTap) {
     tab = name; store('ledger.tab', name);
     TABS.forEach(function (b) { b.setAttribute('aria-selected', b.getAttribute('data-tab') === name ? 'true' : 'false'); });
     document.getElementById('tab-trends').hidden = name !== 'trends';
     document.getElementById('tab-days').hidden = name !== 'days';
+    document.getElementById('tab-wrapped').hidden = name !== 'wrapped';
     document.getElementById('range-row').hidden = name !== 'trends';
     document.getElementById('month-row').hidden = name !== 'days';
+    document.documentElement.classList.toggle('wr-on', name === 'wrapped');
+    if (name === 'wrapped') document.documentElement.style.setProperty('--wr-top', document.getElementById('bar').offsetHeight + 'px');
     if (byTap) { try { history.replaceState(null, '', '#' + name); } catch (e) { } window.scrollTo(0, 0); }
-    if (name === 'trends') renderAll(); else renderDays();
+    if (name === 'trends') renderAll(); else if (name === 'days') renderDays(); else renderWrapped();
   }
   TABS.forEach(function (b) { b.addEventListener('click', function () { showTab(b.getAttribute('data-tab'), true); }); });
 
@@ -1422,7 +1446,7 @@ noscript .scroll { margin-top: 10px; }
     renderStreakRates(days); renderWeeks(days); renderCalendar(days); renderSessions(days); renderKnee(days); renderWeight(days); renderFuel(days);
   }
   var tmr = null, lastW = window.innerWidth;
-  window.addEventListener('resize', function () { if (window.innerWidth === lastW) return; lastW = window.innerWidth; clearTimeout(tmr); tmr = setTimeout(function () { if (tab === 'trends') renderAll(); }, 150); });
+  window.addEventListener('resize', function () { if (window.innerWidth === lastW) return; lastW = window.innerWidth; clearTimeout(tmr); tmr = setTimeout(function () { if (tab === 'trends') renderAll(); else if (tab === 'wrapped') renderWrapped(); }, 150); });
   showTab(tab, false);
 })();
 </script>
@@ -1435,15 +1459,19 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--out", help=f"where to write (default {OUT.relative_to(ROOT)})")
     ap.add_argument("--date", help="render as of this date (default: today, America/New_York)")
+    ap.add_argument("--open", choices=("trends", "days", "wrapped"), help="the view this build opens on (default: the one he last looked at)")
+    ap.add_argument("--year", type=int, help="the year the Wrapped view covers (default: this year from December on, else the last year with logs)")
     args = ap.parse_args()
-    data = collect(E.d(args.date) if args.date else None)
+    data = collect(E.d(args.date) if args.date else None, args.year)
+    data["open"] = args.open
     page = render(data).replace("{{FLOOR_ROUNDS_S}}", "" if data["floor_rounds"] == 1 else "s")
     out = Path(args.out) if args.out else OUT
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(page, encoding="utf-8")
     cov = data["coverage"]
     print(f"trends: {out.relative_to(ROOT) if out.is_relative_to(ROOT) else out} · as of {data['asof']} · "
-          f"{cov['logged']}/{cov['days']} days logged · {len(data['weeks'])} weeks · {len(page) // 1024} KB")
+          f"{cov['logged']}/{cov['days']} days logged · {len(data['weeks'])} weeks · "
+          f"{'wrapped ' + str(data['wrapped']['year']) if data['wrapped'] else 'no wrapped yet'} · {len(page) // 1024} KB")
 
 
 if __name__ == "__main__":
