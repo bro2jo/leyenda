@@ -590,3 +590,4 @@ id,date,time,meal,item,qty,kcal,protein_g,carbs_g,fat_g,fiber_g,sat_fat_g,sugar_
 2026-12-07#2,2026-12-07,07:57,breakfast,Kirkland chewy protein bar,1 bar (40 g),190,10,16,11,6,3,6,125,150,40,1.4,35,0.8,0,0,0,library,his words: chewy granola bar
 2026-12-07#3,2026-12-07,07:57,breakfast,"Honey Stinger Energy Waffle, Salted Caramel (gluten-free)",1 waffle (30 g),130,1,19,6,0,3,9,160,30,0,0.1,4,0.1,0,0,0,library,his words: honey stinger; the gluten-free salted caramel (his usual)
 2026-12-07#4,2026-12-07,07:57,breakfast,"mte Everyday wellness blend stick, lemon lime",1 stick (7 g),10,0,6,0,4,0,0,60,,,,,,,,,library,his words: mte packet; micros not on the label
+2026-12-07#5,2026-12-07,10:05,snack,Drizzilicious French Toast Bites (21 g bag),1 bag (21 g),90,1,15,3,0,2,6,65,10,0,0.1,5,0.2,0,0,0,label,label photo 12/7; certified gluten-free; Mg and zinc estimated
