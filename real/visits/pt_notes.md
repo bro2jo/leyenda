@@ -1029,3 +1029,42 @@ Reading:
 - **What it does not touch (each stands):** the pain rule (0–2 fine, 3–4 hold, ≥5 reduce or stop; the front of the knee watched most) · mechanics end the set · effort: working sets end with 2–3 reps left, never to failure; new exercises and new loads start with 3–4 left · the next morning is the verdict, and a morning that isn't clean reverses the previous session's changes, the impact block first · the plan's impact dose (2 exercises, 2–3 sets, 5–8 contacts a set) · the walk-jog moves on only after a clean next morning and normal-looking running, on high days only, never on consecutive days · the gates and the clearances still owed (Knot V; step-out throws, throwing on the move, marking; the trainer's knee-touching exercises) · the throwing volume's one dial a week (the ultimate guide's rule for the arm, not a knee rule).
 - **The cost, named:** with several changes in one session, an unclean morning cannot say which one did it; the reversal takes back all of them, as it already did.
 - Folded in the same day: the Working Rules (load rules 3, 5, 9; the depth rule), the State (§5, §6, §7, §9), the Add-On (§4, §7), the sport plan (§3), NOW.
+
+---
+
+## 2026-12-07 (POD 105) — Visit 21 — PT (Nick, by his word)
+
+Pasted by him on Mon 12/7.
+
+### Progress note
+
+```text
+Therapeutic Exercise: 
+1: EFX (11/10) x6' for strengthening and endurance training.
+2: SLS on airex with black banded hip abduction 3x10 bilat alt
+3: CLP (5) left only 7 plates 3x10
+4: CLP (5) left only CP 3x10
+7: 12" drop decel w/ mirror 2x10
+8: 12" drop jumps w/ mirror 2x5
+9: Jump rope 3x30"
+10: WB for knee stabilization left only fwd with 6# med ball toss and lateral without ball toss.
+11: Shuttle kick backs 3c 2x12 B
+12: CKF (4/3) 65# 3x10
+```
+
+### Patient's account of the same visit
+
+"My PT today with Nick." Nothing else relayed yet (the visit's minutes, effort and pain, and anything Nick said, asked 12/7).
+
+Reading:
+- **No measurements**, no ROM or strength test. No running item: **the clinic did not run him today**, so by the State the home walk-jog session 1 is due after the visit on a clean morning (12/7: 0).
+- **New at the clinic:** single-leg stance on an Airex pad with black-band hip abduction, 3 × 10, both sides alternating · **jump rope 3 × 30 s** (the first rope; contacts not counted) · a wobble board for knee stabilization, left only: forward with a 6 lb med-ball toss, lateral without (the wobble board last 10/8, double-leg, eyes closed) · the leg curl machine at 65 lb 3 × 10 (one leg or both not stated; 11/10: 45 lb single-leg 2 × 10).
+- **Changed:** the single-leg leg press, 7 plates 3 × 10, **left only** (12/3: each leg, alternating) · the calf press on the leg press, **left only**, 3 × 10 (load not in the note; 12/3: 7, then 9 plates × 12) · the elliptical at settings 11/10 (12/3: 10/12).
+- **Held:** 12" drop decels 2 × 10 and 12" drop jumps 2 × 5 with the mirror · Shuttle kickbacks, 3 cords, 2 × 12 each leg (last 11/30).
+- About 30 landings plus 90 s of rope: **Tuesday's morning judges it.**
+- The note's numbering skips items 5 and 6 (as on 12/3).
+- Abbreviations: EFX the clinic's elliptical; SLS single-leg stance; CLP the leg press (seat 5); CP calf press; WB the wobble board (as read 10/8); 3c three cords; B both legs; CKF the knee-flexion (leg curl) machine, seat 4/3.
+
+What it answers from the list (State §5): nothing in the note. His account may answer some.
+
+What it changes: no change to the program in the note.
