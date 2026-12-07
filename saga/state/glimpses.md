@@ -21,4 +21,4 @@ One or two italic sentences close each log reply (rules: `.claude/skills/log/rep
 - 2026-12-07 · house · Rae has claimed the end of the bench by the door, where the draught is worst, on the grounds that nobody will ever ask her to give it up.
 - 2026-12-07 · weather · The wind drops at dusk and the cold goes still and blue. Sound carries so far that dogs a ridge away answer the hold's dogs as if from the next room.
 - 2026-12-07 · saying · When the clan smith pronounces southern steel soft, Hollis only says, "Kneel to that," and goes on oiling his blade.
-- 2026-12-07 · ledger · Wren's tally of the hold's woodpile, kept since the thaw-talk started: down by a third. Beneath it, in a different hand: Hollis burns it faster than he admits.
+- 2026-12-07 · ledger · Wren's tally of the hold's woodpile: down by a third since the company came. Beneath it, in a different hand: Hollis burns it faster than he admits.
