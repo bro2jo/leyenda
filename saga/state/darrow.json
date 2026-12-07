@@ -1,10 +1,10 @@
 {
-  "asof": "2026-12-06",
+  "asof": "2026-12-07",
   "name": "Ser Darrow of Edgemoor",
   "level": 11,
   "rank": "Tempered",
   "level_reached": "2026-12-05",
-  "xp": 5685,
+  "xp": 5690,
   "xp_this_level": 5500,
   "xp_next_level": 6600,
   "proficiency": 4,
@@ -594,8 +594,8 @@
   },
   "chapter_now": {
     "week_start": "2026-12-06",
-    "through": "2026-12-06",
-    "tier_so_far": "Triumph",
+    "through": "2026-12-07",
+    "tier_so_far": "Setback",
     "chapter": 10
   },
   "fell": {

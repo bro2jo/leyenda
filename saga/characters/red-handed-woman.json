@@ -25,13 +25,13 @@
     "anchor": "chronicle/00-prologue-the-three-heartbeats.html#part-i"
   },
   "last_seen": {
-    "chapter": "09",
-    "scene": "choice",
+    "chapter": "10",
+    "scene": "1",
     "place": "the-thornwild",
-    "anchor": "chronicle/09-red-to-the-wrist.html#choice"
+    "anchor": "chronicle/10-water-is-a-wall.html#scene-1"
   },
-  "last_seen_doing": "Told him the word she called across the Wend at the ford, Behind, to the one who was looking; then closed her open hand on the bench.",
-  "now": "Across the fire beside the old woman, her hand closed in her lap: she has his telling.",
+  "last_seen_doing": "Sent her riders out on the river ice to bring the far hold in, and had a lamp hung between every lamp on the river line with the far hold's tallow.",
+  "now": "At the river line with two holds' mouths behind a line of lamps built for one.",
   "story_so_far": "She came in off the river line at dusk and the hall named her Ilse; she told Darrow to sit, and the next day showed him the walkers held in the lamps and burned one at noon. She asked whose the boar was, named her price for a telling, and put him at the stakes beside her for a night. At the fire she held up the print on his wrist as paid, named herself Ilse of Corrach, and told him: her people ran from the grey ones to the ford, and she pulled out the one Vaelmark face that looked at the trees.",
   "quote": {
     "text": "Look at it. Look. Remember it.",
@@ -161,6 +161,18 @@
       "chapter": "09",
       "scene": "choice",
       "evidence": "You were looking. So I call to the one who looks."
+    },
+    {
+      "fact": "Her riders were out on the ice to bring the far hold in before the company reached the river.",
+      "chapter": "10",
+      "scene": "1",
+      "evidence": "Ilse's riders were already out on the ice."
+    },
+    {
+      "fact": "She had the river line's lamps doubled with the far hold's tallow.",
+      "chapter": "10",
+      "scene": "1",
+      "evidence": "between every lamp on the river line they began to hang another"
     }
   ],
   "relationships": [
@@ -238,6 +250,10 @@
     {
       "chapter": "09",
       "scene": "choice"
+    },
+    {
+      "chapter": "10",
+      "scene": "1"
     }
   ]
 }

@@ -4,9 +4,9 @@
     "book": 3,
     "chapter": 10,
     "beat": "b3.3",
-    "next_scene": 1,
+    "next_scene": 2,
     "stage": "scene",
-    "last_written": "ch09:s7",
+    "last_written": "ch10:s1",
     "rank_on_page": "Tempered"
   },
   "book_question": "What is the Grace, really? (Book II; Darrow fights on his feet but cannot run: every fight held, not chased)",
@@ -49,9 +49,9 @@
           ],
           "goal": 2,
           "limit": 2,
-          "progress": 0,
+          "progress": 2,
           "strain": 0,
-          "status": "open",
+          "status": "won",
           "result": {
             "won": "Every sledge is inside the stakes by dark, and the far hold saw whose hands were on the rope: the next day one is handed to him without a word.",
             "lost": "The last sledge stays out on the ice at dusk with the far hold's tallow on it, and is fetched in by lamp at a price or not at all: the lamps' count is shorter by it."
@@ -59,8 +59,8 @@
         },
         "invite": null,
         "device_allowed": true,
-        "status": "next",
-        "wrote": null
+        "status": "written",
+        "wrote": "ch10:s1"
       },
       {
         "n": 2,
@@ -75,7 +75,7 @@
         "challenge": null,
         "invite": null,
         "device_allowed": false,
-        "status": "planned",
+        "status": "next",
         "wrote": null
       },
       {

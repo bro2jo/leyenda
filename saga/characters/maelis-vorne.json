@@ -34,13 +34,13 @@
     "anchor": "chronicle/00-prologue-the-three-heartbeats.html#part-ii"
   },
   "last_seen": {
-    "chapter": "09",
-    "scene": "choice",
+    "chapter": "10",
+    "scene": "1",
     "place": "the-thornwild",
-    "anchor": "chronicle/09-red-to-the-wrist.html#choice"
+    "anchor": "chronicle/10-water-is-a-wall.html#scene-1"
   },
-  "last_seen_doing": "Bound the walker's print on his wrist with linen from her roll and told him to keep it covered.",
-  "now": "At his left on the household bench, her roll beside her.",
+  "last_seen_doing": "Worked at the top of the bank on the far hold's frostbite beside the hold's mender, the two of them sharing one knife, and told Darrow how to set the old woman down.",
+  "now": "At the top of the landing bank with the hold's mender.",
   "story_so_far": "Shut out by the hold's mender, she read a watchman's frozen arm at the river line and asked to look at a walker before the clans burned it, and found a slow cold beat in it and nobody behind the eyes. She argued that a true thing kept goes bad and he should say it. On the river line she warmed his gripped hand inside her coat, and at the fire looked long at the print it left.",
   "quote": {
     "text": "The slow way, Captain. Every time. Or I'll have Wren count your steps and read me the number at every bell.",
@@ -853,6 +853,12 @@
       "chapter": "09",
       "scene": "climax",
       "evidence": "She looked at it a long time and gave it back to him."
+    },
+    {
+      "fact": "She and the hold's mender worked side by side on the far hold's hurt, sharing one knife.",
+      "chapter": "10",
+      "scene": "1",
+      "evidence": "the two of them had one knife between them"
     }
   ],
   "relationships": [
@@ -1309,6 +1315,10 @@
     {
       "chapter": "09",
       "scene": "choice"
+    },
+    {
+      "chapter": "10",
+      "scene": "1"
     }
   ]
 }

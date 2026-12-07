@@ -34,13 +34,13 @@
     "anchor": "chronicle/00-prologue-the-three-heartbeats.html#part-i"
   },
   "last_seen": {
-    "chapter": "09",
-    "scene": "choice",
+    "chapter": "10",
+    "scene": "1",
     "place": "the-thornwild",
-    "anchor": "chronicle/09-red-to-the-wrist.html#choice"
+    "anchor": "chronicle/10-water-is-a-wall.html#scene-1"
   },
-  "last_seen_doing": "Gave Corrach's hall what he saw from the west bank: the carts behind the spears, the fighters looking back into the trees, the order he never read, and that he took the Ninth in; then asked what the red-handed woman had called across the water.",
-  "now": "On the household bench at Corrach's hearth, the telling given and the walker's print bound in linen. He knows now what was called to him across the Wend, and that he never heard it.",
+  "last_seen_doing": "Hauled the far hold's sledges up the landing bank on a rope all day, swordless, and carried an old woman of the far hold up the bank on his back when her grandson's legs gave out.",
+  "now": "At the river line at dusk with his palms rope-burned, the far hold inside the stakes. He saw a man of the far hold kneel on the ice to nothing at sunrise, the way a knight kneels, and has kept it to himself.",
   "story_so_far": "Taken in on the guest's bench of a clan hold, he found a cart in the yard like the ones behind the spears at the ford, and was shown the river line, where lamps hold the grey walkers off the ice. He held his tongue while the clans burned one, ran a boar down a frozen stream laughing and gave the kill to the lad who turned it, and was made household. He stood a night on the river line, and one of the walkers took him by the wrist and left the print of its hand. At the fire the red-handed woman told him why she pulled him out of the Wend, and waits now for what he gives back.",
   "quote": {
     "text": "I was never much good at it anyway.",
@@ -2716,6 +2716,24 @@
       "evidence": "I took it for fear of us."
     },
     {
+      "fact": "He hauled the far hold's sledges up the bank all day with a rope and no sword.",
+      "chapter": "10",
+      "scene": "1",
+      "evidence": "His sword was on its pegs an hour up the valley. He had a rope."
+    },
+    {
+      "fact": "He carried an old woman of the far hold up the bank on his back, and nobody stopped him.",
+      "chapter": "10",
+      "scene": "1",
+      "evidence": "nobody on the bank said a word to stop him"
+    },
+    {
+      "fact": "He saw a man among the far hold's spears kneel on the ice at sunrise to nothing, and kept it to himself.",
+      "chapter": "10",
+      "scene": "1",
+      "evidence": "Only one kind of man knelt like that, and the clans knelt to nothing."
+    },
+    {
       "fact": "As a boy of eleven he had walked at a horse's head since before he could argue, the way a horse-breeder's son is raised in the Edgemoor hills.",
       "chapter": "tale01",
       "scene": "p1",
@@ -3458,6 +3476,10 @@
     {
       "chapter": "09",
       "scene": "choice"
+    },
+    {
+      "chapter": "10",
+      "scene": "1"
     },
     {
       "chapter": "tale01",

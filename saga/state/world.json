@@ -5,10 +5,19 @@
   "chapter": 10,
   "chapter_title": "Water Is a Wall",
   "chapter_file": "saga/chronicle/10-water-is-a-wall.md",
-  "scenes": [],
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "The Far Hold",
+      "covers": [
+        "2026-12-06"
+      ],
+      "written": "2026-12-07"
+    }
+  ],
   "location": {
     "place": "the-thornwild",
-    "detail": "the long hall of the holdfast, on the household bench at the hearth end",
+    "detail": "the river line at the landing below Corrach, at dusk",
     "_about": "place is an id from saga/state/places.json; detail is a short phrase, where in the place he is (the site prints it after the place's name). Weather is season's, events are last_beat's"
   },
   "season": "deep winter at the Wend: snow over the river ice, and old forest beyond it",
@@ -18,7 +27,7 @@
     "_about": "on_the_page is what the site shows and must be supported by the chronicle; the GM's own summary lives in saga/state/_gm/plan.json (quest_summary). One job: the quest itself (who wants what, what stands in the way, the price), not the latest scene (last_beat) or what he is fighting (current_struggle)"
   },
   "current_struggle": "The hall's fire: Ilse's open hand on the bench across it, and the whole hold waiting for what he saw from the west bank.",
-  "last_beat": "Rae, sitting close at his shoulder on the crowded bench, said under the hall's talk, for him: \"Not like butter.\"",
+  "last_beat": "Watching the watch hang the far hold's tallow lamps between the old ones along the river line, Wren said the tallow would be gone in four nights, five if nobody eats a candle.",
   "companions": {
     "maelis": {
       "approval": 72,
@@ -389,5 +398,5 @@
     "08-no-bells": "Across the frozen Wend into the Thornwild, the company is turned back by the clans' watch, until Rae spends her grandmother's name and Darrow gives his own at a holdfast's gate.",
     "09-red-to-the-wrist": "In a clan hold beyond the Wend, Darrow joins the hunt and the river line's night watch, and the red-handed woman who pulled him out of the river names her price for telling him why."
   },
-  "last_updated": "2026-12-06"
+  "last_updated": "2026-12-07"
 }

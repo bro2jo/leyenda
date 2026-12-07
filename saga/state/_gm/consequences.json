@@ -2812,9 +2812,10 @@
           "fits": "flags.ilse_told",
           "priority": 2,
           "status": "pending",
-          "offered": 1,
+          "offered": 2,
           "offered_at": [
-            "ch09:choice"
+            "ch09:choice",
+            "ch10:s1"
           ]
         },
         {
@@ -2823,12 +2824,33 @@
           "at": "ch10:s1",
           "weight": "scene",
           "what": "Downstream of `ilse_told` (b3.3): open what follows the way the arc's Downstream line for this choice says (`saga.py arc b3.3`); fire where it is honoured, void with a reason if the story made it moot",
-          "status": "pending"
+          "status": "fired@ch10:s1",
+          "evidence": "Ilse's riders were already out on the ice."
         }
       ],
       "declined": [
         "Hold it until he knows what she wants for it.",
         "Tell her, and swear to carry it: his seeing and hers together to the Lowmarch under his own name, a witness sworn standing."
+      ]
+    },
+    {
+      "id": "c10.1",
+      "made": {
+        "chapter": 10,
+        "scene": "1",
+        "date": "2026-12-06"
+      },
+      "chose": "Won the landing: every sledge of the far hold up the bank and inside the stakes by dark, his hands on a rope all day.",
+      "now": {},
+      "due": [
+        {
+          "id": "c10.1a",
+          "when": "next",
+          "at": "ch10:s2",
+          "weight": "color",
+          "what": "A man of the far hold hands Darrow a rope without a word: the far hold saw whose hands were on the rope at the landing.",
+          "status": "pending"
+        }
       ]
     }
   ],

@@ -59,3 +59,5 @@ when,label,stat,dc,d20,d20_b,mode,mods,total,result,note
 2026-12-06T03:23:26,ch09-s7-the-lamp,resolve,15,3,,,+1 resolve +4 proficiency +5 The Mender's Patience V,13,PARTIAL (success at a cost),
 2026-12-06T14:06:26,ch09-the-song,resolve,18,3,,,+1 resolve +4 proficiency +5 The Mender's Patience V +3 chapter 9 Triumph,16,PARTIAL (success at a cost),
 2026-12-06T14:06:26,ch09-the-eye,resolve,18,7,,,+1 resolve +4 proficiency +5 Warden's Eye V +3 chapter 9 Triumph,20,SUCCESS,
+2026-12-07T12:52:46,ch10-s1-rope,vigor,17,11,,,+1 vigor +4 proficiency +3 The Long Breath III +1 Ember Bright,20,SUCCESS,
+2026-12-07T12:52:49,ch10-s1-grandmother,resolve,18,11,,,+1 resolve +4 proficiency +5 Warden's Eye V,21,SUCCESS,

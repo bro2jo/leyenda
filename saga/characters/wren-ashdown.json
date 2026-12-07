@@ -32,13 +32,13 @@
     "anchor": "chronicle/00-prologue-the-three-heartbeats.html#part-ii"
   },
   "last_seen": {
-    "chapter": "09",
-    "scene": "choice",
+    "chapter": "10",
+    "scene": "1",
     "place": "the-thornwild",
-    "anchor": "chronicle/09-red-to-the-wrist.html#choice"
+    "anchor": "chronicle/10-water-is-a-wall.html#scene-1"
   },
-  "last_seen_doing": "Asked Rae past Darrow whether she had made the telling kinder, and turned back to the fire when she had not.",
-  "now": "On the hearthstones with her arms round her knees, watching the fire instead of him.",
+  "last_seen_doing": "Kept her ledger shut all day on the count from the river line, then gave it to Ilse through Rae at dusk: a lamp went out eleven times in a night, and each time one of the grey ones stood nearer.",
+  "now": "At the stakes with her ledger open, counting the new lamps and the tallow.",
   "story_so_far": "She counted the hold's stores aloud until she was walked out of the store-room, counted riders, torches and lamps, and noticed that Rae and the war-leader stopping when he looked was worse than laughing. She argued hard that he should not give his telling before he knew the price. After a night counting lamps on the river line she wrote a long column in her ledger, and has not said what it is.",
   "quote": {
     "text": "Next time you mean to be brave, tell me first. So I don't run.",
@@ -973,6 +973,18 @@
       "chapter": "09",
       "scene": "choice",
       "evidence": "You could have. Nobody here would've known."
+    },
+    {
+      "fact": "She gave her count from the river line to Ilse through Rae rather than to Darrow.",
+      "chapter": "10",
+      "scene": "1",
+      "evidence": "Wren said to Rae, not to him"
+    },
+    {
+      "fact": "She reckons the far hold's tallow will keep the doubled lamps for four nights.",
+      "chapter": "10",
+      "scene": "1",
+      "evidence": "That's the far hold's tallow gone in four nights"
     }
   ],
   "relationships": [
@@ -1438,6 +1450,10 @@
     {
       "chapter": "09",
       "scene": "choice"
+    },
+    {
+      "chapter": "10",
+      "scene": "1"
     }
   ]
 }
