@@ -2,7 +2,6 @@
 
 One or two italic sentences close each log reply (rules: `.claude/skills/log/reply.md`, "The glimpse"). Texture only: no plot, no plants, no names the page has not spoken, nothing a later scene must honour. Newest last, one line each, `- YYYY-MM-DD · kind · text`; keep the last 20. The site never reads this file.
 
-- 2026-12-04 · body · His hands have learned the cold of this place. They go stiff at the first frost and loosen by the third bucket drawn, and he has stopped minding which kind of morning it is.
 - 2026-12-04 · overheard · Two women at the wash-trough, neither looking up. "He said he'd mend it by the thaw." "Which thaw?" "That's what I asked him."
 - 2026-12-04 · weather · Wind out of the north all evening, steady as a hand on a door. The smoke from every chimney in the hold leaned the same way, like a row of men listening to one story.
 - 2026-12-04 · house · The bread-oven door has a crack someone stopped with clay. Every baking it opens a hair wider, and every baking someone stops it again, and no one has ever been seen doing it.
@@ -22,3 +21,4 @@ One or two italic sentences close each log reply (rules: `.claude/skills/log/rep
 - 2026-12-06 · saying · "Feed the far end first," the House's novices are told. Wren has taken to saying it before any hard job, and the company has taken to groaning whenever she does.
 - 2026-12-06 · ledger · Wren's count of the hold's dogs, in the margin: nine, or eleven, depending on whom you ask. Beneath it, smaller: Ash counts himself twice.
 - 2026-12-06 · verse · Someone has taught the hold's children knucklebones, rhyme and all. It carries in from the passage all evening: "three for the knight who won't come down," and then an argument about the count.
+- 2026-12-07 · weather · A morning of hard blue sky. Smoke stands straight up from every roof in the hold, and the snow squeaks underfoot like a new boot.
