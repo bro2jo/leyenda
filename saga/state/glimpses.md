@@ -2,7 +2,6 @@
 
 One or two italic sentences close each log reply (rules: `.claude/skills/log/reply.md`, "The glimpse"). Texture only: no plot, no plants, no names the page has not spoken, nothing a later scene must honour. Newest last, one line each, `- YYYY-MM-DD · kind · text`; keep the last 20. The site never reads this file.
 
-- 2026-12-04 · weather · Wind out of the north all evening, steady as a hand on a door. The smoke from every chimney in the hold leaned the same way, like a row of men listening to one story.
 - 2026-12-04 · house · The bread-oven door has a crack someone stopped with clay. Every baking it opens a hair wider, and every baking someone stops it again, and no one has ever been seen doing it.
 - 2026-12-05 · ledger · Against the week's end, in the steward's book: one barrel of salt herring opened early, for cause. The cause is not written down.
 - 2026-12-05 · body · He wakes warm for once, the cold already gone out of his hands before he has reached for the fire, and lies a moment longer just to have it.
@@ -22,3 +21,4 @@ One or two italic sentences close each log reply (rules: `.claude/skills/log/rep
 - 2026-12-06 · verse · Someone has taught the hold's children knucklebones, rhyme and all. It carries in from the passage all evening: "three for the knight who won't come down," and then an argument about the count.
 - 2026-12-07 · weather · A morning of hard blue sky. Smoke stands straight up from every roof in the hold, and the snow squeaks underfoot like a new boot.
 - 2026-12-07 · overheard · A clan woman at the woodpile, watching the company's horses stamp in the cold: "Southern animals. They dance to keep warm, same as their owners."
+- 2026-12-07 · body · He sleeps warm for the first time in weeks, under a fur that smells of smoke and somebody else's dog, and wakes with nothing stiff at all.

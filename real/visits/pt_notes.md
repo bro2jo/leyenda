@@ -1054,17 +1054,17 @@ Therapeutic Exercise:
 
 ### Patient's account of the same visit
 
-"My PT today with Nick." Nothing else relayed yet (the visit's minutes, effort and pain, and anything Nick said, asked 12/7).
+"My PT today with Nick." Relayed the same day: **45 min, 9/10 difficulty overall** · the leg curl was both legs together (65 lb) · the calf press single-leg (the left) at 7 plates, the leg press's load · **hopping in the pool: Nick says yes, "pool work is fine"** (asked as: is hopping in the pool OK). Pain not given.
 
 Reading:
 - **No measurements**, no ROM or strength test. No running item: **the clinic did not run him today**, so by the State the home walk-jog session 1 is due after the visit on a clean morning (12/7: 0).
-- **New at the clinic:** single-leg stance on an Airex pad with black-band hip abduction, 3 × 10, both sides alternating · **jump rope 3 × 30 s** (the first rope; contacts not counted) · a wobble board for knee stabilization, left only: forward with a 6 lb med-ball toss, lateral without (the wobble board last 10/8, double-leg, eyes closed) · the leg curl machine at 65 lb 3 × 10 (one leg or both not stated; 11/10: 45 lb single-leg 2 × 10).
-- **Changed:** the single-leg leg press, 7 plates 3 × 10, **left only** (12/3: each leg, alternating) · the calf press on the leg press, **left only**, 3 × 10 (load not in the note; 12/3: 7, then 9 plates × 12) · the elliptical at settings 11/10 (12/3: 10/12).
+- **New at the clinic:** single-leg stance on an Airex pad with black-band hip abduction, 3 × 10, both sides alternating · **jump rope 3 × 30 s** (the first rope; contacts not counted) · a wobble board for knee stabilization, left only: forward with a 6 lb med-ball toss, lateral without (the wobble board last 10/8, double-leg, eyes closed) · the leg curl machine at 65 lb 3 × 10, both legs together (his account; 11/10: 45 lb single-leg 2 × 10).
+- **Changed:** the single-leg leg press, 7 plates 3 × 10, **left only** (12/3: each leg, alternating) · the calf press on the leg press, **left only**, 3 × 10 at 7 plates (his account; 12/3: 7, then 9 plates × 12) · the elliptical at settings 11/10 (12/3: 10/12).
 - **Held:** 12" drop decels 2 × 10 and 12" drop jumps 2 × 5 with the mirror · Shuttle kickbacks, 3 cords, 2 × 12 each leg (last 11/30).
 - About 30 landings plus 90 s of rope: **Tuesday's morning judges it.**
 - The note's numbering skips items 5 and 6 (as on 12/3).
 - Abbreviations: EFX the clinic's elliptical; SLS single-leg stance; CLP the leg press (seat 5); CP calf press; WB the wobble board (as read 10/8); 3c three cords; B both legs; CKF the knee-flexion (leg curl) machine, seat 4/3.
 
-What it answers from the list (State §5): nothing in the note. His account may answer some.
+What it answers from the list (State §5): **hopping in the pool** (his account: "pool work is fine"): the hops he ran there on 11/30 (single-leg pogo hops vertical, lateral and backward, about belly-button deep, and skips) count as pool work and are fine. Read narrowly: hopping in the water, not jumping or stepping in from the deck into water he can stand in (the swim plan's rule; not asked). The rest of the list carries.
 
 What it changes: no change to the program in the note.
