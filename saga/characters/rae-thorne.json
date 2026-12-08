@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "10",
-    "scene": "1",
+    "scene": "2",
     "place": "the-thornwild",
-    "anchor": "chronicle/10-water-is-a-wall.html#scene-1"
+    "anchor": "chronicle/10-water-is-a-wall.html#scene-2"
   },
-  "last_seen_doing": "Brought Hob and Dun down unasked and hauled the heavy sledges up the bank with them, and put the far hold's word into Vaelish: more holds on the ice behind them.",
-  "now": "At the top of the landing bank with Hob and Dun.",
+  "last_seen_doing": "Mended the hold-keeper's sledge harness unasked and laid it at the store-room door before asking, got Wren in with her, weighed the barrels, and gave Ilse the number the keeper had wrong.",
+  "now": "Sitting in the place Ilse left for her at the head of Corrach's hearth.",
   "story_so_far": "She put the hold's words into Vaelish for him all week, taught him haud from the belly in the byre, and laughed in the byre door with the red-handed woman in the clans' tongue. She would not put into Vaelish a thing the war-leader said to her at the fire, kept it, and let him stay beside her with the ox. At the telling she gave him the ford's song a line behind the hall.",
   "quote": {
     "text": "There's a lamp for every road, they say down there. I carry for the one on this road.",
@@ -1247,6 +1247,18 @@
       "evidence": "The whole line, one end to the other, in a night."
     },
     {
+      "fact": "She found three of the hold's nine barrels of lamp-fat short by half by lifting them, where the keeper had only counted them.",
+      "chapter": "10",
+      "scene": "2",
+      "evidence": "He counts barrels. Rae lifts them."
+    },
+    {
+      "fact": "She sat in the place Ilse left for her at the head of the hearth.",
+      "chapter": "10",
+      "scene": "2",
+      "evidence": "Then she sat down in it."
+    },
+    {
       "fact": "As a girl she rode the box of her grandmother's cart on the Holloway, and was let hold the lines on the straight.",
       "chapter": "tale02",
       "scene": "p1",
@@ -1736,6 +1748,10 @@
     {
       "chapter": "10",
       "scene": "1"
+    },
+    {
+      "chapter": "10",
+      "scene": "2"
     },
     {
       "chapter": "tale02",

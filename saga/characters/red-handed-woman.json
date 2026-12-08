@@ -26,12 +26,12 @@
   },
   "last_seen": {
     "chapter": "10",
-    "scene": "1",
+    "scene": "2",
     "place": "the-thornwild",
-    "anchor": "chronicle/10-water-is-a-wall.html#scene-1"
+    "anchor": "chronicle/10-water-is-a-wall.html#scene-2"
   },
-  "last_seen_doing": "Sent her riders out on the river ice to bring the far hold in, and had a lamp hung between every lamp on the river line with the far hold's tallow.",
-  "now": "At the river line with two holds' mouths behind a line of lamps built for one.",
+  "last_seen_doing": "Took Rae's number without thanks and left her the place beside her at the head of the hearth; laid out the river line in hazelnuts and told Darrow, in his own words and then in her tongue for the hall, that he knew what to do with a line.",
+  "now": "At the head of Corrach's hearth with Rae beside her and the river line laid out in nuts; she will walk it with Darrow tomorrow to choose which lamps go dark.",
   "story_so_far": "She came in off the river line at dusk and the hall named her Ilse; she told Darrow to sit, and the next day showed him the walkers held in the lamps and burned one at noon. She asked whose the boar was, named her price for a telling, and put him at the stakes beside her for a night. At the fire she held up the print on his wrist as paid, named herself Ilse of Corrach, and told him: her people ran from the grey ones to the ford, and she pulled out the one Vaelmark face that looked at the trees.",
   "quote": {
     "text": "Look at it. Look. Remember it.",
@@ -173,6 +173,18 @@
       "chapter": "10",
       "scene": "1",
       "evidence": "between every lamp on the river line they began to hang another"
+    },
+    {
+      "fact": "She said Darrow's own words back to him before her hall: that he knows what to do with a line.",
+      "chapter": "10",
+      "scene": "2",
+      "evidence": "You know what to do with a line."
+    },
+    {
+      "fact": "She means to walk the river line with Darrow to choose its lamps.",
+      "chapter": "10",
+      "scene": "2",
+      "evidence": "\"Tomorrow,\" said Ilse, \"you walk it with me.\""
     }
   ],
   "relationships": [
@@ -254,6 +266,10 @@
     {
       "chapter": "10",
       "scene": "1"
+    },
+    {
+      "chapter": "10",
+      "scene": "2"
     }
   ]
 }

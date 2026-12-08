@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "10",
-    "scene": "1",
+    "scene": "2",
     "place": "the-thornwild",
-    "anchor": "chronicle/10-water-is-a-wall.html#scene-1"
+    "anchor": "chronicle/10-water-is-a-wall.html#scene-2"
   },
-  "last_seen_doing": "Worked at the top of the bank on the far hold's frostbite beside the hold's mender, the two of them sharing one knife, and told Darrow how to set the old woman down.",
-  "now": "At the top of the landing bank with the hold's mender.",
+  "last_seen_doing": "Worked inside the hold mender's house at last, let in because there were too many hurt; told Darrow to put the grandmother down when his knee said so.",
+  "now": "At the mender's house with the hold's mender and the far hold's, one roll of linen among three.",
   "story_so_far": "Shut out by the hold's mender, she read a watchman's frozen arm at the river line and asked to look at a walker before the clans burned it, and found a slow cold beat in it and nobody behind the eyes. She argued that a true thing kept goes bad and he should say it. On the river line she warmed his gripped hand inside her coat, and at the fire looked long at the print it left.",
   "quote": {
     "text": "The slow way, Captain. Every time. Or I'll have Wren count your steps and read me the number at every bell.",
@@ -859,6 +859,12 @@
       "chapter": "10",
       "scene": "1",
       "evidence": "the two of them had one knife between them"
+    },
+    {
+      "fact": "The hold's mender let her in to work because there were too many hurt.",
+      "chapter": "10",
+      "scene": "2",
+      "evidence": "and jerked her head once, *in*, and that had been the whole of it"
     }
   ],
   "relationships": [
@@ -1319,6 +1325,10 @@
     {
       "chapter": "10",
       "scene": "1"
+    },
+    {
+      "chapter": "10",
+      "scene": "2"
     }
   ]
 }

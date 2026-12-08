@@ -4,9 +4,9 @@
     "book": 3,
     "chapter": 10,
     "beat": "b3.3",
-    "next_scene": 2,
+    "next_scene": 3,
     "stage": "scene",
-    "last_written": "ch10:s1",
+    "last_written": "ch10:s2",
     "rank_on_page": "Tempered"
   },
   "book_question": "What is the Grace, really? (Book II; Darrow fights on his feet but cannot run: every fight held, not chased)",
@@ -75,8 +75,8 @@
         "challenge": null,
         "invite": null,
         "device_allowed": false,
-        "status": "next",
-        "wrote": null
+        "status": "written",
+        "wrote": "ch10:s2"
       },
       {
         "n": 3,
@@ -84,7 +84,7 @@
         "kind": "spine",
         "beat": "b3.3",
         "float": false,
-        "plan": "Ilse walks the whole river line by day to choose her lamps, with Darrow, Rae, Wren, Ash and the far hold's firepot-runner, the Vaelmark man in clan wool. Wren says her count at last, and to Ilse, not to him (the pass has its price: he hears it second): on his night the numbers did not match, so a lamp went out somewhere she could not see from the walk. They walk to find where. Past the bend at the north end, out of sight of the walk, the last posts are cold and the walk untrodden; tracks go round the end of the stakes, many, and in the trees on the hold's own side a dozen grey ones stand in the daylight with snow on their shoulders, drifted as far east as a deadfall and stopped there, harmless until dark; the watch rings them in lamps till noon. The line has been shorter than the hold believed for nights. Ilse decides: the ends are given up; new stakes go across the mouth of the valley track four hundred paces back from the bank; and at the landing a lead is sawn in the ice along the front of the stakes and bridged with planks that can be thrown down, because water is a wall. At the cold lamps the Vaelmark man sets down his pot, goes on one knee to the captain of the Ninth, names himself and his Lance, and asks for an order (the micro). The Eye, if it is turned on him, in a line: a thin borrowed fire, still sworn.",
+        "plan": "Ilse walks the whole river line by day to choose her lamps, with Darrow, Rae, Wren, Ash and the far hold's firepot-runner, the Vaelmark man in clan wool. Wren, who gave Ilse her count at the stakes (10:s1, to Ilse and not to him: that price is paid), now says the part she kept back: on his night the numbers did not match, so a lamp went out somewhere she could not see from the walk. Ilse took the line in hazelnuts and the bowl to him at the hearth (10:s2): the walk is the choosing. They walk to find where. Past the bend at the north end, out of sight of the walk, the last posts are cold and the walk untrodden; tracks go round the end of the stakes, many, and in the trees on the hold's own side a dozen grey ones stand in the daylight with snow on their shoulders, drifted as far east as a deadfall and stopped there, harmless until dark; the watch rings them in lamps till noon. The line has been shorter than the hold believed for nights. Ilse decides: the ends are given up; new stakes go across the mouth of the valley track four hundred paces back from the bank; and at the landing a lead is sawn in the ice along the front of the stakes and bridged with planks that can be thrown down, because water is a wall. At the cold lamps the Vaelmark man sets down his pot, goes on one knee to the captain of the Ninth, names himself and his Lance, and asks for an order (the micro). The Eye, if it is turned on him, in a line: a thin borrowed fire, still sworn.",
         "turn": "The hold can no longer believe its line is whole, and Ilse stakes two holds on a shorter one, a second wall and a lead of open water. A sworn man of the Vaelmark puts himself in Darrow's hand in front of her, and Darrow must say what he is now to a man who still kneels: a captain, or not.",
         "tone": "eerie, wary",
         "micro": {
@@ -109,7 +109,7 @@
         "challenge": null,
         "invite": null,
         "device_allowed": true,
-        "status": "planned",
+        "status": "next",
         "wrote": null
       },
       {

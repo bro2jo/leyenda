@@ -98,3 +98,99 @@ Then she turned to the watch and said something with her hand flat, chopping the
 Wren watched them do it, and moved her lips, and wrote.
 
 "That's the far hold's tallow gone in four nights," she said. "Five, if nobody eats a candle."
+
+### Scene 2 — Nine Barrels
+
+In the grey of the morning, at the woodpile, a man of the far hold handed Darrow the second rope of a wood-sledge and took up the first himself.
+
+It was the man from the ice. Darrow knew him by how he stood, heels together without thinking about it and his weight square, the way a man stands who has stood in ranks. Close to, under the clan hood, he had a lowland face and a few days of fair stubble, pony hair on his sleeves and a hoof-knife at his belt. He did not look at Darrow. He leaned into his rope, and Darrow leaned into his, and they took the sledge up to the hall between them in a silence that suited them both.
+
+A week ago a girl had taken two buckets out of Darrow's hands at the well. Nobody took this rope off him.
+
+He had a question ready by the hall door, the obvious one. The man was gone round the side of the byre before he could ask it, with the smallest child of the hold behind him, carrying nothing in both hands, very carefully.
+
+---
+
+The far hold had brought its own door-warden, and she wanted his pegs.
+
+She was a short, wide woman with a voice like a dropped pan, and she stood in the hall door with an armful of the far hold's spears and said so, at length, to Corrach's door-warden, who stood in the same door with her arms folded and her cropped grey head on one side. Darrow waited behind them with an armful of wood. Neither of them looked round. The far hold's warden pointed at the top pegs, where Patience hung by the lamp; Corrach's warden said one word and pointed at him; the far hold's warden looked at the sword, and at the word cut in it, which she could not read, and at Darrow, and said something that made a passing woman snort into her sleeve.
+
+In the end they hung the far hold's spears crosswise over Patience like a roof, and both of them looked pleased, and stood aside together to let him in.
+
+---
+
+The hold had doubled overnight and did not fit inside itself. There were two of everybody: two door-wardens, two old women who each believed the hearth's far end was hers, two packs of dogs and Ash at war with both, and at the mender's house, for the first time since the company came through the gate, the door standing open, with three menders inside and one roll of linen between them. Maelis was the third. The hold's mender had stood in her own doorway at first light, looked at the queue in the snow, and jerked her head once, *in*, and that had been the whole of it.
+
+Hollis had the hearth chair, and an old man on each arm of it now: Corrach's, with no legs worth mentioning, and the far hold's, with one, who had come up the hall on a crutch to look at the beech leg and had not stopped looking at it since. They knocked on it. They argued over it across Hollis in two dialects of the same tongue. The far hold's man unstrapped his own peg, a length of ash with a fork at the top, and laid it across Hollis's knees for comparison.
+
+"Beech," Hollis was telling them, at a volume meant to cross languages. "Beech. Like my head. Your ash'll split the first frost and leave you on your arse in the snow."
+
+The far hold's man slapped the beech leg in reply, hard enough that Hollis said "Bells take you," and they both laughed.
+
+---
+
+The lad from the hunt was waiting at the stump behind the byre with his ash stick, his brothers, and, this morning, every boy of the far hold old enough to hold a stick, which was a good many. He had the tusk's other half on a thong at his own throat. He pointed at Darrow with the stick, then at the stump, then at himself, and then up, standing, very firmly. He would have his lesson on his feet, like a man.
+
+Darrow sat down on the stump.
+
+He held out the birch kindling, hilt first, and waited. The lad did not take it. The two of them looked at each other across it with the whole of two holds' boyhood watching, and it might have gone on until noon if the small girl from the woodpile, the one who would not be sent away, had not walked through the boys, sat herself down in the snow at Darrow's feet, and held her hand up for the stick.
+
+The boys howled. The lad's ears went scarlet, and then he sat, all at once, in the snow beside her, and held his hand up too.
+
+So the first lesson went to both of them, sitting. It was the only one Hollis had ever given him that was worth giving first: the hand's breadth. Not the blow; the little turn of the wrist that lets the other man's blade go past you into nothing, so that his own weight is the thing that beats him. Darrow showed it twice, slowly, with the birch, and then came in at the lad with it, slowly, and the lad's stick met it square and stopped dead like a door.
+
+"No," said Darrow. He had no clan words for it. He put the birch down, took the lad's wrist in his three good fingers, and turned it, a hand's breadth, and let go. "That. Again."
+
+They did it again. The girl got it first, and said so, in her tongue, to everyone. On the ninth try the lad's stick turned and the birch slid off it past his ear, and his mouth fell open, and the boys behind him whooped as if he had killed something.
+
+"There," said Darrow. "That one."
+
+He was reaching for the stick for a tenth when somebody behind him whistled through her teeth, short and sharp, the way a drover whistles up a dog.
+
+It was the old woman from the bank. Her grandson had carried her out into the yard and set her on the woodpile, and she sat there in her furs like a hen on a fence, and when Darrow turned round she pointed at him, and then at herself, and then across the yard at the mender's open door.
+
+The boys collapsed. The lad from the hunt laughed so hard he had to put his stick down. Even the grandson, who had not forgiven him for yesterday, turned away to the byre wall with his shoulders going.
+
+Darrow gave the birch to the girl. "You've the stump," he told her, and went.
+
+The old woman climbed onto his back as if she had been doing it all her life. In the middle of the yard a ring of children was playing at something with a great deal of shrieking: one of them stood out in front with her back to the rest, and when she shouted a word they all spun round to face the other way, and the slowest was out. He knew the word. He had heard it at the fire, low, in Ilse's mouth. The old woman on his back shouted it too, delighted, and drummed her heels on his ribs, and he carried her past the ring of children facing front.
+
+Maelis was at the mender's door with her sleeves to the elbow. She watched him come across the yard with the far hold on his back.
+
+"Put her down when the knee says so," she said. "Not when she does. I'd sooner bury a grandmother than bind that knee twice." She went back in before he could answer.
+
+---
+
+Rae had been at the store-room since noon.
+
+He saw it on his way back through the hall. She had mended the hold-keeper's sledge harness that morning without anyone asking her to, every strap of it, and now she laid it down across the store-room's threshold, coiled, and stood back, and asked. The keeper was a big slow man with the keys on a thong round his neck and a face like a closed door. He bent and turned the harness over in his hands, and looked at the stitching for a long while, as a man does who has done a good deal of stitching himself. Then he grunted and unlocked the door.
+
+Rae said something more, and pointed past him.
+
+Wren was behind her with the ledger held against her chest like a shield. The keeper looked at Wren, the girl who had stood in his doorway a week ago counting his winter with her lips moving, and Wren looked at the floor. Rae said one more thing to him, short and low, from the belly. The keeper sighed through his nose and stood aside for both of them.
+
+They were in there all afternoon. Now and again a number came out through the door in Wren's voice, and once a long argument in two languages that ended in a laugh which was certainly the keeper's.
+
+At dusk Wren came out with ink up to her wrist and went straight past Darrow, and then stopped, and came back, because she could not help it.
+
+"Nine barrels," she said. "Of rendered fat. I *knew* it was something." Her face was lit right up. "The keeper had it lasting to the thaw. He counts barrels. Rae lifts them. Three of the nine are short by half, and the far hold's sacks are mostly ends." She ran her finger down a column she did not need to look at. "At a lamp every ten paces, with two holds burning their own fires off the same fat, the line goes dark a month before the thaw. At five paces, before the moon's full."
+
+Then she remembered that she was not speaking to him, and went to the hearth.
+
+Rae had already taken the number there. She stood in front of Ilse and the old woman and said it in the clans' tongue, plainly, once, the way she named a load. The keeper stood behind her and nodded at every figure as if he had always known them.
+
+Ilse heard her out. She did not thank her. She moved along her bench toward the old woman, and left the space there beside her, at the head of the hearth, empty.
+
+Rae looked at it for longer than Darrow liked. Then she sat down in it.
+
+Ilse took a handful of hazelnuts out of the bowl that went along the benches in the evenings and began laying them out along the edge of the hearthstone, one after another, a hand apart, from the fire's end toward the door. The hall went on with its supper and watched her do it. When she had laid out the whole river line in nuts she sat back and looked at it with her red hands on her knees.
+
+Then she picked up the bowl with what was left in it and held it out across the hearth to Darrow.
+
+"A line," she said in Vaelish. "You know what to do with a line." Then she said it again in her own tongue, for the hall.
+
+Somebody on the near bench laughed, short. The woman beside him put an elbow in his ribs without looking round.
+
+Darrow took the bowl.
+
+"Tomorrow," said Ilse, "you walk it with me."
