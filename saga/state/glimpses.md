@@ -2,7 +2,6 @@
 
 One or two italic sentences close each log reply (rules: `.claude/skills/log/reply.md`, "The glimpse"). Texture only: no plot, no plants, no names the page has not spoken, nothing a later scene must honour. Newest last, one line each, `- YYYY-MM-DD · kind · text`; keep the last 20. The site never reads this file.
 
-- 2026-12-05 · ledger · In the stores book the week's lamp oil comes out a jar over what it should be, and beside the sum someone has written only: good.
 - 2026-12-06 · house · The smallest child in the hold has taken to following the farrier about all morning, carrying nothing in both hands, very carefully.
 - 2026-12-06 · weather · Clear and bitter at first light. The frost on the well-cover is so fine it looks like fur, and the first hand laid on it leaves a print that stays till noon.
 - 2026-12-06 · overheard · A carter at the gate, to nobody in particular: "Cold enough to split a stone." His mate, not looking up: "Then split one and get warm."
@@ -22,3 +21,4 @@ One or two italic sentences close each log reply (rules: `.claude/skills/log/rep
 - 2026-12-08 · body · He wakes long before the hold does, the fire down to red, and lies listening to the house breathe until the light comes. His eyes feel full of sand. His hands, at least, are warm.
 - 2026-12-08 · saying · A carter, asked by the hold's children why southerners talk so slowly, shrugs: "Road's the road." They take it for deep wisdom and say it to each other all afternoon.
 - 2026-12-08 · weather · Snow all evening, small and dry, the kind that doesn't so much fall as drift about looking for somewhere to settle.
+- 2026-12-08 · house · Hollis has learned exactly one word of the clans' tongue. He believes it means thank you. The hold's children, who shriek every time he says it, clearly believe it means something better.
