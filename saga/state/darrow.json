@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-08",
+  "asof": "2026-12-09",
   "name": "Ser Darrow of Edgemoor",
   "level": 11,
   "rank": "Tempered",
@@ -52,7 +52,7 @@
     }
   },
   "ember": {
-    "value": 90,
+    "value": 91,
     "tier": "Bright",
     "effect": "+1 to Vigor checks"
   },
@@ -594,8 +594,8 @@
   },
   "chapter_now": {
     "week_start": "2026-12-06",
-    "through": "2026-12-08",
-    "tier_so_far": "Hard-won",
+    "through": "2026-12-09",
+    "tier_so_far": "Costly",
     "chapter": 10
   },
   "fell": {
