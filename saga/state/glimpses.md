@@ -2,7 +2,6 @@
 
 One or two italic sentences close each log reply (rules: `.claude/skills/log/reply.md`, "The glimpse"). Texture only: no plot, no plants, no names the page has not spoken, nothing a later scene must honour. Newest last, one line each, `- YYYY-MM-DD · kind · text`; keep the last 20. The site never reads this file.
 
-- 2026-12-06 · weather · Clear and bitter at first light. The frost on the well-cover is so fine it looks like fur, and the first hand laid on it leaves a print that stays till noon.
 - 2026-12-06 · overheard · A carter at the gate, to nobody in particular: "Cold enough to split a stone." His mate, not looking up: "Then split one and get warm."
 - 2026-12-06 · body · Somewhere since the river his hands stopped aching in the cold. He only notices when Hollis curses his own fingers at the fire, and has the sense not to mention it.
 - 2026-12-06 · house · Ash has decided the warmest stone by the hearth is his by right, and nobody argues it any more. They just sit with their backs against him, which he allows.
@@ -22,3 +21,4 @@ One or two italic sentences close each log reply (rules: `.claude/skills/log/rep
 - 2026-12-08 · weather · Snow all evening, small and dry, the kind that doesn't so much fall as drift about looking for somewhere to settle.
 - 2026-12-08 · house · Hollis has learned exactly one word of the clans' tongue. He believes it means thank you. The hold's children, who shriek every time he says it, clearly believe it means something better.
 - 2026-12-09 · overheard · A clan boy, watching Darrow lace his boots by the door: "Does he always take this long?" Rae, not looking up from her own: "Only when he's thinking. So, yes."
+- 2026-12-09 · ledger · Wren's tally of boots worn through since the river: two pairs, one resoled, one past saving. A line beneath: Ash, none, and smug about it.
