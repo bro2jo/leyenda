@@ -125,7 +125,7 @@
 
 ### For the next visits
 
-**Next visit: Thu 12/10.** None of these was in PT 20's or PT 21's notes (12/3, 12/7); his accounts answered two (the knee extension's one-plate cap: gone; hopping in the pool: fine); the rest carry.
+**Next visits: from 12/13, not on his list yet.** None of these was in the notes of PT 20–22 (12/3, 12/7, 12/10); his accounts answered two (the knee extension's one-plate cap: gone; hopping in the pool: fine); the rest carry.
 - **The home knee session (added 11/29):** Session B has not run on a Saturday since 10/30 (five times, with 12/5), while the clinic runs the impact work twice a week (12" box jumps, single-leg decel drops, split-squat jumps). Does the home session still need its full impact block, or should it be the strength parts (the RDL, the hip thrust, the calf, the curl, the isometrics) on a day that holds?
 - **Throwing:** does the pivot foot matter (right-handed: the conventional pivot is the left, the surgical knee; on 11/18 he planted the right and stepped with the left), and are step-out throws OK yet?
 - **Front-of-knee (graft-site) pain after impact days:** record it separately in the morning check? What next-day response means hold, and what means a rung back.

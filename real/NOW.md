@@ -16,9 +16,11 @@ Program: `real/state/recovery_state.md`: `python3 engine/darrow.py doc state "we
 - **Daily minimum (every day): the swelling grade and last night's sleep in minutes** (the morning check) + creatine. **Sleep targets: 480 min a night, 3,360 a week.** On the morning after (or of) a run or a home knee session, also say if pain is up or extension is short. **Sundays, the full check:** swelling grade · pain and where · extension vs the right · wellness 1–5 · anything new · the weigh-in · the single-leg squat test, filmed.
 - **Nutrition: 2,850 kcal from Sun 12/6** (the guide's rule after a second week over 1 lb/week; was 3,000) · 150–160 g protein · carbs ~350–400 g · fat ~85–100 g · creatine daily. Last week averaged 3,051, protein 155, with fat 139. **Fixes:** the chicken-rice-cheddar-spicy-mayo bowl (five days of seven) with half the mayo and more rice; a handful of candied pecans, not the bag; fish twice.
 
-## Last PT visit · **Mon 12/7, PT 21** (PT, Nick) · before it **Thu 12/3, PT 20** · next: **Thu 12/10**
+## Last PT visit · **Thu 12/10, PT 22** · before it **Mon 12/7, PT 21** (PT, Nick) · next: **not on his list yet (from 12/13)**
 
-**PT 21 (`pt_notes.md`, 2026-12-07; Nick, his word):** no measurements · **no run at the clinic, so the home walk-jog session 1 is due after the visit** (the morning 0) · new: **jump rope 3 × 30 s**, a wobble board on the left (forward with a 6 lb med-ball toss, lateral without), single-leg stance on an Airex pad with black-band hip abduction 3 × 10 each, the leg curl machine 65 lb 3 × 10 · **the single-leg leg press (7 plates 3 × 10) and the calf press 3 × 10 on the left only** · held: the 12" drop decels 2 × 10 and drop jumps 2 × 5 with the mirror, Shuttle kickbacks · about 30 landings and 90 s of rope: Tuesday's morning judges it. **His account:** 45 min, 9/10 · the curl both legs together, the calf press 7 plates on the left · **hopping in the pool: fine** ("pool work is fine"); pain not given. PT 21 outranks the State until the 12/13 checkpoint folds it in.
+**PT 22 (`pt_notes.md`, 2026-12-10; who treated not given):** no measurements · **no impact and no run at the clinic**, so the home walk-jog session 1 is due after the visit (the morning 0) · new: **the Bulgarian split squat, 15 lb DBs, 2 × 7 each with a 3 s hold**, a **kickstand RDL 15 lb 2 × 10 each**, a **lateral step-down from 12" with a slow lowering × 10** · held: the wobble board on the left, Shuttle kickbacks, the leg curl machine 65 lb (2 × 10) · **his account is not in yet** (minutes, effort, pain). PT 22 outranks the State until the 12/13 checkpoint folds it in.
+
+**PT 21 (`pt_notes.md`, 2026-12-07; Nick, his word):** no measurements · **no run at the clinic, so the home walk-jog session 1 is due after the visit** (the morning 0) · new: **jump rope 3 × 30 s**, a wobble board on the left (forward with a 6 lb med-ball toss, lateral without), single-leg stance on an Airex pad with black-band hip abduction 3 × 10 each, the leg curl machine 65 lb 3 × 10 · **the single-leg leg press (7 plates 3 × 10) and the calf press 3 × 10 on the left only** · held: the 12" drop decels 2 × 10 and drop jumps 2 × 5 with the mirror, Shuttle kickbacks · about 30 landings and 90 s of rope: Tuesday's morning judges it. **His account:** 45 min, 9/10 · the curl both legs together, the calf press 7 plates on the left · **hopping in the pool: fine** ("pool work is fine"); pain not given. Folded into the State at the 12/13 checkpoint.
 
 **PT 20 (`pt_notes.md`, 2026-12-03): the retest.** **Quad R 90, L 75 lb, LSI 83.3%** (10/17: 90.4%): the left gained 5.2 lb, the right 12.8 and is now above its pre-op, so the old number was flattered; **the Phase 5 exit's quad criterion (~≥85%) is open again.** **Hamstring R 84, L 86 lb, LSI 102.4%.** New at the clinic: the elliptical 6 min, the single-leg leg press 7 plates 3 × 10 each, a calf press 7–9 plates × 12, **a resisted cone weave on the cord (forward, backward, lateral): the day's run** · held: the 12" drop decels and drop jumps with the mirror. Nothing else from the list in the note. Folded into the State at the 12/6 checkpoint (§1, §3, §5). **Relayed 12/6 (his word): Nick said to progress as far as comfortable**: the one-variable rule, the load steps and the knee extension's one-plate cap are gone (State §5; Working Rules, load rule 5).
 
@@ -26,7 +28,7 @@ Program: `real/state/recovery_state.md`: `python3 engine/darrow.py doc state "we
 
 **Earlier visits (PT 13 to PT 19, 11/10 to 11/30):** each in `pt_notes.md`; what stands from them is in State §5 (the instructions in force and the items the clinic introduced).
 
-**Still open for the clinic (State §5; not in PT 20's or PT 21's notes, his account may answer):** the home knee session (Session B has not run on a Saturday since 10/30 while the clinic runs the impact twice a week) · whether the pivot foot matters for the throwing · **what a normal landing looks like** before the walk-jog moves past session 1 (Cody: keep working on it) · the quad: the device and angle, a normalized number, and what the home sessions should do for it · the glute test: when · which of the trainer's exercises come to the clinic first.
+**Still open for the clinic (State §5; not in the notes of PT 20–22, his account may answer):** the home knee session (Session B has not run on a Saturday since 10/30 while the clinic runs the impact twice a week) · whether the pivot foot matters for the throwing · **what a normal landing looks like** before the walk-jog moves past session 1 (Cody: keep working on it) · the quad: the device and angle, a normalized number, and what the home sessions should do for it · the glute test: when · which of the trainer's exercises come to the clinic first.
 
 ## Gate · Before Running **cleared Mon 11/16 by the surgeon and the PT; Knot IV tied** · next: Phase 5 exit (Knot V, the plan's "Before Higher Plyometrics/Agility")
 
@@ -62,7 +64,7 @@ _Engine block, regenerated by `sync` · as of Thu 2026-12-10 · POD 108 · post-
 | Mon 12/7 | cond, upper, pt | 2,650 | 154 |  |  | 8h35 | ✔✔ | ✔ |  | ✔ | upperB |  |  |  |  |
 | Tue 12/8 | cond, sport | 3,577 | 198 | 167.4 | ✔ | 5h40 | ✔✔ | ✔ |  |  |  |  |  |  |  |
 | Wed 12/9 | cond, swim | 2,441 | 113 | 167.4 |  | 6h05 | ✔✔ | ✔ |  |  |  |  |  |  |  |
-| Thu 12/10 | cond, upper, pt | 610 | 58 | 167.0 |  | 7h10 | ✔✔ | ✔ |  |  |  |  |  |  |  |
+| Thu 12/10 | cond, upper, pt | 610 | 58 | 167.0 |  | 7h10 | ✔✔ | ✔ |  | ✔ |  |  |  |  |  |
 | Fri 12/11 | cond, sport | | | | | | | | | | | | | | |
 | Sat 12/12 | knee | | | | | | | | | | | | | | |
 
@@ -70,7 +72,7 @@ _Engine block, regenerated by `sync` · as of Thu 2026-12-10 · POD 108 · post-
 **Weigh-ins:** 3/3 · avg 167.3 lb · last week 166.7 (5 readings) · +0.6 lb
 **Morning swelling grades:** Sun 0 · Mon 0 · Tue 0 · Wed 0 · Thu 0
 **Sleep:** 2,185 min of the week's 3,360 · avg 7h17 over 5 nights (target 8h00) · at target 2 · close 0
-**Sessions (through Thu):** cond 0/4 · upper 1/2 · pt 1/1 · sport 0/1 · swim 0/1 · floor full 5/5 · graded morning checks 5/5
+**Sessions (through Thu):** cond 0/4 · upper 1/2 · pt 2/2 · sport 0/1 · swim 0/1 · floor full 5/5 · graded morning checks 5/5
 **Swim:** milestones 0 of 20 · stage 1 (Underwater confidence) 0/4 · ready to work on: Submerge my head without pinching my nose; Exhale gently through my nose underwater; Feel comfortable with my ears underwater; Float on my back with assistance · this week: pool 0 · home routine 0 of 3
 
 **Latest measured:** extension L +2° (10/8) · flexion L 149° (11/10) · quad LSI 83.3% (12/3) · hamstring LSI 102.4% (12/3) · SL leg press LSI 64.3% (10/8) · SL squat L 10 reps (11/8)

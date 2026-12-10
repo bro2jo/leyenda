@@ -1068,3 +1068,39 @@ Reading:
 What it answers from the list (State §5): **hopping in the pool** (his account: "pool work is fine"): the hops he ran there on 11/30 (single-leg pogo hops vertical, lateral and backward, about belly-button deep, and skips) count as pool work and are fine. Read narrowly: hopping in the water, not jumping or stepping in from the deck into water he can stand in (the swim plan's rule; not asked). The rest of the list carries.
 
 What it changes: no change to the program in the note.
+
+---
+
+## 2026-12-10 (POD 108) — Visit 22 — (the note names no one; who treated not given)
+
+Pasted by him on Thu 12/10.
+
+### Progress note
+
+```text
+Therapeutic Exercise: 
+1: EFX (11/10) x5' for strengthening and endurance training.
+2: bulgarian split squat- x2 15# DB- 2x7 ea, 3" hold
+3: kick stand RDL- 15# 2x10 ea
+4: lat step down with slow ecc- 12 in x10
+10: WB for knee stabilization left only fwd with 6# med ball toss- x12 and lateral without ball toss. x1'
+11: Shuttle kick backs 3c 2x12 B
+12: CKF (4/3) 65# 2x10
+```
+
+### Patient's account of the same visit
+
+"This was today." Nothing else relayed yet (the visit's minutes, effort and pain, who treated, and anything said, asked 12/10).
+
+Reading:
+- **No measurements. No impact and no running today:** no drop work, no rope, no cord run. A strength-and-control visit. By the State the home walk-jog session 1 is due after the visit on a clean morning (12/10: 0).
+- **New at the clinic:** the **Bulgarian split squat with a 15 lb DB in each hand, 2 × 7 each leg with a 3 s hold** (11/10: 10 lb DBs 2 × 10; home's rear-foot elevated split squat last 11/8 at 20s × 3 × 8) · **a kickstand RDL, 15 lb, 2 × 10 each** (11/10–11/12: a single-leg RDL holding a tidal tank) · **a lateral step-down from 12" with a slow lowering, × 10** (side not stated; home's forward step-down is 6.5", the lateral heel tap 7.5–8").
+- **Held:** the wobble board, left only, forward with a 6 lb med-ball toss × 12 and lateral without for 1 min (12/7: the same, counts not given) · Shuttle kickbacks, 3 cords, 2 × 12 each leg · the leg curl machine at 65 lb, now 2 × 10 (12/7: 3 × 10, both legs together).
+- Shorter: the elliptical 5 min (12/7: 6).
+- **Not today:** the single-leg leg press and calf press, the Airex stance, the drop decels and drop jumps, the rope.
+- The note's numbering runs 1–4, then 10–12.
+- Abbreviations as on 12/7: EFX the clinic's elliptical; WB the wobble board; 3c three cords; B both legs; CKF the leg curl machine, seat 4/3; "x2 15# DB" a 15 lb dumbbell in each hand; "ecc" the lowering.
+
+What it answers from the list (State §5): nothing in the note.
+
+What it changes: no change to the program in the note. The clinic's 12" lateral step-down is the clinic's item; the home step-down stays as the State has it.
