@@ -2,7 +2,6 @@
 
 One or two italic sentences close each log reply (rules: `.claude/skills/log/reply.md`, "The glimpse"). Texture only: no plot, no plants, no names the page has not spoken, nothing a later scene must honour. Newest last, one line each, `- YYYY-MM-DD · kind · text`; keep the last 20. The site never reads this file.
 
-- 2026-12-07 · weather · A morning of hard blue sky. Smoke stands straight up from every roof in the hold, and the snow squeaks underfoot like a new boot.
 - 2026-12-07 · overheard · A clan woman at the woodpile, watching the company's horses stamp in the cold: "Southern animals. They dance to keep warm, same as their owners."
 - 2026-12-07 · body · He sleeps warm for the first time in weeks, under a fur that smells of smoke and somebody else's dog, and wakes with nothing stiff at all.
 - 2026-12-07 · house · Rae has claimed the end of the bench by the door, where the draught is worst, on the grounds that nobody will ever ask her to give it up.
@@ -22,3 +21,4 @@ One or two italic sentences close each log reply (rules: `.claude/skills/log/rep
 - 2026-12-10 · saying · Rae goes out at first light to see to the snares, and Darrow, who has no business saying it to anyone on foot, says "Ride wide." She doesn't ask what he means by it.
 - 2026-12-10 · body · The left knee wakes slower than the rest of him in this cold. By the far end of the hall it has caught up, and he forgets to notice.
 - 2026-12-10 · house · He carries the water up from the ice-hole two buckets at a time now. The clan boy who used to race him for it has given up and walks alongside instead, offering advice.
+- 2026-12-10 · overheard · From the kitchen fire, a clan grandmother to a boy yawning over his bowl: "Tired is your body sending the bill. Pay it in soup and go to bed."

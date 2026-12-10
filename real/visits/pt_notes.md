@@ -1090,7 +1090,7 @@ Therapeutic Exercise:
 
 ### Patient's account of the same visit
 
-"This was today." Nothing else relayed yet (the visit's minutes, effort and pain, who treated, and anything said, asked 12/10).
+"This was today." Relayed the same day: **43 min, about 9/10 difficulty**, "cause I had really no energy levels". Pain, who treated, the step-down's side and the curl's legs not given.
 
 Reading:
 - **No measurements. No impact and no running today:** no drop work, no rope, no cord run. A strength-and-control visit. By the State the home walk-jog session 1 is due after the visit on a clean morning (12/10: 0).
