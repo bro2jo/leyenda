@@ -620,3 +620,6 @@ id,date,time,meal,item,qty,kcal,protein_g,carbs_g,fat_g,fiber_g,sat_fat_g,sugar_
 2026-12-09#12,2026-12-09,23:05,dinner,Gluten-free bread bites,"8 bites (assumed ~20 g each, ~160 g)",360,5.3,48,16,2,5.3,2.7,600,80,80,0.8,13,0.5,0,0,27,estimate,his words: 8 bread bites; GF by default; as the 12/4 entry (~45 kcal a bite) x8/6; brand not given
 2026-12-10#1,2026-12-10,,breakfast,"Honey Stinger Energy Waffle, Salted Caramel (gluten-free)",1 waffle (30 g),130,1,19,6,0,3,9,160,30,0,0.1,4,0.1,0,0,0,library,his words: honey stinger; the gluten-free salted caramel (his usual)
 2026-12-10#2,2026-12-10,,breakfast,"Chobani Greek Yogurt, Blueberry on the Bottom (nonfat)",1 container (150 g),110,12,15,0,0.5,0,14,55,190,130,0,15,0.8,0,0,0,library,"his words: 12g chobani version; flavor not given, library values"
+2026-12-10#3,2026-12-10,,breakfast,"Ready Clean protein bar, dark chocolate sea salt",1 bar (56 g),200,15,28,5,7,2,10,150,94,100,3,40,1.5,0,0,0,library,his words: clean protein bar
+2026-12-10#4,2026-12-10,,breakfast,"Premier Protein shake, Cafe Latte",1 bottle (11 fl oz),160,30,5,3,1,1,1,220,260,650,1.8,85,2.8,23,6,0,library,his words: cafe latte
+2026-12-10#5,2026-12-10,,breakfast,"mte Everyday wellness blend stick, lemon lime",1 stick (7 g),10,0,6,0,4,0,0,60,,,,,,,,,library,his words: mte; micros not on the label
