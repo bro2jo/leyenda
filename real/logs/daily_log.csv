@@ -89,3 +89,4 @@ date,dow,pod,post_op_week,dash_week_start,light,am_swelling,am_trend,am_pain,am_
 2026-12-06,Sun,104,15,2026-12-06,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,sauna 20 min,535,Y,Y,
 2026-12-07,Mon,105,15,2026-12-06,,0,,,,,,,,,,,,,,,,Y,upperB,30,8,,,,,,,,sauna 25 min; Normatec 30 min,515,,Y,"PT 21: real/visits/pt_notes.md, 2026-12-07. Visit 45 min, RPE 9. No run at the clinic; new: jump rope 3 x 30 s, wobble board (left), Airex stance with banded hip abduction; leg press and calf press left only. Nick: hopping in the pool is fine."
 2026-12-08,Tue,106,16,2026-12-06,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,340,,,
+2026-12-09,Wed,107,16,2026-12-06,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,365,,,about a 3 h afternoon nap (not counted in sleep_min)
