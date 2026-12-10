@@ -105,7 +105,7 @@ Existing (`plan.json`): `reckoning_awakened`, `knows_wardens_exist`, `ash_met`, 
 - `hollis_fell` — Hollis died at his last stand (b4.4; set when `r.b4.hollis_lives` did not arm).
 - `vane_spared` — Vane was spared alive and still sworn (b5.4, option 2); `vane_unbound` covers option 3.
 - `first_kneel_private` — the quiet private kneel has been written (triggered by `real/config.json → milestones.first_kneel`).
-- `thistle_found` — the grey mare is Darrow's again, delivered by Rae (rae.tether stage 3).
+- `thistle_found` — the grey mare is Darrow's again, delivered by Rae (rae.tether stage 3; the stage landed in the Thornwild in deep winter and was re-skinned there, 10:s3: Rae names the price, Dun at the thaw, and draws the road west, so the flag waits for the halter rope in his hand at the thaw or on the first westward road).
 - `rae_market_told` — Rae told him she carries for the Lantern Market before he found it (q2.lantern); false if he found the oilcloth first.
 - `rae_vow` — the private vow with no knee bent has been written (rae.tether stage 5).
 - `rae_calling_known` — Darrow knows Rae is a wick of the Lantern Market, posted to the House's carting (b3.4's night; thread 18, `rae.road`).
@@ -447,6 +447,7 @@ She calls him Darrow. Not Ser, not Captain: "I don't drive for the Ninth. I driv
 ### stage 2 — a hand
 Her palms: the rope-burn ridges, the crooked thumb; the cage, her father, the splice that went quiet before it went. A rope is softest where it is worn smooth, she says, which is the only thing she and Maelis have ever agreed on without knowing it. Then her question, the one a carter would ask: why he does not take the fast road down and kneel and have it all back, when she would, if anyone offered it to carters. Ends on the micro.
 ### stage 3 — a road
+*Landed in Book III at Corrach (10:s3), re-skinned: a snowbound day; she means to pay the mare's debt with Dun at the thaw and draws him the road west; the kiss here, seen; delivery and `thistle_found` wait for the thaw or the first westward road.*
 Thistle. At the House: Rae brings the mare to the foot of the Steps and climbs with the halter rope, and puts it in his hand, the first thing he has owned since the river (`world.json → inventory`: Thistle's halter rope). On the road: the mare walks into camp behind the cart. `thistle_found`. The debt is paid in an ox, hers (`rae.road`), whatever word he sent down in q1.cart's micro; if he chose to leave the mare, she did it without being asked, and says so once, after. He does not ride her yet and does not try; she carries his gear and he walks at her head, which is where he walked as a boy. Riding, when the road is long and Maelis says nothing against it, belongs to Book II.
 ### stage 4 — a door
 What was in her cart on the road back from the ford: forty-one bundles and the tags, in a clerk's hand she has seen since. She can say them. He asks her to stop. She stops. Later, in the same scene or the next she is in, he asks her to go on, and she says them and does not count. (Tobin Marsh's name is hers to say here, reading the tag from memory; Darrow's own saying of it stays for Book V.) Hollis, before or after, plants the custom as a jibe: a knight weds kneeling, Captain; you'll die a bachelor.
