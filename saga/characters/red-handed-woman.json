@@ -26,12 +26,12 @@
   },
   "last_seen": {
     "chapter": "10",
-    "scene": "3",
+    "scene": "4",
     "place": "the-thornwild",
-    "anchor": "chronicle/10-water-is-a-wall.html#scene-3"
+    "anchor": "chronicle/10-water-is-a-wall.html#scene-4"
   },
-  "last_seen_doing": "Put off walking the river line until the snow stops.",
-  "now": "In the hall with two holds, the walk waiting on the weather.",
+  "last_seen_doing": "Walked the line to the north bend, found the cold lamps and the tracks round the end of the stakes, and gave the ends up: stakes across the valley's throat, a lead sawn in the ice at the landing and planked.",
+  "now": "At the cold lamps behind the kneeling man, waiting to see what Darrow does with him.",
   "story_so_far": "She came in off the river line at dusk and the hall named her Ilse; she told Darrow to sit, and the next day showed him the walkers held in the lamps and burned one at noon. She asked whose the boar was, named her price for a telling, and put him at the stakes beside her for a night. At the fire she held up the print on his wrist as paid, named herself Ilse of Corrach, and told him: her people ran from the grey ones to the ford, and she pulled out the one Vaelmark face that looked at the trees.",
   "quote": {
     "text": "Look at it. Look. Remember it.",
@@ -191,6 +191,18 @@
       "chapter": "10",
       "scene": "3",
       "evidence": "said the line would keep until the sky did"
+    },
+    {
+      "fact": "She gave up the river line's ends for stakes across the valley's throat and a lead of open water at the landing, planked so the planks can be thrown down.",
+      "chapter": "10",
+      "scene": "4",
+      "evidence": "She says the ends go"
+    },
+    {
+      "fact": "She holds that water is a wall: the grey ones do not cross it on purpose.",
+      "chapter": "10",
+      "scene": "4",
+      "evidence": "They don't cross water. Not in summer, not on purpose."
     }
   ],
   "relationships": [
@@ -280,6 +292,10 @@
     {
       "chapter": "10",
       "scene": "3"
+    },
+    {
+      "chapter": "10",
+      "scene": "4"
     }
   ]
 }

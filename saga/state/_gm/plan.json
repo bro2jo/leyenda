@@ -4,9 +4,9 @@
     "book": 3,
     "chapter": 10,
     "beat": "b3.3",
-    "next_scene": 4,
+    "next_scene": 5,
     "stage": "scene",
-    "last_written": "ch10:s3",
+    "last_written": "ch10:s4",
     "rank_on_page": "Tempered"
   },
   "book_question": "What is the Grace, really? (Book II; Darrow fights on his feet but cannot run: every fight held, not chased)",
@@ -127,8 +127,8 @@
         "challenge": null,
         "invite": null,
         "device_allowed": false,
-        "status": "next",
-        "wrote": null
+        "status": "written",
+        "wrote": "ch10:s4"
       },
       {
         "n": 5,
@@ -143,7 +143,7 @@
         "challenge": null,
         "invite": null,
         "device_allowed": true,
-        "status": "planned",
+        "status": "next",
         "wrote": null
       },
       {
@@ -607,7 +607,29 @@
     }
   },
   "quest_summary": "Confessor Ivo Marrant is coming up the Holloway with five grey cloaks (six in all), a cart, a censer, and a writ naming the Faithless at Saint Ysolde's. Darrow's name is first; Hollis is second. Rae Thorne, the carter who heard the list read, is in the House; her cart and oxen wait at the winch-house below, where one of the six will stay; the rest camp on the lower terrace under the gate.",
-  "open_micro": null,
+  "open_micro": {
+    "slot": 4,
+    "chapter": 10,
+    "scene": "4",
+    "opened": "2026-12-10",
+    "axis": "sworn_unsworn",
+    "ask": "A Vaelmark man in clan wool has gone down on one knee to him at the dark end of the line and asked for an order. What does Darrow do?",
+    "options": [
+      "Take him: \"Up. You're mine until the thaw.\"",
+      "Refuse him: \"I've no orders to give. The woman with the red hands has.\"",
+      "Ask him why he still kneels."
+    ],
+    "bearing": [
+      {
+        "sworn": 1
+      },
+      {
+        "unsworn": 1
+      },
+      null
+    ],
+    "default": 1
+  },
   "temptation": {
     "planted": [
       {

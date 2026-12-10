@@ -100,6 +100,7 @@
         "09:climax",
         "09:choice",
         "10:s1",
+        "10:s4",
         "tale02:p2"
       ]
     },
@@ -499,11 +500,12 @@
       "truth": "T4",
       "feeds": "b3.3",
       "status": "open",
-      "who_knows": "Darrow saw him kneel on the ice (10:s1) and hauled wood with him the next morning, close to: a lowland face, a ranks man's stance, pony hair and a hoof-knife; no word passed (10:s2). The smallest child of the hold follows him about. The reader. Unnamed.",
+      "who_knows": "Darrow saw him kneel on the ice (10:s1) and hauled wood with him (10:s2); at the cold lamps he knelt to Darrow before Ilse, Rae and Wren and named himself: Garret, Third Lance, two winters with the high holds, shoeing their ponies; Darrow read his fire thin and borrowed, still sworn (10:s4). The reader.",
       "note": "GM: Garret, a knight of the Third Lance two winters over the Wend with the far hold, shoeing their ponies (_gm/characters.md): T4's witness at b3.3's burn-ground, the Tide's frost finds him on the Long Night (b3.5), his hands warm at the Gathering (b4.1, b4.2). Still sworn, still tithed.",
       "on_page": [
         "10:s1",
-        "10:s2"
+        "10:s2",
+        "10:s4"
       ]
     }
   ]

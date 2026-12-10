@@ -33,12 +33,12 @@
   },
   "last_seen": {
     "chapter": "10",
-    "scene": "3",
+    "scene": "4",
     "place": "the-thornwild",
-    "anchor": "chronicle/10-water-is-a-wall.html#scene-3"
+    "anchor": "chronicle/10-water-is-a-wall.html#scene-4"
   },
-  "last_seen_doing": "Heard of the kiss from eleven people before either of them told her, sat down between them anyway, leaned on Rae, said she would have liked to be told first, and kept the hazelnut Darrow gave her.",
-  "now": "On the bench between them, her head against Rae's shoulder, the hazelnut in her pocket.",
+  "last_seen_doing": "Told Rae, for Ilse, the part of her count she had held back: on the river-line night one lamp went out that nobody lit, somewhere she could not see.",
+  "now": "At the cold lamps with her ledger.",
   "story_so_far": "She counted the hold's stores aloud until she was walked out of the store-room, counted riders, torches and lamps, and noticed that Rae and the war-leader stopping when he looked was worse than laughing. She argued hard that he should not give his telling before he knew the price. After a night counting lamps on the river line she wrote a long column in her ledger, and has not said what it is.",
   "quote": {
     "text": "Next time you mean to be brave, tell me first. So I don't run.",
@@ -997,6 +997,12 @@
       "chapter": "10",
       "scene": "3",
       "evidence": "I'd have liked to be told first. That's all."
+    },
+    {
+      "fact": "She held back that one lamp went out unseen on the river-line night until she was sure.",
+      "chapter": "10",
+      "scene": "4",
+      "evidence": "I wasn't sure. I'm sure now."
     }
   ],
   "relationships": [
@@ -1474,6 +1480,10 @@
     {
       "chapter": "10",
       "scene": "3"
+    },
+    {
+      "chapter": "10",
+      "scene": "4"
     }
   ]
 }

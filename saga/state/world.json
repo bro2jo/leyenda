@@ -29,11 +29,19 @@
         "2026-12-08"
       ],
       "written": "2026-12-09"
+    },
+    {
+      "scene": 4,
+      "title": "The Cold Lamps",
+      "covers": [
+        "2026-12-09"
+      ],
+      "written": "2026-12-10"
     }
   ],
   "location": {
     "place": "the-thornwild",
-    "detail": "the long hall at Corrach, on the bench at supper",
+    "detail": "the river line past the north bend, at the cold lamps",
     "_about": "place is an id from saga/state/places.json; detail is a short phrase, where in the place he is (the site prints it after the place's name). Weather is season's, events are last_beat's"
   },
   "season": "deep winter at the Wend: snow over the river ice, and old forest beyond it",
@@ -43,7 +51,7 @@
     "_about": "on_the_page is what the site shows and must be supported by the chronicle; the GM's own summary lives in saga/state/_gm/plan.json (quest_summary). One job: the quest itself (who wants what, what stands in the way, the price), not the latest scene (last_beat) or what he is fighting (current_struggle)"
   },
   "current_struggle": "The hall's fire: Ilse's open hand on the bench across it, and the whole hold waiting for what he saw from the west bank.",
-  "last_beat": "Darrow gave Wren the last hazelnut, the one that had been the mare, and she put it in her own pocket and kept it, without a number.",
+  "last_beat": "At the last of the cold lamps Garret of the Third Lance knelt in the snow on his left knee before Darrow, in front of Ilse, and asked for an order.",
   "companions": {
     "maelis": {
       "approval": 72,
@@ -418,5 +426,5 @@
     "08-no-bells": "Across the frozen Wend into the Thornwild, the company is turned back by the clans' watch, until Rae spends her grandmother's name and Darrow gives his own at a holdfast's gate.",
     "09-red-to-the-wrist": "In a clan hold beyond the Wend, Darrow joins the hunt and the river line's night watch, and the red-handed woman who pulled him out of the river names her price for telling him why."
   },
-  "last_updated": "2026-12-09"
+  "last_updated": "2026-12-10"
 }

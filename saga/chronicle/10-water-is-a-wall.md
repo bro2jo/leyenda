@@ -287,3 +287,76 @@ Wren looked at it in her palm. Then she put it in her own pocket and kept it, wi
 
 > ⟦ THE RECKONING ⟧
 > The Tether: **a road**.
+
+### Scene 4 — The Cold Lamps
+
+"The numbers didn't match," said Wren.
+
+She had the ledger open on her arm and said it on the walk behind the stakes in the first clear light after the snow, to Rae, meaning Ilse, with her breath going up white. It was bitter: the sky scraped clean overnight, the snow on the river blue in the shadows and too bright to look at where the sun was on it. Ilse had come down at first light with a spear and five of them behind her: Rae for the words, Wren for the count, Ash because nobody could stop her, Darrow because she had said so at the hearth, and the far hold's firepot-runner with his pot of coals swinging on its chain, because a walk along a line of lamps wants somebody to light them.
+
+"On his night," Wren said, and did not look at Darrow, "I counted the lamps I could see from the walk at dusk, and I counted them again at first light. Eleven went out in the night and eleven were lit again. I counted every one." She turned the page back so Rae could see the column. "But there was one fewer burning at first light than at dusk. One went out and nobody lit it. One I couldn't see."
+
+Rae put it over. Ilse heard it walking, and stopped walking.
+
+"Where," she said in Vaelish.
+
+"I don't know where. That's why I didn't say." Wren shut the ledger on her thumb. "I wasn't sure. I'm sure now."
+
+Ilse looked at her a breath longer than she needed to. Then she turned and went north along the walk, fast, and the rest of them went after her.
+
+---
+
+The river line ran north from the landing for a long way, stake after stake, with the lamps on their posts above it every ten paces and the watch dozing on the walk behind; and then the river bent, and the walk bent with it round a shoulder of rock and trees, and past the bend nobody had swept it.
+
+The snow lay smooth and untrodden on the walk there, a day's fall and older falls under it. The lamps on the posts past the bend were cold. Not one: all of them, as far as Darrow could see along the curve, glass black with old soot and caps of snow on their lids. From the landing the bend hid them, and every watchman on the walk had thought it was somebody else's.
+
+Ash went ahead with her nose down, and at the end of the stakes she stopped, and her hackles came up along her whole back.
+
+The stakes ended at a gully. Beyond the last one the ground went down into trees, and round the end of the stakes, through the gully and up the hold's own side, the snow was trodden flat. Not by one. A road of it, going round, a stride wide and many strides deep, the marks so close on top of each other that there was no telling one foot from the next. It came out of the river and went round the end of the line like water going round a stone, and went up into the trees on the near side of the line, where nothing was supposed to be.
+
+Rae said a word to Ilse, very low, and Ilse said one back.
+
+They were in the trees. A dozen of them, standing among the trunks on the hold's own side of the line in the plain daylight, a long stone's throw up the slope, where a deadfall lay across the hill and they had come to it and stopped. Snow on their shoulders. Snow in the rings of their mail. Their faces turned east, toward the sun or where the snow had come from; he could not tell which. Ash growled at them, and they stood.
+
+"By day, they stand," said Ilse. She said it quietly, as a thing he had been told before and would be told again.
+
+The firepot-runner was already going up the slope with his pot.
+
+He went as a man goes up to a horse he does not know, steady and not straight at it, and he set lamps in the snow round them from the sack on his back, one and the next, in a ring, and lit each from the pot as he set it down. Their faces followed him round. Or they followed the light in the pot; there was no telling that either. When the ring was closed he came back down to the walk and stood with his pot at his feet and looked at nobody.
+
+---
+
+Darrow walked the line back toward the bend with Ilse.
+
+She had asked him to, at the hearth, with the bowl. He looked at it now as he had looked at lines all his life, the shape before the parts. It was a long bow of stakes bent round the river's curve, and from the middle of it a man could see neither end. Behind it the land went up from the bank into the mouth of the valley track, and the valley narrowed, he could see it narrowing, until about four hundred paces back from the river it was no wider than the stakes on either side of the landing.
+
+"You can't hold a line whose ends can't see each other," he said. "It isn't a line. It's two lines that think they're one." He pointed up the track with the stick. "There. It narrows. Put the stakes across it there, and a man in the middle sees both ends, and so do the men at the ends."
+
+Rae put it over. She stood at his shoulder to do it, closer than she had to; a man of the watch, passing, looked at the two of them and grinned, and she looked back at him until he stopped.
+
+Ilse heard it out. She looked up the valley at the narrow place, and down at the river, and along the cold lamps past the bend, and he could see her give the ends up in her head, the whole curved length of them, every post her people had driven.
+
+Then she said something to Rae that was longer than anything she had said that morning, and pointed down at the landing, at the ice before the stakes there.
+
+"She says the ends go," said Rae. "Your stakes go across the throat of the valley, four hundred paces back. And at the landing they saw a lead in the ice along the front of the stakes, the whole width of it, a cart's width of black water, and plank it over so the planks can be thrown down." She listened. "They don't cross water. Not in summer, not on purpose."
+
+"Water is a wall," said Ilse, in Vaelish. She looked at him. "You see the line. I see the river."
+
+---
+
+At the last of the cold lamps the firepot-runner set down his pot.
+
+He set it down carefully, on a flat place in the snow where it would not tip, and wiped his hands on his clan wool, and came along the walk to Darrow; and in front of Ilse, and Rae, and Wren with her ledger, and the dozen standing in their ring of lamps up the slope, he went down on his left knee in the snow, the way he had gone down on the ice at sunrise. Not to nothing this time.
+
+"Garret, Ser," he said. His voice was flat and exact, a lowland voice, a muster-yard voice, and it sat oddly in the furs. "Third Lance. Two winters with the high holds. I shoe their ponies." He kept his eyes on Darrow's boots. "They say in the hall you were captain of the Ninth. I've not had an order in two winters, Ser. I'd be glad of one. I'm good at them."
+
+The script came up on Darrow's palms without his asking, as it did now, and read the man on his knees in a line: a fire, but a thin one and not his own, the colour of the one Darrow had read at the bars in a Confessor. Borrowed. Still sworn.
+
+Behind Garret, Ilse leaned on her spear and waited to see what the Vaelmark did with a man on his knees.
+
+He was thirty or so. He had a hoof-knife at his belt and pony hair on his sleeves, and he knelt as Darrow had once knelt at the stones, on the left knee, without thinking about it, because there had been nothing to think about.
+
+**What does Darrow do?**
+1. **Take him: "Up. You're mine until the thaw."**
+2. **Refuse him: "I've no orders to give. The woman with the red hands has."**
+3. **Ask him why he still kneels.**

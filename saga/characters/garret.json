@@ -1,0 +1,80 @@
+{
+  "id": "garret",
+  "name": "Garret",
+  "aliases": [
+    "the firepot-runner"
+  ],
+  "epithet": "A knight of the Third Lance, two winters with the high holds",
+  "tier": "minor",
+  "faction": "crown",
+  "status": "alive",
+  "sigil": {
+    "faction": "crown",
+    "mark": "none"
+  },
+  "appearance": "A man of thirty or so with a lowland face and a few days of fair stubble under a clan hood, in clan wool, with pony hair on his sleeves and a hoof-knife at his belt. He stands heels together and weight square without thinking about it, as a man stands who has stood in ranks.",
+  "first_seen": {
+    "chapter": "10",
+    "scene": "4",
+    "place": "the-thornwild",
+    "anchor": "chronicle/10-water-is-a-wall.html#scene-4"
+  },
+  "last_seen": {
+    "chapter": "10",
+    "scene": "4",
+    "place": "the-thornwild",
+    "anchor": "chronicle/10-water-is-a-wall.html#scene-4"
+  },
+  "last_seen_doing": "Ringed the dozen grey ones in lamps from his firepot, then knelt to Darrow at the cold lamps, named himself and his Lance, and asked for an order.",
+  "now": "On his left knee in the snow before Darrow at the last of the cold lamps, waiting for an order.",
+  "story_so_far": "A Vaelmark man in clan wool who came down the frozen Wend with the far hold, two winters among the high holds shoeing their ponies. He went down on one knee on the river ice at sunrise to nothing, hauled wood beside Darrow without a word, and at the cold lamps past the north bend named himself, Garret of the Third Lance, and knelt to Darrow for an order.",
+  "quote": {
+    "text": "I've not had an order in two winters, Ser. I'd be glad of one. I'm good at them.",
+    "chapter": "10",
+    "scene": "4"
+  },
+  "known_facts": [
+    {
+      "fact": "He is Garret, a knight of the Third Lance, two winters with the high holds, shoeing their ponies.",
+      "chapter": "10",
+      "scene": "4",
+      "evidence": "Third Lance. Two winters with the high holds. I shoe their ponies."
+    },
+    {
+      "fact": "He has had no order in two winters and asked Darrow for one.",
+      "chapter": "10",
+      "scene": "4",
+      "evidence": "I've not had an order in two winters, Ser. I'd be glad of one."
+    }
+  ],
+  "relationships": [
+    {
+      "to": "darrow",
+      "label": "knelt to him for an order",
+      "note": "He hauled wood with Darrow without a word, then went down on one knee to him at the cold lamps and asked for an order."
+    }
+  ],
+  "reckoning": {
+    "unread": true,
+    "fire": {
+      "kind": "grace",
+      "state": "borrowed and thin"
+    },
+    "level": null,
+    "rank": "Oathsworn",
+    "attributes": {
+      "might": 12,
+      "vigor": 10,
+      "finesse": 10,
+      "resolve": 9
+    },
+    "arts": [],
+    "deeper": []
+  },
+  "appearances": [
+    {
+      "chapter": "10",
+      "scene": "4"
+    }
+  ]
+}

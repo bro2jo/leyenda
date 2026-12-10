@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "10",
-    "scene": "2",
+    "scene": "4",
     "place": "the-thornwild",
-    "anchor": "chronicle/10-water-is-a-wall.html#scene-2"
+    "anchor": "chronicle/10-water-is-a-wall.html#scene-4"
   },
-  "last_seen_doing": "Kept war with both packs of dogs.",
-  "now": "In the doubled hold among two packs of dogs.",
+  "last_seen_doing": "Found the tracks round the end of the stakes with her hackles up, and growled at the grey ones in the trees.",
+  "now": "At the end of the stakes past the bend.",
   "story_so_far": "In the hold she slept across the feet of women arguing over her name and attached herself to whichever child dropped the most at supper. She came up the hall as his dog when he was made household, lay at his feet all night on the river line with her eyes on the ice, and at the telling kept everyone where she could find them.",
   "quote": null,
   "known_facts": [
@@ -398,6 +398,10 @@
     {
       "chapter": "10",
       "scene": "2"
+    },
+    {
+      "chapter": "10",
+      "scene": "4"
     }
   ]
 }

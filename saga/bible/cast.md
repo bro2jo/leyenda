@@ -81,3 +81,7 @@ Reader-safe. One entry per character the Chronicle has already put on the page: 
 ## Elinor Vane
 - **Appearance:** Not yet seen on the page. Aldric Vane's sister, known so far by her letter: a quick, slanting hand, impatient with its own lines.
 - **Voice:** On paper, plain and brave with words: short sentences that say the thing her brother will not.
+
+## Garret
+- **Appearance:** Thirty or so, a lowland face with a few days of fair stubble under a clan hood, in clan wool, pony hair on his sleeves and a hoof-knife at his belt. He stands heels together and weight square without thinking about it, as a man stands who has stood in ranks, and he kneels the same way: on the left knee, at sunrise, on the river ice, to nothing.
+- **Voice:** Flat and exact, a lowland muster-yard voice that sits oddly in the furs. He calls Darrow Ser and keeps his eyes on his boots. *"I've not had an order in two winters, Ser. I'd be glad of one. I'm good at them."*

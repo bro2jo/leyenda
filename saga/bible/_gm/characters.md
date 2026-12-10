@@ -187,7 +187,7 @@ Appearance and voice: `cast.md`.
 ### Ilse of Corrach — the red-handed woman (Book III companion)
 Appearance and voice: `cast.md`.
 - Thornwild war-leader, 40s; dragged a drowning Vaelmark captain out of the Wend at Harrow Ford, and told him why at her hold's fire (09:climax). **Voice:** slow, amused, says less than she knows. **Wants:** her people through the winter; someone from the Vaelmark to have *seen*. **Knows:** T4 and T5 (the grey figures under the trees were the Hollow Tide; Harrow Ford was no battle).
-- **Now:** (Book III) named herself Ilse of Corrach and told first at the fire, the walker's print on his wrist taken as his *tal* (09:climax): her people ran from the grey ones to the ford, and she pulled out the one Lance who looked at the trees. She has his telling now (09:choice, `ilse_told`) and gave back unasked the word she shouted at the ford; what she wants of it stays unsaid. Holds a line built for one hold with two behind it; took Wren's count as good and Rae's number without thanks, left Rae the place beside her at the hearth's head, and turned his own words on him there: he knows what to do with a line (10:s1, 10:s2).
+- **Now:** (Book III) named herself Ilse of Corrach and told first at the fire, the walker's print on his wrist taken as his *tal* (09:climax): her people ran from the grey ones to the ford, and she pulled out the one Lance who looked at the trees. She has his telling now (09:choice, `ilse_told`) and gave back unasked the word she shouted at the ford; what she wants of it stays unsaid. Holds a line built for one hold with two behind it; took Wren's count as good and Rae's number without thanks, left Rae the place beside her at the hearth's head, and turned his own words on him there: he knows what to do with a line (10:s1, 10:s2). Took his line for the valley's throat and set the river beside it, water is a wall (10:s4).
 - **Under pressure:** she notices who is looking at the wrong thing. She pursues by making you look at the right one, by force if she must, and with few words; when that fails she laughs, slowly, and waits for winter to make her point.
 - **Book III:** the Tide and her people's winter, and the Vaelmark captain she pulled out of the river sitting at her fire: did he see. She wants her people through to the thaw and a witness who will say it in the Vaelmark (b3.2, `ilse_told`); she needs it to end rather than be avenged, and will not admit the difference. She notices what he is looking at, and it is the wrong thing until b3.3.
 - **Book IV:** in the Marches with the host if the clans ride (`r.b4.clans_ride`, t3), amused by Vaelmark drill and doing the turn he may not (b4.5), so he counts it. She wants the Vaelmark to pay for the ford, in the open; she needs the war over for her people, which paying does not do. Her rival swore at a captured field-stone and held a palisade alone (`temptation`); the bill is hers to watch.
@@ -262,19 +262,20 @@ Appearance and voice: `cast.md`. Named on the page in ch5 sc4; Rae spoke of him 
 - **Under pressure:** she notices what her brother is not saying. She pursues with words, which he cannot; when that fails she writes the letter anyway and sends it by the wrong hand.
 - **Now:** on the page by her letter (ch7 s7, opened on the north road): Aldric does not sleep and will not tell her the ford; she asks Darrow, by the Market's road. Unanswered (`elinor_letter`).
 
+### Garret — the man who still kneels (Book III, on the page from 10:s1, named 10:s4; the Grace-sworn deserter of b3.5's plant)
+Appearance and voice: `cast.md`.
+- A knight of the Third Lance, thirty-odd, two winters over the Wend with one of the high holds, shoeing their ponies in clan wool. Twice on his Lance's detail for its emptied: carted them east to the grey ground past the last bell-house (the Ashen Fields), turned them to the sunrise and took the badge off each surcoat with the issued seam-hook; the third time he walked east behind them. He is T4's witness (b3.3, the burn-ground), and says it as a procedure.
+- Still goes down on one knee at dawn, to nothing, out of habit: still sworn, still tithed (the Eye reads grace, thin, borrowed; Oathsworn), which is why the lamp over him goes first (b3.3's plant) and why the Tide's frost finds him on the Long Night (b3.5's plant). His hands are the ones that warm at the Gathering (b4.1, b4.2, q4.deserters).
+- **Voice:** flat, exact about small procedures, calls Darrow Ser. **Wants:** an order he can carry out without being sick after. **Hides:** nothing; nobody asked.
+- **Under pressure:** he notices rank and who is giving the orders. He pursues by asking to be told what to do; when that fails he does the last thing he was told, carefully.
+- **Fate:** lives to the Gathering. **On the page:** seen kneeling on the river ice at sunrise (10:s1), hauled wood with Darrow without a word (10:s2), named himself and his Lance on one knee at the cold lamps and asked Darrow for an order (10:s4); appearance and voice now in `cast.md`, file `saga/characters/garret.json`.
+
 ## Not yet on the page (full entries)
 
 ### King Aurel the Evergreen
 - Reigning for 311 years; not seen in public for nine. Present as bells, writs and the weight of the Oathspire. When Darrow is weakest he dreams of a green-lit hall and the sound of very slow breathing.
 - **Hides:** T1 and T2. He is three hundred years old because the Stones feed him. Never on the page in person before Book VI.
 - **Under pressure:** never on the page before Book VI; by then he notices nothing he is not fed, and pursues by the slowest means there are: a bell, a writ, a year.
-
-### Garret — the man who still kneels (Book III, from b3.3; the Grace-sworn deserter of b3.5's plant)
-- A knight of the Third Lance, thirty-odd, two winters over the Wend with one of the high holds, shoeing their ponies in clan wool. Twice on his Lance's detail for its emptied: carted them east to the grey ground past the last bell-house (the Ashen Fields), turned them to the sunrise and took the badge off each surcoat with the issued seam-hook; the third time he walked east behind them. He is T4's witness (b3.3, the burn-ground), and says it as a procedure.
-- Still goes down on one knee at dawn, to nothing, out of habit: still sworn, still tithed (the Eye reads grace, thin, borrowed; Oathsworn), which is why the lamp over him goes first (b3.3's plant) and why the Tide's frost finds him on the Long Night (b3.5's plant). His hands are the ones that warm at the Gathering (b4.1, b4.2, q4.deserters).
-- **Voice:** flat, exact about small procedures, calls Darrow Ser. **Wants:** an order he can carry out without being sick after. **Hides:** nothing; nobody asked.
-- **Under pressure:** he notices rank and who is giving the orders. He pursues by asking to be told what to do; when that fails he does the last thing he was told, carefully.
-- **Fate:** lives to the Gathering. Not on the page by name until a scene gives it; no file until then.
 
 ---
 
