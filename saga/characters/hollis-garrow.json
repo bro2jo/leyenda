@@ -34,12 +34,12 @@
   },
   "last_seen": {
     "chapter": "10",
-    "scene": "2",
+    "scene": "3",
     "place": "the-thornwild",
-    "anchor": "chronicle/10-water-is-a-wall.html#scene-2"
+    "anchor": "chronicle/10-water-is-a-wall.html#scene-3"
   },
-  "last_seen_doing": "Held the hearth chair between two old men comparing his beech leg with an ash peg, and told them what ash does in a frost.",
-  "now": "In the hearth chair with an old man on each arm of it.",
+  "last_seen_doing": "Had the news from six children at once in a tongue he does not speak, and understood all of it.",
+  "now": "At the hearth, looking proved right.",
   "story_so_far": "Given the old men's chair and an ancient clansman to hold, he found the thing in the hold he still does best and taught three clan boys to fight a seated man from a chopping block. He gave the Captain his stump and watched the hunt from a sledge. When the company argued what Darrow should give the red-handed woman, he said nothing at all. At the fire he heard the clans' words to the tune the Sixth sang going into the water.",
   "quote": {
     "text": "I'm right about most things. Nobody pays me for it.",
@@ -1060,6 +1060,12 @@
       "chapter": "10",
       "scene": "2",
       "evidence": "Beech. Like my head."
+    },
+    {
+      "fact": "He understood the hold's news of the kiss from the children's gestures alone.",
+      "chapter": "10",
+      "scene": "3",
+      "evidence": "Hollis, who had been told it by six children at once in a tongue he did not speak"
     }
   ],
   "relationships": [
@@ -1592,6 +1598,10 @@
     {
       "chapter": "10",
       "scene": "2"
+    },
+    {
+      "chapter": "10",
+      "scene": "3"
     }
   ]
 }

@@ -26,12 +26,12 @@
   },
   "last_seen": {
     "chapter": "10",
-    "scene": "2",
+    "scene": "3",
     "place": "the-thornwild",
-    "anchor": "chronicle/10-water-is-a-wall.html#scene-2"
+    "anchor": "chronicle/10-water-is-a-wall.html#scene-3"
   },
-  "last_seen_doing": "Took Rae's number without thanks and left her the place beside her at the head of the hearth; laid out the river line in hazelnuts and told Darrow, in his own words and then in her tongue for the hall, that he knew what to do with a line.",
-  "now": "At the head of Corrach's hearth with Rae beside her and the river line laid out in nuts; she will walk it with Darrow tomorrow to choose which lamps go dark.",
+  "last_seen_doing": "Put off walking the river line until the snow stops.",
+  "now": "In the hall with two holds, the walk waiting on the weather.",
   "story_so_far": "She came in off the river line at dusk and the hall named her Ilse; she told Darrow to sit, and the next day showed him the walkers held in the lamps and burned one at noon. She asked whose the boar was, named her price for a telling, and put him at the stakes beside her for a night. At the fire she held up the print on his wrist as paid, named herself Ilse of Corrach, and told him: her people ran from the grey ones to the ford, and she pulled out the one Vaelmark face that looked at the trees.",
   "quote": {
     "text": "Look at it. Look. Remember it.",
@@ -185,6 +185,12 @@
       "chapter": "10",
       "scene": "2",
       "evidence": "\"Tomorrow,\" said Ilse, \"you walk it with me.\""
+    },
+    {
+      "fact": "She put off walking the river line until the snow stopped.",
+      "chapter": "10",
+      "scene": "3",
+      "evidence": "said the line would keep until the sky did"
     }
   ],
   "relationships": [
@@ -270,6 +276,10 @@
     {
       "chapter": "10",
       "scene": "2"
+    },
+    {
+      "chapter": "10",
+      "scene": "3"
     }
   ]
 }

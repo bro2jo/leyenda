@@ -21,11 +21,19 @@
         "2026-12-07"
       ],
       "written": "2026-12-08"
+    },
+    {
+      "scene": 3,
+      "title": "A Road",
+      "covers": [
+        "2026-12-08"
+      ],
+      "written": "2026-12-09"
     }
   ],
   "location": {
     "place": "the-thornwild",
-    "detail": "the long hall at Corrach, at the hearth, at dusk",
+    "detail": "the long hall at Corrach, on the bench at supper",
     "_about": "place is an id from saga/state/places.json; detail is a short phrase, where in the place he is (the site prints it after the place's name). Weather is season's, events are last_beat's"
   },
   "season": "deep winter at the Wend: snow over the river ice, and old forest beyond it",
@@ -35,7 +43,7 @@
     "_about": "on_the_page is what the site shows and must be supported by the chronicle; the GM's own summary lives in saga/state/_gm/plan.json (quest_summary). One job: the quest itself (who wants what, what stands in the way, the price), not the latest scene (last_beat) or what he is fighting (current_struggle)"
   },
   "current_struggle": "The hall's fire: Ilse's open hand on the bench across it, and the whole hold waiting for what he saw from the west bank.",
-  "last_beat": "Ilse laid the river line out in hazelnuts along the hearthstone, held the bowl out to Darrow and said he knew what to do with a line, then told him that tomorrow he walks it with her.",
+  "last_beat": "Darrow gave Wren the last hazelnut, the one that had been the mare, and she put it in her own pocket and kept it, without a number.",
   "companions": {
     "maelis": {
       "approval": 72,
@@ -360,6 +368,10 @@
     {
       "name": "a hand",
       "key": "ch07:s4"
+    },
+    {
+      "name": "a road",
+      "key": "ch10:s3"
     }
   ],
   "tales": [
@@ -406,5 +418,5 @@
     "08-no-bells": "Across the frozen Wend into the Thornwild, the company is turned back by the clans' watch, until Rae spends her grandmother's name and Darrow gives his own at a holdfast's gate.",
     "09-red-to-the-wrist": "In a clan hold beyond the Wend, Darrow joins the hunt and the river line's night watch, and the red-handed woman who pulled him out of the river names her price for telling him why."
   },
-  "last_updated": "2026-12-08"
+  "last_updated": "2026-12-09"
 }

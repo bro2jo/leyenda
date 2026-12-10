@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "10",
-    "scene": "2",
+    "scene": "3",
     "place": "the-thornwild",
-    "anchor": "chronicle/10-water-is-a-wall.html#scene-2"
+    "anchor": "chronicle/10-water-is-a-wall.html#scene-3"
   },
-  "last_seen_doing": "Mended the hold-keeper's sledge harness unasked and laid it at the store-room door before asking, got Wren in with her, weighed the barrels, and gave Ilse the number the keeper had wrong.",
-  "now": "Sitting in the place Ilse left for her at the head of Corrach's hearth.",
+  "last_seen_doing": "Told Dun first, then Darrow, that she will pay the rest of the grey mare's price at Coldmere with Dun at the thaw; laid the road west in hazelnuts; said plainly she is keeping him, on purpose; kissed him.",
+  "now": "At supper with her arm round Wren, the hold knowing.",
   "story_so_far": "She put the hold's words into Vaelish for him all week, taught him haud from the belly in the byre, and laughed in the byre door with the red-handed woman in the clans' tongue. She would not put into Vaelish a thing the war-leader said to her at the fire, kept it, and let him stay beside her with the ox. At the telling she gave him the ford's song a line behind the hall.",
   "quote": {
     "text": "There's a lamp for every road, they say down there. I carry for the one on this road.",
@@ -1259,6 +1259,24 @@
       "evidence": "Then she sat down in it."
     },
     {
+      "fact": "She means to pay the rest of the grey mare's price at Coldmere with her ox Dun at the thaw.",
+      "chapter": "10",
+      "scene": "3",
+      "evidence": "He'll take Dun and think he robbed me."
+    },
+    {
+      "fact": "She told Darrow she is keeping him, on purpose, and wanted it said out loud once.",
+      "chapter": "10",
+      "scene": "3",
+      "evidence": "I'm keeping you. On purpose."
+    },
+    {
+      "fact": "She laid the road west to the mare in hazelnuts and called it a road, not a line.",
+      "chapter": "10",
+      "scene": "3",
+      "evidence": "That's a road. Not a line."
+    },
+    {
       "fact": "As a girl she rode the box of her grandmother's cart on the Holloway, and was let hold the lines on the straight.",
       "chapter": "tale02",
       "scene": "p1",
@@ -1752,6 +1770,10 @@
     {
       "chapter": "10",
       "scene": "2"
+    },
+    {
+      "chapter": "10",
+      "scene": "3"
     },
     {
       "chapter": "tale02",

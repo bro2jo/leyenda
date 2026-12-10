@@ -194,3 +194,96 @@ Somebody on the near bench laughed, short. The woman beside him put an elbow in 
 Darrow took the bowl.
 
 "Tomorrow," said Ilse, "you walk it with me."
+
+### Scene 3 — A Road
+
+It snowed all day, small and dry, the kind that drifts about looking for somewhere to settle, and Ilse looked at it from the hall door at first light and said the line would keep until the sky did. The hold stayed in. Two holds sat in one hall with their elbows in each other's bowls and the smoke hanging low, and by mid-morning the children had a new game, which was saying *road's the road* to each other gravely and falling over laughing, and nobody would tell Darrow where they had got it.
+
+He went out to the byre because it had been the one place in the hold where nobody watched.
+
+It was not that any more. The far hold had filled it. There were people asleep in the hay along the back wall under furs, an old man mending a net by the light of the door, a nursing woman with her back to the stalls, ponies tied in a row where the stalls ran out and a goat that had got into the oats. Hob and Dun stood in their stalls among all of it with the patience of beasts who have been told that this, too, will pass.
+
+Rae was at Dun's head. She had her hand flat on his neck and was talking to him, low, in whole sentences, as she talked to the oxen and to nobody else, with her back to the door.
+
+"…and it's a long way at the thaw, and the river's bad at the thaw, so you'll mind your feet at the crossing and not show off. There's a man in Coldmere with a yard and a grey mare in it. You'll stand in his yard, and he'll look at your teeth, and you'll let him. And then you'll stay." She rubbed the ox's poll with her knuckles. "He'll feed you better than I have. That's not hard."
+
+Darrow stood in the door with the snow coming in past him.
+
+"Rae."
+
+She turned round slowly, with her face set as she set it for a gate and a sergeant, and kept her hand on the ox.
+
+"You heard that."
+
+"I heard you sell Dun to a horse-dealer."
+
+"Not sell. Pay." She came out of the stall and wiped her hands on her coat. "The mare's keep was mine to pay since the fair, and I've paid it. The rest he wants by the thaw, in coin, and I've no coin, and you've less. An ox is worth more than a lame grey. He'll take Dun and think he robbed me."
+
+"Dun's worth two of her."
+
+"Dun's worth two of you," said Rae. "Sit down. I'll show you."
+
+She had a handful of hazelnuts in her coat pocket. She had taken them from Ilse's bowl on the bench as she came out, and she crouched by the cart's wheel where the floor was swept and laid them down on the boards one at a time, a hand apart, talking as she went, plain and quick. Here was the hold. Here the gran's stream, down and down to the river, which was a gap between two nuts with nothing in it. Here the river bank, and the reeds, and the mill tracks, and the long road south. Here Coldmere, and the tarn, and the bell-house, and the yard behind the bell-house with the dealer in it. She put the last nut down by itself, a little apart.
+
+"That's her," she said. "That's a road. Not a line." She looked up at him from the floor. "Ilse's is a line. This is a road. You walk a road."
+
+He looked at the nuts on the boards for a while.
+
+"I've nothing to give you for it," he said. "My sword's on a peg. I've no coin, and I can't carry. I can't even pay you back in work: Corrach thinks I'm a mule already."
+
+"I know."
+
+"Then let it be a loan. Let me owe it you. Write it in your uncle's book, if you like, and I'll—"
+
+"No." She stood up. She was very close in the crowded byre, close enough that he could see where the snow had melted in her hair. "It's not a loan. A loan's a thing you set down where it's going and drive off from, and then it's done. That's my trade. I carry things. I set them down and I drive off." She stopped, and started again, lower, from somewhere under the ribs. "I'm not setting you down. I'm keeping you. On purpose. I wanted that said out loud the once, so you'd know it was meant."
+
+The byre went on round them: the old man's net, the goat in the oats, the ponies shifting their feet. His hands were cold. They had been cold all day, in the hall and out of it, and he noticed it only now, when he wanted them for something.
+
+He thanked her. He said it in the clans' tongue, because it seemed the thing to do in her gran's country, and the only word he had for it was the one Hollis had been saying to everyone since the far hold came in.
+
+Rae put the back of her wrist to her mouth too late, and her shoulders went.
+
+"What?"
+
+"Never say that to Ilse," she said, when she could. "Never in your life."
+
+"What does it mean?"
+
+"It doesn't mean thank you." She was still laughing. Then she stopped, and looked at him, and kept looking.
+
+He asked her. Not in words; he had used those up. He only stood where he was, close, with his cold hands at his sides, and waited, the way he had learned to wait for her answer, and let her see him waiting.
+
+"Aye," said Rae.
+
+She took his face in her hands to do it, and her hands were warm from the ox and hard across the palms where the rope had been, and she was in no hurry at all. Neither was he. It went on long enough for the cold to go out of his hands, and then out of the rest of him, and for him to forget the byre was full, and the snow, and the river, and the mare; long enough that when she let him go he found he had his hands in her hair, and had no idea how long they had been there. Her breath was quick against his mouth. She stayed where she was.
+
+From the back of the byre, under a heap of furs, came one dry bark of a laugh.
+
+They both turned. The far hold's grandmother was sitting up in the furs with her eyes bright in the folds of her face, where she had plainly been sitting up all along. She said something short and approving to Rae, and lay down again, and pulled the furs up to her chin.
+
+Rae shut her eyes. "That'll be round the hold by noon," she said.
+
+"What did she say?"
+
+"About time."
+
+---
+
+It was round the hold by noon. By supper it had been round twice and come back improved. Two old women at the hearth's far end, who had never agreed on anything, agreed on this, loudly, in both dialects; the keeper winked at Rae across the bowls, which nobody had ever seen him do; and Hollis, who had been told it by six children at once in a tongue he did not speak, had understood all of it from their gestures, and wore the face of a man who has been proved right about something and will not be lowered to mention it.
+
+Wren came and sat down on the bench between them with her bowl, as if there were room there, which there was not.
+
+"Eleven," she said.
+
+"Eleven what?"
+
+"Eleven people told me before either of you did." She ate a spoonful. "Twelve, if you count the goat, and the goat was very clear." She kept her eyes on the bowl. "I counted. Somebody has to."
+
+Rae put an arm round her, sideways, without a word, and pulled her in against her shoulder, bowl and all. Wren let her. After a moment she put her head down against Rae's coat, and went on eating like that, crooked, and said into Rae's coat, "I'd have liked to be told first. That's all."
+
+Darrow, on her other side, reached into his coat and gave her the last hazelnut, the one that had been the mare.
+
+Wren looked at it in her palm. Then she put it in her own pocket and kept it, without a number.
+
+> ⟦ THE RECKONING ⟧
+> The Tether: **a road**.

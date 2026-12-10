@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "10",
-    "scene": "2",
+    "scene": "3",
     "place": "the-thornwild",
-    "anchor": "chronicle/10-water-is-a-wall.html#scene-2"
+    "anchor": "chronicle/10-water-is-a-wall.html#scene-3"
   },
-  "last_seen_doing": "Hauled the far hold's wood with the man from the ice without a word between them, gave the lad from the hunt and a small girl his first lesson sitting on the stump, and carried the far hold's grandmother across the yard when she whistled for him.",
-  "now": "At Corrach's hearth with Ilse's bowl of hazelnuts in his hands; tomorrow he walks the river line with her.",
+  "last_seen_doing": "Heard Rae tell Dun he is going to Coldmere at the thaw for the grey mare, tried to make it a loan and could not, thanked her in Hollis's one clan word, waited for her yes, and kissed her in the full byre; gave Wren the hazelnut that had been the mare.",
+  "now": "At supper on the bench in Corrach's hall between Rae and Wren, the whole hold knowing what was seen in the byre.",
   "story_so_far": "Taken in on the guest's bench of a clan hold, he found a cart in the yard like the ones behind the spears at the ford, and was shown the river line, where lamps hold the grey walkers off the ice. He held his tongue while the clans burned one, ran a boar down a frozen stream laughing and gave the kill to the lad who turned it, and was made household. He stood a night on the river line, and one of the walkers took him by the wrist and left the print of its hand. At the fire the red-handed woman told him why she pulled him out of the Wend, and waits now for what he gives back.",
   "quote": {
     "text": "I was never much good at it anyway.",
@@ -2752,6 +2752,18 @@
       "evidence": "The old woman climbed onto his back as if she had been doing it all her life."
     },
     {
+      "fact": "He kissed Rae in the byre, and the far hold's grandmother saw it from the furs.",
+      "chapter": "10",
+      "scene": "3",
+      "evidence": "From the back of the byre, under a heap of furs, came one dry bark of a laugh."
+    },
+    {
+      "fact": "He gave Wren the hazelnut that had stood for the mare on Rae's road.",
+      "chapter": "10",
+      "scene": "3",
+      "evidence": "gave her the last hazelnut, the one that had been the mare"
+    },
+    {
       "fact": "As a boy of eleven he had walked at a horse's head since before he could argue, the way a horse-breeder's son is raised in the Edgemoor hills.",
       "chapter": "tale01",
       "scene": "p1",
@@ -3502,6 +3514,10 @@
     {
       "chapter": "10",
       "scene": "2"
+    },
+    {
+      "chapter": "10",
+      "scene": "3"
     },
     {
       "chapter": "tale01",

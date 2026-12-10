@@ -335,7 +335,7 @@
       "truth": null,
       "feeds": "q1.cart stage 2, rae.tether stage 3 (`thistle_found`)",
       "status": "open",
-      "who_knows": "Rae; Darrow (he has seen her at the dealer's in Coldmere, 05:s4, and knows Rae has paid her keep since the fair); the dealer; the company heard him say he wants a rein for her in the spring (06:s1); the reader.",
+      "who_knows": "Rae; Darrow (he has seen her at the dealer's in Coldmere, 05:s4, and knows Rae has paid her keep since the fair, and now that she means to pay the rest with Dun at the thaw, 10:s3); the dealer; the company heard him say he wants a rein for her in the spring (06:s1); the reader.",
       "note": "06:s1: Darrow told Maelis there is a grey in Coldmere he will want a rein for in the spring; she said a rein is two fingers' work and a saddle is for the spring.",
       "on_page": [
         "00:I",
@@ -349,6 +349,7 @@
         "05:s1",
         "05:s4",
         "06:s1",
+        "10:s3",
         "tale01:p1",
         "tale01:p2",
         "tale01:p3"
