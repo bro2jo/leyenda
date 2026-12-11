@@ -122,7 +122,11 @@
             },
             null
           ],
-          "default": 1
+          "default": 1,
+          "answer": {
+            "option": 1,
+            "by": "darrow"
+          }
         },
         "challenge": null,
         "invite": null,
@@ -603,33 +607,11 @@
         "flint",
         "banner"
       ],
-      "approval_pending": 6
+      "approval_pending": 7
     }
   },
   "quest_summary": "Confessor Ivo Marrant is coming up the Holloway with five grey cloaks (six in all), a cart, a censer, and a writ naming the Faithless at Saint Ysolde's. Darrow's name is first; Hollis is second. Rae Thorne, the carter who heard the list read, is in the House; her cart and oxen wait at the winch-house below, where one of the six will stay; the rest camp on the lower terrace under the gate.",
-  "open_micro": {
-    "slot": 4,
-    "chapter": 10,
-    "scene": "4",
-    "opened": "2026-12-10",
-    "axis": "sworn_unsworn",
-    "ask": "A Vaelmark man in clan wool has gone down on one knee to him at the dark end of the line and asked for an order. What does Darrow do?",
-    "options": [
-      "Take him: \"Up. You're mine until the thaw.\"",
-      "Refuse him: \"I've no orders to give. The woman with the red hands has.\"",
-      "Ask him why he still kneels."
-    ],
-    "bearing": [
-      {
-        "sworn": 1
-      },
-      {
-        "unsworn": 1
-      },
-      null
-    ],
-    "default": 1
-  },
+  "open_micro": null,
   "temptation": {
     "planted": [
       {

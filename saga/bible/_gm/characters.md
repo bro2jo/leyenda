@@ -268,7 +268,7 @@ Appearance and voice: `cast.md`.
 - Still goes down on one knee at dawn, to nothing, out of habit: still sworn, still tithed (the Eye reads grace, thin, borrowed; Oathsworn), which is why the lamp over him goes first (b3.3's plant) and why the Tide's frost finds him on the Long Night (b3.5's plant). His hands are the ones that warm at the Gathering (b4.1, b4.2, q4.deserters).
 - **Voice:** flat, exact about small procedures, calls Darrow Ser. **Wants:** an order he can carry out without being sick after. **Hides:** nothing; nobody asked.
 - **Under pressure:** he notices rank and who is giving the orders. He pursues by asking to be told what to do; when that fails he does the last thing he was told, carefully.
-- **Fate:** lives to the Gathering. **On the page:** seen kneeling on the river ice at sunrise (10:s1), hauled wood with Darrow without a word (10:s2), named himself and his Lance on one knee at the cold lamps and asked Darrow for an order (10:s4); appearance and voice now in `cast.md`, file `saga/characters/garret.json`.
+- **Fate:** lives to the Gathering. **On the page:** seen kneeling on the river ice at sunrise (10:s1), hauled wood with Darrow without a word (10:s2), named himself and his Lance on one knee at the cold lamps and asked Darrow for an order (10:s4); Darrow took him: his until the thaw (c10.2); appearance and voice now in `cast.md`, file `saga/characters/garret.json`.
 
 ## Not yet on the page (full entries)
 

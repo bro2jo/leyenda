@@ -2854,6 +2854,41 @@
           "evidence": "a man of the far hold handed Darrow the second rope of a wood-sledge and took up the first himself"
         }
       ]
+    },
+    {
+      "id": "c10.2",
+      "made": {
+        "chapter": 10,
+        "scene": "4",
+        "date": "2026-12-10"
+      },
+      "chose": "At the cold lamps, took Garret of the Third Lance off his knees and into his own hand: Up. You are mine until the thaw.",
+      "now": {
+        "approval": {
+          "rae": 1,
+          "ilse": 1,
+          "wren": -2
+        },
+        "bearing": {
+          "sworn": 1
+        }
+      },
+      "due": [
+        {
+          "id": "c10.2a",
+          "when": "later",
+          "at": "later",
+          "weight": "scene",
+          "what": "Garret is Darrow's until the thaw and takes it as an order: he does the last thing he was told, carefully, and comes to Darrow for the next; a captain again, of one man who still kneels.",
+          "fits": "present.garret",
+          "priority": 2,
+          "status": "pending"
+        }
+      ],
+      "declined": [
+        "Refuse him: \"I've no orders to give. The woman with the red hands has.\"",
+        "Ask him why he still kneels."
+      ]
     }
   ],
   "rules": [

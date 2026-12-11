@@ -13,7 +13,7 @@
 - **The tales:** Tale 1 — Where Not to Stand (told in full) · Tale 2 — Road's the Road (told in full) · Tale 3 — Two Boys Holding Horses (2 of 3 told)
 - **Against him:** The grey ones standing on the hold's own side of a line shorter than the hold believed, and a sworn man of the Vaelmark on his knees asking for an order.
 - **Next:** Darrow answers the man on his knees; Corrach moves its line to the valley's throat and saws a lead at the landing.
-- **Open choice (a small one):** A Vaelmark man in clan wool has gone down on one knee to him at the dark end of the line and asked for an order. What does Darrow do? 1. Take him: "Up. You're mine until the thaw." / 2. Refuse him: "I've no orders to give. The woman with the red hands has." / 3. Ask him why he still kneels.
+- **Open choice:** none.
 
 *The records behind this page: `saga.py history`, `saga.py threads` (GM), `saga.py brief` before writing. Open threads and the GM's plan live under `saga/state/_gm/` and never appear here.*
 
