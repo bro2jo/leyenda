@@ -33,12 +33,12 @@
   },
   "last_seen": {
     "chapter": "10",
-    "scene": "4",
+    "scene": "5",
     "place": "the-thornwild",
-    "anchor": "chronicle/10-water-is-a-wall.html#scene-4"
+    "anchor": "chronicle/10-water-is-a-wall.html#scene-5"
   },
-  "last_seen_doing": "Told Rae, for Ilse, the part of her count she had held back: on the river-line night one lamp went out that nobody lit, somewhere she could not see.",
-  "now": "At the cold lamps with her ledger.",
+  "last_seen_doing": "Showed Darrow how to carry the lamp for the twelve, as she did for the far cots at nine; hummed the far-cot lullaby before she heard herself; read the badge holes as unpicked with a hook.",
+  "now": "At the lamp-post by the burn-ground with her ledger, wanting a book she has never seen.",
   "story_so_far": "She counted the hold's stores aloud until she was walked out of the store-room, counted riders, torches and lamps, and noticed that Rae and the war-leader stopping when he looked was worse than laughing. She argued hard that he should not give his telling before he knew the price. After a night counting lamps on the river line she wrote a long column in her ledger, and has not said what it is.",
   "quote": {
     "text": "Next time you mean to be brave, tell me first. So I don't run.",
@@ -1003,6 +1003,24 @@
       "chapter": "10",
       "scene": "4",
       "evidence": "I wasn't sure. I'm sure now."
+    },
+    {
+      "fact": "As a child of nine at the House she carried the lamp when the novices took the far cots out to be washed.",
+      "chapter": "10",
+      "scene": "5",
+      "evidence": "I used to carry the lamp when the novices let me."
+    },
+    {
+      "fact": "She read the surcoats' badges as unpicked from the back with a hook by someone sitting down with time.",
+      "chapter": "10",
+      "scene": "5",
+      "evidence": "These were unpicked. From the back. With a hook."
+    },
+    {
+      "fact": "She wants the book that holds the names of everyone put on the carts.",
+      "chapter": "10",
+      "scene": "5",
+      "evidence": "There's a book,\" she said. \"With their names in it."
     }
   ],
   "relationships": [
@@ -1484,6 +1502,10 @@
     {
       "chapter": "10",
       "scene": "4"
+    },
+    {
+      "chapter": "10",
+      "scene": "5"
     }
   ]
 }

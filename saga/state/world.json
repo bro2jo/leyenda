@@ -37,11 +37,19 @@
         "2026-12-09"
       ],
       "written": "2026-12-10"
+    },
+    {
+      "scene": 5,
+      "title": "Unpicked",
+      "covers": [
+        "2026-12-10"
+      ],
+      "written": "2026-12-10"
     }
   ],
   "location": {
     "place": "the-thornwild",
-    "detail": "the river line past the north bend, at the cold lamps",
+    "detail": "the burn-ground on the flat in the river's bend",
     "_about": "place is an id from saga/state/places.json; detail is a short phrase, where in the place he is (the site prints it after the place's name). Weather is season's, events are last_beat's"
   },
   "season": "deep winter at the Wend: snow over the river ice, and old forest beyond it",
@@ -51,7 +59,7 @@
     "_about": "on_the_page is what the site shows and must be supported by the chronicle; the GM's own summary lives in saga/state/_gm/plan.json (quest_summary). One job: the quest itself (who wants what, what stands in the way, the price), not the latest scene (last_beat) or what he is fighting (current_struggle)"
   },
   "current_struggle": "The hall's fire: Ilse's open hand on the bench across it, and the whole hold waiting for what he saw from the west bank.",
-  "last_beat": "At the last of the cold lamps Garret of the Third Lance knelt in the snow on his left knee before Darrow, in front of Ilse, and asked for an order.",
+  "last_beat": "When the twelve were burned, Wren stood by Darrow at the lamp-post with her ledger out and nothing written since the word book, and said there is a book with all their names in it, and somebody has it.",
   "companions": {
     "maelis": {
       "approval": 72,

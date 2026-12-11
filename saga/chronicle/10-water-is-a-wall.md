@@ -360,3 +360,109 @@ He was thirty or so. He had a hoof-knife at his belt and pony hair on his sleeve
 1. **Take him: "Up. You're mine until the thaw."**
 2. **Refuse him: "I've no orders to give. The woman with the red hands has."**
 3. **Ask him why he still kneels.**
+
+### Scene 5 — Unpicked
+
+"Up," said Darrow. "You're mine until the thaw."
+
+Garret got up the way he had gone down, all of a piece, the way a man takes an order. He picked up his pot. "Ser," he said, and waited, for the next one.
+
+"Keep that ring lit," Darrow said, "till they're burned."
+
+So Garret kept it. The burn-ground inside the river's bend would take one, Ilse said, not twelve; it would have to be raked out first, and the ground under the snow was iron, and that was a day's work for the watch. So the twelve stood a night and a morning in their ring of lamps among the trees on the hold's side, faces turned to the light, and all night Garret walked the ring with his pot and trimmed the wicks, one after another, carefully, as he had been told; and Wren, coming down at first light to see, wrote in her ledger what twelve lamps burn in a night, and showed nobody.
+
+---
+
+At noon the watch led the twelve down to the fire, and Darrow carried the lamp.
+
+He had asked for it at the hearth, the night before, through Rae: let someone from the Vaelmark walk at the front of them this time. Ilse had looked at him across the hazelnuts for a long breath and then nodded once. The last time a lamp had been carried in front of one of these, he had stood back with the clans and let them.
+
+Wren walked beside him. She had not been asked; she came out of the crowd at the edge of the trees and fell in at his elbow with her ledger buttoned inside her coat.
+
+"Lower," she said. "Not in front of your face. Where they can see it without lifting their heads. They don't lift their heads." She put her hand on his wrist and moved the lamp down, to the height of his chest. "And slow. Slower than that. If you go too fast they stop and you have to come back for them, and then they've lost it and you have to start again."
+
+"How do you know?"
+
+"The far cots," said Wren. "The novices take them to the yard to be washed, on the warm days. I used to carry the lamp when the novices let me." She looked straight ahead down the track. "I was nine."
+
+Behind them the twelve came out of their ring of lamps one after another and walked. They walked the way men walk to a stone at muster, without any hurry, in a file, each a stride behind the last, their eyes on the lamp in his hand and on nothing else. Snow fell off their shoulders as they came. The watch walked on either side with their spears turned outward, toward the trees, and nobody looked at the twelve, except Darrow, who had to, and Wren.
+
+Halfway down the track Wren was humming. He did not know the tune at first, and then he did: the hour-bell's tune from the House, slowed right down, with words under it, very low.
+
+"*Hush, the bell is counting,*" Wren sang, under her breath, to nobody, "*one for you and*—"
+
+She heard herself, and shut her mouth, and they walked the rest of the way to the fire without it.
+
+---
+
+The burn-ground lay on a flat the bank made in the river's bend, and the watch had been at it since first light. They had raked the snow off it and then the ash, and then gone on raking, because the ring had to be wide enough to take twelve, and under the ash the rakes kept catching on something and coming up heavy.
+
+It was iron. Darrow saw it when they came out onto the flat: a great dark heap of it to one side of the raked ground where the watch had dragged it out, frozen into lumps, and one of the watch still working at the edge of the ring with an iron bar, levering up another. Mail. Rings of it fused together by heat into slabs, into sleeves and skirts and shapes that had been the fronts of men, and the slabs fused to each other, layer on layer, so that what came up out of the ground came up in leaves, like slate.
+
+Hollis was there. Two of his clan boys had brought him down on the sledge, and he sat on it at the edge of the flat with a fur round his shoulders and his beech leg out straight, and he had plainly hated every yard of the way and had not said a word about it since he saw the iron.
+
+The man with the bar levered up a slab the size of a cart's tailboard and turned it over, and the edge of it caught the light, and Hollis leaned forward.
+
+"Top one's last year's," he said. He said it in one breath, quite flat, as he would have read off a muster roll. "Riveted round. That's this king's issue, all the Lances had it the spring before the ford. Under it, the one with the flat links, that's the old pattern. That's my first coat. I wore that at twenty." The bar went in again and another leaf came up from lower down, red all through and soft at the edges, crumbling where the iron touched it. "And that," said Hollis, "is older than my grandfather."
+
+The watch went on raking.
+
+---
+
+Wren had gone to the heap.
+
+She was crouched in the snow by it with her mittens off, turning over a rag that had been frozen into the edge of one of the slabs: the front of a surcoat, bleached to no colour, the Vaelmark cut. Darrow went over. Where the badge should have been on the breast there were only the holes where it had been sewn on, a neat square of them, every one the same.
+
+"Look at this," Wren said. She held it up to him. Her voice was very quick and very level. "These weren't torn off. You tear a badge off and you rip the cloth, you get it in a hurry, it comes away ragged. These were unpicked. From the back. With a hook. Look how even. Every stitch drawn out the same way." She turned it over to show him the back, where the threads had been taken out one by one. "Somebody sat down to do this. Somebody sat down with time." She looked along the heap. There were a great many surcoats in it, frozen into the iron. "Somebody sat down with time a great many times."
+
+Behind them, by the sledge, somebody said, "It's called a seam-hook."
+
+It was Garret. He had come down at the back of the file with his firepot, and he was standing with it at his feet, looking at the rag in Wren's hands, and his voice was the voice from the cold lamps, flat and exact.
+
+"It's issued," he said. "One to a detail, in a roll with the chits." He looked at Darrow. "Ser."
+
+Darrow had not asked him anything. Garret waited, looking at him, until he had.
+
+"Tell it," Darrow said.
+
+So Garret told it, standing on the burn-ground with his firepot at his feet, in the voice of a man reading out the order of a march, while the watch stopped raking to listen and Rae put it into the clans' tongue for Ilse a line behind him.
+
+"My Lance had the detail for its emptied. Twice." He told it in order. "You get them from the House on the cart, or from wherever they were kept. There's a clerk comes with you. He has the chits. He reads each name off its chit into a book, and you say *here* for them, because they don't. Then you take the badge off with the hook. You do it sitting down, on the tailboard, it's slow work. Then you drive them east, past the last bell-house, two days. There's a place where the grass goes grey. You get them down off the cart and you turn them to face the sunrise. Then you drive back." He stopped. "The third time, I walked east behind them."
+
+Wren's pencil had stopped. She had the ledger out and open without knowing it, and the pencil was on the page and not moving, at the word *book*.
+
+Rae had stopped too. She was putting it over for Ilse a line at a time, and at the book she stopped for one breath, as she had once stopped on the stream ice with her goad set down to keep it from shaking; and then she went on, in the same voice, to the end.
+
+Ilse heard all of it. She looked at Garret, and at the heap of iron, and at the Vaelmark standing on her burn-ground, and Darrow saw that none of it was news to her: not the iron, not the grey grass, not the turning east. Only that one of them had said it.
+
+"Clan witchery," said Hollis, from the sledge. It was what the heralds had called it in every village he had ever been carted through. He looked at the iron, and the rag, and the man with the firepot. "Witchery keeps a book, does it."
+
+---
+
+"The far cots," said Maelis.
+
+She had come down with the menders and stood back among them with her roll under her arm. Everybody turned. She was looking at the surcoat.
+
+"The far cots are the ones somebody paid a chit for," she said. "The rest went on the cart."
+
+Ilse said something to Rae, low and not unkind, and Rae gave it after a moment.
+
+"She asks if in thirty years you never asked where the rest went."
+
+Maelis looked at Ilse across the raked ground for as long as it took the wind to come off the river and go again. Then she turned her face to the twelve, standing in their file, watching the light, and said nothing at all, in front of the whole hold.
+
+---
+
+They burned the twelve in the ring.
+
+Darrow walked them in. He went to the far side of the raked ground with the lamp at the height of his chest, slow, as Wren had shown him, and they came after him in their file, one after another, onto the flat and across the black ring of old burning and into the middle of it; and when they were all in he stopped, and they stopped. He set the lamp on the post the watch had driven there for it, on the far side of the ring, and stepped back from it. They stood and looked at the lamp.
+
+The watch laid the fire round them with their own wood.
+
+He stood beside the post. That was what being at the front of them meant, and he had asked for it. He stood where the twelve could see him if they had wanted to see anything but the light, and the fire went up round them, and they did not take their eyes off the lamp beside him while it did. The smell came over the flat on the wind, tallow and hot iron and something under them both that he would not name. His stomach turned over and he kept it down. He kept his mouth shut, and his feet. He had shut his mouth once before on this river, at another burning, and it got no easier for being done twice.
+
+Across the fire, through the heat, Hollis sat on his sledge with his hand over his mouth and his eyes open.
+
+When it was done and the watch were kicking the edges in, Wren came and stood next to him at the post. She had the ledger out, and the pencil, and had written nothing since the word *book*.
+
+"There's a book," she said. "With their names in it. Every one they ever put on a cart." She was not looking at him; she was looking at the fire. "Somebody has it."

@@ -769,6 +769,13 @@
           "sources": [
             "ch10:s1"
           ]
+        },
+        {
+          "name": "The seam-hook",
+          "text": "A hook for drawing out stitches, issued one to a detail in a roll with the chits, Garret says; the badges of the Vaelmark's emptied are unpicked with it before they are carted east (Ch 10 Sc 5).",
+          "sources": [
+            "ch10:s5"
+          ]
         }
       ],
       "intro": ""
@@ -824,6 +831,13 @@
           "text": "Sung slow along the holdfast wall at dusk, with a turn in the middle that goes down where the ear expects it to go up. It is about the ford, Rae says, and there is red in it, over and over. Its tune is the Sixth's marching song, which the Sixth sings fast (Ch 8 Sc 7).",
           "sources": [
             "ch08:s7"
+          ]
+        },
+        {
+          "name": "The far-cot lullaby",
+          "text": "Sung low over the far cots at the House by novices. Wren hummed it to the hour-bell's tune leading the twelve to the fire, and sang its first line under her breath before she heard herself: *Hush, the bell is counting, / one for you and*— (Ch 10 Sc 5).",
+          "sources": [
+            "ch10:s5"
           ]
         }
       ],

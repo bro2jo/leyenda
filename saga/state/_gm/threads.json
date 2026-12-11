@@ -82,7 +82,7 @@
       "truth": "T4",
       "feeds": "T4",
       "status": "open",
-      "who_knows": "Darrow saw the grey figures at the ford and has joined them, by himself, to the Hollowed knight walking east and Rae's grandmother's grey country; at the river line he held a lamp over one and it took his wrist; at the fire Ilse said the ones behind the carts were in mail and were the Vaelmark's (09:climax), and told him that at the ford she called Behind across the water to him (09:choice). The far hold's lamp line went out end to end in one night, and Wren counted eleven lamps out along Corrach's line in a night, a grey one nearer each time (10:s1). What makes them is not on the page.",
+      "who_knows": "Darrow saw the grey figures at the ford and joined them to the Hollowed; Ilse said the ones behind the carts were the Vaelmark's (09:climax). At the burn-ground (10:s5) the company and the hold saw the ring's mail in layers older than Hollis's grandfather and the badges unpicked with an issued seam-hook, and heard Garret tell how his Lance carted its emptied east past the last bell-house to face the sunrise: the Vaelmark's own, put out of the realm with their names taken off. The reader. What makes them, beyond the stones' leavings, is not on the page.",
       "note": "Planted again at 09:climax ('In mail. Yours.'; the young Lowmarch face at the stakes).",
       "on_page": [
         "00:I",
@@ -101,6 +101,7 @@
         "09:choice",
         "10:s1",
         "10:s4",
+        "10:s5",
         "tale02:p2"
       ]
     },
@@ -197,13 +198,14 @@
       "feeds": "T6",
       "status": "open",
       "who_knows": "The page has only 'the far cots'; Wren, Maelis and the Prior know whose (GM); Darrow and the reader do not. 03:s4: Darrow and Maelis saw Wren read the old hand over the undercroft's inner door. 07:climax: the whole company saw Wren read the ring's last line, in an older hand than the script could give Darrow; nobody asked her how.",
-      "note": "07:climax: Wren reads, caught at it (r.b2.wren_reads unarmed).",
+      "note": "10:s5: Wren carried the lamp for the far cots at nine and hummed the far-cot lullaby leading the twelve; whose cot was hers is not on the page.",
       "on_page": [
         "00:III",
         "01:s1",
         "03:s4",
         "05:s3",
-        "07:climax"
+        "07:climax",
+        "10:s5"
       ]
     },
     {
@@ -449,11 +451,12 @@
       "truth": "T1",
       "feeds": "T1, b1.5 (Marrant's method), b2.4",
       "status": "open",
-      "who_knows": "Anselm (he saw him); Darrow, Hollis, Maelis, Wren and the Prior have it from Anselm's confession (04:s1); the reader. Marrant knows his own clerk. The clerk's name is not on the page",
+      "who_knows": "Anselm (he saw him); Darrow, Hollis, Maelis, Wren and the Prior have it from Anselm's confession (04:s1); the reader. Marrant knows his own clerk. The clerk's name is not on the page. At the burn-ground Garret told that a clerk rides with each detail of the emptied and reads each name off its chit into a book (10:s5); Wren wants that book.",
       "note": "The clerk in grey at the winch-house. Planted on the page at 04:s1 (Anselm's confession, recorded under the duplicate thread 22) and 04:s2 (his hand on Mirren's letter): two plants. Threads 21 and 22 were this one, recorded twice, and are closed.",
       "on_page": [
         "04:s1",
-        "04:s2"
+        "04:s2",
+        "10:s5"
       ]
     },
     {
@@ -505,7 +508,8 @@
       "on_page": [
         "10:s1",
         "10:s2",
-        "10:s4"
+        "10:s4",
+        "10:s5"
       ]
     }
   ]

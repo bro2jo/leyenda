@@ -4,9 +4,9 @@
     "book": 3,
     "chapter": 10,
     "beat": "b3.3",
-    "next_scene": 5,
+    "next_scene": 6,
     "stage": "scene",
-    "last_written": "ch10:s4",
+    "last_written": "ch10:s5",
     "rank_on_page": "Tempered"
   },
   "book_question": "What is the Grace, really? (Book II; Darrow fights on his feet but cannot run: every fight held, not chased)",
@@ -147,8 +147,8 @@
         "challenge": null,
         "invite": null,
         "device_allowed": true,
-        "status": "next",
-        "wrote": null
+        "status": "written",
+        "wrote": "ch10:s5"
       },
       {
         "n": 6,
@@ -181,7 +181,7 @@
         "challenge": null,
         "invite": null,
         "device_allowed": false,
-        "status": "planned",
+        "status": "next",
         "wrote": null
       },
       {

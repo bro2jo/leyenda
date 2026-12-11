@@ -34,12 +34,12 @@
   },
   "last_seen": {
     "chapter": "10",
-    "scene": "3",
+    "scene": "5",
     "place": "the-thornwild",
-    "anchor": "chronicle/10-water-is-a-wall.html#scene-3"
+    "anchor": "chronicle/10-water-is-a-wall.html#scene-5"
   },
-  "last_seen_doing": "Had the news from six children at once in a tongue he does not speak, and understood all of it.",
-  "now": "At the hearth, looking proved right.",
+  "last_seen_doing": "Was brought down on a sledge, read the burn-ground's layers of mail by their make, and asked whether witchery keeps a book.",
+  "now": "On his sledge at the edge of the burn-ground.",
   "story_so_far": "Given the old men's chair and an ancient clansman to hold, he found the thing in the hold he still does best and taught three clan boys to fight a seated man from a chopping block. He gave the Captain his stump and watched the hunt from a sledge. When the company argued what Darrow should give the red-handed woman, he said nothing at all. At the fire he heard the clans' words to the tune the Sixth sang going into the water.",
   "quote": {
     "text": "I'm right about most things. Nobody pays me for it.",
@@ -1066,6 +1066,18 @@
       "chapter": "10",
       "scene": "3",
       "evidence": "Hollis, who had been told it by six children at once in a tongue he did not speak"
+    },
+    {
+      "fact": "He read the fused mail under the burn-ground as this king's issue on top, his own first coat's pattern under it, and older than his grandfather below.",
+      "chapter": "10",
+      "scene": "5",
+      "evidence": "That's my first coat. I wore that at twenty."
+    },
+    {
+      "fact": "He no longer takes the heralds' clan witchery for the truth.",
+      "chapter": "10",
+      "scene": "5",
+      "evidence": "Witchery keeps a book, does it."
     }
   ],
   "relationships": [
@@ -1602,6 +1614,10 @@
     {
       "chapter": "10",
       "scene": "3"
+    },
+    {
+      "chapter": "10",
+      "scene": "5"
     }
   ]
 }

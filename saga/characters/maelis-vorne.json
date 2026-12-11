@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "10",
-    "scene": "2",
+    "scene": "5",
     "place": "the-thornwild",
-    "anchor": "chronicle/10-water-is-a-wall.html#scene-2"
+    "anchor": "chronicle/10-water-is-a-wall.html#scene-5"
   },
-  "last_seen_doing": "Worked inside the hold mender's house at last, let in because there were too many hurt; told Darrow to put the grandmother down when his knee said so.",
-  "now": "At the mender's house with the hold's mender and the far hold's, one roll of linen among three.",
+  "last_seen_doing": "Said the far cots are the ones somebody paid a chit for; asked by Ilse whether in thirty years she never asked where the rest went, she said nothing in front of the hold.",
+  "now": "Among the menders at the burn-ground.",
   "story_so_far": "Shut out by the hold's mender, she read a watchman's frozen arm at the river line and asked to look at a walker before the clans burned it, and found a slow cold beat in it and nobody behind the eyes. She argued that a true thing kept goes bad and he should say it. On the river line she warmed his gripped hand inside her coat, and at the fire looked long at the print it left.",
   "quote": {
     "text": "The slow way, Captain. Every time. Or I'll have Wren count your steps and read me the number at every bell.",
@@ -865,6 +865,12 @@
       "chapter": "10",
       "scene": "2",
       "evidence": "and jerked her head once, *in*, and that had been the whole of it"
+    },
+    {
+      "fact": "She said the far cots are the ones somebody paid a chit for, and the rest went on the cart.",
+      "chapter": "10",
+      "scene": "5",
+      "evidence": "The far cots are the ones somebody paid a chit for"
     }
   ],
   "relationships": [
@@ -1329,6 +1335,10 @@
     {
       "chapter": "10",
       "scene": "2"
+    },
+    {
+      "chapter": "10",
+      "scene": "5"
     }
   ]
 }

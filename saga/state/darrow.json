@@ -4,7 +4,7 @@
   "level": 11,
   "rank": "Tempered",
   "level_reached": "2026-12-05",
-  "xp": 5930,
+  "xp": 5935,
   "xp_this_level": 5500,
   "xp_next_level": 6600,
   "proficiency": 4,
@@ -52,7 +52,7 @@
     }
   },
   "ember": {
-    "value": 88,
+    "value": 86,
     "tier": "Bright",
     "effect": "+1 to Vigor checks"
   },

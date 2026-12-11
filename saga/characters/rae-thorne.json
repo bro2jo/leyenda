@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "10",
-    "scene": "4",
+    "scene": "5",
     "place": "the-thornwild",
-    "anchor": "chronicle/10-water-is-a-wall.html#scene-4"
+    "anchor": "chronicle/10-water-is-a-wall.html#scene-5"
   },
-  "last_seen_doing": "Put Wren's count, Darrow's read and Ilse's decision across, standing close at his shoulder, and stared down a grinning watchman.",
-  "now": "At the cold lamps beside Darrow.",
+  "last_seen_doing": "Put Garret's account into the clans' tongue for Ilse, stopping for one breath at the book.",
+  "now": "At the burn-ground beside Ilse.",
   "story_so_far": "She put the hold's words into Vaelish for him all week, taught him haud from the belly in the byre, and laughed in the byre door with the red-handed woman in the clans' tongue. She would not put into Vaelish a thing the war-leader said to her at the fire, kept it, and let him stay beside her with the ox. At the telling she gave him the ford's song a line behind the hall.",
   "quote": {
     "text": "There's a lamp for every road, they say down there. I carry for the one on this road.",
@@ -1277,6 +1277,12 @@
       "evidence": "That's a road. Not a line."
     },
     {
+      "fact": "Putting Garret's account over, she stopped for a breath at the book of names.",
+      "chapter": "10",
+      "scene": "5",
+      "evidence": "at the book she stopped for one breath"
+    },
+    {
       "fact": "As a girl she rode the box of her grandmother's cart on the Holloway, and was let hold the lines on the straight.",
       "chapter": "tale02",
       "scene": "p1",
@@ -1778,6 +1784,10 @@
     {
       "chapter": "10",
       "scene": "4"
+    },
+    {
+      "chapter": "10",
+      "scene": "5"
     },
     {
       "chapter": "tale02",

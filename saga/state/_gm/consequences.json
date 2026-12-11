@@ -2882,7 +2882,8 @@
           "what": "Garret is Darrow's until the thaw and takes it as an order: he does the last thing he was told, carefully, and comes to Darrow for the next; a captain again, of one man who still kneels.",
           "fits": "present.garret",
           "priority": 2,
-          "status": "pending"
+          "status": "fired@ch10:s5",
+          "evidence": "all night Garret walked the ring with his pot and trimmed the wicks, one after another, carefully, as he had been told"
         }
       ],
       "declined": [

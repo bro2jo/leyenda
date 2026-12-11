@@ -112,6 +112,7 @@ Anything named in the Chronicle that isn't already in `bible/` goes here the fir
 - **The night hunt** — A boar run by the hold at the dark of the moon; a guest who runs it becomes household (Ch 9 Sc 1).
 - **The river line** — A palisade of sharpened stakes along the east bank of the Wend, with a lamp on a post every ten paces burning day and night, and the clans' watch asleep on their spears beneath them, one in three awake. By day, across the ice, the grey figures stand in the far trees (Ch 9 Sc 3).
 - **The far hold** — A clan hold from up the river that came down the Wend's ice to Corrach on sledges, old, beasts and dead together, after its whole line of lamps went out in one night; two more holds are said to be on the ice behind it (Ch 10 Sc 1).
+- **The seam-hook** — A hook for drawing out stitches, issued one to a detail in a roll with the chits, Garret says; the badges of the Vaelmark's emptied are unpicked with it before they are carted east (Ch 10 Sc 5).
 
 ## Songs and verses
 
@@ -123,6 +124,7 @@ Anything named in the Chronicle that isn't already in `bible/` goes here the fir
 - **Whose Are You** — Coldmere's rope rhyme, from the trough and the green: two turn the rope and sing the question, and the one jumping has to shout back her house, her hearth and her bell before the rope comes round, then jump the rest faster; trip, or fail to answer, and she is out. *Whose are you, whose are you, / which hearth and which door? / Which bell do you sleep by, / and who are you for? / Mill bell, inn bell, bell on the tarn, / one for the fair and two for the barn, / three for the carter who's never in bed, / and out goes the one with the fog in her head!* (Rae Thorne, on the box of her cart, Ch 5 Between)
 - **Salt Goes Up** — The carters' song of the Holloway, sung to the ox-bell in fog so the cart is heard before it is met. Rae sings it at an ox's pace; she says every carter has a tune of their own for it, and that its first line was a saying before anybody sang it. *Salt goes up and the letters come down, / stone after stone out of Calden town, / and the road gives way to a cart with a bell, / and a cart with none has a tale to tell. / Salt goes up and the letters come down, / and the farms hear the bell before I come round, / and they come to the gate with their hands in their shawls, / and it's only salt, and that's all, that's all.* (Rae Thorne, on the box of her cart, Ch 5 Between)
 - **The clans' ford-song** — Sung slow along the holdfast wall at dusk, with a turn in the middle that goes down where the ear expects it to go up. It is about the ford, Rae says, and there is red in it, over and over. Its tune is the Sixth's marching song, which the Sixth sings fast (Ch 8 Sc 7).
+- **The far-cot lullaby** — Sung low over the far cots at the House by novices. Wren hummed it to the hour-bell's tune leading the twelve to the fire, and sang its first line under her breath before she heard herself: *Hush, the bell is counting, / one for you and*— (Ch 10 Sc 5).
 
 ## Histories
 
