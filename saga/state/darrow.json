@@ -1,10 +1,10 @@
 {
-  "asof": "2026-12-10",
+  "asof": "2026-12-11",
   "name": "Ser Darrow of Edgemoor",
   "level": 11,
   "rank": "Tempered",
   "level_reached": "2026-12-05",
-  "xp": 5935,
+  "xp": 5950,
   "xp_this_level": 5500,
   "xp_next_level": 6600,
   "proficiency": 4,
@@ -45,7 +45,7 @@
       "raw": 12,
       "cap": null,
       "mod": 1,
-      "temper": 85,
+      "temper": 86,
       "next_at": 100,
       "fell": 12,
       "banked": false
@@ -168,7 +168,7 @@
       "tree": "Binding",
       "rank": 5,
       "banked_rank": 0,
-      "practice": 60,
+      "practice": 61,
       "next_at": 70,
       "sealed_until_knot": null,
       "sealed_by_first": false,
@@ -187,7 +187,7 @@
       "tree": "Insight",
       "rank": 5,
       "banked_rank": 0,
-      "practice": 67,
+      "practice": 68,
       "next_at": 70,
       "sealed_until_knot": null,
       "sealed_by_first": false,
@@ -594,7 +594,7 @@
   },
   "chapter_now": {
     "week_start": "2026-12-06",
-    "through": "2026-12-10",
+    "through": "2026-12-11",
     "tier_so_far": "Hard-won",
     "chapter": 10
   },
