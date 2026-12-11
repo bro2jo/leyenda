@@ -2,7 +2,6 @@
 
 One or two italic sentences close each log reply (rules: `.claude/skills/log/reply.md`, "The glimpse"). Texture only: no plot, no plants, no names the page has not spoken, nothing a later scene must honour. Newest last, one line each, `- YYYY-MM-DD · kind · text`; keep the last 20. The site never reads this file.
 
-- 2026-12-07 · saying · When the clan smith pronounces southern steel soft, Hollis only says, "Kneel to that," and goes on oiling his blade.
 - 2026-12-07 · ledger · Wren's tally of the hold's woodpile: down by a third since the company came. Beneath it, in a different hand: Hollis burns it faster than he admits.
 - 2026-12-07 · overheard · An old woman of the hold, to a guest who praised her fire: "It is a fire. Go and praise the woodcutter." The guest, to his credit, went.
 - 2026-12-08 · body · He wakes long before the hold does, the fire down to red, and lies listening to the house breathe until the light comes. His eyes feel full of sand. His hands, at least, are warm.
@@ -22,3 +21,4 @@ One or two italic sentences close each log reply (rules: `.claude/skills/log/rep
 - 2026-12-10 · ledger · Wren's newest column, kept for no reason she will admit: the hold's children who can now say "Road's the road" in a southern accent. As of tonight, all of them.
 - 2026-12-11 · house · Ash has found out that the hold's children will throw a stick into deep snow for exactly as long as he will fetch it. The arrangement suits everyone but the stick.
 - 2026-12-11 · overheard · The hold's smith, turning one of the company's horseshoes over in his hand: "Pretty. Like a bracelet." He hands it back. "I'll make you real ones."
+- 2026-12-11 · weather · A grey afternoon that cannot decide between sleet and snow, and tries both by turns on the same small square of yard.
