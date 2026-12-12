@@ -4,9 +4,9 @@
     "book": 3,
     "chapter": 10,
     "beat": "b3.3",
-    "next_scene": 6,
+    "next_scene": 7,
     "stage": "scene",
-    "last_written": "ch10:s5",
+    "last_written": "ch10:s6",
     "rank_on_page": "Tempered"
   },
   "book_question": "What is the Grace, really? (Book II; Darrow fights on his feet but cannot run: every fight held, not chased)",
@@ -181,8 +181,8 @@
         "challenge": null,
         "invite": null,
         "device_allowed": false,
-        "status": "next",
-        "wrote": null
+        "status": "written",
+        "wrote": "ch10:s6"
       },
       {
         "n": 7,
@@ -197,7 +197,7 @@
         "challenge": null,
         "invite": null,
         "device_allowed": true,
-        "status": "planned",
+        "status": "next",
         "wrote": null
       },
       {
@@ -611,7 +611,29 @@
     }
   },
   "quest_summary": "Confessor Ivo Marrant is coming up the Holloway with five grey cloaks (six in all), a cart, a censer, and a writ naming the Faithless at Saint Ysolde's. Darrow's name is first; Hollis is second. Rae Thorne, the carter who heard the list read, is in the House; her cart and oxen wait at the winch-house below, where one of the six will stay; the rest camp on the lower terrace under the gate.",
-  "open_micro": null,
+  "open_micro": {
+    "slot": 6,
+    "chapter": 10,
+    "scene": "6",
+    "opened": "2026-12-12",
+    "axis": "candor_guile",
+    "ask": "At the meal-fire the far hold's elder asks the Vaelmark's captain, through Rae, why his king sends his dead over the river, and whether he knew. What does Darrow say?",
+    "options": [
+      "The whole of it: the stones empty them, the Crown puts them out east with their names taken off, and in twelve years he never once asked where they went.",
+      "Only what serves tomorrow night: how a Lance would hold four hundred paces with two holds and the lamps they have left.",
+      "Give the question to Maelis, who kept them thirty years."
+    ],
+    "bearing": [
+      {
+        "candor": 1
+      },
+      {
+        "guile": 1
+      },
+      null
+    ],
+    "default": 1
+  },
   "temptation": {
     "planted": [
       {
@@ -664,7 +686,7 @@
     "chapters_per_book": 4
   },
   "tallies": {
-    "chased": 2,
+    "chased": 3,
     "held": 14
   },
   "tallies_log": [
@@ -795,6 +817,14 @@
       "why": "09:s7: held the coal to the wick with a walker's hand on his wrist",
       "book": 3,
       "chapter": 9
+    },
+    {
+      "date": "2026-12-12",
+      "name": "chased",
+      "delta": 1,
+      "why": "10:s6: ran the flat thirty-one times past a gully trodden in the night and never looked; Ilse: Fast. Blind.",
+      "book": 3,
+      "chapter": 10
     }
   ]
 }

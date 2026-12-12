@@ -466,3 +466,68 @@ Across the fire, through the heat, Hollis sat on his sledge with his hand over h
 When it was done and the watch were kicking the edges in, Wren came and stood next to him at the post. She had the ledger out, and the pencil, and had written nothing since the word *book*.
 
 "There's a book," she said. "With their names in it. Every one they ever put on a cart." She was not looking at him; she was looking at the fire. "Somebody has it."
+
+### Scene 6 — Four Hundred Paces
+
+On the ninth run he started laughing and could not stop.
+
+He had a sack of iron wedges over one shoulder and Ash at his knee and the lad from the hunt somewhere behind him, losing ground and swearing about it in his own tongue, and the snow on the flat had been beaten hard by two holds' feet since first light, and it was flat. It ran four hundred paces straight from the landing to the throat of the valley, where both holds were driving the new stakes in a line across the track with their mauls going like a slow heart; and he ran it. A stride and a stride and a stride, the knee taking each and giving it back, the cold air going into him in great dry gulps that tasted of nothing at all, the stakes getting bigger, the faces at the stakes turning to see him come. He had forgotten this. Not running: he had run on the river and on the stream. He had forgotten running at something, with something on his shoulder that somebody wanted, and a man at the other end holding his hands out for it.
+
+He came up to the new stakes and slowed over four steps, as he had been taught, and turned, and dropped the wedges into a mauler's hands, and the mauler said something that the men around him laughed at, and Darrow laughed back without the faintest idea what it was, and went.
+
+All day it went on like that. Word from the landing to the stakes and word back. Wedges. Hot stones in a bucket of ash from the hold's fires for the men cutting the lead, so they could warm their hands on them and go on. Hob came down the flat twice an hour with stakes on the sledge behind him and Rae at his head, and the second time Darrow went past them she said, without turning round, "You'll wear a road," and he laughed so loud that Hob put his ears back.
+
+The ground went into his legs a piece at a time. The old line on the bank, with its cold lamps now taken down. The landing, where the watch had sawn a lead in the ice the length of the stakes and a cart's width across, black water steaming in the cold, and laid planks across it that two men could lift and throw down. The planks themselves, which rang underfoot and gave a little, which he walked every time and never jumped, with Maelis on the bank by the menders' fire watching his feet across them, every time. Then the flat, four hundred paces. Then the gate in the new stakes, one cart wide. And just inside the gate, the great fire, laid and not lit: a heap of split pine as tall as a man and as long as a byre, waiting for a night.
+
+On the twentieth run the lad from the hunt tried to jump the lead.
+
+He came down the flat at Darrow's heels, flat out, and at the planks he did not slow but went straight off the bank over the black water as if he had wings. He did not have wings. He landed on the far edge of the planks with one foot and the other in the air, and windmilled, and a woman of the watch caught him by the back of his furs and hauled him in like a fish, and then hit him round the head with her open hand, hard, three times, and said something to the whole landing that made the whole landing laugh.
+
+Darrow had stopped on the near planks to see. He looked at the black water going by under the planks, quick and smooth and colder than anything, and at the lad rubbing his head, and found he had stopped laughing.
+
+---
+
+At the landing, late in the afternoon, a woman of the far hold was telling Rae something while Rae unhitched Hob.
+
+Darrow came off the planks with the empty ash-bucket and caught the end of it. He had a dozen words of the clans' tongue now, and none of them was any use to him, except one. He heard the woman say it, in the middle of a long sentence, with her hand pointing downriver, the way you point at a place you have been told about and never seen. *Haskel.*
+
+Rae's hands stopped on Hob's traces. Then they went on.
+
+"What's she saying?"
+
+"The next hold down," said Rae. "Below this one, if the line goes. Half a night's going, on the ice." She lifted the trace off its hook and hung it over her shoulder. "She says they'll have had word by now. Or they won't."
+
+She had not said the name. He looked at her, and she looked at the ox. She knew he had heard it. It was hers, and she was keeping it.
+
+He let it be.
+
+---
+
+They ate at the new stakes as the light went, round a fire the size of a cooking-pit, with the great fire laid and dark behind them. The menders came up from the landing with the far hold's mender, and the watch from the stakes, and the elders on their sledges; Hollis was there, wrapped to the eyes, telling the far hold's one-legged elder exactly what was wrong with the way the stakes were set, through nobody. Garret sat at the edge of the light with his firepot between his feet and his hands round a bowl. Wren had the run counted. "Thirty-one," she told Darrow, as she sat down, as if he had asked. "Thirty-two with the lad's."
+
+The heat of the day went out of Darrow when he sat. He felt it go out of his chest first, and the cold come up out of the trodden snow into him, and the legs still humming under it, pleased with themselves.
+
+Ilse came and sat across from him. She ate for a while. Then she pointed with her spoon, not at him, but past him, north, across the flat.
+
+He turned to look. Halfway between the landing and the new stakes, on the north side of the flat, a gully came down out of the trees to the level: a fold in the hill, full of shadow now, the kind of place a man running past at a stride would take for nothing. The snow at its mouth was trodden. Trodden flat, wide, in the night; and the watch had been nowhere near it all day.
+
+He had run past it thirty-one times.
+
+"Fast," Ilse said, in her rough Vaelish, over the spoon. "Blind."
+
+She went back to her bowl. Rae, on the bench beside her, said something to her low in the clans' tongue, and he heard the name again in it. Ilse heard her out. Then she shook her head, once, and said three words, and Rae nodded as if she had expected nothing else, and looked at the fire.
+
+It needed no Vaelish. Ilse had two holds and one line, and no runner to spare.
+
+The one-legged elder had been watching all of it from his sledge. He cleared his throat now, and the people round the fire turned to him as people turn to an elder, and he spoke to Rae for a long time, slowly, looking at Darrow the whole while.
+
+Rae gave it over flatly, word for word.
+
+"He says he has seen what was burned. He says his people have carried lamps against those things for his whole life, and his mother's, and they always knew they were the Vaelmark's. He says what he never knew is why." She listened to the last of it. "He asks the Vaelmark's captain why his king sends his dead over the river to them. And whether he knew."
+
+The fire cracked. Across it the old man waited, with both hands on the head of his peg.
+
+**What does Darrow say?**
+1. **The whole of it: the stones empty them, the Crown puts them out east with their names taken off, and in twelve years he never once asked where they went.**
+2. **Only what serves tomorrow night: how a Lance would hold four hundred paces with two holds and the lamps they have left.**
+3. **Give the question to Maelis, who kept them thirty years.**

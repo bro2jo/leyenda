@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "10",
-    "scene": "5",
+    "scene": "6",
     "place": "the-thornwild",
-    "anchor": "chronicle/10-water-is-a-wall.html#scene-5"
+    "anchor": "chronicle/10-water-is-a-wall.html#scene-6"
   },
-  "last_seen_doing": "Said the far cots are the ones somebody paid a chit for; asked by Ilse whether in thirty years she never asked where the rest went, she said nothing in front of the hold.",
-  "now": "Among the menders at the burn-ground.",
+  "last_seen_doing": "Watched his feet across the planks over the lead every time.",
+  "now": "At the meal-fire with the menders.",
   "story_so_far": "Shut out by the hold's mender, she read a watchman's frozen arm at the river line and asked to look at a walker before the clans burned it, and found a slow cold beat in it and nobody behind the eyes. She argued that a true thing kept goes bad and he should say it. On the river line she warmed his gripped hand inside her coat, and at the fire looked long at the print it left.",
   "quote": {
     "text": "The slow way, Captain. Every time. Or I'll have Wren count your steps and read me the number at every bell.",
@@ -1339,6 +1339,10 @@
     {
       "chapter": "10",
       "scene": "5"
+    },
+    {
+      "chapter": "10",
+      "scene": "6"
     }
   ]
 }

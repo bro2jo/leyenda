@@ -113,6 +113,8 @@ Anything named in the Chronicle that isn't already in `bible/` goes here the fir
 - **The river line** — A palisade of sharpened stakes along the east bank of the Wend, with a lamp on a post every ten paces burning day and night, and the clans' watch asleep on their spears beneath them, one in three awake. By day, across the ice, the grey figures stand in the far trees (Ch 9 Sc 3).
 - **The far hold** — A clan hold from up the river that came down the Wend's ice to Corrach on sledges, old, beasts and dead together, after its whole line of lamps went out in one night; two more holds are said to be on the ice behind it (Ch 10 Sc 1).
 - **The seam-hook** — A hook for drawing out stitches, issued one to a detail in a roll with the chits, Garret says; the badges of the Vaelmark's emptied are unpicked with it before they are carted east (Ch 10 Sc 5).
+- **The lead at the landing** — A cart's width of open water sawn in the Wend's ice along the front of the stakes at the landing below Corrach, bridged with planks two men can lift and throw down; the grey ones do not cross water on purpose (Ch 10 Sc 6).
+- **The new stakes** — Corrach's second wall, driven across the throat of the valley track four hundred paces back from the river, with a gate one cart wide and a great fire laid unlit inside it; between them and the landing, four hundred paces of flat beaten snow (Ch 10 Sc 6).
 
 ## Songs and verses
 

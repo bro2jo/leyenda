@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "10",
-    "scene": "5",
+    "scene": "6",
     "place": "the-thornwild",
-    "anchor": "chronicle/10-water-is-a-wall.html#scene-5"
+    "anchor": "chronicle/10-water-is-a-wall.html#scene-6"
   },
-  "last_seen_doing": "Took Garret off his knees as his own until the thaw; carried the lamp at the front of the twelve to the burn-ground and stood beside it while they burned, mouth shut.",
-  "now": "At the burn-ground in the river's bend, the twelve burned, with Wren beside him at the lamp-post.",
+  "last_seen_doing": "Ran word, wedges and hot stones over the four hundred paces between the landing and the new stakes all day, laughing, crossing the lead on its planks and never jumping it; heard Haskel's name and let Rae keep it.",
+  "now": "At the meal-fire by the new stakes with the elder's question in front of him, the ground of the coming night in his legs.",
   "story_so_far": "Taken in on the guest's bench of a clan hold, he found a cart in the yard like the ones behind the spears at the ford, and was shown the river line, where lamps hold the grey walkers off the ice. He held his tongue while the clans burned one, ran a boar down a frozen stream laughing and gave the kill to the lad who turned it, and was made household. He stood a night on the river line, and one of the walkers took him by the wrist and left the print of its hand. At the fire the red-handed woman told him why she pulled him out of the Wend, and waits now for what he gives back.",
   "quote": {
     "text": "I was never much good at it anyway.",
@@ -2794,6 +2794,18 @@
       "evidence": "He kept his mouth shut, and his feet."
     },
     {
+      "fact": "He ran the flat between the landing and the new stakes all day and loved it out loud.",
+      "chapter": "10",
+      "scene": "6",
+      "evidence": "On the ninth run he started laughing and could not stop."
+    },
+    {
+      "fact": "He ran past a gully trodden in the night on the north side of the flat thirty-one times without seeing it.",
+      "chapter": "10",
+      "scene": "6",
+      "evidence": "He had run past it thirty-one times."
+    },
+    {
       "fact": "As a boy of eleven he had walked at a horse's head since before he could argue, the way a horse-breeder's son is raised in the Edgemoor hills.",
       "chapter": "tale01",
       "scene": "p1",
@@ -3556,6 +3568,10 @@
     {
       "chapter": "10",
       "scene": "5"
+    },
+    {
+      "chapter": "10",
+      "scene": "6"
     },
     {
       "chapter": "tale01",

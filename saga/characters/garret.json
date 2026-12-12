@@ -21,12 +21,12 @@
   },
   "last_seen": {
     "chapter": "10",
-    "scene": "5",
+    "scene": "6",
     "place": "the-thornwild",
-    "anchor": "chronicle/10-water-is-a-wall.html#scene-5"
+    "anchor": "chronicle/10-water-is-a-wall.html#scene-6"
   },
-  "last_seen_doing": "Kept the twelve's ring of lamps lit all night as ordered; at the burn-ground named the seam-hook and told, as a procedure, how his Lance carted the emptied east.",
-  "now": "At the burn-ground with his firepot, Darrow's until the thaw.",
+  "last_seen_doing": "Sat at the edge of the meal-fire with his firepot between his feet.",
+  "now": "At the meal-fire by the new stakes.",
   "story_so_far": "A Vaelmark man in clan wool who came down the frozen Wend with the far hold, two winters among the high holds shoeing their ponies. He went down on one knee on the river ice at sunrise to nothing, hauled wood beside Darrow without a word, and at the cold lamps past the north bend named himself, Garret of the Third Lance, and knelt to Darrow for an order.",
   "quote": {
     "text": "I've not had an order in two winters, Ser. I'd be glad of one. I'm good at them.",
@@ -91,6 +91,10 @@
     {
       "chapter": "10",
       "scene": "5"
+    },
+    {
+      "chapter": "10",
+      "scene": "6"
     }
   ]
 }

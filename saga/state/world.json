@@ -45,11 +45,19 @@
         "2026-12-10"
       ],
       "written": "2026-12-10"
+    },
+    {
+      "scene": 6,
+      "title": "Four Hundred Paces",
+      "covers": [
+        "2026-12-11"
+      ],
+      "written": "2026-12-12"
     }
   ],
   "location": {
     "place": "the-thornwild",
-    "detail": "the burn-ground on the flat in the river's bend",
+    "detail": "the meal-fire at the new stakes across the valley's throat, at dusk",
     "_about": "place is an id from saga/state/places.json; detail is a short phrase, where in the place he is (the site prints it after the place's name). Weather is season's, events are last_beat's"
   },
   "season": "deep winter at the Wend: snow over the river ice, and old forest beyond it",
@@ -59,7 +67,7 @@
     "_about": "on_the_page is what the site shows and must be supported by the chronicle; the GM's own summary lives in saga/state/_gm/plan.json (quest_summary). One job: the quest itself (who wants what, what stands in the way, the price), not the latest scene (last_beat) or what he is fighting (current_struggle)"
   },
   "current_struggle": "The hall's fire: Ilse's open hand on the bench across it, and the whole hold waiting for what he saw from the west bank.",
-  "last_beat": "When the twelve were burned, Wren stood by Darrow at the lamp-post with her ledger out and nothing written since the word book, and said there is a book with all their names in it, and somebody has it.",
+  "last_beat": "At the meal-fire the far hold's one-legged elder asked the Vaelmark's captain, through Rae, why his king sends his dead over the river, and whether he knew; and waited with both hands on the head of his peg.",
   "companions": {
     "maelis": {
       "approval": 72,
@@ -444,5 +452,5 @@
     "08-no-bells": "Across the frozen Wend into the Thornwild, the company is turned back by the clans' watch, until Rae spends her grandmother's name and Darrow gives his own at a holdfast's gate.",
     "09-red-to-the-wrist": "In a clan hold beyond the Wend, Darrow joins the hunt and the river line's night watch, and the red-handed woman who pulled him out of the river names her price for telling him why."
   },
-  "last_updated": "2026-12-10"
+  "last_updated": "2026-12-12"
 }
