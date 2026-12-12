@@ -2,7 +2,6 @@
 
 One or two italic sentences close each log reply (rules: `.claude/skills/log/reply.md`, "The glimpse"). Texture only: no plot, no plants, no names the page has not spoken, nothing a later scene must honour. Newest last, one line each, `- YYYY-MM-DD · kind · text`; keep the last 20. The site never reads this file.
 
-- 2026-12-08 · saying · A carter, asked by the hold's children why southerners talk so slowly, shrugs: "Road's the road." They take it for deep wisdom and say it to each other all afternoon.
 - 2026-12-08 · weather · Snow all evening, small and dry, the kind that doesn't so much fall as drift about looking for somewhere to settle.
 - 2026-12-08 · house · Hollis has learned exactly one word of the clans' tongue. He believes it means thank you. The hold's children, who shriek every time he says it, clearly believe it means something better.
 - 2026-12-09 · overheard · A clan boy, watching Darrow lace his boots by the door: "Does he always take this long?" Rae, not looking up from her own: "Only when he's thinking. So, yes."
@@ -22,3 +21,4 @@ One or two italic sentences close each log reply (rules: `.claude/skills/log/rep
 - 2026-12-11 · ledger · Wren has measured the week's snow every morning against the hold's gatepost: up to the second notch. A note beside the figure: or the gatepost is sinking.
 - 2026-12-11 · body · He has learned the clan way with mittens at last, the thumb in last and the cuff turned under, and his hands stay warm the whole length of the yard.
 - 2026-12-11 · overheard · A clan girl, patiently, to Wren: "You count dogs by the tails. The heads won't keep still." Wren writes it down.
+- 2026-12-12 · weather · First light comes up pink over the snow, holds it long enough for everyone to notice, then thinks better of it and goes grey for the day.
