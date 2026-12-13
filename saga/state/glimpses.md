@@ -2,7 +2,6 @@
 
 One or two italic sentences close each log reply (rules: `.claude/skills/log/reply.md`, "The glimpse"). Texture only: no plot, no plants, no names the page has not spoken, nothing a later scene must honour. Newest last, one line each, `- YYYY-MM-DD · kind · text`; keep the last 20. The site never reads this file.
 
-- 2026-12-09 · overheard · A clan boy, watching Darrow lace his boots by the door: "Does he always take this long?" Rae, not looking up from her own: "Only when he's thinking. So, yes."
 - 2026-12-09 · ledger · Wren's tally of boots worn through since the river: two pairs, one resoled, one past saving. A line beneath: Ash, none, and smug about it.
 - 2026-12-09 · verse · Down the horse-line someone is humming The Grey Mare of Edgemoor, and gets as far as "she never once asked me the why or the where" before Darrow joins in, badly, and is asked to stop.
 - 2026-12-09 · weather · A night so clear the stars look near enough to knock against, and the cold comes down off them as if poured.
@@ -22,3 +21,4 @@ One or two italic sentences close each log reply (rules: `.claude/skills/log/rep
 - 2026-12-12 · weather · First light comes up pink over the snow, holds it long enough for everyone to notice, then thinks better of it and goes grey for the day.
 - 2026-12-12 · house · Maelis has taught the hold's children to wash their hands before bread. In return they have made up a song about it, which she pretends not to like and has been heard humming.
 - 2026-12-12 · saying · Wren's count of the morning's bread and the old cook's disagree by four loaves. "Loaves don't lie," says the cook, and Wren, for once, has no answer ready.
+- 2026-12-12 · overheard · Overheard in the stable yard: a carter swearing his mule can tell a feast-day bell from a market bell, and a stablehand asking, fairly, why it balks at both.
