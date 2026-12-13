@@ -531,3 +531,97 @@ The fire cracked. Across it the old man waited, with both hands on the head of h
 1. **The whole of it: the stones empty them, the Crown puts them out east with their names taken off, and in twelve years he never once asked where they went.**
 2. **Only what serves tomorrow night: how a Lance would hold four hundred paces with two holds and the lamps they have left.**
 3. **Give the question to Maelis, who kept them thirty years.**
+
+### Scene 7 — Two Fingers
+
+"The stones empty them," Darrow said.
+
+He said it across the meal-fire to the old man with the ash peg, the night before, with the whole of two holds listening and Rae a breath behind him in the clans' tongue. "I don't know how. I know they do. Then the Crown puts what's left of them on a cart and takes them east with the badges unpicked, and tells the villages it's your witchery." He made himself go on to the end of it. "I rode in a Lance twelve years. I never once asked where they went."
+
+Rae gave him all of it. The old man heard it out with both hands on his peg, and nodded once, slowly, as if a debt he had written off long ago had been paid in a coin he did not want; and across the fire Maelis, who had been asked the same thing two days before and had kept silent, looked at Darrow for the space of a breath and then looked at her hands.
+
+---
+
+The next day Hollis had himself hauled down to the old line on the bank. He asked two of his clan boys for it at breakfast, and they pulled the sledge the whole hour down the valley track with him sitting on it like a sack of meal and swearing at every rut, and set him down at the stakes above the landing, facing the river. Then he sent them away.
+
+Darrow found him there in the short afternoon. He sat down on the end of the sledge without being asked.
+
+Across the river, among the far trees, the grey ones stood in the daylight as they always did, singly and in twos and threes, a long way back among the trunks, with snow on their shoulders. Hollis was looking at them one at a time, as a sergeant goes along a rank, a face and then the next face, and his lips were moving.
+
+"That one," he said, after a while. "Far left, by the split pine. Stands like a man I had. Bad hip. Walked like a gate swinging." He looked a long time. "Could be anyone. Half the Lowmarch walks like a gate." He went on to the next. "That one's the right height for one of my corporals. So's the one behind him." The next. "I'd know my own. I'd have said I'd know my own anywhere." He stopped. "I can't swear to one of them, Captain. Not one. That's worse."
+
+Darrow let it stand.
+
+After a time Hollis unbuckled the beech leg at the knee, there on the sledge in the cold, and turned the cup over, and took out of it the paper that had ridden in it since the House, folded small, the blue wax of the seal cracked across where his thumb had broken it in the shallows. He kept it folded. He held it on his good knee, and they both looked at it.
+
+"Clear the ford," said Hollis. "That's all it says. Clear the ford. The Sixth and the Ninth to clear the ford, the Second in reserve."
+
+"It said ride two Lances into a river," said Darrow, "onto people running with their carts from our own dead."
+
+"It didn't say that."
+
+"No. It just meant it."
+
+Hollis turned the paper over on his knee, so the seal was underneath. "Did he know?" he said. "Whoever put the wax on. What was behind the carts."
+
+"I don't know."
+
+"No," said Hollis. "Nor do I." He put the paper back in the cup and buckled the leg on again, slowly, strap by strap, as if he would sooner have been doing anything else with his hands.
+
+---
+
+There had been other fords.
+
+He thought of them now as a list, for the first time, sitting at the sledge's tail looking at the river: twelve years of them, every autumn's raid and every spring's answer, the Lances sent across the water at the clans because the clans had come across it at the granaries. He went back through them one by one, as Hollis had gone along the trees. The autumn ford, and the boy with the spear too long for him. Before that, the one in the rain, where the Ninth had come down off a ridge onto a ford in a valley like this one and gone through the clans on the stones as if they were standing corn. Before that, others.
+
+Were there carts?
+
+That was what he found, going back: he could not say. He could see every one of those fords from the saddle: the water, the line of spears, the angle to take it at, the moment to go. Behind the line, in every one of them, there was snow, or mist, or nothing. He had never once looked.
+
+"There was a ford in the autumn, years back," he said. "A boy came at my horse out of the shallows with a spear too long for him. I've been remembering him since we crossed. I thought I was remembering him because he was young." He looked at the river. "I don't know if there were carts behind him. I never looked. I can't find one ford in twelve years where I looked." He heard his own voice, flat as a dispatch. "I can't keep any of them clean."
+
+Hollis was quiet for a long time.
+
+Then he lifted his right hand, and closed it into a fist, and put two fingers out from it, straight, held up at the height of his shoulder, the way it was given from the saddle down a line of horse so the men at the back could see it over the men in front.
+
+"Know this?"
+
+Darrow knew it. Every man who had ever ridden in a Lance knew it.
+
+"Hold," said Hollis. "Two fingers. Stop where you are. Don't go in yet." He kept the hand up between them, in the cold. "Every captain in the Lowmarch gives it twenty times a season. I gave it till my arm ached. You know how many times the Ninth's captain gave it, in twelve years?" He answered it himself. "None. Not once. Every man in the Lowmarch knew it. You never held them. You went in first, every time, and they went in after you, and they loved you for it, the poor bastards. There wasn't a lad in the Ninth who'd have changed you for a captain who held."
+
+He put his hand down on his knee.
+
+---
+
+Rae came down the track at the end of the afternoon with Hob, to take the sledge back up before the light went. She looked at the two of them on it, and at Hollis's face, and let Hob stand. She sat down on the snow at the sledge's foot with her back against the runner, between Darrow's boots and the river, and the three of them watched the far trees go blue together for a while.
+
+Across the river, low down on the west bank, a small fire came up in the dusk among the reeds.
+
+"Three nights," said Rae. "Same place. One rider." She did not take her eyes off it. "Somebody's waiting for something."
+
+---
+
+Ilse came by on her way up to the new stakes with the watch behind her, and Hollis stopped her.
+
+"Tell her," he said to Rae, "I want a chair at the new gate tomorrow night. And the horn. I can sit, and I can blow a horn, and I can tell the lads which way to look, which is more than most men with two legs can manage."
+
+Rae told her. Ilse looked down at him on his sledge, a long, slow look, the beech leg and the white beard and the red face; and she laughed, the slow laugh, and turned and said something to the leader of the watch with the horn on its strap across his chest.
+
+The leader unslung it and gave it to Hollis. Then he said something to his men, and two of them went off up the track at a trot.
+
+"They're bringing the chair," said Rae. "The one from the hearth."
+
+Hollis held the horn in both hands and looked at it, and kept quiet.
+
+---
+
+At dusk, at the gate in the new stakes, Wren brought her counts.
+
+She brought them to Hollis in his chair, which the watch had set in the gate with a fur over its seat, and to Ilse, who was standing beside it; Darrow was there, and she did not bring them to him. She had three nights of them now, the whole line every night, every lamp that went out and where, and she read them off in her quick flat ledger voice to Rae, who put them over for Ilse.
+
+"It's always the same one first," Wren said. "Not the same post. The same man. Whichever post they put him on, that's the lamp that goes first. The first night he was at the north bend. Last night he was at the landing. The night before at the middle." She turned the page so Ilse could see it, though Ilse could not read it. "Him."
+
+She kept her hands on the ledger. At the edge of the firelight Garret sat on his heels with his firepot between his feet, with the lamp above him on its post just lit, and his eyes on the coals.
+
+"I don't know why," said Wren. "I've written down that I don't know why."

@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "10",
-    "scene": "6",
+    "scene": "7",
     "place": "the-thornwild",
-    "anchor": "chronicle/10-water-is-a-wall.html#scene-6"
+    "anchor": "chronicle/10-water-is-a-wall.html#scene-7"
   },
-  "last_seen_doing": "Ran word, wedges and hot stones over the four hundred paces between the landing and the new stakes all day, laughing, crossing the lead on its planks and never jumping it; heard Haskel's name and let Rae keep it.",
-  "now": "At the meal-fire by the new stakes with the elder's question in front of him, the ground of the coming night in his legs.",
+  "last_seen_doing": "Told the far hold's elder the whole of it at the meal-fire; sat with Hollis at the old line, said aloud what the paper ordered, went back through his twelve years of fords and found none where he looked behind the line; was shown the hold signal he never gave.",
+  "now": "At the gate in the new stakes at dusk, the night before the dark, with Wren's count in front of the company.",
   "story_so_far": "Taken in on the guest's bench of a clan hold, he found a cart in the yard like the ones behind the spears at the ford, and was shown the river line, where lamps hold the grey walkers off the ice. He held his tongue while the clans burned one, ran a boar down a frozen stream laughing and gave the kill to the lad who turned it, and was made household. He stood a night on the river line, and one of the walkers took him by the wrist and left the print of its hand. At the fire the red-handed woman told him why she pulled him out of the Wend, and waits now for what he gives back.",
   "quote": {
     "text": "I was never much good at it anyway.",
@@ -2806,6 +2806,18 @@
       "evidence": "He had run past it thirty-one times."
     },
     {
+      "fact": "He told the far hold's elder that the stones empty them, the Crown carts them east with their badges unpicked and calls it clan witchery, and that in twelve years he never asked where they went.",
+      "chapter": "10",
+      "scene": "7",
+      "evidence": "I rode in a Lance twelve years. I never once asked where they went."
+    },
+    {
+      "fact": "He can find no ford in his twelve years where he looked at what stood behind the line.",
+      "chapter": "10",
+      "scene": "7",
+      "evidence": "I can't find one ford in twelve years where I looked."
+    },
+    {
       "fact": "As a boy of eleven he had walked at a horse's head since before he could argue, the way a horse-breeder's son is raised in the Edgemoor hills.",
       "chapter": "tale01",
       "scene": "p1",
@@ -3572,6 +3584,10 @@
     {
       "chapter": "10",
       "scene": "6"
+    },
+    {
+      "chapter": "10",
+      "scene": "7"
     },
     {
       "chapter": "tale01",

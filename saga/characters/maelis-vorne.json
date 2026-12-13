@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "10",
-    "scene": "6",
+    "scene": "7",
     "place": "the-thornwild",
-    "anchor": "chronicle/10-water-is-a-wall.html#scene-6"
+    "anchor": "chronicle/10-water-is-a-wall.html#scene-7"
   },
-  "last_seen_doing": "Watched his feet across the planks over the lead every time.",
-  "now": "At the meal-fire with the menders.",
+  "last_seen_doing": "Heard Darrow say at the meal-fire he never asked where they went, looked at him, and then at her hands.",
+  "now": "At the menders' fire at the new stakes.",
   "story_so_far": "Shut out by the hold's mender, she read a watchman's frozen arm at the river line and asked to look at a walker before the clans burned it, and found a slow cold beat in it and nobody behind the eyes. She argued that a true thing kept goes bad and he should say it. On the river line she warmed his gripped hand inside her coat, and at the fire looked long at the print it left.",
   "quote": {
     "text": "The slow way, Captain. Every time. Or I'll have Wren count your steps and read me the number at every bell.",
@@ -1343,6 +1343,10 @@
     {
       "chapter": "10",
       "scene": "6"
+    },
+    {
+      "chapter": "10",
+      "scene": "7"
     }
   ]
 }

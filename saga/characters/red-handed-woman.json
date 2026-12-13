@@ -26,12 +26,12 @@
   },
   "last_seen": {
     "chapter": "10",
-    "scene": "6",
+    "scene": "7",
     "place": "the-thornwild",
-    "anchor": "chronicle/10-water-is-a-wall.html#scene-6"
+    "anchor": "chronicle/10-water-is-a-wall.html#scene-7"
   },
-  "last_seen_doing": "Showed Darrow the trodden gully he had run past all day and named him for it; told Rae she has no runner to spare for the hold below.",
-  "now": "At the meal-fire by the new stakes.",
+  "last_seen_doing": "Laughed at Hollis's asking, and had the watch-leader give him the horn and bring the hearth chair down to the new gate.",
+  "now": "At the gate in the new stakes beside Hollis's chair.",
   "story_so_far": "She came in off the river line at dusk and the hall named her Ilse; she told Darrow to sit, and the next day showed him the walkers held in the lamps and burned one at noon. She asked whose the boar was, named her price for a telling, and put him at the stakes beside her for a night. At the fire she held up the print on his wrist as paid, named herself Ilse of Corrach, and told him: her people ran from the grey ones to the ford, and she pulled out the one Vaelmark face that looked at the trees.",
   "quote": {
     "text": "Look at it. Look. Remember it.",
@@ -221,6 +221,12 @@
       "chapter": "10",
       "scene": "6",
       "evidence": "Ilse had two holds and one line, and no runner to spare."
+    },
+    {
+      "fact": "She gave Hollis the gate chair and the horn for the night.",
+      "chapter": "10",
+      "scene": "7",
+      "evidence": "The leader unslung it and gave it to Hollis."
     }
   ],
   "relationships": [
@@ -322,6 +328,10 @@
     {
       "chapter": "10",
       "scene": "6"
+    },
+    {
+      "chapter": "10",
+      "scene": "7"
     }
   ]
 }

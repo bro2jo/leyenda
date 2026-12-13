@@ -115,6 +115,7 @@ Anything named in the Chronicle that isn't already in `bible/` goes here the fir
 - **The seam-hook** — A hook for drawing out stitches, issued one to a detail in a roll with the chits, Garret says; the badges of the Vaelmark's emptied are unpicked with it before they are carted east (Ch 10 Sc 5).
 - **The lead at the landing** — A cart's width of open water sawn in the Wend's ice along the front of the stakes at the landing below Corrach, bridged with planks two men can lift and throw down; the grey ones do not cross water on purpose (Ch 10 Sc 6).
 - **The new stakes** — Corrach's second wall, driven across the throat of the valley track four hundred paces back from the river, with a gate one cart wide and a great fire laid unlit inside it; between them and the landing, four hundred paces of flat beaten snow (Ch 10 Sc 6).
+- **The hold signal** — A raised fist with two fingers out, given from the saddle down a line of horse: hold, stop where you are, don't go in yet. Every captain in the Lowmarch gives it, Hollis says; the Ninth's captain never once did (Ch 10 Sc 7).
 
 ## Songs and verses
 

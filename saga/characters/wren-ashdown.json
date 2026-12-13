@@ -33,12 +33,12 @@
   },
   "last_seen": {
     "chapter": "10",
-    "scene": "6",
+    "scene": "7",
     "place": "the-thornwild",
-    "anchor": "chronicle/10-water-is-a-wall.html#scene-6"
+    "anchor": "chronicle/10-water-is-a-wall.html#scene-7"
   },
-  "last_seen_doing": "Counted his runs.",
-  "now": "At the meal-fire.",
+  "last_seen_doing": "Brought three nights of lamp counts to Hollis and Ilse at the gate, not to Darrow: whichever post Garret stands, his lamp goes out first.",
+  "now": "At the gate in the new stakes with her ledger.",
   "story_so_far": "She counted the hold's stores aloud until she was walked out of the store-room, counted riders, torches and lamps, and noticed that Rae and the war-leader stopping when he looked was worse than laughing. She argued hard that he should not give his telling before he knew the price. After a night counting lamps on the river line she wrote a long column in her ledger, and has not said what it is.",
   "quote": {
     "text": "Next time you mean to be brave, tell me first. So I don't run.",
@@ -1027,6 +1027,12 @@
       "chapter": "10",
       "scene": "6",
       "evidence": "Thirty-two with the lad's."
+    },
+    {
+      "fact": "Three nights running, the lamp over Garret has gone out first, whichever post he stood.",
+      "chapter": "10",
+      "scene": "7",
+      "evidence": "Whichever post they put him on, that's the lamp that goes first."
     }
   ],
   "relationships": [
@@ -1516,6 +1522,10 @@
     {
       "chapter": "10",
       "scene": "6"
+    },
+    {
+      "chapter": "10",
+      "scene": "7"
     }
   ]
 }

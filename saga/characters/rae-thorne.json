@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "10",
-    "scene": "6",
+    "scene": "7",
     "place": "the-thornwild",
-    "anchor": "chronicle/10-water-is-a-wall.html#scene-6"
+    "anchor": "chronicle/10-water-is-a-wall.html#scene-7"
   },
-  "last_seen_doing": "Hauled stakes with Hob all day; heard from a woman of the far hold that the next hold down is Haskel's, half a night's going on the ice, and kept the name from Darrow; asked Ilse in the clans' tongue for a runner and was refused.",
-  "now": "At the meal-fire beside Ilse, putting the elder's question into Vaelish.",
+  "last_seen_doing": "Came to fetch the sledge and stayed, sitting at its foot with Darrow and Hollis; saw the rider's fire on the west bank.",
+  "now": "At the gate in the new stakes, putting Wren's counts over for Ilse.",
   "story_so_far": "She put the hold's words into Vaelish for him all week, taught him haud from the belly in the byre, and laughed in the byre door with the red-handed woman in the clans' tongue. She would not put into Vaelish a thing the war-leader said to her at the fire, kept it, and let him stay beside her with the ox. At the telling she gave him the ford's song a line behind the hall.",
   "quote": {
     "text": "There's a lamp for every road, they say down there. I carry for the one on this road.",
@@ -1295,6 +1295,12 @@
       "evidence": "It was hers, and she was keeping it."
     },
     {
+      "fact": "A single rider's fire has burned three nights in the same place on the west bank.",
+      "chapter": "10",
+      "scene": "7",
+      "evidence": "\"Three nights,\" said Rae. \"Same place. One rider.\""
+    },
+    {
       "fact": "As a girl she rode the box of her grandmother's cart on the Holloway, and was let hold the lines on the straight.",
       "chapter": "tale02",
       "scene": "p1",
@@ -1804,6 +1810,10 @@
     {
       "chapter": "10",
       "scene": "6"
+    },
+    {
+      "chapter": "10",
+      "scene": "7"
     },
     {
       "chapter": "tale02",

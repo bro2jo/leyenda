@@ -34,12 +34,12 @@
   },
   "last_seen": {
     "chapter": "10",
-    "scene": "6",
+    "scene": "7",
     "place": "the-thornwild",
-    "anchor": "chronicle/10-water-is-a-wall.html#scene-6"
+    "anchor": "chronicle/10-water-is-a-wall.html#scene-7"
   },
-  "last_seen_doing": "Told the far hold's one-legged elder what was wrong with how the stakes were set, through nobody.",
-  "now": "At the meal-fire by the new stakes, wrapped to the eyes.",
+  "last_seen_doing": "Had himself hauled down to the old line by his own asking, searched the grey faces for his own men and could swear to none; took the writ out of the leg's cup; showed Darrow the hold signal, and told him how many times in twelve years the Ninth's captain had given it: none; asked Ilse for the chair at the new gate and the horn, and got them.",
+  "now": "In the hearth chair set in the gate of the new stakes, the watch-leader's horn in his hands.",
   "story_so_far": "Given the old men's chair and an ancient clansman to hold, he found the thing in the hold he still does best and taught three clan boys to fight a seated man from a chopping block. He gave the Captain his stump and watched the hunt from a sledge. When the company argued what Darrow should give the red-handed woman, he said nothing at all. At the fire he heard the clans' words to the tune the Sixth sang going into the water.",
   "quote": {
     "text": "I'm right about most things. Nobody pays me for it.",
@@ -1078,6 +1078,24 @@
       "chapter": "10",
       "scene": "5",
       "evidence": "Witchery keeps a book, does it."
+    },
+    {
+      "fact": "He searched the grey ones across the river for his own men and could not swear to one.",
+      "chapter": "10",
+      "scene": "7",
+      "evidence": "I can't swear to one of them, Captain. Not one. That's worse."
+    },
+    {
+      "fact": "He does not know whether whoever sealed the writ knew what stood behind the carts.",
+      "chapter": "10",
+      "scene": "7",
+      "evidence": "\"No,\" said Hollis. \"Nor do I.\""
+    },
+    {
+      "fact": "He told Darrow the Ninth's captain never gave the hold signal once in twelve years, and the Ninth loved him for it.",
+      "chapter": "10",
+      "scene": "7",
+      "evidence": "None. Not once."
     }
   ],
   "relationships": [
@@ -1622,6 +1640,10 @@
     {
       "chapter": "10",
       "scene": "6"
+    },
+    {
+      "chapter": "10",
+      "scene": "7"
     }
   ]
 }
