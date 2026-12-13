@@ -176,7 +176,11 @@
             },
             null
           ],
-          "default": 1
+          "default": 1,
+          "answer": {
+            "option": 1,
+            "by": "darrow"
+          }
         },
         "challenge": null,
         "invite": null,
@@ -607,33 +611,11 @@
         "flint",
         "banner"
       ],
-      "approval_pending": 7
+      "approval_pending": 9
     }
   },
   "quest_summary": "Confessor Ivo Marrant is coming up the Holloway with five grey cloaks (six in all), a cart, a censer, and a writ naming the Faithless at Saint Ysolde's. Darrow's name is first; Hollis is second. Rae Thorne, the carter who heard the list read, is in the House; her cart and oxen wait at the winch-house below, where one of the six will stay; the rest camp on the lower terrace under the gate.",
-  "open_micro": {
-    "slot": 6,
-    "chapter": 10,
-    "scene": "6",
-    "opened": "2026-12-12",
-    "axis": "candor_guile",
-    "ask": "At the meal-fire the far hold's elder asks the Vaelmark's captain, through Rae, why his king sends his dead over the river, and whether he knew. What does Darrow say?",
-    "options": [
-      "The whole of it: the stones empty them, the Crown puts them out east with their names taken off, and in twelve years he never once asked where they went.",
-      "Only what serves tomorrow night: how a Lance would hold four hundred paces with two holds and the lamps they have left.",
-      "Give the question to Maelis, who kept them thirty years."
-    ],
-    "bearing": [
-      {
-        "candor": 1
-      },
-      {
-        "guile": 1
-      },
-      null
-    ],
-    "default": 1
-  },
+  "open_micro": null,
   "temptation": {
     "planted": [
       {

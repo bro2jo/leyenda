@@ -2890,6 +2890,32 @@
         "Refuse him: \"I've no orders to give. The woman with the red hands has.\"",
         "Ask him why he still kneels."
       ]
+    },
+    {
+      "id": "c10.3",
+      "made": {
+        "chapter": 10,
+        "scene": "6",
+        "date": "2026-12-13"
+      },
+      "chose": "At the meal-fire by the new stakes, answered the far hold's elder with the whole of it: the stones empty them, the Crown puts them out east with their names taken off, and in twelve years he never once asked where they went.",
+      "now": {
+        "approval": {
+          "hollis": 1,
+          "ilse": 2,
+          "maelis": 2,
+          "rae": 2,
+          "wren": -2
+        },
+        "bearing": {
+          "candor": 1
+        }
+      },
+      "due": [],
+      "declined": [
+        "Only what serves tomorrow night: how a Lance would hold four hundred paces with two holds and the lamps they have left.",
+        "Give the question to Maelis, who kept them thirty years."
+      ]
     }
   ],
   "rules": [

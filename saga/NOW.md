@@ -13,7 +13,7 @@
 - **The tales:** Tale 1 — Where Not to Stand (told in full) · Tale 2 — Road's the Road (told in full) · Tale 3 — Two Boys Holding Horses (2 of 3 told)
 - **Against him:** A line moved back to the valley's throat, a gully on the flat trodden in the night that nobody watched, and Haskel's hold below the river line unwarned.
 - **Next:** Darrow answers the far hold's elder: why his king sends his dead over the river, and whether he knew.
-- **Open choice (a small one):** At the meal-fire the far hold's elder asks the Vaelmark's captain, through Rae, why his king sends his dead over the river, and whether he knew. What does Darrow say? 1. The whole of it: the stones empty them, the Crown puts them out east with their names taken off, and in twelve years he never once asked where they went. / 2. Only what serves tomorrow night: how a Lance would hold four hundred paces with two holds and the lamps they have left. / 3. Give the question to Maelis, who kept them thirty years.
+- **Open choice:** none.
 
 *The records behind this page: `saga.py history`, `saga.py threads` (GM), `saga.py brief` before writing. Open threads and the GM's plan live under `saga/state/_gm/` and never appear here.*
 

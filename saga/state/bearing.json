@@ -311,6 +311,12 @@
       "date": "2026-12-10",
       "axis": "sworn_unsworn",
       "delta": -1
+    },
+    {
+      "why": "c10.3",
+      "date": "2026-12-13",
+      "axis": "candor_guile",
+      "delta": 0
     }
   ],
   "ladder": {
