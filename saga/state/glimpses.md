@@ -2,7 +2,6 @@
 
 One or two italic sentences close each log reply (rules: `.claude/skills/log/reply.md`, "The glimpse"). Texture only: no plot, no plants, no names the page has not spoken, nothing a later scene must honour. Newest last, one line each, `- YYYY-MM-DD · kind · text`; keep the last 20. The site never reads this file.
 
-- 2026-12-09 · weather · A night so clear the stars look near enough to knock against, and the cold comes down off them as if poured.
 - 2026-12-09 · house · The hold's old cook has adopted the company's horses, and feeds them the way she would children: too much, and scolding them for it the whole time.
 - 2026-12-10 · saying · Rae goes out at first light to see to the snares, and Darrow, who has no business saying it to anyone on foot, says "Ride wide." She doesn't ask what he means by it.
 - 2026-12-10 · body · The left knee wakes slower than the rest of him in this cold. By the far end of the hall it has caught up, and he forgets to notice.
@@ -22,3 +21,4 @@ One or two italic sentences close each log reply (rules: `.claude/skills/log/rep
 - 2026-12-12 · overheard · Overheard in the stable yard: a carter swearing his mule can tell a feast-day bell from a market bell, and a stablehand asking, fairly, why it balks at both.
 - 2026-12-12 · body · After the wall-walk his hands are slow to come back. He holds them to the brazier and counts to forty; by thirty they are his again.
 - 2026-12-12 · ledger · The quartermaster's book, under the day: lamp oil, two jars; rope, one coil, mended; one goose, accounted for after some argument.
+- 2026-12-13 · weather · A small thaw in the night. By morning every icicle on the gatehouse holds one drop at its point, as if waiting to see which goes first.
