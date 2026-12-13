@@ -2,81 +2,10 @@
   "_about": "Story state, reader-safe. Claude-owned. Update after every scene and climax. Never put real-world numbers here; GM-only state (plan, flags, factions, companions to come) lives in saga/state/_gm/plan.json and approval moves only through saga.py add. covers lists the days a scene drew on; whether a day is closed lives in the Ledger, not here. The site's Now page gives each field one job, so a fact belongs in one of them: last_beat is the latest scene or Between, current_quest.on_the_page the quest, current_struggle what he is fighting (a sentence or two), location.detail where he is (a phrase); a companion's line there is their character file's last_seen_doing. tether is projected from the records: the Tether stages the page has paid, each with the block that paid it (the Wardrobe opens its pieces for the two of them by it).",
   "book": 3,
   "book_title": "The Running Dark",
-  "chapter": 10,
-  "chapter_title": "Water Is a Wall",
-  "chapter_file": "saga/chronicle/10-water-is-a-wall.md",
-  "scenes": [
-    {
-      "scene": 1,
-      "title": "The Far Hold",
-      "covers": [
-        "2026-12-06"
-      ],
-      "written": "2026-12-07"
-    },
-    {
-      "scene": 2,
-      "title": "Nine Barrels",
-      "covers": [
-        "2026-12-07"
-      ],
-      "written": "2026-12-08"
-    },
-    {
-      "scene": 3,
-      "title": "A Road",
-      "covers": [
-        "2026-12-08"
-      ],
-      "written": "2026-12-09"
-    },
-    {
-      "scene": 4,
-      "title": "The Cold Lamps",
-      "covers": [
-        "2026-12-09"
-      ],
-      "written": "2026-12-10"
-    },
-    {
-      "scene": 5,
-      "title": "Unpicked",
-      "covers": [
-        "2026-12-10"
-      ],
-      "written": "2026-12-10"
-    },
-    {
-      "scene": 6,
-      "title": "Four Hundred Paces",
-      "covers": [
-        "2026-12-11"
-      ],
-      "written": "2026-12-12"
-    },
-    {
-      "scene": 7,
-      "title": "Two Fingers",
-      "covers": [
-        "2026-12-12"
-      ],
-      "written": "2026-12-13"
-    },
-    {
-      "scene": "interlude",
-      "title": "Read Twice",
-      "covers": [
-        "2026-12-13"
-      ],
-      "written": "2026-12-13"
-    },
-    {
-      "scene": "climax",
-      "title": "Neither Wall",
-      "covers": [],
-      "written": "2026-12-13"
-    }
-  ],
+  "chapter": 11,
+  "chapter_title": "Tal",
+  "chapter_file": "saga/chronicle/11-tal.md",
+  "scenes": [],
   "location": {
     "place": "the-thornwild",
     "detail": "the gate in the new stakes, well after midnight, the landing below",
