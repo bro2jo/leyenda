@@ -61,3 +61,8 @@ when,label,stat,dc,d20,d20_b,mode,mods,total,result,note
 2026-12-06T14:06:26,ch09-the-eye,resolve,18,7,,,+1 resolve +4 proficiency +5 Warden's Eye V +3 chapter 9 Triumph,20,SUCCESS,
 2026-12-07T12:52:46,ch10-s1-rope,vigor,17,11,,,+1 vigor +4 proficiency +3 The Long Breath III +1 Ember Bright,20,SUCCESS,
 2026-12-07T12:52:49,ch10-s1-grandmother,resolve,18,11,,,+1 resolve +4 proficiency +5 Warden's Eye V,21,SUCCESS,
+2026-12-13T17:08:30,ch10-the-flat,vigor,18,5,,,+1 vigor +4 proficiency +3 The Long Breath III +1 chapter 10 Hard-won +1 Ember Bright,15,PARTIAL (success at a cost),
+2026-12-13T17:08:32,ch10-the-landing,resolve,19,3,,,+1 resolve +4 proficiency +5 The Mender's Patience V +1 chapter 10 Hard-won,14,FAILURE,
+2026-12-13T17:08:32,ch10-the-landing#reroll,resolve,19,15,,,+1 resolve +4 proficiency +5 The Mender's Patience V +1 chapter 10 Hard-won,26,PARTIAL (success at a cost),Inspiration spent on a failed climax check
+2026-12-13T17:08:38,ch10-the-carry,might,18,17,,,+2 might +4 proficiency +3 Groundbreaker III +1 chapter 10 Hard-won,27,SUCCESS,
+2026-12-13T17:08:40,ch10-edge-of-the-light,resolve,19,18,,,+1 resolve +4 proficiency +5 Warden's Eye V +1 chapter 10 Hard-won,29,SUCCESS,

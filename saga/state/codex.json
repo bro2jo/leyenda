@@ -797,6 +797,13 @@
           "sources": [
             "ch10:s7"
           ]
+        },
+        {
+          "name": "Given",
+          "text": "The Order's word for the men in grey walked out of the Spire's east postern behind a lamp to the carts on the lower road (Ch 10, the interlude).",
+          "sources": [
+            "ch10:interlude"
+          ]
         }
       ],
       "intro": ""

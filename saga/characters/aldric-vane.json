@@ -24,14 +24,14 @@
     "anchor": "chronicle/00-prologue-the-three-heartbeats.html#part-i"
   },
   "last_seen": {
-    "chapter": "05",
-    "scene": "1",
-    "place": "holloway",
-    "anchor": "chronicle/05-the-thornwild-woman-s.html#scene-1"
+    "chapter": "10",
+    "scene": "interlude",
+    "place": "calden",
+    "anchor": "chronicle/10-water-is-a-wall.html#interlude"
   },
-  "last_seen_doing": "Rode at the head of a Lance's column up the Holloway from Coldmere toward the Steps, a Confessor's cart in the middle of it, with the better seat he had always had; Darrow knew him at five miles, and the carter took the cart off the road round the tarn before they met.",
-  "now": "Last seen at the head of a Lance's column on the Holloway above Coldmere, riding up toward the Steps.",
-  "story_so_far": "His seal is on the order that sent the Sixth and the Ninth into the ford: Hollis has looked at it, and Darrow has seen it. His sister writes that he does not sleep.",
+  "last_seen_doing": "Took a summons from the king's hall at the foot of its stair; read the Needle's report again, his brother's message in it word for word; told his sister at supper only that his brother was alive; watched fourteen men in grey follow a lamp out of the east postern to the carts; wrote the Needle new orders and sent them before dawn.",
+  "now": "In Calden, in the Spire's long gallery, with the summons from the king's hall on his table and his new orders gone down the river road.",
+  "story_so_far": "In Calden, Aldric read the Needle's report from the Wend twice, his brother's message in it word for word. He told his sister only that Darrow was alive. He watched a file of men in grey follow a lamp out of the Spire's east postern to the carts, and called them by the Order's word. Before dawn he sent the Needle new orders under his seal.",
   "quote": {
     "text": "Ride wide today.",
     "chapter": "00",
@@ -107,6 +107,48 @@
       "chapter": "03",
       "scene": "2",
       "evidence": "I know you. So I know what I am asking."
+    },
+    {
+      "fact": "The Needle's report from the Wend is the first thing in a year he has read twice.",
+      "chapter": "10",
+      "scene": "interlude",
+      "evidence": "It was the first thing in a year he had read twice."
+    },
+    {
+      "fact": "He has written nothing about the report.",
+      "chapter": "10",
+      "scene": "interlude",
+      "evidence": "About this he had not written a line."
+    },
+    {
+      "fact": "He knows the west bank of the Wend only from the top of it, from the saddle.",
+      "chapter": "10",
+      "scene": "interlude",
+      "evidence": "He knew the west bank from the top of it: from the saddle"
+    },
+    {
+      "fact": "He keeps the names of the sixty men of the Second who came home from the Wend dry, and says them over on the stair at night.",
+      "chapter": "10",
+      "scene": "interlude",
+      "evidence": "He had all sixty names."
+    },
+    {
+      "fact": "He called the men in grey walked out of the east postern by the Order's word for them.",
+      "chapter": "10",
+      "scene": "interlude",
+      "evidence": "The Order had a word for them, and he used it"
+    },
+    {
+      "fact": "He sent the Needle new orders under his seal the same night, before he had said to himself why.",
+      "chapter": "10",
+      "scene": "interlude",
+      "evidence": "before Aldric had once said to himself, in words, why it had to go tonight"
+    },
+    {
+      "fact": "His hands have been cold most of the winter, and he does not mind it.",
+      "chapter": "10",
+      "scene": "interlude",
+      "evidence": "They had been cold most of the winter. He found that he did not mind."
     },
     {
       "fact": "As a boy at Calden's muster he talked a knight with a tower on his coat out of striking Darrow, by telling him that from the steps all anyone saw was a grey that stops very well.",
@@ -241,6 +283,10 @@
       "chapter": "07",
       "scene": "7",
       "mention": true
+    },
+    {
+      "chapter": "10",
+      "scene": "interlude"
     },
     {
       "chapter": "tale03",

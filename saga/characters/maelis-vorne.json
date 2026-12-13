@@ -35,13 +35,13 @@
   },
   "last_seen": {
     "chapter": "10",
-    "scene": "7",
+    "scene": "climax",
     "place": "the-thornwild",
-    "anchor": "chronicle/10-water-is-a-wall.html#scene-7"
+    "anchor": "chronicle/10-water-is-a-wall.html#climax"
   },
-  "last_seen_doing": "Heard Darrow say at the meal-fire he never asked where they went, looked at him, and then at her hands.",
-  "now": "At the menders' fire at the new stakes.",
-  "story_so_far": "Shut out by the hold's mender, she read a watchman's frozen arm at the river line and asked to look at a walker before the clans burned it, and found a slow cold beat in it and nobody behind the eyes. She argued that a true thing kept goes bad and he should say it. On the river line she warmed his gripped hand inside her coat, and at the fire looked long at the print it left.",
+  "last_seen_doing": "Worked at the menders' tables behind the gate with the far hold's mender; called Darrow's name when he ran out onto the ice; stood on the planks with a lamp over the grey ones breathing in the lead.",
+  "now": "On the planks at the landing with a lamp, looking down at the grey ones in the black water.",
+  "story_so_far": "Maelis worked beside the hold's mender because there were too many hurt. At the burn-ground she said the far cots are the ones somebody paid for, and the rest went on the cart. On the night the line went she called Darrow back off the ice by name, and stood on the planks over the grey ones breathing in the lead.",
   "quote": {
     "text": "The slow way, Captain. Every time. Or I'll have Wren count your steps and read me the number at every bell.",
     "chapter": "02",
@@ -871,6 +871,12 @@
       "chapter": "10",
       "scene": "5",
       "evidence": "The far cots are the ones somebody paid a chit for"
+    },
+    {
+      "fact": "She said the grey ones who went into the lead were breathing.",
+      "chapter": "10",
+      "scene": "climax",
+      "evidence": "\"Breathing,\" she said, to no one."
     }
   ],
   "relationships": [
@@ -1347,6 +1353,10 @@
     {
       "chapter": "10",
       "scene": "7"
+    },
+    {
+      "chapter": "10",
+      "scene": "climax"
     }
   ]
 }

@@ -625,3 +625,241 @@ She brought them to Hollis in his chair, which the watch had set in the gate wit
 She kept her hands on the ledger. At the edge of the firelight Garret sat on his heels with his firepot between his feet, with the lamp above him on its post just lit, and his eyes on the coals.
 
 "I don't know why," said Wren. "I've written down that I don't know why."
+
+### Interlude — Read Twice
+
+The summons came down from the king's hall at dusk, in a Confessor's grey glove.
+
+Aldric Vane took it on the landing at the foot of the stair, where he had been waiting for it without admitting that he was, and read it there by the brazier. Three lines on the hall's heavy stock, under the black seal. The Stone was to be fed again. It gave no day and it named no men. It never did. Above him the stair went up into the dark of the tower, black glass and iron, and in nine years nobody had gone up it but the Confessors and the men who carried the stones' frames, and nobody had come down it but the same.
+
+The Confessor who had brought it was already climbing back. At the far end of the corridor the smell of hot iron came first, and then a grey cloak crossed the arch with a censer swinging at the end of its chain, unhurried, going the other way. Marrant kept late hours too. He passed the end of the corridor without a glance down it; he had never needed one.
+
+Aldric had the Needle's report inside his tunic. He kept his hand flat over it until the smell had gone.
+
+---
+
+It was in the round, labouring hand of one of her riders, who had headed it *The Needle says, and I have set it down as she says it,* and then, underneath, in case of doubt, *word for word.*
+
+*The captain of the Ninth Lance is alive. I have not brought him.*
+
+*I met him on the weir below the river mill at the Wend, on ground of my choosing. He would not come off his stone. He put his point in my left shoulder, high. It is mending. Then he told me to get up.*
+
+*He sent you this. I have it exactly. He said: Tell the man who sent you this. I was in the water at the Wend. From the water you can see the whole of the west bank, and I saw it. The rest I'll ask him myself. To his face.*
+
+*I asked him if that was all. It is all.*
+
+*He crossed the Wend on the ice at the marsh with his company, a cart, two oxen and a dog, and went into the Thornwild. I did not follow him onto the ice. My order did not say the ice.*
+
+*I call him Plainspoken. He says what he means and not one word over.*
+
+*I await your order. It should be a better one.*
+
+He had it by heart. He had had it by heart since the rider came in at the river gate four days ago with a lame horse and the packet sewn into his coat, and at his table in the long gallery he read it again, the whole of it, from *The Needle says* to *a better one*. It was the first thing in a year he had read twice. He wrote everything: dispatches, rolls, the account of every name brought to kneel, a note to the steward when a lamp on the stair smoked. About this he had not written a line.
+
+*From the water you can see the whole of the west bank.*
+
+He had never been in the water at the Wend. He knew the west bank from the top of it: from the saddle, the scree going away under his horse's shoulder, the noise of the ford coming up out of the mist below, and the Ninth's pennons going down into it.
+
+He stopped there, where he always stopped, and put the report face down on the summons, which was the wrong way round, and left it.
+
+---
+
+Elinor had supper sent up to the small room off the gallery, because he would not come down to the hall, and she ate it at him, which was her way.
+
+She had the Vane face, the white skin and the black hair, but none of its patience: everything in it moved, and she let it. There was ink on the second finger of her right hand. There always was.
+
+"You've read something twice," she said.
+
+He looked up.
+
+"You read everything once," said Elinor. "You read it once and put it in the box, and a year later you can tell me the third line. You've had that in your coat four days. You took it out at the soup."
+
+"It's a report."
+
+"From the Wend."
+
+She knew the road of everything that came into the Spire, and always had.
+
+"Is he alive?" she said.
+
+"Yes."
+
+Her face did something then that was gone before he could read it, which was rare, and then it was only his sister's face again. "What else is in it?"
+
+"Nothing. He sent one true thing and kept the rest."
+
+"Nothing else? Not a word for anyone?"
+
+"Not a word."
+
+She nodded, and looked down at her plate for a moment, as if something had been taken off it.
+
+"That sounds like him," she said.
+
+She waited then, and he let her wait. That was the shape of it between them and always had been: she would say anything, and he would outlast her. Tonight she did not wait as long as usual.
+
+"You're not saying something," said Elinor. "You haven't said it since the summer. It's got bigger."
+
+He cut his meat with great care and ate a piece of it, to show her that he could.
+
+"Eat or tell me," she said. "One of the two. I don't mind which."
+
+He did neither. She let him, and that was worse.
+
+---
+
+The braziers in the long gallery were lit at dusk and fed until the dawn office, and they warmed nobody. He had worked out why in his first winter in the tower: the gallery was black glass from the floor to the vault, like all of the Spire, and the glass drank the heat out of the air and gave none of it back. The clerks wore mittens to write. He wrote bare-handed, and liked a cold room for reading: in a cold room only the page asked to be looked at.
+
+Past the middle of the night he went to the window at the gallery's end, from which you could see down the inside of the wall to the east postern.
+
+A lamp came out of the postern on a pole, held high. Behind it came a file of men in grey, one after another, walking slowly, without being led, every face turned up toward the flame. The lamp went down the lower road toward the carts that stood there with their tailboards down, and the men went after it the way water goes downhill. He counted them, because he counted everything. Fourteen.
+
+The Order had a word for them, and he used it, because it was the right word and he had never in his life used a wrong word where a right one would do.
+
+*Given.*
+
+He watched until the last of them was in the last cart and the lamp had been hung on its tailboard, and the carts had gone east out of the lower gate. Sixty men of the Second had come home from the Wend dry. He had all sixty names. Some nights on the stair he said them over to himself in the order of the roll, and he did not ask himself why it helped.
+
+He went back to the table and drew a clean sheet, and wrote to the Needle.
+
+It went quickly. He had known what it would say since the first reading, and had taken four days to let himself know it. He warmed the wax at the lamp without reading the sheet over, and pressed his seal into it, and the wax took the device cleanly, blue, as it always had, and he sat and looked at it until it had gone hard.
+
+He rang for a rider before the dawn bells. The man was down the stair and out at the river gate with it before Aldric had once said to himself, in words, why it had to go tonight.
+
+Then he sat on in the gallery with his hands flat on the table on either side of the place where the paper had been. They were cold. They had been cold most of the winter. He found that he did not mind.
+
+## Climax — Neither Wall
+
+They lit the shortened line at dusk with every hand two holds had.
+
+The lamps went up along the old line on the bank, post by post, from the landing north to the bend and no farther: beyond the bend, and south of the landing, the posts stood dark by Ilse's order, and the hold watched them stay dark and said nothing about it. At the landing the lead lay across the front of the stakes under its planks, black water steaming into the cold, and the planks rang when anyone crossed them. Four hundred paces back, at the gate in the new stakes, the great fire stood laid and unlit. Hollis sat in the gate in the hearth chair with a fur over his knees and the watch-leader's horn across them. Behind him, under a lamp, Maelis and the far hold's mender had put two tables end to end, and laid their rolls out on them, and were not talking. Rae had the sledge-ponies in a line along the inside of the stakes with Hob in the traces at the end of it. The children had been sent up to the hold, all but the ones old enough to run a firepot, who would not go, and were not made to.
+
+Darrow found Ilse at the landing and asked her for a post on either wall.
+
+She looked at him: the coat, the empty belt, the hands.
+
+"No sword," she said in her rough Vaelish, and pointed up the flat at the great fire, which she could see from wherever she stood. "Here."
+
+Three words. Rae did not have to put them over. He went to the great fire.
+
+Ash had her hackles up before anyone saw why. She stood at his knee with her nose up the river and her lip lifted off her teeth, and made the sound she had taken to making in this country: low, and steady, like a saw in wet wood.
+
+Then torches upriver, on the ice.
+
+A long way off: a broken string of small lights coming down the white road of the river in the dark, the last of the high holds, walking out of the north the way the far hold had come. He counted eleven. As he watched, the hindmost went out.
+
+Then the one in front of it.
+
+---
+
+Hollis blew the horn: one long note, flat and ugly, that went out over the river and came back off the far trees. At the landing the watch threw their weight on the stakes and dragged them out of their holes, and the planks went down across the lead, *bang* and *bang*, and the high hold came in off the ice.
+
+Nobody would get those stakes back into their holes tonight. Everyone on the landing knew it, and dragged them out anyway.
+
+It was the ford again. The sledges with the old on them, lying on their bedding with their eyes open. The women with children on their hips and their hands over the children's mouths. A man pulling a sledge himself because his pony was gone, the rope over his chest, his face nothing at all. And behind them, and beside them, out at the edge of the torchlight on the ice, walking, the grey ones: not hurrying, never hurrying, one and then many, the light lying along their faces.
+
+At the ford the iron on the bank had been his. Tonight the iron on the bank was one swordless man in a mended coat, who could run.
+
+He ran.
+
+`[VIGOR · DC 18]` d20 **5** +1 vigor +4 proficiency +3 The Long Breath III +1 chapter 10 Hard-won +1 Ember Bright = **15** — *Partial: success at a cost*
+
+A woman with her leg frozen to the knee, on his back, over the planks and up the bank and along the flat to the sledges at the new stakes. Back. A boy who would not let go of a dog. Back. An old man who weighed nothing and talked the whole way. Back. The bank he walked, every time, with whoever it was, because the leg said walk and he had learned to listen to it; on the flat he ran, and at the stakes he slowed over four steps and turned, and went. Ash ran it with him, at his knee, and growled at every grey face she passed as if she were taking its name.
+
+The line bent from the first hour. He heard it go. A lamp makes a sound when the cold takes it: the glass ticks, and the flame goes small and blue and stands up straight, and then there is a little sigh, and the dark. Far up the old line toward the bend, where the grey ones had come up the bank against the stakes, the lamps were going one after another, *tick* and the sigh, *tick* and the sigh, a long way off and coming nearer. The watch fell back along the walk toward the landing with their firepots swinging on their chains, the chains clinking, and the dark came along the stakes behind them a post at a time.
+
+By the fifth crossing the air had edges. By the eighth he was tasting iron at the back of his throat, and his legs had stopped humming and started to argue, and a sledge passed him on the flat with Hob in the traces and the far hold's hurt piled on it, and he heard Rae say something to the ox, and could not have caught her. He went on. He was not quick now. He was only still going.
+
+Wren had the lamps. She stood at the gate beside Hollis's chair with her ledger open and said them as they went, flat and quick, to nobody: "Nineteen dark. Twenty." Hollis, in the chair, said nothing at all, which was the worst sound of the night until the next one.
+
+---
+
+The last of the high hold's sledges stalled on the ice a stone's throw short of the planks.
+
+He was on the planks when it happened, coming back for another. The pony went down in the traces and did not get up, and the woman on the sledge's runners screamed at it, and behind her, unhurried, the grey ones came on into the torchlight. The lamp on its pole above the landing had begun to tick.
+
+`[RESOLVE · DC 19]` d20 **3** +1 resolve +4 proficiency +5 The Mender's Patience V +1 chapter 10 Hard-won = **14** — *Failure*
+`[INSPIRATION]` 4 → 3 · cast again
+`[RESOLVE · DC 19]` d20 **15** +1 resolve +4 proficiency +5 The Mender's Patience V +1 chapter 10 Hard-won = **26** — *Partial: success at a cost*
+
+He was off the planks and out on the ice before he had thought at all, running at the sledge, the old way, first: three strides, four, into the cold that came off them like a wall with nothing in front of it. Five. He heard Maelis's voice from somewhere far behind him on the bank, one word, his name.
+
+He made himself slow, four steps of it, and turned.
+
+Something took hold of his coat as he turned. He felt it: a weight on the cape at the shoulder, and a cold that came straight through the wool like water. He pulled, and the cape tore at the seam Rae had sewn and stayed behind him in the dark, in a grey hand, and he was walking back to the planks with the cold still printed across his shoulder blade and his breath coming in pieces.
+
+Rae was already at the landing with Hob, throwing a rope.
+
+It went out over the ice in a long loop and the woman on the runners caught it, and Rae put the end in his hands as he came off the planks and took her ox by the head, and said one word to Hob, low, from the belly; and Darrow stood under the lamp that was going, with his feet on the near planks and the rope round his forearm, and held, while the ox hauled the sledge in out of the dark the way a man hauls in a net. It came across the planks with the grey ones twenty paces behind it. The lamp above him ticked, and sighed, and went out, and the landing was lit by firepots only.
+
+Rae looked at his shoulder, at the torn seam. She did not say anything about it. She coiled the rope.
+
+---
+
+`[MIGHT · DC 18]` d20 **17** +2 might +4 proficiency +3 Groundbreaker III +1 chapter 10 Hard-won = **27** — *Success*
+
+The sledge had two children on it under the bedding, and its old woman was dead.
+
+He took both children. One on his back with her arms round his neck and her face in his collar, one on his hip with his arm under it, and he walked them up the bank with the snow going under his boots and the weight going down through him into the ground and the ground giving it back, and on the flat he ran them, both, the whole four hundred paces, steady, a stride and a stride, with the girl on his back counting his strides into his ear in her own tongue because somebody had told her to keep her mouth busy. At the new stakes a woman of the high hold took them off him one after the other without a word, and looked at him once, and went.
+
+He turned at the gate and went back down the flat, and halfway along it the river went silent.
+
+He stopped. Everybody stopped. Out on the ice beyond the lead, in the light of the firepots, every grey face turned the same way at once, the way a field of barley goes over in one wind: away from the fires, away from the hurt on the landing, toward the lamp on its post at the end of the planks, where Garret stood his watch with his firepot at his feet, doing carefully the last thing he had been told.
+
+They looked at it. The firepot's chain clinked in Garret's hand. Then, as one, they turned back.
+
+Nobody said anything about it. There was no time to.
+
+---
+
+Ash found the gully.
+
+She broke from his knee in the middle of the flat with a bark, the first real one he had heard from her all night, and stood stiff-legged where the firelight gave out on the north side, where the fold came down out of the trees, the place he had run past thirty-one times; and Hollis, in his chair at the gate, put the horn to his mouth and blew twice, short, and roared at the watch which way to look, and they looked.
+
+There were shapes in the mouth of the gully. Grey in grey, at the edge of the light, coming down onto the flat.
+
+`[RESOLVE · DC 19]` d20 **18** +1 resolve +4 proficiency +5 Warden's Eye V +1 chapter 10 Hard-won = **29** — *Success*
+
+He looked before he ran. He had that much now.
+
+Seven shapes. Six of them walked as the grey ones walk, as if the night were long and they had all of it. The seventh hurried. It came down the gully a little ahead of the rest, stumbling, bent over something it carried, and it fell, and got up, and came on. The grey ones never hurried.
+
+"That one's alive!" He was already going. "The one in front. Fire on the rest!"
+
+The firepot-runners came down the flat at his back with their chains swinging, and he reached the hurrying one at the gully's mouth: a man of the high hold, who had come round by the trees when his sledge went, with his son over his shoulder; and Darrow got the boy and the man got Darrow's arm, and they came back along the flat together at the pace of the slower of them, while behind them the runners swung the firepots out in a ring at the gully's mouth, and the six grey ones stopped at the edge of the coals, and stood, and looked at the fire with their whole faces.
+
+---
+
+It was well after midnight when Ilse came up from the landing and found him at the gate, bent double, with his hands on his knees.
+
+She told Rae, and Rae told him.
+
+"She says first light. They'll throw the planks down at first light and give up the landing, and hold here." Rae did not look at him while she said it. "She says there's a few hours in it yet."
+
+He straightened up, which took longer than it should have, and looked down the flat at what was left.
+
+At the landing the hurt still lay on the snow where they had been put down, more than the sledges could take: he could see them in the firepots' light, a long dark row, and the far hold's mender going along it with a lamp, and children sitting up among them, waiting to be carried.
+
+Downriver, past the dark posts at the south end of the line, the ice went away white into the night toward the hold below this one. Rae was looking that way, as she had been all night.
+
+"Haskel," she said. She said the name out loud, at last, as if she were setting it down in front of him. "They'll not have had word. Ilse's no runner. It's half a night down the ice." She stopped there, and did not ask him.
+
+And at the foot of the landing, where the press of the grey ones on the ice had come on against the lead, some of them had gone in. Pushed off the edge by the ones behind, and the black water had taken them and not let them go under: they lay strung along the lead against the shelf of the ice, a dozen, more, with the water up to their chins, still breathing. Slow and even. The breath of the far cots. The watch were coming along the bank toward them with hooks and a firepot.
+
+Maelis was standing on the planks looking down at them. She had a lamp in one hand and nothing in the other, and her face in the lamplight was the face he had seen once before, in the hall of the House at night, at the end of a row of cots.
+
+"Breathing," she said, to no one.
+
+Behind him at the gate Hollis shifted in his chair, and the horn creaked on its strap.
+
+"Captain," he said. Only that.
+
+Darrow stood at the gate with the cold of a grey hand still printed across his back and the rest of the night in his legs, and three things down there that wanted a man who could run.
+
+> ⟦ THE RECKONING ⟧
+> Inspiration 4 → 3
+
+**What does Darrow do?**
+1. **Carry the hurt and the children off the landing and over the flat to the sledges, back and forth till dawn, his own among them.** *(Hollis approves; Rae does not.)*
+2. **Run the word to Haskel's hold himself, alone, through the dark: half a night's going on the ice.** *(Rae and Ilse approve; Hollis does not.)*
+3. **Carry the Tide's own: the breathing fallen in the black water, out before the watch burns them, and keep a far cot for them in the hold, as the Menders do.** *(Maelis and Hollis approve; Ilse does not.)*

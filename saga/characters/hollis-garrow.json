@@ -34,13 +34,13 @@
   },
   "last_seen": {
     "chapter": "10",
-    "scene": "7",
+    "scene": "climax",
     "place": "the-thornwild",
-    "anchor": "chronicle/10-water-is-a-wall.html#scene-7"
+    "anchor": "chronicle/10-water-is-a-wall.html#climax"
   },
-  "last_seen_doing": "Had himself hauled down to the old line by his own asking, searched the grey faces for his own men and could swear to none; took the writ out of the leg's cup; showed Darrow the hold signal, and told him how many times in twelve years the Ninth's captain had given it: none; asked Ilse for the chair at the new gate and the horn, and got them.",
-  "now": "In the hearth chair set in the gate of the new stakes, the watch-leader's horn in his hands.",
-  "story_so_far": "Given the old men's chair and an ancient clansman to hold, he found the thing in the hold he still does best and taught three clan boys to fight a seated man from a chopping block. He gave the Captain his stump and watched the hunt from a sledge. When the company argued what Darrow should give the red-handed woman, he said nothing at all. At the fire he heard the clans' words to the tune the Sixth sang going into the water.",
+  "last_seen_doing": "Sat in the gate in the hearth chair with the horn; blew the long note that opened the landing and two short ones for the gully, and roared at the watch which way to look.",
+  "now": "In the hearth chair in the gate, the horn across his knees.",
+  "story_so_far": "Hollis rode a sledge into Corrach's valley and read the Vaelmark's mail on the burn-ground by its issue. He had himself hauled down to the old line, could swear to none of the grey faces across the river, and asked whether whoever sealed the writ knew. He showed Darrow the hold signal the Ninth's captain never gave, and asked Ilse for a chair at the new gate and the horn. On the night the line went he sat in the gate and blew it.",
   "quote": {
     "text": "I'm right about most things. Nobody pays me for it.",
     "chapter": "06",
@@ -1096,6 +1096,12 @@
       "chapter": "10",
       "scene": "7",
       "evidence": "None. Not once."
+    },
+    {
+      "fact": "He blew twice from his chair for the gully and told the watch which way to look.",
+      "chapter": "10",
+      "scene": "climax",
+      "evidence": "put the horn to his mouth and blew twice, short, and roared at the watch which way to look"
     }
   ],
   "relationships": [
@@ -1644,6 +1650,10 @@
     {
       "chapter": "10",
       "scene": "7"
+    },
+    {
+      "chapter": "10",
+      "scene": "climax"
     }
   ]
 }

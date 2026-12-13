@@ -35,13 +35,13 @@
   },
   "last_seen": {
     "chapter": "10",
-    "scene": "6",
+    "scene": "climax",
     "place": "the-thornwild",
-    "anchor": "chronicle/10-water-is-a-wall.html#scene-6"
+    "anchor": "chronicle/10-water-is-a-wall.html#climax"
   },
-  "last_seen_doing": "Ran the flat at Darrow's knee all day.",
-  "now": "At the meal-fire by the new stakes.",
-  "story_so_far": "In the hold she slept across the feet of women arguing over her name and attached herself to whichever child dropped the most at supper. She came up the hall as his dog when he was made household, lay at his feet all night on the river line with her eyes on the ice, and at the telling kept everyone where she could find them.",
+  "last_seen_doing": "Had her hackles up before anyone saw why; ran the flat at Darrow's knee all night; found the gully and barked.",
+  "now": "At the gate with Darrow.",
+  "story_so_far": "Ash ran the flat at Darrow's knee all day before the dark, and all of the night the line went. She had her hackles up before anyone saw why, and she found the gully with the first real bark she gave all night.",
   "quote": null,
   "known_facts": [
     {
@@ -163,6 +163,12 @@
       "chapter": "08",
       "scene": "climax",
       "evidence": "and was the first of the company through the gate by a long way"
+    },
+    {
+      "fact": "She found the gully with the first real bark she gave all night.",
+      "chapter": "10",
+      "scene": "climax",
+      "evidence": "the first real one he had heard from her all night"
     }
   ],
   "relationships": [
@@ -406,6 +412,10 @@
     {
       "chapter": "10",
       "scene": "6"
+    },
+    {
+      "chapter": "10",
+      "scene": "climax"
     }
   ]
 }

@@ -12,7 +12,7 @@
     "faction": "crown",
     "mark": "none"
   },
-  "appearance": "Known only by her letters, in a hand quick, slanting and impatient with its own lines. Aldric Vane's sister; at fourteen she told the chaplain at her brother's knighting, to his face, that his sermon was too long.",
+  "appearance": "The Vane face, white skin and black hair, with none of her brother's patience: everything in it moves, and she lets it. Ink on the second finger of her right hand, always. Her letters are in a hand quick, slanting and impatient with its own lines; at fourteen she told the chaplain at her brother's knighting, to his face, that his sermon was too long.",
   "first_seen": {
     "chapter": "07",
     "scene": "7",
@@ -20,14 +20,14 @@
     "anchor": "chronicle/07-the-far-bank.html#scene-7"
   },
   "last_seen": {
-    "chapter": "07",
-    "scene": "7",
+    "chapter": "10",
+    "scene": "interlude",
     "place": "calden",
-    "anchor": "chronicle/07-the-far-bank.html#scene-7"
+    "anchor": "chronicle/10-water-is-a-wall.html#interlude"
   },
-  "last_seen_doing": "Wrote to Darrow by a road her brother does not know: Aldric does not sleep, and will not tell her what happened at the ford; she asks Darrow to.",
-  "now": "In Calden with her brother, as far as her letter says, waiting on an answer.",
-  "story_so_far": "Aldric Vane's sister. Her letter came to Darrow by the miller at the river mill and was opened on the north road: her brother does not sleep, and will not tell her what happened at the ford, and she asks Darrow to.",
+  "last_seen_doing": "Had supper sent up to the small room off the gallery and told her brother he had read something twice; asked whether the message held a word for anyone; told him he has not said something since the summer and it has got bigger.",
+  "now": "In Calden at the Spire with her brother.",
+  "story_so_far": "In Calden, at her brother's supper table, Elinor saw he had read something twice. She asked whether Darrow's message held a word for anyone, and told Aldric he has not said something since the summer, and it has got bigger.",
   "known_facts": [
     {
       "fact": "She wrote that Aldric does not sleep and will not tell her what happened at the ford, and asked Darrow to tell her what he will not.",
@@ -40,6 +40,18 @@
       "chapter": "07",
       "scene": "7",
       "evidence": "who at fourteen had told the chaplain at their knighting, to his face, that his sermon was too long."
+    },
+    {
+      "fact": "She told Aldric he has not said something since the summer, and it has got bigger.",
+      "chapter": "10",
+      "scene": "interlude",
+      "evidence": "You haven't said it since the summer. It's got bigger."
+    },
+    {
+      "fact": "She asked whether Darrow's message held a word for anyone, and looked down at her plate when it held none.",
+      "chapter": "10",
+      "scene": "interlude",
+      "evidence": "as if something had been taken off it"
     }
   ],
   "relationships": [
@@ -75,6 +87,10 @@
     {
       "chapter": "07",
       "scene": "7"
+    },
+    {
+      "chapter": "10",
+      "scene": "interlude"
     }
   ]
 }

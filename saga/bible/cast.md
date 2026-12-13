@@ -79,8 +79,8 @@ Reader-safe. One entry per character the Chronicle has already put on the page: 
 - **Voice:** Courteous, clipped and deadly literal: she answers exactly what was asked and considers a joke for longer than it deserves. Funny without knowing it. *"My name is not the question. The forms allow one."*
 
 ## Elinor Vane
-- **Appearance:** Not yet seen on the page. Aldric Vane's sister, known so far by her letter: a quick, slanting hand, impatient with its own lines.
-- **Voice:** On paper, plain and brave with words: short sentences that say the thing her brother will not.
+- **Appearance:** Aldric Vane's sister, first seen in Calden at his supper table (Ch 10, the interlude): the Vane face, white skin and black hair, with none of its patience; everything in it moves, and she lets it. Ink on the second finger of her right hand. Her letter's hand is quick, slanting, impatient with its own lines.
+- **Voice:** Plain and brave with words, on paper and across a table: short sentences that say the thing her brother will not. She names what he is doing while he does it, gives him two choices and says she does not mind which, and waits less long than he does. **Owns:** the plain demand. **Seldom:** a question she does not already half know the answer to.
 
 ## Garret
 - **Appearance:** Thirty or so, a lowland face with a few days of fair stubble under a clan hood, in clan wool, pony hair on his sleeves and a hoof-knife at his belt. He stands heels together and weight square without thinking about it, as a man stands who has stood in ranks, and he kneels the same way: on the left knee, at sunrise, on the river ice, to nothing.

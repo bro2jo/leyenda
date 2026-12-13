@@ -23,14 +23,14 @@
     "anchor": "chronicle/01-the-confessor-at-the-steps.html#climax"
   },
   "last_seen": {
-    "chapter": "04",
-    "scene": "choice",
-    "place": "saint-ysoldes",
-    "anchor": "chronicle/04-old-mercy.html#choice"
+    "chapter": "10",
+    "scene": "interlude",
+    "place": "calden",
+    "anchor": "chronicle/10-water-is-a-wall.html#interlude"
   },
-  "last_seen_doing": "Stood by his censer on the lower terrace at dawn and watched the Captain come down into the grey; heard him ask to keep his name first and alone on the writ; asked what he had seen in the court and was answered with nothing; laughed softly and thanked him for his candour; said they will sing it in every taproom and he will see they sing it right; told him to mind the knee; went down the Steps ahead of the day with his men.",
-  "now": "Gone down the Steps at dawn with his men and the lymer to meet the banner that is not grey on the Holloway. He has the Captain's name, asked for, and nothing of what the Captain saw.",
-  "story_so_far": "He kept the House's cage and read its letters at the winch-house, and through a clerk's hand and a lock of hair he reached the almoner's sister in Calden. Before the court he named his price, two names off his paper for the almoner sent down, and the Prior refused it. He came up as a guest at Old Mercy with the Crown's writ for the Captain by name, was refused again, and went down on one knee on the ice by Hollis's leg. At dawn the Captain came down to him on his own leg and asked to stay first and alone on the writ, and he went down the Steps with his men and the lymer to meet the banner on the Holloway.",
+  "last_seen_doing": "Passed the end of a corridor in the Spire at dusk with his censer swinging, going the other way, without a glance down it.",
+  "now": "In Calden, at the Spire, keeping late hours.",
+  "story_so_far": "In Calden, Marrant passed the end of a corridor in the Spire at dusk with his censer swinging, going the other way. He keeps late hours.",
   "quote": {
     "text": "Bells grow tired.",
     "chapter": "01",
@@ -364,6 +364,10 @@
     {
       "chapter": "04",
       "scene": "choice"
+    },
+    {
+      "chapter": "10",
+      "scene": "interlude"
     }
   ]
 }

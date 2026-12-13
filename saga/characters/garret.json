@@ -21,13 +21,13 @@
   },
   "last_seen": {
     "chapter": "10",
-    "scene": "7",
+    "scene": "climax",
     "place": "the-thornwild",
-    "anchor": "chronicle/10-water-is-a-wall.html#scene-7"
+    "anchor": "chronicle/10-water-is-a-wall.html#climax"
   },
-  "last_seen_doing": "Sat at the edge of the gate's firelight with his firepot under a new-lit lamp while Wren read the count.",
-  "now": "At the gate in the new stakes, the lamp above him lit.",
-  "story_so_far": "A Vaelmark man in clan wool who came down the frozen Wend with the far hold, two winters among the high holds shoeing their ponies. He went down on one knee on the river ice at sunrise to nothing, hauled wood beside Darrow without a word, and at the cold lamps past the north bend named himself, Garret of the Third Lance, and knelt to Darrow for an order.",
+  "last_seen_doing": "Stood his watch at the lamp by the end of the planks with his firepot at his feet; every grey face on the ice turned toward his lamp at once, and turned back.",
+  "now": "At his post at the landing.",
+  "story_so_far": "Garret was seen kneeling on the river ice at sunrise, and at the cold lamps he named himself, a knight of the Third Lance two winters with the high holds, and asked Darrow for an order. On the burn-ground he told how his Lance had the detail for its emptied. Wren's count found his lamp goes out first wherever he stands, and on the night the line went every grey face on the ice turned toward it at once.",
   "quote": {
     "text": "I've not had an order in two winters, Ser. I'd be glad of one. I'm good at them.",
     "chapter": "10",
@@ -57,6 +57,12 @@
       "chapter": "10",
       "scene": "5",
       "evidence": "The third time, I walked east behind them."
+    },
+    {
+      "fact": "Once in the night every grey face on the ice turned toward the lamp over his post at once, and then turned back.",
+      "chapter": "10",
+      "scene": "climax",
+      "evidence": "every grey face turned the same way at once"
     }
   ],
   "relationships": [
@@ -99,6 +105,10 @@
     {
       "chapter": "10",
       "scene": "7"
+    },
+    {
+      "chapter": "10",
+      "scene": "climax"
     }
   ]
 }

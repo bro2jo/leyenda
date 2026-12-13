@@ -5,8 +5,8 @@
     "chapter": 10,
     "beat": "b3.3",
     "next_scene": 8,
-    "stage": "scene",
-    "last_written": "ch10:s7",
+    "stage": "climax",
+    "last_written": "ch10:interlude",
     "rank_on_page": "Tempered"
   },
   "book_question": "What is the Grace, really? (Book II; Darrow fights on his feet but cannot run: every fight held, not chased)",
@@ -216,8 +216,8 @@
         "micro": null,
         "challenge": null,
         "invite": null,
-        "status": "next",
-        "wrote": null
+        "status": "written",
+        "wrote": "ch10:interlude"
       }
     ],
     "world_moves": [
@@ -662,14 +662,26 @@
       "bound": "2026-11-10"
     }
   ],
-  "open_choice": null,
+  "open_choice": {
+    "chapter": 10,
+    "scene": "climax",
+    "ask": "What does Darrow do?",
+    "options": [
+      "Carry the hurt and the children off the landing and over the flat to the sledges, back and forth till dawn, his own among them.",
+      "Run the word to Haskel's hold himself, alone, through the dark: half a night's going on the ice.",
+      "Carry the Tide's own: the breathing fallen in the black water, out before the watch burns them, and keep a far cot for them in the hold, as the Menders do."
+    ],
+    "default": 1,
+    "opened": "2026-12-13",
+    "carries": 2
+  },
   "saga": {
     "finale_book": 6,
     "chapters_per_book": 4
   },
   "tallies": {
     "chased": 3,
-    "held": 14
+    "held": 15
   },
   "tallies_log": [
     {
@@ -805,6 +817,14 @@
       "name": "chased",
       "delta": 1,
       "why": "10:s6: ran the flat thirty-one times past a gully trodden in the night and never looked; Ilse: Fast. Blind.",
+      "book": 3,
+      "chapter": 10
+    },
+    {
+      "date": "2026-12-13",
+      "name": "held",
+      "delta": 1,
+      "why": "ch10 climax: ran out onto the ice at the last sledge, slowed and turned, and held its rope under the dying lamp while the ox hauled it in",
       "book": 3,
       "chapter": 10
     }

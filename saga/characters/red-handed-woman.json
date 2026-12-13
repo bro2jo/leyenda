@@ -26,13 +26,13 @@
   },
   "last_seen": {
     "chapter": "10",
-    "scene": "7",
+    "scene": "climax",
     "place": "the-thornwild",
-    "anchor": "chronicle/10-water-is-a-wall.html#scene-7"
+    "anchor": "chronicle/10-water-is-a-wall.html#climax"
   },
-  "last_seen_doing": "Laughed at Hollis's asking, and had the watch-leader give him the horn and bring the hearth chair down to the new gate.",
-  "now": "At the gate in the new stakes beside Hollis's chair.",
-  "story_so_far": "She came in off the river line at dusk and the hall named her Ilse; she told Darrow to sit, and the next day showed him the walkers held in the lamps and burned one at noon. She asked whose the boar was, named her price for a telling, and put him at the stakes beside her for a night. At the fire she held up the print on his wrist as paid, named herself Ilse of Corrach, and told him: her people ran from the grey ones to the ford, and she pulled out the one Vaelmark face that looked at the trees.",
+  "last_seen_doing": "Refused Darrow a post on either wall and put him at the great fire; held the landing until well after midnight and gave it up at first light.",
+  "now": "At the gate, the landing to be given up at first light and the new stakes held.",
+  "story_so_far": "Ilse took the far hold in and shortened the river line to new stakes across the valley's throat, four hundred paces back. She had two holds, one line, and no runner to spare for the hold below. She gave Hollis her hearth chair and the horn for the gate. On the night the line went she refused Darrow a post on either wall and gave up the landing at first light.",
   "quote": {
     "text": "Look at it. Look. Remember it.",
     "chapter": "00",
@@ -227,6 +227,18 @@
       "chapter": "10",
       "scene": "7",
       "evidence": "The leader unslung it and gave it to Hollis."
+    },
+    {
+      "fact": "She refused Darrow a post on either wall: no sword.",
+      "chapter": "10",
+      "scene": "climax",
+      "evidence": "\"No sword,\" she said in her rough Vaelish"
+    },
+    {
+      "fact": "She will throw the planks down at first light, give up the landing and hold the new stakes.",
+      "chapter": "10",
+      "scene": "climax",
+      "evidence": "They'll throw the planks down at first light and give up the landing, and hold here."
     }
   ],
   "relationships": [
@@ -332,6 +344,10 @@
     {
       "chapter": "10",
       "scene": "7"
+    },
+    {
+      "chapter": "10",
+      "scene": "climax"
     }
   ]
 }

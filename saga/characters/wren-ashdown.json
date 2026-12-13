@@ -33,13 +33,13 @@
   },
   "last_seen": {
     "chapter": "10",
-    "scene": "7",
+    "scene": "climax",
     "place": "the-thornwild",
-    "anchor": "chronicle/10-water-is-a-wall.html#scene-7"
+    "anchor": "chronicle/10-water-is-a-wall.html#climax"
   },
-  "last_seen_doing": "Brought three nights of lamp counts to Hollis and Ilse at the gate, not to Darrow: whichever post Garret stands, his lamp goes out first.",
-  "now": "At the gate in the new stakes with her ledger.",
-  "story_so_far": "She counted the hold's stores aloud until she was walked out of the store-room, counted riders, torches and lamps, and noticed that Rae and the war-leader stopping when he looked was worse than laughing. She argued hard that he should not give his telling before he knew the price. After a night counting lamps on the river line she wrote a long column in her ledger, and has not said what it is.",
+  "last_seen_doing": "Stood at the gate by Hollis's chair with her ledger and counted the lamps as they went dark.",
+  "now": "At the gate with her ledger.",
+  "story_so_far": "Wren gave her count of the grey ones to Ilse rather than to Darrow. For three nights she counted every lamp on the line, and found the lamp over Garret goes out first wherever he stands; she wrote down that she does not know why. On the night the line went she counted the lamps going dark from the gate.",
   "quote": {
     "text": "Next time you mean to be brave, tell me first. So I don't run.",
     "chapter": "02",
@@ -1033,6 +1033,12 @@
       "chapter": "10",
       "scene": "7",
       "evidence": "Whichever post they put him on, that's the lamp that goes first."
+    },
+    {
+      "fact": "She counted the lamps going dark along the line at the gate.",
+      "chapter": "10",
+      "scene": "climax",
+      "evidence": "\"Nineteen dark. Twenty.\""
     }
   ],
   "relationships": [
@@ -1526,6 +1532,10 @@
     {
       "chapter": "10",
       "scene": "7"
+    },
+    {
+      "chapter": "10",
+      "scene": "climax"
     }
   ]
 }

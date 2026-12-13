@@ -35,13 +35,13 @@
   },
   "last_seen": {
     "chapter": "10",
-    "scene": "7",
+    "scene": "climax",
     "place": "the-thornwild",
-    "anchor": "chronicle/10-water-is-a-wall.html#scene-7"
+    "anchor": "chronicle/10-water-is-a-wall.html#climax"
   },
-  "last_seen_doing": "Came to fetch the sledge and stayed, sitting at its foot with Darrow and Hollis; saw the rider's fire on the west bank.",
-  "now": "At the gate in the new stakes, putting Wren's counts over for Ilse.",
-  "story_so_far": "She put the hold's words into Vaelish for him all week, taught him haud from the belly in the byre, and laughed in the byre door with the red-handed woman in the clans' tongue. She would not put into Vaelish a thing the war-leader said to her at the fire, kept it, and let him stay beside her with the ox. At the telling she gave him the ford's song a line behind the hall.",
+  "last_seen_doing": "Kept the sledge-ponies and Hob at the stakes; threw the rope to the last sledge and hauled it in with Hob while Darrow held the end; told him Ilse's word, and said the name of the hold below aloud at last.",
+  "now": "At the gate beside Darrow, looking downriver toward the hold below.",
+  "story_so_far": "Rae carried the company's words to Ilse and back in the clans' tongue. In Corrach's byre she told Darrow she keeps him, on purpose, and kissed him. She kept the name of the hold below from him, knowing he had heard it. On the night the line went she hauled the last sledge in with Hob, and said the name aloud at last.",
   "quote": {
     "text": "There's a lamp for every road, they say down there. I carry for the one on this road.",
     "chapter": "06",
@@ -1301,6 +1301,18 @@
       "evidence": "\"Three nights,\" said Rae. \"Same place. One rider.\""
     },
     {
+      "fact": "She hauled the last sledge in with Hob on a rope while Darrow held its end under the lamp.",
+      "chapter": "10",
+      "scene": "climax",
+      "evidence": "Rae put the end in his hands"
+    },
+    {
+      "fact": "She said Haskel's name aloud at last: the hold below has had no word, and it is half a night down the ice.",
+      "chapter": "10",
+      "scene": "climax",
+      "evidence": "She said the name out loud, at last"
+    },
+    {
       "fact": "As a girl she rode the box of her grandmother's cart on the Holloway, and was let hold the lines on the straight.",
       "chapter": "tale02",
       "scene": "p1",
@@ -1814,6 +1826,10 @@
     {
       "chapter": "10",
       "scene": "7"
+    },
+    {
+      "chapter": "10",
+      "scene": "climax"
     },
     {
       "chapter": "tale02",

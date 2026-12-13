@@ -35,13 +35,13 @@
   },
   "last_seen": {
     "chapter": "10",
-    "scene": "7",
+    "scene": "climax",
     "place": "the-thornwild",
-    "anchor": "chronicle/10-water-is-a-wall.html#scene-7"
+    "anchor": "chronicle/10-water-is-a-wall.html#climax"
   },
-  "last_seen_doing": "Told the far hold's elder the whole of it at the meal-fire; sat with Hollis at the old line, said aloud what the paper ordered, went back through his twelve years of fords and found none where he looked behind the line; was shown the hold signal he never gave.",
-  "now": "At the gate in the new stakes at dusk, the night before the dark, with Wren's count in front of the company.",
-  "story_so_far": "Taken in on the guest's bench of a clan hold, he found a cart in the yard like the ones behind the spears at the ford, and was shown the river line, where lamps hold the grey walkers off the ice. He held his tongue while the clans burned one, ran a boar down a frozen stream laughing and gave the kill to the lad who turned it, and was made household. He stood a night on the river line, and one of the walkers took him by the wrist and left the print of its hand. At the fire the red-handed woman told him why she pulled him out of the Wend, and waits now for what he gives back.",
+  "last_seen_doing": "Was refused a post on either wall and put at the great fire; ran the flat all night with whoever could not walk; ran out onto the ice at the last sledge, turned, and held its rope under the lamp while the ox hauled it in; carried two children at once up the bank and over the flat; read the one shape that hurried out of the gully as alive.",
+  "now": "At the gate in the new stakes well after midnight, spent and still standing, with the cape of his coat torn away on the ice and the cold of a grey hand printed across his back; the landing is to be given up at first light.",
+  "story_so_far": "In Corrach's valley Darrow hauled the far hold in off the river, ran the flat between the old line and the new stakes, and took Garret of the Third Lance as his own until the thaw. In Corrach's byre Rae said she keeps him, and they kissed. At the meal-fire he told the far hold's elder the whole of it: the stones empty them, and in twelve years he never asked where they went. On the night the river line went he ran the four hundred paces between two walls, swordless, and held neither.",
   "quote": {
     "text": "I was never much good at it anyway.",
     "chapter": "00",
@@ -2818,6 +2818,24 @@
       "evidence": "I can't find one ford in twelve years where I looked."
     },
     {
+      "fact": "He walked the bank every crossing and ran only the flat.",
+      "chapter": "10",
+      "scene": "climax",
+      "evidence": "The bank he walked, every time, with whoever it was"
+    },
+    {
+      "fact": "A grey hand on the ice tore the cape of his coat away at the seam Rae had sewn.",
+      "chapter": "10",
+      "scene": "climax",
+      "evidence": "the cape tore at the seam Rae had sewn and stayed behind him in the dark, in a grey hand"
+    },
+    {
+      "fact": "At the gully he looked before he ran, and read the one shape that hurried as alive.",
+      "chapter": "10",
+      "scene": "climax",
+      "evidence": "He looked before he ran. He had that much now."
+    },
+    {
       "fact": "As a boy of eleven he had walked at a horse's head since before he could argue, the way a horse-breeder's son is raised in the Edgemoor hills.",
       "chapter": "tale01",
       "scene": "p1",
@@ -3588,6 +3606,15 @@
     {
       "chapter": "10",
       "scene": "7"
+    },
+    {
+      "chapter": "10",
+      "scene": "interlude",
+      "mention": true
+    },
+    {
+      "chapter": "10",
+      "scene": "climax"
     },
     {
       "chapter": "tale01",
