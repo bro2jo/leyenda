@@ -92,9 +92,9 @@ He opened his mouth.
 
 The high hold's elder came across the yard at full dark.
 
-Darrow was sitting on the step of the house where the company slept, with his boots off and his feet in a bucket that Maelis had told him to put them in. She was the grandmother of the two children he had carried over the flat. He knew her by the girl, who was holding her hand, and who looked at him and counted, silently, on her fingers, one and two, and grinned.
+Darrow was sitting on the step of the house where the company slept, with his boots off and his feet in a bucket that Maelis had told him to put them in. The elder was the grandmother of the two children he had carried over the flat. He knew her by the girl, who was holding her hand, and who looked at him and counted, silently, on her fingers, one and two, and grinned.
 
-The old woman kept her eyes on the step. She set something down on the step beside his bucket, on the swept boards, carefully, the way you set down a cup that is full: one of the high hold's lamps, its glass clean, its wick new-trimmed, unlit. Then she turned and went back across the yard with the girl.
+The old woman kept her eyes down. She set something on the step beside his bucket, on the swept boards, carefully, the way you set down a cup that is full: one of the high hold's lamps, its glass clean, its wick new-trimmed, unlit. Then she turned and went back across the yard with the girl.
 
 Behind him in the house Rae had stopped moving.
 
