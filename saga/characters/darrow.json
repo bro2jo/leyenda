@@ -34,13 +34,13 @@
     "anchor": "chronicle/00-prologue-the-three-heartbeats.html#part-i"
   },
   "last_seen": {
-    "chapter": "10",
-    "scene": "choice",
+    "chapter": "11",
+    "scene": "1",
     "place": "the-thornwild",
-    "anchor": "chronicle/10-water-is-a-wall.html#choice"
+    "anchor": "chronicle/11-tal.html#scene-1"
   },
-  "last_seen_doing": "Said why and went: learned Rae's sentence, took Ilse's firepot, gave Garret the carrying of the hurt, and ran the word down the river ice alone, half a night, past the grey ones on the ice; said the sentence at Haskel's gate; watched the hold wake and count itself; at dawn gave himself the hold signal and ate the bread.",
-  "now": "At Haskel's gate at dawn with the hold loading its sledges behind him, his legs finished, Corrach three bends up the river.",
+  "last_seen_doing": "Walked up the river with Haskel's hold at its pace among the standing grey ones, answering a Haskel grandmother's one question in Vaelish all day; came in by Corrach's gate as he had promised; heard Garret's report; heard a word left out of what Ilse said; watched Rae with her grandmother's people; was given an unlit lamp by the high hold's elder.",
+  "now": "At Corrach, on the step of the house where the company sleeps, his feet in Maelis's bucket and the high hold's unlit lamp beside him: the holds will ask him something.",
   "story_so_far": "In Corrach's valley Darrow hauled the far hold in off the river, ran the flat between the old line and the new stakes, and took Garret of the Third Lance as his own until the thaw. In Corrach's byre Rae said she keeps him, and they kissed. At the meal-fire he told the far hold's elder the whole of it: the stones empty them, and in twelve years he never asked where they went. On the night the river line went he ran the four hundred paces between two walls, swordless, and held neither.",
   "quote": {
     "text": "I was never much good at it anyway.",
@@ -2854,6 +2854,24 @@
       "evidence": "He lifted his right hand anyway, and made a fist of it, and put two fingers out"
     },
     {
+      "fact": "He walked up the river with Haskel's hold at its pace and came in by Corrach's gate, as he had promised Hollis.",
+      "chapter": "11",
+      "scene": "1",
+      "evidence": "He came in by the gate."
+    },
+    {
+      "fact": "He heard a word left out of what Ilse said to him, and could not say which.",
+      "chapter": "11",
+      "scene": "1",
+      "evidence": "He only heard where it had been."
+    },
+    {
+      "fact": "The high hold's elder laid an unlit lamp beside him: a gift before an ask.",
+      "chapter": "11",
+      "scene": "1",
+      "evidence": "A gift before an ask. Gran said you put it down at the door and go"
+    },
+    {
       "fact": "As a boy of eleven he had walked at a horse's head since before he could argue, the way a horse-breeder's son is raised in the Edgemoor hills.",
       "chapter": "tale01",
       "scene": "p1",
@@ -3637,6 +3655,10 @@
     {
       "chapter": "10",
       "scene": "choice"
+    },
+    {
+      "chapter": "11",
+      "scene": "1"
     },
     {
       "chapter": "tale01",

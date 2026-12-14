@@ -34,13 +34,13 @@
     "anchor": "chronicle/00-prologue-the-three-heartbeats.html#part-ii"
   },
   "last_seen": {
-    "chapter": "10",
-    "scene": "choice",
+    "chapter": "11",
+    "scene": "1",
     "place": "the-thornwild",
-    "anchor": "chronicle/10-water-is-a-wall.html#choice"
+    "anchor": "chronicle/11-tal.html#scene-1"
   },
-  "last_seen_doing": "Told him the way, three bends and the black pines; taught him a sentence in the clans' tongue with her grandmother's name in it to say at Haskel's gate; said Aye; held Ash back by the scruff.",
-  "now": "At the gate in Corrach's new stakes, looking down the river.",
+  "last_seen_doing": "Came down the flat to her grandmother's people; let the Haskel grandmother hold her face; answered the old woman's question about Darrow with one clan word; told Darrow what the lamp at his step means.",
+  "now": "At Corrach, in the house where the company sleeps.",
   "story_so_far": "Rae carried the company's words to Ilse and back in the clans' tongue. In Corrach's byre she told Darrow she keeps him, on purpose, and kissed him. She kept the name of the hold below from him, knowing he had heard it. On the night the line went she hauled the last sledge in with Hob, and said the name aloud at last.",
   "quote": {
     "text": "There's a lamp for every road, they say down there. I carry for the one on this road.",
@@ -1319,6 +1319,18 @@
       "evidence": "That's my gran's name in it"
     },
     {
+      "fact": "She answered the Haskel grandmother's question about Darrow with the clans' word for the hearth and the people round it.",
+      "chapter": "11",
+      "scene": "1",
+      "evidence": "It meant the fire on the hearth, and so the people round it."
+    },
+    {
+      "fact": "She told Darrow the holds will ask him something: nobody can refuse the asking, and the answer is his.",
+      "chapter": "11",
+      "scene": "1",
+      "evidence": "\"The answer's yours,\" said Rae"
+    },
+    {
       "fact": "As a girl she rode the box of her grandmother's cart on the Holloway, and was let hold the lines on the straight.",
       "chapter": "tale02",
       "scene": "p1",
@@ -1840,6 +1852,10 @@
     {
       "chapter": "10",
       "scene": "choice"
+    },
+    {
+      "chapter": "11",
+      "scene": "1"
     },
     {
       "chapter": "tale02",

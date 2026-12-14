@@ -25,13 +25,13 @@
     "anchor": "chronicle/00-prologue-the-three-heartbeats.html#part-i"
   },
   "last_seen": {
-    "chapter": "10",
-    "scene": "choice",
+    "chapter": "11",
+    "scene": "1",
     "place": "the-thornwild",
-    "anchor": "chronicle/10-water-is-a-wall.html#choice"
+    "anchor": "chronicle/11-tal.html#scene-1"
   },
-  "last_seen_doing": "Took the firepot off the lad from the hunt and put its chain in Darrow's hand.",
-  "now": "At Corrach's new stakes, the landing going at first light.",
+  "last_seen_doing": "Came down with the watch to take in Haskel's elders; looked Darrow over and said one word.",
+  "now": "At Corrach with four holds behind her stakes.",
   "story_so_far": "Ilse took the far hold in and shortened the river line to new stakes across the valley's throat, four hundred paces back. She had two holds, one line, and no runner to spare for the hold below. She gave Hollis her hearth chair and the horn for the gate. On the night the line went she refused Darrow a post on either wall and gave up the landing at first light.",
   "quote": {
     "text": "Look at it. Look. Remember it.",
@@ -245,6 +245,12 @@
       "chapter": "10",
       "scene": "choice",
       "evidence": "\"Fire,\" she said in her rough Vaelish. \"Go.\""
+    },
+    {
+      "fact": "She looked Darrow over at the gate and said only that he was fast.",
+      "chapter": "11",
+      "scene": "1",
+      "evidence": "\"Fast,\" she said."
     }
   ],
   "relationships": [
@@ -358,6 +364,10 @@
     {
       "chapter": "10",
       "scene": "choice"
+    },
+    {
+      "chapter": "11",
+      "scene": "1"
     }
   ]
 }

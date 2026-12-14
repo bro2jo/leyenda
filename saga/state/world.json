@@ -5,10 +5,19 @@
   "chapter": 11,
   "chapter_title": "Tal",
   "chapter_file": "saga/chronicle/11-tal.md",
-  "scenes": [],
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Brann",
+      "covers": [
+        "2026-12-13"
+      ],
+      "written": "2026-12-13"
+    }
+  ],
   "location": {
     "place": "the-thornwild",
-    "detail": "the gate of Haskel's hold, on the east bank under the black pines, three bends down the river from Corrach, at dawn",
+    "detail": "Corrach: the step of the house where the company sleeps, at full dark",
     "_about": "place is an id from saga/state/places.json; detail is a short phrase, where in the place he is (the site prints it after the place's name). Weather is season's, events are last_beat's"
   },
   "season": "deep winter at the Wend: snow over the river ice, and old forest beyond it",
@@ -18,7 +27,7 @@
     "_about": "on_the_page is what the site shows and must be supported by the chronicle; the GM's own summary lives in saga/state/_gm/plan.json (quest_summary). One job: the quest itself (who wants what, what stands in the way, the price), not the latest scene (last_beat) or what he is fighting (current_struggle)"
   },
   "current_struggle": "The hall's fire: Ilse's open hand on the bench across it, and the whole hold waiting for what he saw from the west bank.",
-  "last_beat": "At Haskel's gate at dawn, with nothing in front of him, Darrow lifted his right hand, made a fist and put two fingers out, held it to nobody over the river, then put it down and ate the bread.",
+  "last_beat": "The high hold's elder set an unlit lamp on the step beside him and went without a word. Rae told him it was tal, a gift before an ask: the asking cannot be refused, and the answer is his.",
   "companions": {
     "maelis": {
       "approval": 74,

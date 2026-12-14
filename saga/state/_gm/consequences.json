@@ -2966,9 +2966,10 @@
           "fits": "present.hollis",
           "priority": 2,
           "status": "pending",
-          "offered": 1,
+          "offered": 2,
           "offered_at": [
-            "ch10:choice"
+            "ch10:choice",
+            "ch11:s1"
           ]
         }
       ],

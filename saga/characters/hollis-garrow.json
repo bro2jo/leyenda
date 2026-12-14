@@ -33,13 +33,13 @@
     "anchor": "chronicle/00-prologue-the-three-heartbeats.html#part-i"
   },
   "last_seen": {
-    "chapter": "10",
-    "scene": "choice",
+    "chapter": "11",
+    "scene": "1",
     "place": "the-thornwild",
-    "anchor": "chronicle/10-water-is-a-wall.html#choice"
+    "anchor": "chronicle/11-tal.html#scene-1"
   },
-  "last_seen_doing": "Tried twice to stand from the hearth chair and could not; told Darrow to come back by the gate, so he would see him.",
-  "now": "In the hearth chair in Corrach's gate.",
+  "last_seen_doing": "Sat in the gate chair all day with the horn; when Darrow came in by the gate, told him he took his bloody time.",
+  "now": "In the gate chair at Corrach's new stakes.",
   "story_so_far": "Hollis rode a sledge into Corrach's valley and read the Vaelmark's mail on the burn-ground by its issue. He had himself hauled down to the old line, could swear to none of the grey faces across the river, and asked whether whoever sealed the writ knew. He showed Darrow the hold signal the Ninth's captain never gave, and asked Ilse for a chair at the new gate and the horn. On the night the line went he sat in the gate and blew it.",
   "quote": {
     "text": "I'm right about most things. Nobody pays me for it.",
@@ -1108,6 +1108,12 @@
       "chapter": "10",
       "scene": "choice",
       "evidence": "You come back by the gate."
+    },
+    {
+      "fact": "He sat in the gate chair all day waiting for Darrow to come back by the gate.",
+      "chapter": "11",
+      "scene": "1",
+      "evidence": "Hollis had sat in it all day"
     }
   ],
   "relationships": [
@@ -1664,6 +1670,10 @@
     {
       "chapter": "10",
       "scene": "choice"
+    },
+    {
+      "chapter": "11",
+      "scene": "1"
     }
   ]
 }

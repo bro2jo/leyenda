@@ -117,6 +117,7 @@ Anything named in the Chronicle that isn't already in `bible/` goes here the fir
 - **The new stakes** — Corrach's second wall, driven across the throat of the valley track four hundred paces back from the river, with a gate one cart wide and a great fire laid unlit inside it; between them and the landing, four hundred paces of flat beaten snow (Ch 10 Sc 6).
 - **The hold signal** — A raised fist with two fingers out, given from the saddle down a line of horse: hold, stop where you are, don't go in yet. Every captain in the Lowmarch gives it, Hollis says; the Ninth's captain never once did (Ch 10 Sc 7).
 - **Given** — The Order's word for the men in grey walked out of the Spire's east postern behind a lamp to the carts on the lower road (Ch 10, the interlude).
+- **Haskel's hold** — A clan holdfast under a stand of black pines on the east bank of the river, three bends below Corrach: Oddny's people. Darrow ran the word there alone the night the river line went, and the whole hold came up the river to Corrach by daylight (Ch 10, the Choice; Ch 11 Sc 1).
 
 ## Songs and verses
 
