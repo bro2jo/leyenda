@@ -8,7 +8,7 @@
   "scenes": [],
   "location": {
     "place": "the-thornwild",
-    "detail": "the gate in the new stakes, well after midnight, the landing below",
+    "detail": "the gate of Haskel's hold, on the east bank under the black pines, three bends down the river from Corrach, at dawn",
     "_about": "place is an id from saga/state/places.json; detail is a short phrase, where in the place he is (the site prints it after the place's name). Weather is season's, events are last_beat's"
   },
   "season": "deep winter at the Wend: snow over the river ice, and old forest beyond it",
@@ -18,7 +18,7 @@
     "_about": "on_the_page is what the site shows and must be supported by the chronicle; the GM's own summary lives in saga/state/_gm/plan.json (quest_summary). One job: the quest itself (who wants what, what stands in the way, the price), not the latest scene (last_beat) or what he is fighting (current_struggle)"
   },
   "current_struggle": "The hall's fire: Ilse's open hand on the bench across it, and the whole hold waiting for what he saw from the west bank.",
-  "last_beat": "Ilse gave the landing until first light. At the gate, with the hurt still on the landing, Haskel's hold unwarned downriver and the grey ones breathing in the black water of the lead, Darrow stood with the rest of the night in his legs and three things that wanted a man who could run.",
+  "last_beat": "At Haskel's gate at dawn, with nothing in front of him, Darrow lifted his right hand, made a fist and put two fingers out, held it to nobody over the river, then put it down and ate the bread.",
   "companions": {
     "maelis": {
       "approval": 74,
@@ -26,17 +26,17 @@
       "note": "has told him what she dared, and not where she learned it; the Confessor's eyes found her at the gate; she approved his name at the bars in her own coin"
     },
     "hollis": {
-      "approval": 74,
+      "approval": 66,
       "present": true,
       "note": "second on the list, read at the bars; dry, and has told Darrow so; saw him move at his name, and called him Captain when he gave it"
     },
     "wren": {
-      "approval": 0,
+      "approval": -5,
       "present": true,
       "note": "afraid; hides it with numbers; ran for the bell on his word; made him promise to tell her first next time"
     },
     "rae": {
-      "approval": 78,
+      "approval": 88,
       "present": true,
       "note": "the carter of the last cart; came up the Steps with his letter in her shirt and calls him Darrow, not Ser, not Captain; her stake sits beside his on NOBODY in the kitchen's book, and he owes her an aye; goes down to her oxen at the winch-house and comes up when she is owing"
     },
@@ -323,16 +323,26 @@
       "date": "2026-12-13",
       "ledger": "c10.3",
       "by": "darrow"
+    },
+    {
+      "chapter": 10,
+      "scene": "climax",
+      "kind": "climax",
+      "option": 2,
+      "text": "Run the word to Haskel's hold himself, alone, through the dark: half a night's going on the ice.",
+      "date": "2026-12-13",
+      "ledger": "c10.4",
+      "by": "darrow"
     }
   ],
   "inventory": [
     "infirmary shirt and breeches",
     "the summons under the forms, taken down nail by nail, inside his coat",
-    "a drover's coat, brown wool, caped at the shoulders, the fork-hole in the cape mended and a fresh cut across the cape at the shoulder",
     "the borrowed stick, used on the Steps and kept",
     "Elinor's letter, from the miller, opened, inside his coat",
     "Aldric's last letter, the small sheet (*Answer me, or I will come myself*), inside his coat",
-    "a boar's tusk on a thong, the lad's gift"
+    "a boar's tusk on a thong, the lad's gift",
+    "a drover's coat, brown wool, its cape torn away on the river ice"
   ],
   "keepsakes": [
     {

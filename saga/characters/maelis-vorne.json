@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "10",
-    "scene": "climax",
+    "scene": "choice",
     "place": "the-thornwild",
-    "anchor": "chronicle/10-water-is-a-wall.html#climax"
+    "anchor": "chronicle/10-water-is-a-wall.html#choice"
   },
-  "last_seen_doing": "Worked at the menders' tables behind the gate with the far hold's mender; called Darrow's name when he ran out onto the ice; stood on the planks with a lamp over the grey ones breathing in the lead.",
-  "now": "On the planks at the landing with a lamp, looking down at the grey ones in the black water.",
+  "last_seen_doing": "Came up from the planks, looked at his legs, and told him the flat, slow on the bends, walk if the ice is bad.",
+  "now": "At Corrach's new stakes.",
   "story_so_far": "Maelis worked beside the hold's mender because there were too many hurt. At the burn-ground she said the far cots are the ones somebody paid for, and the rest went on the cart. On the night the line went she called Darrow back off the ice by name, and stood on the planks over the grey ones breathing in the lead.",
   "quote": {
     "text": "The slow way, Captain. Every time. Or I'll have Wren count your steps and read me the number at every bell.",
@@ -877,6 +877,12 @@
       "chapter": "10",
       "scene": "climax",
       "evidence": "\"Breathing,\" she said, to no one."
+    },
+    {
+      "fact": "She told him to run the flat, slow on the bends, and walk if the ice was bad.",
+      "chapter": "10",
+      "scene": "choice",
+      "evidence": "Slow on the bends. Walk if the ice is bad."
     }
   ],
   "relationships": [
@@ -1357,6 +1363,10 @@
     {
       "chapter": "10",
       "scene": "climax"
+    },
+    {
+      "chapter": "10",
+      "scene": "choice"
     }
   ]
 }

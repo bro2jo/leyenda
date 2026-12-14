@@ -2916,6 +2916,66 @@
         "Only what serves tomorrow night: how a Lance would hold four hundred paces with two holds and the lamps they have left.",
         "Give the question to Maelis, who kept them thirty years."
       ]
+    },
+    {
+      "id": "c10.4",
+      "made": {
+        "chapter": 10,
+        "scene": "climax",
+        "date": "2026-12-13"
+      },
+      "chose": "At the gate in the new stakes, with the landing to be given up at first light, ran the word to Haskel's hold himself, alone, half a night down the ice.",
+      "now": {
+        "approval": {
+          "rae": 10,
+          "ilse": 8,
+          "hollis": -8,
+          "wren": -5
+        },
+        "bearing": {
+          "banner": 2
+        },
+        "flags": {
+          "word_carried": true
+        }
+      },
+      "due": [
+        {
+          "id": "c10.4a",
+          "when": "next",
+          "at": "ch11:s1",
+          "weight": "scene",
+          "what": "The Choice block plays the rest of the night by his answer: he runs the word to Haskel's hold alone, half a night down the river ice, out of the lamplight into the Tide's country (the leg's law: the flat run, no sprint, a turn made by slowing); the hurt on the landing are carried by other hands while he is gone, and the company watches him go (Hollis in the chair who cannot follow; Wren stops counting). It ends at dawn at Haskel's on bread and the count, and, before it is words, the first time he gives the two-finger fist to himself, with no charge in front of him.",
+          "status": "fired@ch10:choice",
+          "evidence": "on the swept ice, he began to run"
+        },
+        {
+          "id": "c10.4b",
+          "when": "book3:beat5",
+          "at": "book3:beat5",
+          "weight": "scene",
+          "what": "Downstream of `word_carried` (b3.3): Haskel's hold comes to the Long Night, and the wall is held by more hands (apply thornwild +5 in that climax's entry).",
+          "status": "pending"
+        },
+        {
+          "id": "c10.4c",
+          "when": "later",
+          "at": "later",
+          "weight": "color",
+          "what": "Hollis watched his captain run out of the lamplight alone from a chair he could not leave, with the horn in his hands. He says what that was like, once, in his own way, when the two of them are alone.",
+          "fits": "present.hollis",
+          "priority": 2,
+          "status": "pending",
+          "offered": 1,
+          "offered_at": [
+            "ch10:choice"
+          ]
+        }
+      ],
+      "declined": [
+        "Carry the hurt and the children off the landing and over the flat to the sledges, back and forth till dawn, his own among them.",
+        "Carry the Tide's own: the breathing fallen in the black water, out before the watch burns them, and keep a far cot for them in the hold, as the Menders do."
+      ]
     }
   ],
   "rules": [

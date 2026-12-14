@@ -197,8 +197,10 @@
       "tier_rank": 1,
       "tier_name": "in the blood",
       "tier_short": "Blood",
-      "deeper": [],
-      "tier_line_owed": true
+      "deeper": [
+        "It hears the word left out: when someone leaves the one word unsaid, he knows a word is missing, never which."
+      ],
+      "tier_line_owed": false
     },
     {
       "id": "morning_counsel",
@@ -562,6 +564,7 @@
     "hair.tied": 9,
     "expression.patient": 3,
     "expression.reading": 2,
+    "expression.word-left-out": 11,
     "expression.slept-on-it": 11,
     "pose.walking": 0,
     "pose.square": 3,
@@ -596,7 +599,7 @@
   "chapter_now": {
     "week_start": "2026-12-13",
     "through": "2026-12-13",
-    "tier_so_far": "Costly",
+    "tier_so_far": "Triumph",
     "chapter": 11
   },
   "fell": {

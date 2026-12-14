@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "10",
-    "scene": "climax",
+    "scene": "choice",
     "place": "the-thornwild",
-    "anchor": "chronicle/10-water-is-a-wall.html#climax"
+    "anchor": "chronicle/10-water-is-a-wall.html#choice"
   },
-  "last_seen_doing": "Was refused a post on either wall and put at the great fire; ran the flat all night with whoever could not walk; ran out onto the ice at the last sledge, turned, and held its rope under the lamp while the ox hauled it in; carried two children at once up the bank and over the flat; read the one shape that hurried out of the gully as alive.",
-  "now": "At the gate in the new stakes well after midnight, spent and still standing, with the cape of his coat torn away on the ice and the cold of a grey hand printed across his back; the landing is to be given up at first light.",
+  "last_seen_doing": "Said why and went: learned Rae's sentence, took Ilse's firepot, gave Garret the carrying of the hurt, and ran the word down the river ice alone, half a night, past the grey ones on the ice; said the sentence at Haskel's gate; watched the hold wake and count itself; at dawn gave himself the hold signal and ate the bread.",
+  "now": "At Haskel's gate at dawn with the hold loading its sledges behind him, his legs finished, Corrach three bends up the river.",
   "story_so_far": "In Corrach's valley Darrow hauled the far hold in off the river, ran the flat between the old line and the new stakes, and took Garret of the Third Lance as his own until the thaw. In Corrach's byre Rae said she keeps him, and they kissed. At the meal-fire he told the far hold's elder the whole of it: the stones empty them, and in twelve years he never asked where they went. On the night the river line went he ran the four hundred paces between two walls, swordless, and held neither.",
   "quote": {
     "text": "I was never much good at it anyway.",
@@ -2836,6 +2836,24 @@
       "evidence": "He looked before he ran. He had that much now."
     },
     {
+      "fact": "He ran the word down the river ice to Haskel's hold alone, with Ilse's firepot on its chain.",
+      "chapter": "10",
+      "scene": "choice",
+      "evidence": "on the swept ice, he began to run"
+    },
+    {
+      "fact": "He gave Garret his first order: carry the hurt on the landing over the flat until they are all over or the planks go.",
+      "chapter": "10",
+      "scene": "choice",
+      "evidence": "\"You asked me for an order,\" Darrow said."
+    },
+    {
+      "fact": "At dawn, with nothing in front of him, he gave himself the hold signal for the first time.",
+      "chapter": "10",
+      "scene": "choice",
+      "evidence": "He lifted his right hand anyway, and made a fist of it, and put two fingers out"
+    },
+    {
       "fact": "As a boy of eleven he had walked at a horse's head since before he could argue, the way a horse-breeder's son is raised in the Edgemoor hills.",
       "chapter": "tale01",
       "scene": "p1",
@@ -3615,6 +3633,10 @@
     {
       "chapter": "10",
       "scene": "climax"
+    },
+    {
+      "chapter": "10",
+      "scene": "choice"
     },
     {
       "chapter": "tale01",

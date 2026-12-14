@@ -21,17 +21,17 @@
         "kind": "spine",
         "beat": "b3.4",
         "float": false,
-        "plan": "The day after the river line, opening on what his answer to the night left (the climax choice's consequence, in a clause). Three holds' worth of people in Corrach's hall and byres, the high hold's dead laid out under the hall's lamps; the girl who counted his strides on the flat counting them again in the snow for the other children while they try to match them; Hollis in his chair at the hall door with the clan boys who ran firepots, already teaching them the Seated Blade's first cut with a stick and calling them every name he knows. At dusk the high hold's elder, the grandmother of the two children he carried, lays something on the byre's threshold where the company sleeps and goes without a word: one of the high hold's lamps, unlit. Rae knows what it is before anyone, and goes quiet. Lore: folk.words (tal).",
-        "turn": "Darrow learns from Rae that a gift laid at his door means the holds will ask him a thing by their law, that he may not refuse the asking, only answer it; he does not yet know what they will ask.",
-        "tone": "warm, then wary",
+        "plan": "The day after the river line, at Haskel's hold: the Choice block left him at their gate at dawn with bread in his hand. Haskel loads its sledges and comes up the river by daylight, when the grey ones only stand, the whole hold on the ice, the old on the bedding, the children, the dogs; Darrow walks with them at the hold's pace, not ahead of it, with the old self wanting to run back first. No Rae to put anything over: the hold talks about him in front of him and laughs slowly, and a Haskel grandmother walks beside him asking him the same thing over and over in her tongue while he answers in Vaelish, and they get on. At dusk, Corrach's gate: Hollis in the chair, and Darrow comes in by the gate, as he promised; Rae sees her grandmother's people come up the river, and what she does then is hers. What the night cost at the landing is said in a line (whom Garret carried; who was not carried). Then the high hold's elder, the grandmother of the two children he carried, lays one of the high hold's lamps, unlit, on the byre's threshold where the company sleeps and goes without a word; Rae knows what it is, and goes quiet. Warden's Eye has turned in the blood: the Reckoning box carries it with its new line (it hears the word left out), and the scene shows it once, unexplained, when someone at Corrach's gate leaves the one word out of what they say to him and he hears the gap, never the word. Lore: folk.words (tal).",
+        "turn": "Darrow brings Haskel's hold in by the gate as he promised Hollis, and learns from Rae that the gift at his door means the holds will ask him a thing by their law, which he may not refuse, only answer.",
+        "tone": "wonder and comic on the ice; warm at the gate, then wary",
         "micro": null,
         "challenge": null,
         "invite": {
           "who": "hollis-garrow",
-          "kind": "diversion",
-          "want": "Darrow to come and show the clan boys the Seated Blade's first cut with him, standing, since the Captain can stand and Hollis can't",
-          "why_now": "the boys who ran firepots on the night want the Vaelmark trick, and for the first time since the river Hollis is of use from a chair and wants the Captain to see it",
-          "if_ignored": "Hollis taught them the cut himself from the chair, worse and louder, and told them the Captain was too grand for it.",
+          "kind": "opinion",
+          "want": "to have the Captain sit by his chair at the hall door, among the clan boys and the stick, and hear what he thought of last night",
+          "why_now": "he watched his captain run out of the lamplight alone from a chair he could not leave, with the horn in his hands, and has sat on it a whole day",
+          "if_ignored": "Hollis said it to the clan boys instead, at length and in language, and they learned a great many Vaelish words.",
           "status": "waiting"
         },
         "device_allowed": true,
@@ -61,7 +61,7 @@
         "quest": "q3.hearing",
         "stage": 1,
         "float": true,
-        "plan": "The asking (q3.hearing stage 1). Corrach's hall at night, the three holds on its benches, the lamps lit for the dead along the wall; Rae puts it over a line behind. Ilse has him stand where he can see the right thing: the high hold's dead under their lamps, and the two children he carried asleep against their aunt. The holds argue about him among themselves before anyone asks him anything, funny and hard (the far hold's one-legged elder for him; a high hold man who lost his sons at Harrow Ford against him; a woman who wants to know if it is true he talks to oxen), and nobody lectures. Then the question, by the law of asking: what he was sent to do at the ford, and whether he went gladly. By their law the asked answers on the third night. Lore: folk.clans.",
+        "plan": "The asking (q3.hearing stage 1). Corrach's hall at night, four holds on its benches now, Haskel's among them (Rae's grandmother's people, and Rae sitting with them), the lamps lit for the dead along the wall; Rae puts it over a line behind. Ilse has him stand where he can see the right thing: the high hold's dead under their lamps, and the two children he carried asleep against their aunt. The holds argue about him among themselves before anyone asks him anything, funny and hard (the far hold's one-legged elder for him; a high hold man who lost his sons at Harrow Ford against him; a woman who wants to know if it is true he talks to oxen), and nobody lectures. Then the question, by the law of asking: what he was sent to do at the ford, and whether he went gladly. By their law the asked answers on the third night. Lore: folk.clans.",
         "turn": "The holds put the question to him before every hearth they have; he cannot refuse it, and he has two days to find what is true in it.",
         "tone": "comic, then hard",
         "micro": null,
@@ -96,7 +96,7 @@
         "last": true,
         "float": true,
         "plan": "His answer (q3.hearing stage 2). The third night, the hall full again, the high hold's gift-lamp set on the floor before him. He stands, as their law has the asked stand, and Rae puts it over a line behind him. He tells what he was sent to do: clear the ford, the Sixth and the Ninth, the Second in reserve; what the order meant; what he did, as a man who has said it once already at a meal-fire and finds it no easier. Then the second half of the question, gladly, and the hall waits, and the scene ends on the small choice. The verdict and the vow are the climax's.",
-        "turn": "Darrow must say before three holds whether he went gladly into the water at Harrow Ford, the thing he has never said to anyone.",
+        "turn": "Darrow must say before the holds whether he went gladly into the water at Harrow Ford, the thing he has never said to anyone.",
         "tone": "hard, exact",
         "micro": {
           "axis": "candor_guile",
@@ -145,8 +145,8 @@
         "kind": "spine",
         "beat": "b3.4",
         "float": false,
-        "plan": "The day the holds give their verdict. The hall swept and its benches set in a ring, each elder's lamp carried in from each hearth: Ilse tells him through Rae that the holds give a verdict by lamps, lit or left dark, and that he will see it and not hear it. Hollis has his clan boys drilled and shows them off to the Captain whether he likes it or not. Garret comes to him heels together and asks for an order for the next time the Tide comes to the wall, and Darrow must decide what a swordless captain orders a sworn man to do there. At dusk, Wren's invitation.",
-        "turn": "Darrow knows the holds will judge him by light and not by word, and he gives Garret the first order he has given anyone since the ford.",
+        "plan": "The day the holds give their verdict. The hall swept and its benches set in a ring, each elder's lamp carried in from each hearth: Ilse tells him through Rae that the holds give a verdict by lamps, lit or left dark, and that he will see it and not hear it. Hollis has his clan boys drilled and shows them off to the Captain whether he likes it or not. Garret comes to him heels together and reports his first order carried out, exactly, to the last of the hurt, and asks for the next one, for the next time the Tide comes to the wall; Darrow must decide what a swordless captain orders a sworn man to do there. At dusk, Wren's invitation.",
+        "turn": "Darrow knows the holds will judge him by light and not by word; Garret, who carried his first order to the letter, asks for the next, and Darrow gives it.",
         "tone": "wary, then warm",
         "micro": null,
         "challenge": null,
@@ -154,7 +154,7 @@
           "who": "wren-ashdown",
           "kind": "opinion",
           "want": "to give him her count of the night the line went, all of it, and have him hear it from her",
-          "why_now": "since the telling she has brought her counts to Ilse and Hollis, and this one has a number in it she cannot carry alone: the lamp he stood under at the landing",
+          "why_now": "since the telling she has brought her counts to Ilse and Hollis, and the count of the night the line went has a gap in it she cannot carry alone: the hours after he ran out of the light, which she did not count",
           "if_ignored": "Wren gave the night's count to Hollis instead, and wrote at the foot of the page whom she had meant it for.",
           "status": "waiting"
         },
@@ -169,7 +169,7 @@
       "The rider's fire on the west bank went out one night and was lit again the next, farther north, nearer the marsh."
     ],
     "climax": {
-      "plan": "The verdict, by lamps, and the vow (q3.hearing's verdict, priced by the week's tier; never a death, never the knee: a cost on standing). Corrach's hall at dusk, swept, the three holds' elders in a ring with an unlit lamp before each, the high hold's gift-lamp at his feet, his answer of the third night on every face. One by one each elder lights the lamp before them or leaves it dark, and the hall watches the count go round (Wren counting under her breath, and stopping herself). The tier sets the count and the cost: Triumph, the ring lit but for one, and the high hold's elder lights the gift-lamp herself and gives it him to carry the next time the Tide comes; Hard-won, more lit than dark, and he carries the high hold's dead's lamps to the water with the women at dawn, a lowlander among them, which the holds will talk about all winter; Costly, half and half, and he is barred from the wall's lamps (he may run, never stand a post); Setback, more dark than lit, his sword stays at the door for the Book as it already does, and the high hold will not eat at his fire. The man who lost his sons at the ford leaves his lamp dark in every tier, and says why, to his face. Then the vow, standing (`vow_hold`; `saga.py plan flag vow_hold=true` with the record): in his own words and never explained, no charge at a line he has not looked at, and the two-finger fist held up before the hall as its form, the fist he gave himself at the dawn after the river line, now given to them. It ends on what the law of asking gives the answered: one ask of the hall in return, with his own tal laid down first.",
+      "plan": "The verdict, by lamps, and the vow (q3.hearing's verdict, priced by the week's tier; never a death, never the knee: a cost on standing). Corrach's hall at dusk, swept, the holds' elders in a ring, Haskel's among them, with an unlit lamp before each, the high hold's gift-lamp at his feet, his answer of the third night on every face. One by one each elder lights the lamp before them or leaves it dark, and the hall watches the count go round (Wren counting under her breath, and stopping herself). The tier sets the count and the cost: Triumph, the ring lit but for one, and the high hold's elder lights the gift-lamp herself and gives it him to carry the next time the Tide comes; Hard-won, more lit than dark, and he carries the high hold's dead's lamps to the water with the women at dawn, a lowlander among them, which the holds will talk about all winter; Costly, half and half, and he is barred from the wall's lamps (he may run, never stand a post); Setback, more dark than lit, his sword stays at the door for the Book as it already does, and the high hold will not eat at his fire. The man who lost his sons at the ford leaves his lamp dark in every tier, and says why, to his face. Then the vow, standing (`vow_hold`; `saga.py plan flag vow_hold=true` with the record): in his own words and never explained, no charge at a line he has not looked at, and the two-finger fist held up before the hall as its form, the fist he gave himself at the dawn after the river line, now given to them. It ends on what the law of asking gives the answered: one ask of the hall in return, with his own tal laid down first.",
       "tone": "grave, then warm",
       "checks": [
         "resolve (Warden's Eye: reading the ring before the lamps are lit, who in it is for him and what the high hold's elder wants of him)",
@@ -469,7 +469,7 @@
     "stones_told": true,
     "sword_yielded": true,
     "ilse_told": true,
-    "word_carried": false,
+    "word_carried": true,
     "elspeth_written": false,
     "stayed_thaw": false,
     "bell_taken": false,
@@ -554,7 +554,7 @@
         "flint",
         "banner"
       ],
-      "approval_pending": 9
+      "approval_pending": 17
     }
   },
   "quest_summary": "Confessor Ivo Marrant is coming up the Holloway with five grey cloaks (six in all), a cart, a censer, and a writ naming the Faithless at Saint Ysolde's. Darrow's name is first; Hollis is second. Rae Thorne, the carter who heard the list read, is in the House; her cart and oxen wait at the winch-house below, where one of the six will stay; the rest camp on the lower terrace under the gate.",
@@ -605,19 +605,7 @@
       "bound": "2026-11-10"
     }
   ],
-  "open_choice": {
-    "chapter": 10,
-    "scene": "climax",
-    "ask": "What does Darrow do?",
-    "options": [
-      "Carry the hurt and the children off the landing and over the flat to the sledges, back and forth till dawn, his own among them.",
-      "Run the word to Haskel's hold himself, alone, through the dark: half a night's going on the ice.",
-      "Carry the Tide's own: the breathing fallen in the black water, out before the watch burns them, and keep a far cot for them in the hold, as the Menders do."
-    ],
-    "default": 1,
-    "opened": "2026-12-13",
-    "carries": 2
-  },
+  "open_choice": null,
   "saga": {
     "finale_book": 6,
     "chapters_per_book": 4

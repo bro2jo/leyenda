@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "10",
-    "scene": "climax",
+    "scene": "choice",
     "place": "the-thornwild",
-    "anchor": "chronicle/10-water-is-a-wall.html#climax"
+    "anchor": "chronicle/10-water-is-a-wall.html#choice"
   },
-  "last_seen_doing": "Had her hackles up before anyone saw why; ran the flat at Darrow's knee all night; found the gully and barked.",
-  "now": "At the gate with Darrow.",
+  "last_seen_doing": "Came after him to the gap and was held back by Rae, and made no sound.",
+  "now": "At Corrach's gate with Rae.",
   "story_so_far": "Ash ran the flat at Darrow's knee all day before the dark, and all of the night the line went. She had her hackles up before anyone saw why, and she found the gully with the first real bark she gave all night.",
   "quote": null,
   "known_facts": [
@@ -169,6 +169,12 @@
       "chapter": "10",
       "scene": "climax",
       "evidence": "the first real one he had heard from her all night"
+    },
+    {
+      "fact": "Rae held her back by the scruff when he went out alone.",
+      "chapter": "10",
+      "scene": "choice",
+      "evidence": "Rae caught her by the scruff and held her"
     }
   ],
   "relationships": [
@@ -416,6 +422,10 @@
     {
       "chapter": "10",
       "scene": "climax"
+    },
+    {
+      "chapter": "10",
+      "scene": "choice"
     }
   ]
 }

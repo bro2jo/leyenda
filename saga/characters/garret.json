@@ -21,12 +21,12 @@
   },
   "last_seen": {
     "chapter": "10",
-    "scene": "climax",
+    "scene": "choice",
     "place": "the-thornwild",
-    "anchor": "chronicle/10-water-is-a-wall.html#climax"
+    "anchor": "chronicle/10-water-is-a-wall.html#choice"
   },
-  "last_seen_doing": "Stood his watch at the lamp by the end of the planks with his firepot at his feet; every grey face on the ice turned toward his lamp at once, and turned back.",
-  "now": "At his post at the landing.",
+  "last_seen_doing": "Took Darrow's order, said it back, and went down to the landing at a jog with the lad from the hunt to carry the hurt.",
+  "now": "Carrying the hurt up the bank and over the flat at Corrach.",
   "story_so_far": "Garret was seen kneeling on the river ice at sunrise, and at the cold lamps he named himself, a knight of the Third Lance two winters with the high holds, and asked Darrow for an order. On the burn-ground he told how his Lance had the detail for its emptied. Wren's count found his lamp goes out first wherever he stands, and on the night the line went every grey face on the ice turned toward it at once.",
   "quote": {
     "text": "I've not had an order in two winters, Ser. I'd be glad of one. I'm good at them.",
@@ -63,6 +63,12 @@
       "chapter": "10",
       "scene": "climax",
       "evidence": "every grey face turned the same way at once"
+    },
+    {
+      "fact": "He took Darrow's order to carry the hurt over the flat, walking the bank, and said it back word for word.",
+      "chapter": "10",
+      "scene": "choice",
+      "evidence": "Walk the bank. Ser."
     }
   ],
   "relationships": [
@@ -109,6 +115,10 @@
     {
       "chapter": "10",
       "scene": "climax"
+    },
+    {
+      "chapter": "10",
+      "scene": "choice"
     }
   ]
 }

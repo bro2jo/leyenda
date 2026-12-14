@@ -863,3 +863,101 @@ Darrow stood at the gate with the cold of a grey hand still printed across his b
 1. **Carry the hurt and the children off the landing and over the flat to the sledges, back and forth till dawn, his own among them.** *(Hollis approves; Rae does not.)*
 2. **Run the word to Haskel's hold himself, alone, through the dark: half a night's going on the ice.** *(Rae and Ilse approve; Hollis does not.)*
 3. **Carry the Tide's own: the breathing fallen in the black water, out before the watch burns them, and keep a far cot for them in the hold, as the Menders do.** *(Maelis and Hollis approve; Ilse does not.)*
+
+### Choice — Half a Night
+
+"I'll go," Darrow said.
+
+Rae turned her head from the river and looked at him.
+
+"I'm the fastest thing on this bank," he said, "and nobody needs me to carry. Anybody can carry." He said it to her, and then to Ilse, and then, because it was owed, over his shoulder to the chair in the gate. "Half a night on the flat ice. I can run the flat. Which way?"
+
+"The river," said Rae. "Keep to the middle, where it's swept. Three bends, and the third's a long one, and they're on the east bank under a stand of black pines, with a lamp at the door like anybody." She was already pulling her mitten off with her teeth. "Bend down."
+
+He bent down. She put her bare hand on the back of his neck to hold his head where she wanted it, and said a sentence into his ear in the clans' tongue, slowly, twice, and made him say it back to her, three times, until she stopped wincing.
+
+"That's my gran's name in it," she said. "And Corrach's, and the river line's gone. Say it at the gate before they put a spear in you, not after." She let go of his neck. "Aye," she said, which she said perhaps once a month, and turned back to the river.
+
+Ilse had heard all of it and understood enough. She took the firepot off the lad from the hunt, who opened his mouth to argue and shut it again, and put the chain into Darrow's hand, coals and all.
+
+"Fire," she said in her rough Vaelish. "Go."
+
+Behind him Hollis said, "Captain."
+
+He turned.
+
+Hollis had got both hands on the arms of the hearth chair and his good foot under him, and was trying to stand. The spike on the beech leg skidded on the trodden snow and he went back down into the chair hard, and tried again, and went down again, and stayed there with his hands on the chair arms and his face the colour of the fire.
+
+"You bloody—" Hollis stopped. He looked at Darrow, and at the dark past the last of the lamps, and back. "Out there. On your own. And me in a bloody chair with a horn." He breathed. "You come back by the gate. You hear me? Not over the stakes, not round the end. By the gate, so I see you."
+
+"By the gate."
+
+Garret was standing just inside the firelight with his firepot at his feet, heels together, as he had stood at the cold lamps. Darrow went to him.
+
+"You asked me for an order," Darrow said.
+
+"Ser."
+
+"The hurt on the landing. Up the bank and over the flat to the sledges, as many as you can carry, till they're all over or the planks go. Take the lad. Walk the bank."
+
+Garret's face did nothing at all. "Up the bank and over the flat till they're all over or the planks go," he said. "Walk the bank. Ser." He picked up his firepot and went down the flat toward the landing at a steady jog, and the lad from the hunt went after him.
+
+Maelis had come up from the planks. She did not try to stop him. She looked at his legs, the way she always looked, the knee before the face.
+
+"The flat," she said. "Slow on the bends. Walk if the ice is bad."
+
+"Yes."
+
+"Don't make me say it again."
+
+Ash came after him to the gap. Rae caught her by the scruff and held her, and she stood in Rae's grip with her whole body pointed after him, and made no sound.
+
+He went out through the gap past the last dark post, down the bank, walking, with the firepot's chain in his fist; and at the bottom, on the swept ice, he began to run.
+
+Behind him at the gate Wren was still saying the lamps, flat and quick, to nobody. "Thirty dark. Thirty-one. Thirty—"
+
+He heard her stop.
+
+---
+
+The river was a white road in the dark and he ran down the middle of it.
+
+The firepot swung at the end of its chain and threw a small red light round him that went with him, and outside it there was nothing: the ice going away grey, the banks black, the trees blacker, and the sky with no stars in it. He ran at the pace he had kept on the flat all night, no faster, and let the leg have each stride and give it back. His own breath. The chain. His boots on the swept ice. Nothing else at all.
+
+They were out on the river too.
+
+He saw the first of them at the first bend, standing on the ice a little way off in the dark, one, and then two more beyond it, grey in the red edge of the coals. He did not stop. As he came level they turned their faces, all three, slowly, to the firepot, and stood looking at it with their whole faces, as the six had at the gully's mouth; and he was past, and the cold off them went over the back of his neck where Rae's hand had been, and they were behind him in the dark.
+
+He slowed for the bend, as Maelis had said. He felt the leg take the turn the slow way and was grateful to it, and swore at it under his breath anyway, for luck.
+
+At the second bend there were more of them. A dozen, standing across the river from bank to bank in a loose line, as if somebody had put them there to hold it, and he had a cold moment in which he could see no way through. Then he saw the gap: wide on the left, near the bank, where the ice was rough. He went for it at the same pace, no faster, with the firepot held out on the side toward them, and every face in the line came round to the coals as he passed, and the flame in the pot went small and blue and stood up straight.
+
+He breathed on it as he ran. He did not know if that helped. It came back red.
+
+Somewhere on the long third bend his legs stopped arguing and simply went on: the part of a run where you are no longer doing it, only carrying it out. He thought of nothing for a while but the next stride, and then the one after it, and the chain.
+
+---
+
+The lamp at Haskel's gate was a small warm point low on the east bank, under the black of the pines, and he came up the bank to it walking, because the bank was steep and the leg said walk, with the firepot almost out.
+
+There were spears in the gate before he reached it. Three of them, and faces behind them, and a dog going mad.
+
+He stopped where the lamp could see him and said Rae's sentence.
+
+He said it badly. He knew he said it badly by the faces: they changed at the first word, and again at the name in the middle of it, and at the end of it one of the spearmen, a big man with frost in his beard, began to laugh, slowly, the long low laugh of the clans at something a Vaelmark has done, and could not stop, and had to lean on his spear. But the gate opened. Somebody took the firepot off him. Somebody else took his arm, because he found that his legs had decided, now that they were allowed to, that they had finished.
+
+After that the hold woke up all at once.
+
+He sat on a bench inside the door with his back to the wall and his hands round nothing and watched it: the lamps going up in every house, the children carried out to the sledges in their bedding, the old lifted and laid down, the ponies backed into the traces, all of it quick and practised and almost without talk, a hold that had been told this might come one winter and had believed it. A woman put bread into his hands. It was warm. He held it for a while before he remembered what it was for.
+
+The watch-leader stood in the middle of the yard as the sky went grey and counted his people as they came past him to the sledges, every one, by name, touching each on the shoulder as they went: the old, the children, the dogs too, by name. Darrow could not follow a word of it but the rhythm, a name and a touch, a name and a touch, and he found that he was counting along with it, under his breath, in his own tongue, the way Wren would have, and that when the man got to the end of it and stopped, the yard was full and nobody was missing.
+
+He went out to the gate with the bread in his hand and looked back up the river.
+
+The light was coming. The ice lay white to the first bend and the grey ones stood out on it in ones and twos, as they stood by day, doing nothing, facing east. Somewhere up there past three bends was Corrach, and the landing, and the planks going down at first light, and Garret going up the bank with somebody on his back, and a chair in a gate.
+
+Nothing was in front of him. Nothing he could run at; nothing he had to.
+
+He lifted his right hand anyway, and made a fist of it, and put two fingers out, and held it there at the height of his shoulder, to nobody, over the river in the grey light.
+
+Then he put it down, and ate the bread.

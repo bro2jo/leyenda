@@ -34,12 +34,12 @@
   },
   "last_seen": {
     "chapter": "10",
-    "scene": "climax",
+    "scene": "choice",
     "place": "the-thornwild",
-    "anchor": "chronicle/10-water-is-a-wall.html#climax"
+    "anchor": "chronicle/10-water-is-a-wall.html#choice"
   },
-  "last_seen_doing": "Sat in the gate in the hearth chair with the horn; blew the long note that opened the landing and two short ones for the gully, and roared at the watch which way to look.",
-  "now": "In the hearth chair in the gate, the horn across his knees.",
+  "last_seen_doing": "Tried twice to stand from the hearth chair and could not; told Darrow to come back by the gate, so he would see him.",
+  "now": "In the hearth chair in Corrach's gate.",
   "story_so_far": "Hollis rode a sledge into Corrach's valley and read the Vaelmark's mail on the burn-ground by its issue. He had himself hauled down to the old line, could swear to none of the grey faces across the river, and asked whether whoever sealed the writ knew. He showed Darrow the hold signal the Ninth's captain never gave, and asked Ilse for a chair at the new gate and the horn. On the night the line went he sat in the gate and blew it.",
   "quote": {
     "text": "I'm right about most things. Nobody pays me for it.",
@@ -1102,6 +1102,12 @@
       "chapter": "10",
       "scene": "climax",
       "evidence": "put the horn to his mouth and blew twice, short, and roared at the watch which way to look"
+    },
+    {
+      "fact": "He told Darrow to come back by the gate, not over the stakes or round the end, so he would see him.",
+      "chapter": "10",
+      "scene": "choice",
+      "evidence": "You come back by the gate."
     }
   ],
   "relationships": [
@@ -1654,6 +1660,10 @@
     {
       "chapter": "10",
       "scene": "climax"
+    },
+    {
+      "chapter": "10",
+      "scene": "choice"
     }
   ]
 }

@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "10",
-    "scene": "climax",
+    "scene": "choice",
     "place": "the-thornwild",
-    "anchor": "chronicle/10-water-is-a-wall.html#climax"
+    "anchor": "chronicle/10-water-is-a-wall.html#choice"
   },
-  "last_seen_doing": "Kept the sledge-ponies and Hob at the stakes; threw the rope to the last sledge and hauled it in with Hob while Darrow held the end; told him Ilse's word, and said the name of the hold below aloud at last.",
-  "now": "At the gate beside Darrow, looking downriver toward the hold below.",
+  "last_seen_doing": "Told him the way, three bends and the black pines; taught him a sentence in the clans' tongue with her grandmother's name in it to say at Haskel's gate; said Aye; held Ash back by the scruff.",
+  "now": "At the gate in Corrach's new stakes, looking down the river.",
   "story_so_far": "Rae carried the company's words to Ilse and back in the clans' tongue. In Corrach's byre she told Darrow she keeps him, on purpose, and kissed him. She kept the name of the hold below from him, knowing he had heard it. On the night the line went she hauled the last sledge in with Hob, and said the name aloud at last.",
   "quote": {
     "text": "There's a lamp for every road, they say down there. I carry for the one on this road.",
@@ -1313,6 +1313,12 @@
       "evidence": "She said the name out loud, at last"
     },
     {
+      "fact": "She put her grandmother's name in the sentence she taught him to say at Haskel's gate.",
+      "chapter": "10",
+      "scene": "choice",
+      "evidence": "That's my gran's name in it"
+    },
+    {
       "fact": "As a girl she rode the box of her grandmother's cart on the Holloway, and was let hold the lines on the straight.",
       "chapter": "tale02",
       "scene": "p1",
@@ -1830,6 +1836,10 @@
     {
       "chapter": "10",
       "scene": "climax"
+    },
+    {
+      "chapter": "10",
+      "scene": "choice"
     },
     {
       "chapter": "tale02",

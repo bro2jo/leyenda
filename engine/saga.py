@@ -5319,7 +5319,10 @@ def cmd_brief(args):
         s_next = next_slot(plan)
         if s_next:
             L.append(f"off limits (the next slot owns it): {short(s_next.get('plan'), 220)}")
-        waiting = [s for s in plan["chapter"].get("slots", []) if (s.get("invite") or {}).get("status") == "waiting"]
+        # an invitation is offered at the close of its own slot (design §5.6): one whose scene is not written yet has
+        # not been offered, so a Between cannot answer it
+        waiting = [s for s in plan["chapter"].get("slots", [])
+                   if (s.get("invite") or {}).get("status") == "waiting" and s.get("status") == "written"]
         for s in waiting:
             inv = s["invite"]
             L.append(f"an invitation is waiting (slot {s['n']}): if this Between answers it, {inv.get('who')} opens with their first line, not Darrow's: they want {inv.get('want')} ({inv.get('why_now')}); record it with \"invite\": {{\"slot\": {s['n']}, \"action\": \"take\"}}")

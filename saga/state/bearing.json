@@ -33,12 +33,12 @@
       }
     },
     "hearth_banner": {
-      "value": -7,
+      "value": -5,
       "left": "Hearth",
       "right": "Banner",
       "moved": {
         "left": 10,
-        "right": 3
+        "right": 5
       },
       "rungs": {
         "lean": "Hearth",
@@ -317,6 +317,12 @@
       "date": "2026-12-13",
       "axis": "candor_guile",
       "delta": 0
+    },
+    {
+      "why": "c10.4",
+      "date": "2026-12-13",
+      "axis": "hearth_banner",
+      "delta": 2
     }
   ],
   "ladder": {

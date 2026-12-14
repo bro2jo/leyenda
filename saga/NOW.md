@@ -4,15 +4,15 @@
 
 **BOOK III — THE RUNNING DARK · Chapter 11 — Tal**
 
-- **Where:** The Thornwild; the gate in the new stakes, well after midnight, the landing below.
+- **Where:** The Thornwild; the gate of Haskel's hold, on the east bank under the black pines, three bends down the river from Corrach, at dawn.
 - **The quest:** *Over the River.* Over the frozen Wend and under a clan roof at last: household at a hearth in the Thornwild, his sword on the door-warden's pegs and the print of a walker's hand on his wrist. He has the ford from the far side of it now, told at the fire by the woman who pulled him out. Below the hold the grey ones come out onto the river ice at night, and what the Vaelmark's captain gives the clans back is his to decide.
 - **What Darrow is fighting right now:** The hall's fire: Ilse's open hand on the bench across it, and the whole hold waiting for what he saw from the west bank.
-- **With him:** Maelis Vorne (On the planks at the landing with a lamp, looking down at the grey ones in the black water.) · Ser Hollis Garrow (In the hearth chair in the gate, the horn across his knees.) · Wren Ashdown (At the gate with her ledger.) · Rae Thorne (At the gate beside Darrow, looking downriver toward the hold below.) · Ash (At the gate with Darrow.)
-- **Also here:** Garret (Stood his watch at the lamp by the end of the planks with his firepot at his feet; every grey face on the ice turned toward his lamp at onc…) · Ilse (Refused Darrow a post on either wall and put him at the great fire; held the landing until well after midnight and gave it up at first ligh…)
+- **With him:** Maelis Vorne (At Corrach's new stakes.) · Ser Hollis Garrow (In the hearth chair in Corrach's gate.) · Wren Ashdown (At Corrach's gate with her ledger.) · Rae Thorne (At the gate in Corrach's new stakes, looking down the river.) · Ash (At Corrach's gate with Rae.)
+- **Also here:** Garret (Took Darrow's order, said it back, and went down to the landing at a jog with the lad from the hunt to carry the hurt.) · Ilse (Took the firepot off the lad from the hunt and put its chain in Darrow's hand.)
 - **The tales:** Tale 1 — Where Not to Stand (told in full) · Tale 2 — Road's the Road (told in full) · Tale 3 — Two Boys Holding Horses (2 of 3 told)
-- **Against him:** The Tide on the river ice against a landing that will be given up at first light; the hurt still on the landing, the hold below unwarned, the grey ones breathing in the lead.
-- **Next:** The rest of the night, by what Darrow does with it.
-- **Open choice (the climax of Chapter 10):** What does Darrow do? 1. Carry the hurt and the children off the landing and over the flat to the sledges, back and forth till dawn, his own among them. / 2. Run the word to Haskel's hold himself, alone, through the dark: half a night's going on the ice. / 3. Carry the Tide's own: the breathing fallen in the black water, out before the watch burns them, and keep a far cot for them in the hold, as the Menders do.
+- **Against him:** The Tide on the river between Haskel's hold and Corrach; Corrach's landing given up at first light and its new stakes held.
+- **Next:** Haskel's hold on the move, and the way back up the river.
+- **Open choice:** none.
 
 *The records behind this page: `saga.py history`, `saga.py threads` (GM), `saga.py brief` before writing. Open threads and the GM's plan live under `saga/state/_gm/` and never appear here.*
 
@@ -37,5 +37,5 @@ ARTS · The Seated Blade II · Hammerfall I · Stillwater Stance III · The Long
 SEALED (practice banked) · Thunderstep (Knot V) · Anchor (Knot V) · The Turning Blade (Knot VI) · The Quiet Under (its first) · Swan's Feet (its first)
 ```
 
-**Chapter 11, so far (on what's logged):** Costly
+**Chapter 11, so far (on what's logged):** Triumph
 <!-- engine:end -->

@@ -33,12 +33,12 @@
   },
   "last_seen": {
     "chapter": "10",
-    "scene": "climax",
+    "scene": "choice",
     "place": "the-thornwild",
-    "anchor": "chronicle/10-water-is-a-wall.html#climax"
+    "anchor": "chronicle/10-water-is-a-wall.html#choice"
   },
-  "last_seen_doing": "Stood at the gate by Hollis's chair with her ledger and counted the lamps as they went dark.",
-  "now": "At the gate with her ledger.",
+  "last_seen_doing": "Was saying the lamps at the gate as he went, and stopped.",
+  "now": "At Corrach's gate with her ledger.",
   "story_so_far": "Wren gave her count of the grey ones to Ilse rather than to Darrow. For three nights she counted every lamp on the line, and found the lamp over Garret goes out first wherever he stands; she wrote down that she does not know why. On the night the line went she counted the lamps going dark from the gate.",
   "quote": {
     "text": "Next time you mean to be brave, tell me first. So I don't run.",
@@ -1039,6 +1039,12 @@
       "chapter": "10",
       "scene": "climax",
       "evidence": "\"Nineteen dark. Twenty.\""
+    },
+    {
+      "fact": "She stopped counting the lamps when he ran out of the light.",
+      "chapter": "10",
+      "scene": "choice",
+      "evidence": "He heard her stop."
     }
   ],
   "relationships": [
@@ -1536,6 +1542,10 @@
     {
       "chapter": "10",
       "scene": "climax"
+    },
+    {
+      "chapter": "10",
+      "scene": "choice"
     }
   ]
 }

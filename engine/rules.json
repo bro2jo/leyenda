@@ -472,7 +472,10 @@
       "tree": "Insight",
       "tag": "check",
       "knot": 0,
-      "effect": "Read a weakness or a lie; +Rank to Insight."
+      "effect": "Read a weakness or a lie; +Rank to Insight.",
+      "tiers": {
+        "2": "It hears the word left out: when someone leaves the one word unsaid, he knows a word is missing, never which."
+      }
     },
     {
       "id": "morning_counsel",
