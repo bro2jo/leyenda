@@ -123,13 +123,13 @@
 - the trainer's knee-touching exercises: **kneeling on the left and the all-fours hold answered 11/19 (to comfort)**; anything else of his that crawls, lunges, jumps or rotates on a planted foot still goes to the clinic first
 - the glute strength test and a hop test (the clinic's equipment); the quad and the hamstring were retested 12/3 (83.3% and 102.4%)
 - step-out throws, throwing on the move, marking
-- BFR, Spanish squat, seated rotational throws (not in the plan)
+- Spanish squat, seated rotational throws (not in the plan); BFR runs at the clinic (PT 23, 12/14), never at home
 
 **No longer through the PT (Nick 10/28):** impact prep (the plan's Phase 4 sequence, at home) · the single-leg squat test (at home, filmed) · the drop vertical jump, once the rungs before it are clean · the left knee extension's range and load (the plan's Phase 4 dose).
 
 ### For the next visits
 
-**Next visits: Mon 12/14 and Thu 12/17** (his word). None of these was in the notes of PT 20–22 (12/3, 12/7, 12/10); his accounts answered two (the knee extension's one-plate cap: gone; hopping in the pool: fine); the rest carry.
+**Next visit: Thu 12/17** (his word). None of these was in the notes of PT 20–23 (12/3, 12/7, 12/10, 12/14); his accounts answered two (the knee extension's one-plate cap: gone; hopping in the pool: fine); the rest carry.
 - **The home knee session (added 11/29):** Session B has not run on a Saturday since 10/30 (six times, with 12/12), while the clinic runs the impact work twice a week (12" box jumps, single-leg decel drops, split-squat jumps). Does the home session still need its full impact block, or should it be the strength parts (the RDL, the hip thrust, the calf, the curl, the isometrics) on a day that holds?
 - **Throwing:** does the pivot foot matter (right-handed: the conventional pivot is the left, the surgical knee; on 11/18 he planted the right and stepped with the left), and are step-out throws OK yet?
 - **Front-of-knee (graft-site) pain after impact days:** record it separately in the morning check? What next-day response means hold, and what means a rung back.
@@ -137,9 +137,9 @@
 - **The quad (retested 12/3: LSI 83.3%, L 75 / R 90 lb):** the device and knee angle, a body-weight-normalized number, and what the clinic wants from the home sessions for the left's quad before the next test. **The glute test: when.** A hop test's date (Knot V).
 - **The trainer's exercises:** which kinds should come to the clinic first as his program grows (crawling, lunging, jumping, rotation on a planted foot).
 
-**When it fits:** the running-form drills for home (approved 11/10, never named) · the tidal-tank items at home: what to hold instead (a DB, the med ball) · BFR, the Spanish squat, seated rotational med-ball throws (not in the plan; if wanted) · the right knee's hyperextension measured on a heel prop (the extension target until the clinic measures it) · who treated 10/1.
+**When it fits:** the running-form drills for home (approved 11/10, never named) · the tidal-tank items at home: what to hold instead (a DB, the med ball) · the Spanish squat, seated rotational med-ball throws (not in the plan; if wanted) · the right knee's hyperextension measured on a heel prop (the extension target until the clinic measures it) · who treated 10/1.
 
-**Answered (each in `pt_notes.md`):** hopping in the pool (Nick, PT 21, his account 12/7: "pool work is fine"; the 11/30 hops in every direction) · the knee extension's one-plate cap and the one-variable rule (Nick, PT 20, relayed 12/6: as far as comfortable) · the formal quad retest (12/3, PT 20: 83.3%; the device, the angle and a normalized number still open) · Cody 11/30 (PT 19): the walk-jog's step rule and the home decel and drop-down doses are the master plan's; single-leg pogos at home assisted; no force-plate numbers to be had · the running gate (11/16, PT 15) · kneeling on the left, to comfort, and the trainer's all-fours hold (11/19, PT 16) · impact on the clinic days: the clinic runs it now (PT 17–18) · the pool: "anything in water is okay" (11/27) · the drop vertical jump film, read as good (11/10) · four loaded days a week: back to three from 11/15.
+**Answered (each in `pt_notes.md`):** BFR (the clinic started it, PT 23, 12/14: a closed-chain TKE at 65% of limb occlusion pressure, 30-15-15-15) · hopping in the pool (Nick, PT 21, his account 12/7: "pool work is fine"; the 11/30 hops in every direction) · the knee extension's one-plate cap and the one-variable rule (Nick, PT 20, relayed 12/6: as far as comfortable) · the formal quad retest (12/3, PT 20: 83.3%; the device, the angle and a normalized number still open) · Cody 11/30 (PT 19): the walk-jog's step rule and the home decel and drop-down doses are the master plan's; single-leg pogos at home assisted; no force-plate numbers to be had · the running gate (11/16, PT 15) · kneeling on the left, to comfort, and the trainer's all-fours hold (11/19, PT 16) · impact on the clinic days: the clinic runs it now (PT 17–18) · the pool: "anything in water is okay" (11/27) · the drop vertical jump film, read as good (11/10) · four loaded days a week: back to three from 11/15.
 
 ---
 
