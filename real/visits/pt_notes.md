@@ -1128,12 +1128,12 @@ Therapeutic Exercise:
 
 ### Patient's account of the same visit
 
-"This was my workout PT today. 45 minutes. Difficulty was a 7/10 or so." Pain and who treated not given.
+"This was my workout PT today. 45 minutes. Difficulty was a 7/10 or so." Then: "Bfr left only. Very little pain on anything." Who treated not given.
 
 Reading:
 - **No strength or ROM measurements.**
 - **The clinic ran him: the forward decel on the cord 2 × 8 and a sprint to a hard stop over 35 ft, 2 × 5: the day's run**, so the home walk-jog holds at session 1 (State §6). **The sprint is the clinic's first;** the master plan puts sprinting after the Phase 5 exit, and the clinic's call outranks it (golden rule 1). Tuesday's morning judges it.
-- **New at the clinic: blood-flow restriction (BFR)**, on a closed-chain terminal knee extension (the note's "CC old TKE"): the cuff's limb occlusion pressure measured at 201 mmHg, worked at 131 mmHg (65%), the standard 30-15-15-15 reps, 4 min 09 s under pressure. The side is not stated (read as the left, for the quad). **It answers the list's BFR item (State §5):** the clinic runs it, with its own cuff and pressures; never at home.
+- **New at the clinic: blood-flow restriction (BFR)**, on a closed-chain terminal knee extension (the note's "CC old TKE"): the cuff's limb occlusion pressure measured at 201 mmHg, worked at 131 mmHg (65%), the standard 30-15-15-15 reps, 4 min 09 s under pressure. **The left only** (his account). **It answers the list's BFR item (State §5):** the clinic runs it, with its own cuff and pressures; never at home.
 - **Also new:** retro walking on a manual treadmill, 5 min (the warm-up) · the sprinter drive step on the cord, 3 × 3 with a 3 s count, both legs ("BJC" read as the GJC cord) · a 4" drop to a single-leg landing on the left, 2 × 10 (11/23: from 6", 3 × 8).
 - **Held:** sprinter knee drives with the band at the feet, now 2 × 12 (11/30: 2 × 10) · the 12" drop decels at the mirror, 2 × 8 (12/7: 2 × 10).
 - **Not today:** the elliptical, the wobble board, the leg curl, Shuttle kickbacks, the split squat, the RDL.
