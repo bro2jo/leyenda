@@ -676,3 +676,5 @@ id,date,time,meal,item,qty,kcal,protein_g,carbs_g,fat_g,fiber_g,sat_fat_g,sugar_
 2026-12-14#1,2026-12-14,,breakfast,"Premier Protein shake, Cafe Latte",1 bottle (11 fl oz),160,30,5,3,1,1,1,220,260,650,1.8,85,2.8,23,6,0,library,his words: cafe latte
 2026-12-14#2,2026-12-14,,breakfast,"Honey Stinger Energy Waffle, Salted Caramel (gluten-free)",1 waffle (30 g),130,1,19,6,0,3,9,160,30,0,0.1,4,0.1,0,0,0,library,his words: honey stinger
 2026-12-14#3,2026-12-14,,breakfast,"Ready Clean protein bar, dark chocolate sea salt",1 bar (56 g),200,15,28,5,7,2,10,150,94,100,3,40,1.5,0,0,0,library,his words: clean bar
+2026-12-14#4,2026-12-14,,snack,"Energy balls (oats, peanut butter, honey, flax, chocolate chips)","1 ball (same as 12/8 and 12/10, assumed ~28 g)",128,3.5,14.75,7.25,2.1,1.9,8.75,31,118,16,0.7,39,0.65,0,0,0,estimate,his words: one of those energy balls I had last week; per-ball numbers of 12/10
+2026-12-14#5,2026-12-14,,lunch,"Chicken, rice, spinach, cheddar and spicy mayo bowl",1 bowl,1000,70,70,45,2,14,6,1350,1000,350,5.5,120,6,15,1,20,library,his words: my normal chicken spinach

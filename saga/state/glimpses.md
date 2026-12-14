@@ -2,7 +2,6 @@
 
 One or two italic sentences close each log reply (rules: `.claude/skills/log/reply.md`, "The glimpse"). Texture only: no plot, no plants, no names the page has not spoken, nothing a later scene must honour. Newest last, one line each, `- YYYY-MM-DD · kind · text`; keep the last 20. The site never reads this file.
 
-- 2026-12-10 · ledger · Wren's newest column, kept for no reason she will admit: the hold's children who can now say "Road's the road" in a southern accent. As of tonight, all of them.
 - 2026-12-11 · house · Ash has found out that the hold's children will throw a stick into deep snow for exactly as long as he will fetch it. The arrangement suits everyone but the stick.
 - 2026-12-11 · overheard · The hold's smith, turning one of the company's horseshoes over in his hand: "Pretty. Like a bracelet." He hands it back. "I'll make you real ones."
 - 2026-12-11 · weather · A grey afternoon that cannot decide between sleet and snow, and tries both by turns on the same small square of yard.
@@ -22,3 +21,4 @@ One or two italic sentences close each log reply (rules: `.claude/skills/log/rep
 - 2026-12-14 · weather · Wind off the flat all night. By morning it has drifted the snow against the north door in one clean curve, as if someone had swept it there on purpose.
 - 2026-12-14 · ledger · A note in the margin of Wren's ledger: the clans count by the hand and the Vaelmark by the ten, and the totals never agree. Beneath it: both are wrong; I have checked.
 - 2026-12-14 · overheard · A clan carter, watching Ash take the drifted north door at a gallop and come out the other side white to the ears: "That dog thinks winter is a game somebody made for him."
+- 2026-12-14 · body · The cold finds his hands last today. He notices it the way a man notices a debt paid: late, and with something like surprise.
