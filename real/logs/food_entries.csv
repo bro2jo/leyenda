@@ -682,3 +682,4 @@ id,date,time,meal,item,qty,kcal,protein_g,carbs_g,fat_g,fiber_g,sat_fat_g,sugar_
 2026-12-14#7,2026-12-14,22:43,dinner,"White rice, long-grain (basmati-style), cooked",photo: assumed ~1.75 cups (~275 g),360,7.5,78,0.8,1,0.2,0,10,95,28,3.3,33,1.4,0,0,0,photo,"dinner photo 12/14, mixed with the sausage; on an ~11 in square plate"
 2026-12-14#8,2026-12-14,22:43,dinner,Vitafusion Men's Multi gummies,2 gummies,15,0,4,0,0,0,3,5,0,0,0,0,3.8,33,25,0,library,his words: two vitamins (read as the usual multi gummies)
 2026-12-14#9,2026-12-14,,snack,"Chobani Greek Yogurt, Blueberry on the Bottom (nonfat)",1 container (150 g),110,12,15,0,0.5,0,14,55,190,130,0,15,0.8,0,0,0,library,"his words: chobani 12g version; flavor not given, library values"
+2026-12-14#10,2026-12-14,,snack,"Honey Stinger Energy Waffle, Salted Caramel (gluten-free)",1 waffle (30 g),130,1,19,6,0,3,9,160,30,0,0.1,4,0.1,0,0,0,library,his words: honey stinger again; same as breakfast

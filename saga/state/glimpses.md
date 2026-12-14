@@ -2,7 +2,6 @@
 
 One or two italic sentences close each log reply (rules: `.claude/skills/log/reply.md`, "The glimpse"). Texture only: no plot, no plants, no names the page has not spoken, nothing a later scene must honour. Newest last, one line each, `- YYYY-MM-DD · kind · text`; keep the last 20. The site never reads this file.
 
-- 2026-12-11 · weather · A grey afternoon that cannot decide between sleet and snow, and tries both by turns on the same small square of yard.
 - 2026-12-11 · ledger · Wren has measured the week's snow every morning against the hold's gatepost: up to the second notch. A note beside the figure: or the gatepost is sinking.
 - 2026-12-11 · body · He has learned the clan way with mittens at last, the thumb in last and the cuff turned under, and his hands stay warm the whole length of the yard.
 - 2026-12-11 · overheard · A clan girl, patiently, to Wren: "You count dogs by the tails. The heads won't keep still." Wren writes it down.
@@ -22,3 +21,4 @@ One or two italic sentences close each log reply (rules: `.claude/skills/log/rep
 - 2026-12-14 · body · The cold finds his hands last today. He notices it the way a man notices a debt paid: late, and with something like surprise.
 - 2026-12-14 · saying · Hollis, to nobody, feeding the fire one stick at a time: "A writ is warm for a day." Nobody asks him which writ, and he does not say.
 - 2026-12-14 · house · Ash has claimed the warm stones by the hearth and will not be moved. Rae steps over him twice, then gives up and sits down with her back against him.
+- 2026-12-14 · weather · Clear and bitter tonight. No wind at all: the door lamps burn straight up, and the stars over the flat look near enough to count.
