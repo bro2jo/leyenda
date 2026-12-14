@@ -2,7 +2,6 @@
 
 One or two italic sentences close each log reply (rules: `.claude/skills/log/reply.md`, "The glimpse"). Texture only: no plot, no plants, no names the page has not spoken, nothing a later scene must honour. Newest last, one line each, `- YYYY-MM-DD · kind · text`; keep the last 20. The site never reads this file.
 
-- 2026-12-10 · house · He carries the water up from the ice-hole two buckets at a time now. The clan boy who used to race him for it has given up and walks alongside instead, offering advice.
 - 2026-12-10 · overheard · From the kitchen fire, a clan grandmother to a boy yawning over his bowl: "Tired is your body sending the bill. Pay it in soup and go to bed."
 - 2026-12-10 · weather · The first real wind of the week comes out of the north after dark and worries at the shutters all evening, like a dog that wants in and will not say so.
 - 2026-12-10 · ledger · Wren's newest column, kept for no reason she will admit: the hold's children who can now say "Road's the road" in a southern accent. As of tonight, all of them.
@@ -22,3 +21,4 @@ One or two italic sentences close each log reply (rules: `.claude/skills/log/rep
 - 2026-12-13 · body · He wakes a breath before the bell and lies still. The day's first thought comes to him already sorted, the way only a good night leaves it.
 - 2026-12-13 · saying · Two carters at the fire are arguing over what to call the new man on the sledges. The older one settles it the old way: "Call him what he does twice."
 - 2026-12-13 · house · Maelis mends by the last good lamp, and anyone who passes is handed the other end of the thread to hold, whether they meant to stop or not.
+- 2026-12-14 · weather · Wind off the flat all night. By morning it has drifted the snow against the north door in one clean curve, as if someone had swept it there on purpose.
