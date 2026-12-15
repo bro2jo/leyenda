@@ -2,7 +2,6 @@
 
 One or two italic sentences close each log reply (rules: `.claude/skills/log/reply.md`, "The glimpse"). Texture only: no plot, no plants, no names the page has not spoken, nothing a later scene must honour. Newest last, one line each, `- YYYY-MM-DD · kind · text`; keep the last 20. The site never reads this file.
 
-- 2026-12-12 · saying · Wren's count of the morning's bread and the old cook's disagree by four loaves. "Loaves don't lie," says the cook, and Wren, for once, has no answer ready.
 - 2026-12-12 · overheard · Overheard in the stable yard: a carter swearing his mule can tell a feast-day bell from a market bell, and a stablehand asking, fairly, why it balks at both.
 - 2026-12-12 · body · After the wall-walk his hands are slow to come back. He holds them to the brazier and counts to forty; by thirty they are his again.
 - 2026-12-12 · ledger · The quartermaster's book, under the day: lamp oil, two jars; rope, one coil, mended; one goose, accounted for after some argument.
@@ -22,3 +21,4 @@ One or two italic sentences close each log reply (rules: `.claude/skills/log/rep
 - 2026-12-14 · body · Late, and the leg has stopped announcing itself. He only notices because he went looking for the ache out of habit and found the place where it used to be.
 - 2026-12-14 · verse · Hollis has taught the clan boys "Sixty and a Mule," and they sing the last line with enormous satisfaction: "and the mule's at the inn and the captain is shot." Nobody has told them which captain.
 - 2026-12-15 · weather · Frost on the inside of the shutters this morning, ferns of it, and the hall's breath hanging white until the fire is fed.
+- 2026-12-15 · house · Maelis has set her jars along the warm side of the hearth in a row, labels out, and moves the clan children's boots away from them twice without a word.
