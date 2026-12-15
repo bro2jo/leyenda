@@ -2977,6 +2977,22 @@
         "Carry the hurt and the children off the landing and over the flat to the sledges, back and forth till dawn, his own among them.",
         "Carry the Tide's own: the breathing fallen in the black water, out before the watch burns them, and keep a far cot for them in the hold, as the Menders do."
       ]
+    },
+    {
+      "id": "c11.1",
+      "made": {
+        "chapter": 11,
+        "scene": "auto:invite-1",
+        "date": "2026-12-14"
+      },
+      "chose": "Let hollis-garrow's opinion pass: to have the Captain sit by his chair at the hall door, among the clan boys and…",
+      "now": {
+        "approval": {
+          "hollis": -1
+        }
+      },
+      "due": [],
+      "auto": true
     }
   ],
   "rules": [

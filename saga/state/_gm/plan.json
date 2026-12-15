@@ -4,9 +4,9 @@
     "book": 3,
     "chapter": 11,
     "beat": "b3.4",
-    "next_scene": 2,
+    "next_scene": 3,
     "stage": "scene",
-    "last_written": "ch11:s1",
+    "last_written": "ch11:s2",
     "rank_on_page": "Tempered"
   },
   "book_question": "What is the Grace, really? (Book II; Darrow fights on his feet but cannot run: every fight held, not chased)",
@@ -32,7 +32,7 @@
           "want": "to have the Captain sit by his chair at the hall door, among the clan boys and the stick, and hear what he thought of last night",
           "why_now": "he watched his captain run out of the lamplight alone from a chair he could not leave, with the horn in his hands, and has sat on it a whole day",
           "if_ignored": "Hollis said it to the clan boys instead, at length and in language, and they learned a great many Vaelish words.",
-          "status": "waiting"
+          "status": "passed"
         },
         "device_allowed": true,
         "status": "written",
@@ -51,8 +51,8 @@
         "challenge": null,
         "invite": null,
         "device_allowed": false,
-        "status": "next",
-        "wrote": null
+        "status": "written",
+        "wrote": "ch11:s2"
       },
       {
         "n": 3,
@@ -68,7 +68,7 @@
         "challenge": null,
         "invite": null,
         "device_allowed": true,
-        "status": "planned",
+        "status": "next",
         "wrote": null
       },
       {

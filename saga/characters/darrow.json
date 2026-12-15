@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "11",
-    "scene": "1",
+    "scene": "2",
     "place": "the-thornwild",
-    "anchor": "chronicle/11-tal.html#scene-1"
+    "anchor": "chronicle/11-tal.html#scene-2"
   },
-  "last_seen_doing": "Walked up the river with Haskel's hold at its pace among the standing grey ones, answering a Haskel grandmother's one question in Vaelish all day; came in by Corrach's gate as he had promised; heard Garret's report; heard a word left out of what Ilse said; watched Rae with her grandmother's people; was given an unlit lamp by the high hold's elder.",
-  "now": "At Corrach, on the step of the house where the company sleeps, his feet in Maelis's bucket and the high hold's unlit lamp beside him: the holds will ask him something.",
+  "last_seen_doing": "Held a Haskel pony's feet for Garret at the forge while Wren asked Garret and then Maelis about the book of names; saw Rae's hands stop on the trace when Wren said she wanted it, and let it be.",
+  "now": "In Corrach's yard at the forge with Garret and a Haskel pony.",
   "story_so_far": "In Corrach's valley Darrow hauled the far hold in off the river, ran the flat between the old line and the new stakes, and took Garret of the Third Lance as his own until the thaw. In Corrach's byre Rae said she keeps him, and they kissed. At the meal-fire he told the far hold's elder the whole of it: the stones empty them, and in twelve years he never asked where they went. On the night the river line went he ran the four hundred paces between two walls, swordless, and held neither.",
   "quote": {
     "text": "I was never much good at it anyway.",
@@ -2872,6 +2872,12 @@
       "evidence": "A gift before an ask. Gran said you put it down at the door and go"
     },
     {
+      "fact": "He has now twice seen Rae stop at the word book, and let it be.",
+      "chapter": "11",
+      "scene": "2",
+      "evidence": "knew he had seen it twice now"
+    },
+    {
       "fact": "As a boy of eleven he had walked at a horse's head since before he could argue, the way a horse-breeder's son is raised in the Edgemoor hills.",
       "chapter": "tale01",
       "scene": "p1",
@@ -3659,6 +3665,10 @@
     {
       "chapter": "11",
       "scene": "1"
+    },
+    {
+      "chapter": "11",
+      "scene": "2"
     },
     {
       "chapter": "tale01",

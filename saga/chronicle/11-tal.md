@@ -115,3 +115,73 @@ She came and stood in the doorway and looked down at the lamp for a while before
 > ⟦ THE RECKONING ⟧
 > Art ranked up: **Warden's Eye**, in the blood. *It hears the word left out: when someone leaves the one word unsaid, he knows a word is missing, never which.*
 > XP 6,190 → 6,195
+
+### Scene 2 — Three Columns
+
+Hollis had said it all to the clan boys instead, at length and in language, and by morning half the yard could swear in Vaelish and the other half was learning *Sixty and a Mule* from the first half, with particular attention to the last line.
+
+Darrow was holding a pony's foot.
+
+It belonged to one of Haskel's sledge-ponies, a shaggy dun mare with opinions, and Garret was shoeing her at the hold's little forge in the corner of the yard with his hoof-knife and a borrowed hammer, as he had shoed the high holds' ponies for two winters. He had asked for nobody. Darrow had come and stood there until Garret said, "Ser, if you'd take the near fore," and then he had taken it. The mare leaned her whole weight on him to see what he would do about it. He told her what he thought of that. She leaned harder.
+
+Across the yard the company's cart stood by the house with its tail down, and Rae sat on the tailboard with a broken trace across her knees and an awl, mending it. Maelis was in the doorway of the hold mender's house with her sleeves pushed up, rinsing something in a bowl and throwing the water on the snow.
+
+Wren came across the yard with her ledger.
+
+She came straight to the forge, and stood on the other side of the mare from Darrow, and said to Garret, "The book."
+
+Garret looked up from the hoof.
+
+"At the burn-ground. You said there's a clerk, and he reads each name off its chit into a book." The ledger was open along her forearm, the pencil ready. Her voice was quick and flat, the voice she used for haggling. "How big a book?"
+
+Garret considered it. "A ledger, miss. Like yours. Bigger. Bound in black."
+
+"One to a cart, or one to a clerk?"
+
+"One to a clerk. He'd fill it and start another."
+
+"What did he write? Just the name?"
+
+"The name. The day. The place they came from." Garret set the nail and tapped it, twice, exact. "And the House, if there was a House. Some of them came from Houses."
+
+Wren wrote that down. "Technically," she said, "that's three columns. Four with the House." She did not look at Darrow, who was a yard from her with a pony's foot in his lap. "Where does it go? When it's full."
+
+"In a box with the badges, miss. The badges come off with the hook and go in a bag, and the bag goes in the box, and the book on top, and the clerk seals it." Another nail. "The box goes on the Confessor's cart. That's the last I ever saw of one. We'd turn back at the river road, and the carts went on."
+
+"On where?"
+
+"East." He looked at her for the first time, briefly, and back down at the hoof. "I never asked, miss. Nobody asked."
+
+The mare took her weight off Darrow, considered him, and put it back on again.
+
+Wren closed the ledger on the pencil and went across the yard to the mender's house.
+
+Darrow watched her go. He could hear her from the forge; the yard was not big, and the cold carried everything.
+
+"The far cots," she said to Maelis, in the doorway. "At the House. Were they written down anywhere? Their names. Not the chits. A book."
+
+Maelis threw the water out of the bowl onto the snow, where it steamed.
+
+"Who's asking?" she said. "The ledger, or you?"
+
+Wren stood there with the ledger under her arm. "Both."
+
+Maelis looked at her for a while, at her face, at the ledger. Then she turned and went back into the dark of the mender's house with the bowl, and the door stayed open behind her, and that was the answer, or it was all the answer there was going to be.
+
+Wren came back across the yard. She came back slower than she had gone, and she stopped by the cart, where she could see all of them: Rae on the tailboard, Garret at the forge, Darrow under the mare, Maelis's open door. She said it to the yard.
+
+"I want that book."
+
+Nobody said anything. At the forge Garret drove the last nail and turned it over with the hammer's claw.
+
+On the tailboard Rae's hands stopped on the trace.
+
+They stopped with the awl halfway through the leather, for the space of a breath, the same breath he had seen her take on the burn-ground at the word *book*, and Darrow, from under the pony, saw it, and knew he had seen it twice now. Then the awl went through, and she drew the thread after it, and pulled it tight, and went on to the next hole as if the trace were the only thing in the yard.
+
+Wren had not seen. She was looking at the gate, and the flat beyond it, and the river, with her ledger held against her chest.
+
+Garret set the mare's foot down. "That's her, Ser," he said. "Thank you."
+
+Darrow straightened up, slowly, with the mare's whole weight gone off him at once and his back telling him about it. He looked across at the tailboard. Rae did not look up. She knew he was looking; he could see that in her shoulders. Whatever it was, it was hers, and she was keeping it, as she had kept the name of the hold below until the night she could not.
+
+He let it be. He went to find the mare's other foot.

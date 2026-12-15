@@ -21,12 +21,12 @@
   },
   "last_seen": {
     "chapter": "11",
-    "scene": "1",
+    "scene": "2",
     "place": "the-thornwild",
-    "anchor": "chronicle/11-tal.html#scene-1"
+    "anchor": "chronicle/11-tal.html#scene-2"
   },
-  "last_seen_doing": "Reported his order carried out: the hurt carried over the flat, all but one high hold man left on the far side of the water when the planks went.",
-  "now": "At Corrach's gate.",
+  "last_seen_doing": "Shoed a Haskel pony at the hold's forge; told Wren exactly what the clerk wrote in the book and where it went.",
+  "now": "At Corrach's forge, shoeing Haskel's ponies.",
   "story_so_far": "Garret was seen kneeling on the river ice at sunrise, and at the cold lamps he named himself, a knight of the Third Lance two winters with the high holds, and asked Darrow for an order. On the burn-ground he told how his Lance had the detail for its emptied. Wren's count found his lamp goes out first wherever he stands, and on the night the line went every grey face on the ice turned toward it at once.",
   "quote": {
     "text": "I've not had an order in two winters, Ser. I'd be glad of one. I'm good at them.",
@@ -75,6 +75,18 @@
       "chapter": "11",
       "scene": "1",
       "evidence": "All over but one, when the planks went."
+    },
+    {
+      "fact": "The clerk wrote each name, the day, the place they came from, and the House if there was one.",
+      "chapter": "11",
+      "scene": "2",
+      "evidence": "The name. The day. The place they came from."
+    },
+    {
+      "fact": "The full book went sealed in a box with the badges onto the Confessor's cart and east; he never asked where.",
+      "chapter": "11",
+      "scene": "2",
+      "evidence": "The box goes on the Confessor's cart."
     }
   ],
   "relationships": [
@@ -129,6 +141,10 @@
     {
       "chapter": "11",
       "scene": "1"
+    },
+    {
+      "chapter": "11",
+      "scene": "2"
     }
   ]
 }

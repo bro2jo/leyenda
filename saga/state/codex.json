@@ -811,6 +811,13 @@
           "sources": [
             "ch11:s1"
           ]
+        },
+        {
+          "name": "The clerk's book",
+          "text": "On an emptying detail a clerk reads each name off its chit into a black-bound ledger: the name, the day, the place they came from, and the House if there was one. Full, it goes sealed in a box with the unpicked badges onto the Confessor's cart, east (Ch 10 Sc 5; Ch 11 Sc 2).",
+          "sources": [
+            "ch11:s2"
+          ]
         }
       ],
       "intro": ""

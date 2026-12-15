@@ -13,11 +13,19 @@
         "2026-12-13"
       ],
       "written": "2026-12-13"
+    },
+    {
+      "scene": 2,
+      "title": "Three Columns",
+      "covers": [
+        "2026-12-14"
+      ],
+      "written": "2026-12-14"
     }
   ],
   "location": {
     "place": "the-thornwild",
-    "detail": "Corrach: the step of the house where the company sleeps, at full dark",
+    "detail": "Corrach's yard: the little forge, the company's cart, the mender's door",
     "_about": "place is an id from saga/state/places.json; detail is a short phrase, where in the place he is (the site prints it after the place's name). Weather is season's, events are last_beat's"
   },
   "season": "deep winter at the Wend: snow over the river ice, and old forest beyond it",
@@ -27,7 +35,7 @@
     "_about": "on_the_page is what the site shows and must be supported by the chronicle; the GM's own summary lives in saga/state/_gm/plan.json (quest_summary). One job: the quest itself (who wants what, what stands in the way, the price), not the latest scene (last_beat) or what he is fighting (current_struggle)"
   },
   "current_struggle": "The hall's fire: Ilse's open hand on the bench across it, and the whole hold waiting for what he saw from the west bank.",
-  "last_beat": "The high hold's elder set an unlit lamp on the step beside him and went without a word. Rae told him it was tal, a gift before an ask: the asking cannot be refused, and the answer is his.",
+  "last_beat": "Rae's hands stopped on the trace when Wren said she wanted the book, and went on; Darrow saw it, the second time, and let it be, and went to find the mare's other foot.",
   "companions": {
     "maelis": {
       "approval": 74,
@@ -35,7 +43,7 @@
       "note": "has told him what she dared, and not where she learned it; the Confessor's eyes found her at the gate; she approved his name at the bars in her own coin"
     },
     "hollis": {
-      "approval": 66,
+      "approval": 65,
       "present": true,
       "note": "second on the list, read at the bars; dry, and has told Darrow so; saw him move at his name, and called him Captain when he gave it"
     },
@@ -433,5 +441,5 @@
     "09-red-to-the-wrist": "In a clan hold beyond the Wend, Darrow joins the hunt and the river line's night watch, and the red-handed woman who pulled him out of the river names her price for telling him why.",
     "10-water-is-a-wall": "The river line goes in the night: the last of the high holds comes down the ice with the Tide behind it, and Darrow, swordless, runs the four hundred paces between two walls."
   },
-  "last_updated": "2026-12-13"
+  "last_updated": "2026-12-14"
 }

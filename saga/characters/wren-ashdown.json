@@ -32,13 +32,13 @@
     "anchor": "chronicle/00-prologue-the-three-heartbeats.html#part-ii"
   },
   "last_seen": {
-    "chapter": "10",
-    "scene": "choice",
+    "chapter": "11",
+    "scene": "2",
     "place": "the-thornwild",
-    "anchor": "chronicle/10-water-is-a-wall.html#choice"
+    "anchor": "chronicle/11-tal.html#scene-2"
   },
-  "last_seen_doing": "Was saying the lamps at the gate as he went, and stopped.",
-  "now": "At Corrach's gate with her ledger.",
+  "last_seen_doing": "Asked Garret at the forge what the clerk's book held and where it went; asked Maelis whether the far cots were ever written down; said before the yard that she wants the book.",
+  "now": "In Corrach's yard by the cart, looking at the gate and the river, her ledger against her chest.",
   "story_so_far": "Wren gave her count of the grey ones to Ilse rather than to Darrow. For three nights she counted every lamp on the line, and found the lamp over Garret goes out first wherever he stands; she wrote down that she does not know why. On the night the line went she counted the lamps going dark from the gate.",
   "quote": {
     "text": "Next time you mean to be brave, tell me first. So I don't run.",
@@ -1045,6 +1045,12 @@
       "chapter": "10",
       "scene": "choice",
       "evidence": "He heard her stop."
+    },
+    {
+      "fact": "She said before the company that she wants the clerk's book of names.",
+      "chapter": "11",
+      "scene": "2",
+      "evidence": "\"I want that book.\""
     }
   ],
   "relationships": [
@@ -1546,6 +1552,10 @@
     {
       "chapter": "10",
       "scene": "choice"
+    },
+    {
+      "chapter": "11",
+      "scene": "2"
     }
   ]
 }
