@@ -1,6 +1,6 @@
 # The Wardrobe
 
-`engine/wardrobe.json` holds every piece Darrow's looks can be made of, what opens each, what goes with what, the sets, the Collection's ranks and the image prompt. The site shows it on two pages: **the Wardrobe** (`darrow/wardrobe.html`: the lookbook, the Forge, the prompt) and **the Collection** (`darrow/collection.html`: his rank, the sets, a shelf per category). The Wardrobe's stage also shows **the figure**: Darrow drawn live in the pieces chosen (`engine/figure/README.md`: how he is made, what he can wear, how to add to it). Finished looks live in `saga/state/looks.json`, their pictures in `saga/art/looks/` (`saga/art/README.md` → looks).
+`engine/wardrobe.json` holds every piece Darrow's looks can be made of, what opens each, what goes with what, the sets, the Collection's ranks and the image prompt. The site shows it on two pages: **the Wardrobe** (`darrow/wardrobe.html`: the lookbook, the Forge, the prompt) and **the Collection** (`darrow/collection.html`: his rank, the sets, a shelf per category). Finished looks live in `saga/state/looks.json`, their pictures in `saga/art/looks/` (`saga/art/README.md` → looks).
 
 ## A piece
 
@@ -62,7 +62,7 @@ The build's `wardrobe_clash` (in `engine/build_site.py`) decides; the Forge offe
 
 1. Add it to its category with `id`, `name`, `prompt` and `unlock`. A pose also gets a `group` and, if it stands or moves, the Knot that allows it. A piece the page showed gets `"unlock": {"page": "NN:key"}` and, when one line shows it, a `quote` from that scene.
 2. Give it the fit fields it needs (`with`, `free_hands`, `hands`, `fight`, `weapon`, `tender`, `mood`, `needs`).
-3. Put it in a set if it belongs to one; adjust nothing else. The figure need not wear it: the page says so by itself, and it can be made later (`engine/figure/README.md`).
+3. Put it in a set if it belongs to one; adjust nothing else.
 4. Run `python3 engine/darrow.py ship -m "Wardrobe: …"`; `sync` dates it and the build checks every rule above.
 
 Never remove or rename a piece a filed look wears: the build fails on a look that names a missing piece.

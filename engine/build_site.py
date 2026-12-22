@@ -9,7 +9,6 @@ Reads (and nothing else):
                                            the page has paid, which open the Wardrobe's pieces for the two of them)
   engine/rules.json                        game data (knots, arts, ranks)
   engine/site/                             the stylesheet and the scripts (site.css, site.js, forge.js), published as they are
-  engine/figure/{dist,parts,poses.json}    the Wardrobe's figure (its script, what it is made of, how it stands), published as it is
   engine/wardrobe.json                     the Wardrobe's pieces, what opens each, the references and the image prompt
                                            (engine/wardrobe.md says how each field works),
                                            the sets and the Collection's ranks (darrow/collection.html)
@@ -106,16 +105,13 @@ RULES = ROOT / "engine" / "rules.json"
 WARDROBE = ROOT / "engine" / "wardrobe.json"   # the Wardrobe's pieces and what opens each; the finished looks are saga/state/looks.json
 SITE_SRC = ROOT / "engine" / "site"   # the stylesheet and the scripts, published as they are (site.css, site.js, forge.js)
 CSS, JS, FORGE_JS = ((SITE_SRC / n).read_text(encoding="utf-8") for n in ("site.css", "site.js", "forge.js"))
-FIGURE = ROOT / "engine" / "figure"   # the Wardrobe's figure: dist/ (its one script), parts/ (what it is made of), poses.json
-FIGURE_PARTS = ("darrow-", "hair-", "beard-", "brows", "shirt", "trousers", "belt", "boots-", "jerkin", "gambeson", "hauberk", "drover", "cloak-")
 IMAGE_TYPES = {".webp", ".png", ".jpg", ".jpeg"}
 IMAGE_MAX_BYTES = 3 * 1024 * 1024
 AUDIO_TYPES = {".mp3", ".m4a", ".ogg", ".opus"}
 AUDIO_MAX_BYTES = 10 * 1024 * 1024
 READ_ALLOW = [CHRON, CHARS, ART, STATE / "world.json", STATE / "places.json", STATE / "factions.json",
               STATE / "darrow.json", STATE / "bearing.json", STATE / "codex.md", STATE / "codex_art.json", STATE / "chapters.csv",
-              STATE / "rolls.csv", RULES, WARDROBE, STATE / "looks.json",
-              FIGURE / "dist", FIGURE / "parts", FIGURE / "poses.json"]
+              STATE / "rolls.csv", RULES, WARDROBE, STATE / "looks.json"]
 
 VERBOSE = "--verbose" in sys.argv
 FORCE = "--force" in sys.argv
@@ -1692,32 +1688,11 @@ TEXT_SIZE = ('<div class="ts"><button class="ts-btn" type="button" aria-expanded
              '<button class="big" type="button" data-ts="1" aria-label="Larger text"><span aria-hidden="true">A</span></button></div></div></div>')
 
 
-FIGURE_ON = (FIGURE / "dist" / "figure.js").is_file()
-_ICON = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{}</svg>'
-FIG_ICONS = {k: _ICON.format(v) for k, v in {  # the stage's small buttons
-    "hearth": '<path d="M12 21c4 0 6.5-2.6 6.5-6 0-4.6-4.2-6.3-4.6-11.5C10.5 5.4 9.4 8 9.9 10.6 8.6 10 8 8.9 7.9 7.7 6.2 9.7 5.5 12.2 5.5 15c0 3.4 2.5 6 6.5 6z"/><path d="M12 21c1.9 0 3-1.3 3-3 0-1.9-1.7-2.7-2.3-4.6C10.6 14.6 9 16 9 18c0 1.7 1.1 3 3 3z"/>',
-    "day": '<circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M18.4 5.6 17 7M7 17l-1.4 1.4"/>',
-    "moon": '<path d="M19.5 14.5A8 8 0 0 1 9.500 4.5a8 8 0 1 0 10 10z"/>',
-    "wind": '<path d="M3 9h11a2.5 2.5 0 1 0-2.4-3.2M3 13h15a2.5 2.5 0 1 1-2.4 3.2M3 17h7"/>',
-    "save": '<path d="M4 8h3l1.5-2.5h7L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.3"/>',
-    "big": '<path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/>'}.items()}
-
-
-def figure_files():
-    """The parts of the figure the page can fetch: his, and what he can wear (never a part made ahead for someone else)."""
-    return [f for f in sorted((FIGURE / "parts").glob("*")) if f.name.startswith(FIGURE_PARTS)]
-
-
-def figure_bytes():
-    """What the figure's version number is made of: its script, its poses and every part."""
-    return b"".join(f.read_bytes() for f in [FIGURE / "dist" / "figure.js", FIGURE / "poses.json", *figure_files()])
-
-
 def asset_v(name):
     """A short hash of the stylesheet or the script: its link changes whenever its content does, so a browser never pairs a new
     page with a stylesheet it cached before the change."""
     if name not in ASSET_V:
-        ASSET_V[name] = hashlib.sha1(({"css": CSS, "js": JS, "forge": FORGE_JS}[name].encode("utf-8") if name != "figure" else figure_bytes())).hexdigest()[:10]
+        ASSET_V[name] = hashlib.sha1({"css": CSS, "js": JS, "forge": FORGE_JS}[name].encode("utf-8")).hexdigest()[:10]
     return ASSET_V[name]
 
 
@@ -3732,19 +3707,6 @@ class Site:
                          "next": next((r for r in ranks if r["at"] > have), None), "ranks": ranks, "rank_at": rank["at"], "complete": done}
         return self._col
 
-    def figure_data(self, shown, rel):
-        """What the figure on the stage needs: where its files are, what it can wear, and the poses, only those of pieces on
-        the page. A piece still hidden must not be in its list (engine/figure/dist/has.json) or its poses: the build stops."""
-        if not FIGURE_ON:
-            return None
-        has, poses = load_json(FIGURE / "dist" / "has.json"), load_json(FIGURE / "poses.json")
-        ids = {cid: {o["id"] for o in opts} for cid, opts in shown.items()}
-        for cid, have in {**has, "pose": list(poses)}.items():
-            for i in have:
-                if i not in ids.get(cid, ()):
-                    problem(f"engine/figure: the figure can wear {cid}.{i}, which the Wardrobe does not show")
-        return {"base": rel + "figure/", "v": "?v=" + asset_v("figure"), "has": {**has, "pose": list(poses)}, "poses": poses}
-
     def render_wardrobe(self):
         """The Wardrobe (darrow/wardrobe.html): his looks and the Forge. The stage shows the chosen look if it is painted,
         with its pieces and why each is his under it (the lookbook's details). The Forge goes in steps (who is in the
@@ -3771,34 +3733,18 @@ class Site:
         # the stage is large: the copy its width needs on this screen (sizes: site.css .forge-stage), up to the whole picture
         img = (f' src="{rel}{cur["_path"]}"{self.forge_set(cur["_path"], rel)} alt="{esc(cur["alt"])}"' if cur
                else f' sizes="{FORGE_SIZES}" alt=""')
-        views = "".join(f'<button type="button" data-view="{k}" aria-pressed="{"true" if k == "whole" else "false"}">{t}</button>'
-                        for k, t in (("whole", "Whole"), ("face", "Face"), ("chest", "Chest"), ("hands", "Hands"), ("boots", "Boots")))
-        moods = "".join(f'<button type="button" data-mood="{k}" aria-pressed="{"true" if k == "hearth" else "false"}" aria-label="{t}" title="{t}">{FIG_ICONS[k]}</button>'
-                        for k, t in (("hearth", "By the hearth"), ("day", "By daylight"), ("moon", "By moonlight")))
-        tools = "".join(f'<button type="button" id="fig-{k}" aria-label="{t}" title="{t}"{p}>{FIG_ICONS[k]}</button>'
-                        for k, t, p in (("wind", "Let the wind in", ' aria-pressed="false"'), ("save", "Save a picture", ""), ("big", "Fill the screen", ' aria-pressed="false"')))
-        fig = "" if not FIGURE_ON else (
-            '<div class="fig" id="fig" hidden><canvas id="fig-canvas" tabindex="0" role="img" aria-label="Ser Darrow, wearing the pieces chosen. Drag or use the arrow keys to turn him, plus and minus to come closer."></canvas>'
-            '<p class="fig-load" id="fig-load"><span aria-hidden="true"></span>Lighting the fire</p><span class="fig-tip" id="fig-tip" hidden></span>'
-            '<p class="fig-hint" id="fig-hint">Drag to turn him. Tap what he wears to change it.</p>'
-            f'<div class="fig-tools"><div class="fig-set" role="group" aria-label="Light">{moods}</div><div class="fig-set">{tools}</div></div>'
-            f'<div class="fig-views" role="group" aria-label="View">{views}</div></div>')
-        stage = (f'{fig}<a id="forge-zoom"{href} data-zoom{hide}><img id="forge-img"{img} decoding="async"></a>'
+        stage = (f'<a id="forge-zoom"{href} data-zoom{hide}><img id="forge-img"{img} decoding="async"></a>'
                  f'<div class="forge-empty" id="forge-empty"{"" if not cur else " hidden"}><span class="glyph" aria-hidden="true">✧</span>'
                  '<b>Not painted yet</b><span>Every piece is chosen; the prompt below will paint it.</span></div>')
         plate = (f'<section class="plate wardrobe-plate{self.metal(d["level"])}"><p class="lbl"><a href="index.html">Ser Darrow of Edgemoor</a></p>'
                  '<h1>The Wardrobe</h1><p class="sub">Looks he has earned; more opens as he grows.</p>'
                  f'<div class="chips"><a class="chip brass" href="collection.html">The Collection · {esc(col["rank"])} · {col["have"]} of {col["of"]}</a></div>'
-                 '</section>')
-        fitting = (f'<figure class="forge-stage" id="forge-stage">{stage}</figure>'
-                 f'<div class="fit-cap"><p class="forge-cap"><b id="forge-name">{esc(cur["name"]) if cur else "A new look"}</b>'
+                 f'<figure class="forge-stage" id="forge-stage">{stage}</figure>'
+                 f'<p class="forge-cap"><b id="forge-name">{esc(cur["name"]) if cur else "A new look"}</b>'
                  f'<span class="lbl" id="forge-state">{"his look now" if cur else "not painted yet"}</span></p>'
-                 '<div class="fig-mode" id="fig-mode" role="group" aria-label="On the stage" hidden><button type="button" data-mode="figure" aria-pressed="true">The figure</button>'
-                 '<button type="button" data-mode="painting" aria-pressed="false">The painting</button></div>'
-                 '<p class="hint" id="fig-miss" hidden></p>'
                  '<details class="tip look-detail" id="look-detail" hidden><summary>What he wears, and why</summary><ul class="look-pieces" id="look-pieces"></ul></details>'
                  '<div class="btn-row" id="look-wear-row" hidden><button class="btn ghost" type="button" id="look-wear">Make this his look</button></div>'
-                 '<p class="hint" id="look-wear-hint" hidden>Copied. Send it to Claude, and this look goes on his page.</p></div>')
+                 '<p class="hint" id="look-wear-hint" hidden>Copied. Send it to Claude, and this look goes on his page.</p></section>')
         tiles = "".join(f'<a class="look-tile" href="{rel}{lk["_path"]}" data-look="{esc(lk["id"])}"><img src="{rel}{lk["_md"]}"'
                         f'{self.srcset(lk["_path"], rel, ("xs", "sm", "md"), "112px")} alt="" loading="lazy" decoding="async">'
                         f'{"<i class=" + chr(34) + "look-worn" + chr(34) + ">His look</i>" if lk is cur else ""}<span>{esc(lk["name"])}</span></a>' for lk in self.looks)
@@ -3916,11 +3862,8 @@ class Site:
             for k in ("name", "alt", "details"):
                 if isinstance(lk.get(k), str):
                     lk[k] = curl(lk[k])[0]
-        figure = self.figure_data(shown, rel)
-        if figure:
-            data["figure"] = figure
         blob = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
-        body = (plate + f'<div class="fit" id="fit"><div class="fit-stage">{fitting}</div>{forge}</div>' + book + paint + f'<script type="application/json" id="forge-data">{blob}</script>'
+        body = (plate + book + forge + paint + f'<script type="application/json" id="forge-data">{blob}</script>'
                 f'<script src="{rel}forge.js?v={asset_v("forge")}" defer></script>')
         self.page("darrow/wardrobe.html", "The Wardrobe", body, rel, "Darrow", "wardrobe-page", desc="Darrow's looks, and the Forge that paints new ones.")
 
@@ -4555,10 +4498,6 @@ class Site:
         self.pages["site.css"] = CSS
         self.pages["site.js"] = JS
         self.pages["forge.js"] = FORGE_JS
-        if FIGURE_ON:  # the figure on the Wardrobe's stage: its script, and the parts it fetches as they are needed
-            self.pages["figure/figure.js"] = read(FIGURE / "dist" / "figure.js")
-            for f in figure_files():
-                self.assets["figure/" + f.name] = f
         self.pages["favicon.svg"] = FAVICON
         for name in ("favicon-32.png", "apple-touch-icon.png"):  # the favicon as bitmaps, for browsers that take no SVG
             if (SITE_ART / name).is_file():

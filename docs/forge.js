@@ -6,8 +6,7 @@
    tray of cards, or a row of chips; a tap on an open piece wears it, a tap on any piece shows why under the tray. Each
    step offers only what goes with the steps before it; when an earlier choice changes, a later piece that no longer
    goes with it falls back to his own look's, or the first that fits, and the Forge says so. The choice is remembered
-   in this browser only. The stage also has the figure (engine/figure): Darrow drawn live in the pieces chosen, turned by a
-   drag, a tap on what he wears opening its picker. wardrobe.html#piece-<category>-<piece> opens that piece's card (the Collection links there). */
+   in this browser only. wardrobe.html#piece-<category>-<piece> opens that piece's card (the Collection links there). */
 (function(){
 "use strict";
 var dataEl = document.getElementById("forge-data");
@@ -121,7 +120,7 @@ var goTo = function(cat, id){  /* open a picker on a piece: from the stage's lis
   if (pk.querySelector(".pk-row")) { each(pks, function(x){ tray(x, x === pk); }); }
   render();
   var card = id && $("piece-" + cat + "-" + id), shown = card && !card.hidden && card.offsetParent;
-  (shown ? card : pk).scrollIntoView({block: shown && mode !== "figure" ? "center" : "start", behavior: glide()});
+  (shown ? card : pk).scrollIntoView({block: shown ? "center" : "start", behavior: glide()});
 };
 
 var details = function(look){  /* under the stage: the pieces on it, each with the short reason it is his */
@@ -139,71 +138,6 @@ var details = function(look){  /* under the stage: the pieces on it, each with t
   $("look-wear").setAttribute("data-name", look ? look.name : "");
 };
 
-/* The figure on the stage (engine/figure): the same choice, worn. It is fetched once the page has settled; a browser that
-   cannot draw it (or a reader saving data) keeps the paintings. */
-var F = D.figure, fig = null, mode = "painting", lookNow = null, figBox = $("fig");
-var canDraw = function(){
-  if (!F || !figBox || (navigator.connection && navigator.connection.saveData)) { return false; }
-  try { var c = document.createElement("canvas"); return !!c.getContext("webgl2"); } catch (e) { return false; }
-};
-var stageMode = function(m){  /* the figure or the painting: one of them is on the stage */
-  mode = fig || (m === "figure" && F && canDraw.ok) ? m : "painting";
-  var on = mode === "figure";
-  if (figBox) { figBox.hidden = !on; }
-  $("forge-zoom").hidden = on || !lookNow;
-  $("forge-empty").hidden = on || !!lookNow;
-  $("forge-stage").classList.toggle("live", on);
-  each(document.querySelectorAll("#fig-mode [data-mode]"), function(b){ b.setAttribute("aria-pressed", String(b.getAttribute("data-mode") === mode)); });
-};
-var dress = function(){  /* the choice goes on him; what he cannot wear yet is said, not left out in silence */
-  if (!F || !canDraw.ok) { return; }
-  var miss = D.cats.filter(function(c){ var h = F.has[c.id]; return h && h.indexOf(state[c.id]) < 0; }).map(function(c){ return pieces[c.id][state[c.id]].name; });
-  $("fig-miss").textContent = miss.length ? "Not on the figure yet: " + miss.join(", ") + ". A painting still shows " + (miss.length > 1 ? "them." : "it.") : "";
-  $("fig-miss").hidden = !miss.length;
-  if (fig) { fig.wear(Object.assign({}, state)); }
-};
-var toCat = function(cat){  /* a tap on him opens the picker for what was tapped */
-  if (document.body.classList.contains("fig-big")) { big(false); }
-  goTo(cat, state[cat]);
-};
-var big = function(on){
-  document.body.classList.toggle("fig-big", on);
-  $("fig-big").setAttribute("aria-pressed", String(on));
-};
-var light = function(){  /* fetch the script, put him on the canvas, wire the controls */
-  var s = document.createElement("script"), calm = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
-  s.src = F.base + "figure.js" + F.v;
-  s.onerror = function(){ canDraw.ok = false; $("fig-mode").hidden = true; $("fig-miss").hidden = true; stageMode("painting"); };
-  s.onload = function(){
-    var lite = matchMedia("(pointer: coarse)").matches || (navigator.hardwareConcurrency || 8) < 6, c = $("fig-canvas"), hint = $("fig-hint"), tip = $("fig-tip");
-    window.WardrobeFigure.mount(c, {base: F.base, v: F.v, poses: F.poses, lite: lite, still: calm}).then(function(f){
-      return f.wear(Object.assign({}, state), true).then(function(){
-        fig = f; f.windT = 0; f.start(); figBox.classList.add("lit"); $("fig-load").hidden = true;
-        var done = function(){ hint.classList.add("gone"); };
-        c.addEventListener("pointerdown", function(){ setTimeout(done, 900); }, {once: true}); setTimeout(done, 9000);
-        f.on.pick = toCat;
-        f.on.busy = function(b){ figBox.classList.toggle("busy", b); };
-        f.on.over = function(cat, e){
-          tip.hidden = !cat; if (!cat) { return; }
-          var r = c.getBoundingClientRect(); tip.textContent = pieces[cat][state[cat]].name; tip.style.transform = "translate(" + Math.min(r.width - 150, e.clientX - r.left + 14) + "px," + (e.clientY - r.top + 12) + "px)";
-        };
-        f.on.view = function(v){ each(document.querySelectorAll("[data-view]"), function(b){ b.setAttribute("aria-pressed", String(b.getAttribute("data-view") === v)); }); c.classList.toggle("near", v !== "whole"); };
-        f.on.mood = function(m){ each(document.querySelectorAll("[data-mood]"), function(b){ b.setAttribute("aria-pressed", String(b.getAttribute("data-mood") === m)); }); };
-        each(document.querySelectorAll("[data-view]"), function(b){ b.addEventListener("click", function(){ f.look(b.getAttribute("data-view")); }); });
-        each(document.querySelectorAll("[data-mood]"), function(b){ b.addEventListener("click", function(){ f.mood(b.getAttribute("data-mood")); }); });
-        $("fig-wind").addEventListener("click", function(){ var on = f.windT < 1; f.windT = on ? 2.6 : 0; $("fig-wind").setAttribute("aria-pressed", String(on)); });
-        $("fig-big").addEventListener("click", function(){ big(!document.body.classList.contains("fig-big")); });
-        document.addEventListener("keydown", function(e){ if (e.key === "Escape") { big(false); } });
-        $("fig-save").addEventListener("click", function(){
-          f.shot(1200, 1800).then(function(b){ var a = document.createElement("a"); a.href = URL.createObjectURL(b); a.download = "darrow.png"; a.click(); setTimeout(function(){ URL.revokeObjectURL(a.href); }, 4000); });
-        });
-        dress();
-      });
-    }).catch(function(){ canDraw.ok = false; $("fig-mode").hidden = true; $("fig-miss").hidden = true; stageMode("painting"); });
-  };
-  document.head.appendChild(s);
-};
-
 var render = function(){
   var key = keyOf(state, state.details), look = null;
   D.looks.forEach(function(l){ if (!look && keyOf(l.values, l.details) === key) { look = l; } });
@@ -216,9 +150,8 @@ var render = function(){
       if (look.zoom && look.zoom[k]) { zl.setAttribute("data-" + k, look.zoom[k]); } else { zl.removeAttribute("data-" + k); }
     });
   }
-  lookNow = look;
-  stageMode(mode);
-  dress();
+  $("forge-zoom").hidden = !look;
+  $("forge-empty").hidden = !!look;
   $("forge-name").textContent = look ? look.name : "A new look";
   $("forge-state").textContent = look ? (look.worn ? "his look now" : "in the lookbook") : "not painted yet";
   $("forge-result").innerHTML = look ? "<b>Painted.</b> This look is in the lookbook."
@@ -326,8 +259,6 @@ document.addEventListener("click", function(e){
     more.lastChild.textContent = all ? "fewer" : more.getAttribute("data-more") + " more";
     return;
   }
-  var m = t.closest("#fig-mode [data-mode]");
-  if (m) { stageMode(m.getAttribute("data-mode")); return; }
   var g = t.closest("[data-goto]");
   if (g) { goTo(g.getAttribute("data-goto"), null); }
 });
@@ -348,7 +279,6 @@ each(tiles, function(t){
     wear(Object.assign({details: look.details}, look.values));
     if (notes) { notes.value = state.details; }
     $("forge-fit").hidden = true;
-    stageMode("painting");
     render();
     $("forge-stage").scrollIntoView({behavior: glide(), block: "start"});
   });
@@ -368,12 +298,6 @@ $("look-wear").addEventListener("click", function(){
   copy(msg, $("look-wear"), function(){ hint.textContent = "Send Claude: " + msg; hint.hidden = false; },
     function(){ hint.textContent = "Copied. Send it to Claude, and this look goes on his page."; hint.hidden = false; }, "Copy it from below");
 });
-canDraw.ok = canDraw();
-if (canDraw.ok) {
-  $("fig-mode").hidden = false;
-  stageMode("figure");
-  if (document.readyState === "complete") { light(); } else { window.addEventListener("load", light); }
-}
 render();
 var deepLink = function(){ var m = /^#piece-([a-z]+)-([\w-]+)$/.exec(location.hash); return m && pieces[m[1]] && pieces[m[1]][m[2]] ? m : null; };
 var deep = deepLink();

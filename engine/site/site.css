@@ -990,44 +990,6 @@ button.btn{font-size:1rem;cursor:pointer}
 .ref-t{display:grid;min-width:0} .ref-n{font-style:normal;font-family:var(--label);font-size:.75rem;letter-spacing:.08em;color:var(--dim)}
 .ref-card b{font-size:.9rem;font-weight:600} .ref-d{font-size:.8rem;color:var(--brass)}
 .look-line{display:block;font-family:var(--mono);font-size:.78rem;line-height:1.5;color:var(--dim);background:var(--night);border:1px solid var(--raw);border-radius:4px;padding:8px 10px;overflow-wrap:anywhere}
-/* the figure on the Wardrobe's stage (engine/figure): the canvas, its light and views, and a layout that keeps him in sight
-   while the pieces are chosen: over the pickers on a phone, beside them on a wide screen */
-.fit{display:grid;gap:22px;min-width:0} .fit>*{min-width:0} .fit-stage{display:contents} .fit-cap{display:grid;gap:10px}
-.forge-stage.live{position:sticky;top:0;z-index:6;width:100vw;margin-inline:calc(50% - 50vw);aspect-ratio:auto;height:min(58svh,150vw);border-width:0 0 1px;border-radius:0;background:#0b0807;box-shadow:0 14px 26px -14px #000}
-.fig{position:relative;min-width:0;min-height:0;overflow:hidden}
-.fig canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y;cursor:grab;opacity:0;transition:opacity .9s;-webkit-tap-highlight-color:transparent}
-.fig.lit canvas{opacity:1} .fig canvas:active{cursor:grabbing} .fig canvas.near{touch-action:none}
-.fig canvas:focus-visible{outline:2px solid var(--brass);outline-offset:-3px}
-.fig-load{position:absolute;inset:0;margin:0;display:grid;place-content:center;justify-items:center;gap:12px;font-family:var(--display);font-size:1.3rem;color:var(--dim)}
-.fig-load span{width:10px;height:10px;border-radius:50%;background:var(--ember);box-shadow:0 0 22px 7px rgb(226 113 59/.55);animation:ember 1.5s ease-in-out infinite alternate}
-@keyframes ember{from{transform:scale(.7);opacity:.55}to{transform:scale(1.15);opacity:1}}
-.fig-tools{position:absolute;top:10px;right:10px;display:grid;gap:10px}
-.fig-set{display:grid;border:1px solid rgb(232 226 212/.16);border-radius:10px;overflow:hidden;background:rgb(12 11 11/.55);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
-.fig-set button{display:grid;place-items:center;width:40px;height:40px;padding:0;border:0;background:none;color:rgb(232 226 212/.66);cursor:pointer;transition:color .15s,background .15s}
-.fig-set button+button{border-top:1px solid rgb(232 226 212/.10)}
-.fig-set button:hover{color:var(--ink)} .fig-set button[aria-pressed=true]{color:var(--metal-hi);background:rgb(207 166 95/.18)}
-.fig-views{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);display:flex;border:1px solid rgb(232 226 212/.16);border-radius:999px;overflow:hidden;background:rgb(12 11 11/.55);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
-.fig-views button{padding:9px 13px;border:0;background:none;color:rgb(232 226 212/.70);font-family:var(--label);font-size:.84rem;letter-spacing:.05em;line-height:1.2;cursor:pointer;transition:color .15s,background .15s}
-.fig-views button:hover{color:var(--ink)} .fig-views button[aria-pressed=true]{color:var(--night);background:var(--brass)}
-.fig-set button:focus-visible,.fig-views button:focus-visible{outline:2px solid var(--metal-hi);outline-offset:-3px}
-.fig-tip{position:absolute;left:0;top:0;max-width:150px;padding:3px 9px;border-radius:4px;background:rgb(12 11 11/.86);color:var(--ink);font-size:.82rem;line-height:1.3;pointer-events:none}
-.fig-hint{position:absolute;left:16px;right:66px;top:14px;margin:0;font-size:.88rem;line-height:1.35;color:rgb(232 226 212/.80);text-shadow:0 1px 6px #000;pointer-events:none;opacity:0;transition:opacity .8s}
-.fig.lit .fig-hint{opacity:1} .fig.lit .fig-hint.gone{opacity:0}
-.fig-mode{display:flex;gap:18px} .fig-mode button{padding:4px 0;border:0;border-bottom:2px solid transparent;background:none;color:var(--dim);font:inherit;font-size:.95rem;cursor:pointer}
-.fig-mode button[aria-pressed=true]{color:var(--ink);border-bottom-color:var(--brass)} .fig-mode button:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
-.wardrobe-page .pk,.wardrobe-page .pc,.wardrobe-page .pchip{scroll-margin-top:calc(min(58svh,150vw) + 14px)}
-body.fig-big{overflow:hidden} body.fig-big .forge-stage.live{position:fixed;inset:0;z-index:60;width:100vw;height:100dvh;margin:0;border:0}
-.wardrobe-page .wardrobe-plate{padding-block:12px}
-@media (min-width:560px){.wardrobe-page .wardrobe-plate{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:0 20px}.wardrobe-page .wardrobe-plate>*{grid-column:1}.wardrobe-page .wardrobe-plate>.chips{grid-column:2;grid-row:2/span 2;margin:0 0 4px}}
-@media (min-width:980px){
-  .wardrobe-page main.wrap{max-width:1240px;padding-block:14px 56px;gap:20px}
-  .wardrobe-page .fit{grid-template-columns:minmax(0,1.18fr) minmax(380px,1fr);gap:34px;align-items:start}
-  .wardrobe-page .fit-stage{display:grid;gap:12px;position:sticky;top:14px}
-  .forge-stage.live{position:relative;width:100%;height:calc(100svh - 264px);min-height:500px;margin:0;border:1px solid var(--metal-dim);border-radius:8px;box-shadow:none}
-  .wardrobe-page .pk,.wardrobe-page .pc,.wardrobe-page .pchip{scroll-margin-top:20px}
-  .fig-hint{right:auto}
-}
-@media (prefers-reduced-motion:reduce){.fig canvas,.fig-hint{transition:none}.fig-load span{animation:none}}
 /* the Collection (render_collection): his rank and the ladder, the sets, a shelf per category */
 .col-rank{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;gap:2px 12px}
 .col-rank .lbl{grid-column:1/-1}
