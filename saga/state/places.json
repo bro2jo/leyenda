@@ -1,5 +1,5 @@
 {
-  "_about": "Reader-facing places. Claude-owned. x/y are the map's own units, x east and y south; 62 of them are a day by ox-cart (engine/atlas.py DAY), and that is the scale the whole country is laid out to, from the travel times the chapters give (the landing to the Steps a day, the landing to Calden a day and a half): a new place goes where its journey puts it. on_page means the name has appeared in saga/chronicle/. Descriptions must be supported by the chronicle. Map-only places (on_page false) show as names on the map and nothing else. Optional per place: label (map text, defaults to name), anchor (start|middle|end for region labels), label_below (true puts a marker's label under it), label_right (true puts it to the right), draw:false (no marker on the still map; on the live map its name comes up close to). For a terrain label (a region, river, road or the like): arc (a number: it bows along a gentle curve, + up, - down; the drawn map only) big (true: the wide-spaced capitals of a broad country) and lines (2: the first word over the rest). route is a list of place ids or [x, y] waypoints, and null starts a new leg (the legs before the last are drawn fainter); the map draws Darrow at the route's end, so extend it whenever he moves (the build refuses a route that does not end at his place when that place has a marker). sights are the points of interest that come up as the reader comes closer on the live map: id, name, kind (its model in engine/site/map.js -> KINDS; spot has none), x, y, line (one or two sentences the page supports), chapter and scene (where it is told: the card's link), evidence (a few words of that scene, verbatim: the build refuses a sight the page does not carry), and optionally codex (the Codex entry it opens), near (how close the eye must be for its name, 250 without it) and small. seasons is the year along the route: [leg, how far along that leg 0-1, the cold 0-1, its word]; when the last one changes, take the still again (python3 engine/atlas.py --still). Optional picture (only for a place already on the page): image (a path under saga/art/, e.g. places/<id>.webp), image_alt (what it shows, for screen readers), image_caption, and image_focus (\"50% 50%\": the centre of the 16:9 crop); the site shows it in the codex entry, tap to enlarge. Optional aliases: other words the Chronicle uses for the place (\"the Steps\"); the story's first mention of any of them in a scene links to the place's Codex entry with a preview. base_image ({image: a path under saga/art/, alt}) is the picture under the map's names. With sculpted: true it is the photograph of the live map's opening view, and the build places every name and road on it with the same camera; without sculpted it is a painted picture filling a 450 x 300 frame from x = -25; without base_image the terrain is drawn.",
+  "_about": "Reader-facing places. Claude-owned. x/y are the map's own units, x east and y south; 62 of them are a day by ox-cart (engine/atlas.py DAY), and that is the scale the whole country is laid out to, from the travel times the chapters give (the landing to the Steps a day, the landing to Calden a day and a half): a new place goes where its journey puts it. on_page means the name has appeared in saga/chronicle/. Descriptions must be supported by the chronicle. Map-only places (on_page false) show as names on the map and nothing else. Optional per place: label (map text, defaults to name), anchor (start|middle|end for region labels), label_below (true puts a marker's label under it), label_right (true puts it to the right), draw:false (no marker on the still map; on the live map its name comes up close to). For a terrain label (a region, river, road or the like): arc (a number: it bows along a gentle curve, + up, - down; the drawn map only) big (true: the wide-spaced capitals of a broad country) and lines (2: the first word over the rest). route is a list of place ids or [x, y] waypoints, and null starts a new leg (the legs before the last are drawn fainter); the map draws Darrow at the route's end, so extend it whenever he moves (the build refuses a route that does not end at his place when that place has a marker). sights are the points of interest that come up as the reader comes closer on the live map: id, name, kind (its model in engine/site/map.js -> KINDS, its small picture in MARK and how near the eye comes in VIEW: a new kind wants all three), x, y, line (one or two sentences the page supports), chapter and scene (where it is told: the card's link), evidence (a few words of that scene, verbatim: the build refuses a sight the page does not carry), and optionally codex (the Codex entry it opens), near (how close the eye must be for its name, 250 without it) and small. seasons is the year along the route: [leg, how far along that leg 0-1, the cold 0-1, its word]; when the last one changes, take the still again (python3 engine/atlas.py --still). Optional picture (only for a place already on the page): image (a path under saga/art/, e.g. places/<id>.webp), image_alt (what it shows, for screen readers), image_caption, and image_focus (\"50% 50%\": the centre of the 16:9 crop); the site shows it in the codex entry, tap to enlarge. Optional aliases: other words the Chronicle uses for the place (\"the Steps\"); the story's first mention of any of them in a scene links to the place's Codex entry with a preview. base_image ({image: a path under saga/art/, alt}) is the picture under the map's names. With sculpted: true it is the photograph of the live map's opening view, and the build places every name and road on it with the same camera; without sculpted it is a painted picture filling a 450 x 300 frame from x = -25; without base_image the terrain is drawn.",
   "base_image": {
     "image": "maps/country.webp",
     "sculpted": true,
@@ -398,7 +398,7 @@
     {
       "id": "the-elbow",
       "name": "The Elbow of the Steps",
-      "kind": "spot",
+      "kind": "elbow",
       "x": 169.5,
       "y": 90,
       "line": "Where the stair goes into the cloud. Below it are the Shins, steep from the winch-house; above it the Long Reach, and last the Last Hundred.",
@@ -478,7 +478,7 @@
     {
       "id": "turnip-field",
       "name": "The turnip field",
-      "kind": "spot",
+      "kind": "field",
       "x": 208.5,
       "y": 94.5,
       "line": "A long brown slope along the drove road. A knight with nobody behind his eyes came up across the rows here, walking east.",
@@ -634,7 +634,7 @@
     {
       "id": "north-bend",
       "name": "The north bend",
-      "kind": "spot",
+      "kind": "coldlamps",
       "x": 372.4,
       "y": 84,
       "line": "Past the bend nobody had swept the walk, and every lamp was cold. From the landing the bend hid them, and every watchman had thought it was somebody else's.",
@@ -670,7 +670,7 @@
     {
       "id": "holloway-elbow",
       "name": "The Holloway's Elbow",
-      "kind": "spot",
+      "kind": "bend",
       "x": 176,
       "y": 147.8,
       "line": "Below the seventh milestone the road runs deep between its banks, and here it turns back on itself with room for one cart. By the carters' law nobody passes a cart in it.",
@@ -682,9 +682,9 @@
     {
       "id": "water-meadows",
       "name": "The water-meadows",
-      "kind": "spot",
+      "kind": "meadow",
       "x": 206,
-      "y": 271.6,
+      "y": 267.8,
       "line": "Below the town, where the river road runs along the bank. The longest goes from a stand of willows to a lone thorn tree, with a cut across the middle that a horse can clear in one stride.",
       "chapter": "tale03",
       "scene": "p2",

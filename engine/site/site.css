@@ -515,11 +515,13 @@ a.art-pic{cursor:zoom-in}
 @media (hover:hover){.map-ctl button:not(:disabled):hover{color:var(--brass)}}
 .map-ctl button:focus-visible{outline:2px solid var(--brass);outline-offset:-4px;border-radius:8px}
 .mp-a:focus-visible .mp-hit{stroke:var(--brass);stroke-width:1.5}
-/* the sculpted country (map.js): the live map lies over its own photograph and fades in when it is ready. Edge to edge on a
-   phone, wider than the column on a wide screen, and the whole screen when it is opened (.whole) */
+/* the sculpted country (map.js): the live map lies over its own photograph and fades in when it is ready. Written for a
+   phone held upright: edge to edge, taller than wide, the photograph cropped to the story's part of the country; a tap
+   opens it to the whole screen (.whole). A wide screen gets the wide frame, further down */
 .map-sec{grid-template-columns:minmax(0,1fr);min-width:0}
-.map-sec .map-view{display:grid;grid-template-columns:minmax(0,1fr);margin-inline:-16px;background:#141a27}
-.map-sec .map-view>.map,.map-stage{grid-area:1/1;min-width:0;aspect-ratio:4/3;border-radius:0;border-width:1px 0}
+.map-sec .map-view{display:grid;grid-template-columns:minmax(0,1fr);margin-inline:-16px;background:#141a27;overflow:hidden}
+.map-sec .map-view>.map,.map-stage{grid-area:1/1;min-width:0;aspect-ratio:5/6;border-radius:0;border-width:1px 0}
+.map-sec .map-view>.map{aspect-ratio:4/3;width:148%;max-width:none;margin-left:-40.5%}
 .map-sec .map-view:not(.live)>.map-ctl{bottom:8px}
 .map-stage{position:relative;overflow:hidden;opacity:0;transition:opacity .9s ease;container:map/size;outline:none;touch-action:pan-y;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent;cursor:grab}
 .map-view.live .map-stage{opacity:1}
@@ -530,55 +532,89 @@ a.art-pic{cursor:zoom-in}
 .map-stage:focus-visible{outline:2px solid var(--brass);outline-offset:-3px}
 .map-gl{position:absolute;inset:0;width:100%;height:100%;display:block}
 .map-names{position:absolute;inset:0;overflow:hidden;pointer-events:none}
-/* a name over the country: a place stands on its marker, a region lies across its ground, a point of interest is quieter */
-.mk{position:absolute;left:0;top:0;display:flex;flex-direction:column;align-items:center;margin:0;padding:0;border:0;background:none;color:var(--ink);font-family:var(--label);font-size:.94rem;line-height:1.1;letter-spacing:.03em;white-space:nowrap;will-change:transform;transition:opacity .28s ease;text-shadow:0 0 2px #0b0f18,0 0 3px #0b0f18,0 0 6px #0b0f18,0 1px 9px rgba(11,15,24,.9)}
-button.mk{pointer-events:auto;cursor:pointer}
-button.mk::before{content:"";position:absolute;inset:-9px -8px}
-.mk b{font-weight:500}
-.mk.out{opacity:0;visibility:hidden;pointer-events:none;transition:opacity .2s ease,visibility 0s .2s}
-.mk.pt::after{content:"";width:7px;height:7px;margin-top:3px;border-radius:50%;background:var(--faint);box-shadow:0 0 0 1.5px #0e1116,0 0 6px rgba(11,15,24,.9)}
-.mk.pt.been::after{background:var(--brass)}
-.mk.sight{font-family:var(--body);font-size:.84rem;letter-spacing:.01em;color:#D5D3CC}
-.mk.sight::after{width:5px;height:5px;border-radius:0;transform:rotate(45deg);background:#D9C79E}
-.mk.region{font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:#C3CAD6}
-.mk.region.big{font-size:.88rem;letter-spacing:.34em}
-.mk.water{font-family:var(--body);font-style:italic;font-size:.86rem;letter-spacing:.12em;color:#B4D8F4}
-.mk.way{font-family:var(--body);font-style:italic;font-size:.88rem;color:#EACB96}
-.mk.faint{color:#8E96A3}
-.mk.sel,button.mk:focus-visible{color:var(--metal-hi);outline:none}
-button.mk:focus-visible b{text-decoration:underline;text-underline-offset:3px}
-@media (hover:hover){button.mk:hover{color:var(--metal-hi)}}
-.mk.me{width:42px;z-index:2}
-.mk.me img{width:38px;height:38px;border-radius:50%;object-fit:cover;border:2px solid var(--ember);background:var(--plate);box-shadow:0 2px 8px rgba(0,0,0,.6)}
-.mk.me b{position:absolute;left:46px;top:11px;font-weight:700;font-size:.98rem;color:#FFC79E}
-.mk.me.left b{left:auto;right:46px}
-.mk.me::after{content:"";width:0;height:0;border:5px solid transparent;border-top:8px solid var(--ember);border-bottom:0;margin-top:-1px}
+/* a name over the country. A place and a point of interest stand on a mark (<i>) with their name on a plate beside it, so it
+   reads on snow; a region lies across its ground in open capitals; a river's and a road's run along them (.map-lines) */
+.mk{position:absolute;left:0;top:0;width:0;height:0;margin:0;padding:0;border:0;background:none;color:var(--ink);font-family:var(--label);font-size:1.02rem;line-height:1.15;letter-spacing:.02em;white-space:nowrap;will-change:transform;transition:opacity .28s ease}
+.mk>*{position:absolute;left:0;top:0}
+.mk b{font-weight:500;padding:2px 8px 3px;border-radius:6px;background:rgba(11,15,23,.80);box-shadow:0 0 0 1px rgba(217,199,158,.20),0 2px 8px rgba(5,8,14,.45);transition:opacity .2s ease}
+.mk i{display:grid;place-items:center;font-style:normal}
+button.mk{cursor:pointer;pointer-events:auto} button.mk>*{pointer-events:auto}
+/* a mark's button is a finger wide, whatever the size of the mark */
+.mk.pt,.mk.me{width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%} .mk.me{margin-top:-50px}
+.mk.pt>*{left:22px;top:22px} .mk.me>b{left:22px;top:50px}
+.mk:not(.pt):not(.me){width:auto;height:auto} .mk:not(.pt):not(.me) b{position:static;display:block}
+.mk.out{opacity:0;visibility:hidden;pointer-events:none;transition:opacity .2s ease,visibility 0s .2s} .mk.out>*{pointer-events:none}
+.mk.bare b{opacity:0;pointer-events:none}
+.mk.pt i{width:11px;height:11px;margin:-5.5px 0 0 -5.5px;border-radius:50%;background:#AEB4BE;box-shadow:0 0 0 2px #0b0f17,0 0 0 3px rgba(232,226,212,.5),0 0 8px rgba(5,8,14,.8)}
+.mk.pt.been i{background:#E9B965}
+.mk.sight{font-family:var(--body);font-size:.95rem;letter-spacing:0}
+.mk.sight b{color:#EFEADC;padding:2px 7px 3px;background:rgba(11,15,23,.76)}
+.mk.pt.sight i{width:24px;height:24px;margin:-12px 0 0 -12px;background:rgba(14,18,27,.92);box-shadow:0 0 0 1.5px #C9A668,0 2px 7px rgba(5,8,14,.6);color:#F1DDB2}
+.mk.sight i svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.35;stroke-linecap:round;stroke-linejoin:round}
+.mk:not(.pt):not(.me) b{padding:0;border-radius:0;background:none;box-shadow:none;text-shadow:-1px -1px 0 #0b1019,1px -1px 0 #0b1019,-1px 1px 0 #0b1019,1px 1px 0 #0b1019,0 0 4px #0b1019,0 0 7px #0b1019,0 0 12px rgba(11,16,25,.9)}
+.mk.region{font-size:.92rem;letter-spacing:.2em;text-transform:uppercase;color:#E4E9F2}
+.mk.region.big{font-size:1.04rem;letter-spacing:.3em}
+.mk.water{font-family:var(--body);font-style:italic;color:#CDEBFF} .mk.way{font-family:var(--body);font-style:italic;color:#FFDFA6}
+.mk.faint{color:#B9C0CC}
+.map-lines{position:absolute;inset:0;width:100%;height:100%;overflow:hidden}
+.ln{font-family:var(--body);font-style:italic;font-weight:500;font-size:17px;text-anchor:middle;paint-order:stroke;stroke:#0a111d;stroke-width:4.5px;stroke-linejoin:round;pointer-events:auto;cursor:pointer;transition:opacity .28s ease}
+.ln.water{fill:#C9ECFF;letter-spacing:.14em;stroke:#07182a} .ln.way{fill:#FFDFA6;letter-spacing:.03em;font-size:16px}
+.ln.out{opacity:0;visibility:hidden;pointer-events:none;transition:opacity .2s ease,visibility 0s .2s}
+.mk.sel b,button.mk:focus-visible b{color:#1A1206;background:#EBC27A;box-shadow:0 0 0 1px #FFE3AE,0 2px 10px rgba(5,8,14,.5)} .mk.sel:not(.pt):not(.me) b,button.mk:not(.pt):not(.me):focus-visible b{color:#FFD893;background:none;box-shadow:none}
+.mk.sight.sel i,button.mk.sight:focus-visible i{background:#EBC27A;color:#1A1206}
+button.mk:focus-visible{outline:none} .ln.sel{fill:#FFD893}
+@media (hover:hover){button.mk.pt:hover b{color:#FFE3AE} .ln:hover{fill:#FFF}}
+.mk.me{z-index:2}
+.mk.me i{width:44px;height:44px}
+.mk.me img{width:44px;height:44px;border-radius:50%;object-fit:cover;border:2.5px solid var(--ember);background:var(--plate);box-shadow:0 0 0 1.5px #0b0f17,0 3px 10px rgba(0,0,0,.6)}
+.mk.me i::after{content:"";position:absolute;left:50%;top:100%;margin:-1px 0 0 -6px;border:6px solid transparent;border-top:8px solid var(--ember);border-bottom:0}
+.mk.me b{font-weight:700;font-size:1.06rem;color:#1c0d04;background:#F28A4E;box-shadow:0 0 0 1px #FFC39C,0 2px 9px rgba(5,8,14,.5)}
 /* the distance the story gives, as a rule in the corner */
-.map-scale{position:absolute;left:14px;bottom:13px;height:6px;border:1px solid rgba(232,226,212,.75);border-top:0;pointer-events:none;transition:opacity .25s,width .12s;filter:drop-shadow(0 0 2px #0b0f18)}
-.map-scale b{position:absolute;left:0;bottom:7px;font-family:var(--body);font-style:italic;font-weight:400;font-size:.76rem;line-height:1;white-space:nowrap;color:#D5D3CC;text-shadow:0 0 3px #0b0f18,0 0 6px #0b0f18}
+.map-scale{position:absolute;left:14px;bottom:13px;height:6px;border:1.5px solid rgba(240,236,223,.9);border-top:0;pointer-events:none;transition:opacity .25s,width .12s;filter:drop-shadow(0 0 2px #0b0f18)}
+.map-scale b{position:absolute;left:0;bottom:7px;font-family:var(--body);font-style:italic;font-weight:400;font-size:.88rem;line-height:1;white-space:nowrap;color:#F0ECDF;text-shadow:0 0 2px #0b0f18,0 0 3px #0b0f18,0 0 6px #0b0f18,0 0 9px #0b0f18}
 .map-scale.out{opacity:0}
-.map-stage .map-ctl{right:10px;bottom:10px}
-.map-hours{position:absolute;right:10px;top:10px;display:flex;border:1px solid var(--rule);border-radius:8px;background:rgba(15,18,23,.72)}
-.map-hours button{width:38px;height:38px;padding:0;border:0;border-radius:7px;background:transparent;color:var(--dim);cursor:pointer;display:grid;place-items:center}
-.map-hours button[aria-pressed=true]{color:var(--brass);background:rgba(207,166,95,.16)}
-.map-hours svg,.map-stage .map-ctl svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
-.map-rose{position:absolute;left:10px;top:10px;width:44px;height:44px;padding:0;border:0;background:none;cursor:pointer}
-.map-rose svg{width:42px;height:42px;display:block;overflow:visible}
+/* the controls. In the phone's small frame one button, Explore; on its whole screen they stand at the right, by the thumb:
+   the hour (one button that opens to four), closer, farther, and the way out at the top. A wide frame shows them all */
+.map-stage .map-ctl{display:none;right:10px;bottom:10px;flex-direction:column;border-radius:12px;background:rgba(13,17,24,.86)}
+.map-stage .map-ctl button{width:48px;height:48px} .map-stage .map-ctl button+button{border-left:0;border-top:1px solid var(--rule)}
+.map-grow{position:absolute;right:10px;bottom:10px;height:44px;padding:0 16px 0 13px;display:inline-flex;align-items:center;gap:9px;border:1px solid var(--brass-dim);border-radius:22px;background:rgba(13,17,24,.88);color:var(--ink);font-family:var(--label);font-size:1rem;letter-spacing:.03em;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.45)}
+.map-grow svg{color:var(--brass)}
+.map-hours{--one:1;position:absolute;right:10px;bottom:117px;display:none;border:1px solid var(--rule);border-radius:12px;background:rgba(13,17,24,.86)}
+.map-hours button{width:48px;height:48px;padding:0;border:0;border-radius:11px;background:transparent;color:var(--ink);cursor:pointer;display:none;place-items:center}
+.map-hours button[aria-pressed=true],.map-hours.on button{display:grid}
+.map-hours button[aria-pressed=true]{color:var(--brass)} .map-hours.on button[aria-pressed=true]{background:rgba(207,166,95,.18)}
+.map-hours svg,.map-grow svg,.map-stage .map-ctl svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.map-view.whole .map-stage .map-ctl{display:flex} .map-view.whole .map-hours{display:flex}
+.map-view.whole .map-grow{top:calc(10px + env(safe-area-inset-top));bottom:auto;width:48px;height:48px;padding:0;justify-content:center;border-color:var(--rule);border-radius:12px;background:rgba(13,17,24,.86)}
+.map-view.whole .map-grow span{display:none} .map-view.whole .map-grow svg{color:var(--ink)}
+.map-view:not(.close):not(.whole) .map-rose{opacity:0;visibility:hidden}
+.map-rose{position:absolute;left:10px;top:10px;width:48px;height:48px;padding:0;border:0;background:none;cursor:pointer;transition:opacity .25s ease,visibility .25s}
+.map-rose svg{width:46px;height:46px;display:block;overflow:visible}
 .map-rose circle{fill:rgba(15,18,23,.66);stroke:var(--rule)} .map-rose .d{fill:#7A6A4A} .map-rose .l{fill:#D9C79E} .map-rose .n{fill:var(--ember)}
-.map-hours button:focus-visible,.map-rose:focus-visible,.map-play:focus-visible,.map-x:focus-visible{outline:2px solid var(--brass);outline-offset:1px}
+.map-hours button:focus-visible,.map-grow:focus-visible,.map-rose:focus-visible,.map-play:focus-visible,.map-x:focus-visible{outline:2px solid var(--brass);outline-offset:1px}
 @media (hover:hover){.map-hours button:hover{color:var(--ink)}}
-/* a place's card: beside the country on a wide frame, a sheet at its foot on a phone */
-.map-card{position:absolute;z-index:3;left:12px;top:12px;width:min(310px,46%);max-height:calc(100% - 24px);overflow:auto;overscroll-behavior:contain;background:rgba(18,22,30,.975);border:1px solid var(--brass-dim);border-radius:10px;box-shadow:0 10px 34px rgba(0,0,0,.5);cursor:auto;-webkit-user-select:text;user-select:text;touch-action:pan-y;animation:map-card .28s ease-out}
+/* a place's card: a sheet at the foot of a phone, pulled down to put it away; beside the country on a wide frame */
+.map-card{position:absolute;z-index:4;left:6px;right:6px;bottom:6px;max-height:56%;overflow:auto;overscroll-behavior:contain;background:rgba(18,22,30,.975);border:1px solid var(--brass-dim);border-radius:14px;box-shadow:0 10px 34px rgba(0,0,0,.5);cursor:auto;-webkit-user-select:text;user-select:text;touch-action:pan-y;animation:map-card .28s ease-out}
 .map-card[hidden]{display:none}
 @keyframes map-card{from{opacity:0;transform:translateY(10px)}}
-.map-pic{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
-.map-x{position:absolute;right:4px;top:4px;width:44px;height:44px;padding:0;border:0;background:none;color:var(--ink);font-size:1.5rem;line-height:1;cursor:pointer;text-shadow:0 0 4px #000,0 0 8px #000}
-.map-say{padding:13px 16px 15px;display:grid;gap:5px}
+.map-grip{position:absolute;z-index:1;left:0;right:0;top:0;height:26px;touch-action:none} .map-grip::before{content:"";position:absolute;left:50%;top:8px;width:40px;height:4px;margin-left:-20px;border-radius:2px;background:rgba(232,226,212,.55);box-shadow:0 0 4px rgba(0,0,0,.6)}
+.map-pic{display:block;width:100%;aspect-ratio:5/2;object-fit:cover;touch-action:none}
+.map-steps{position:sticky;bottom:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-top:1px solid var(--rule);background:#12161e}
+.map-steps button{min-height:48px;padding:0 14px;border:0;background:none;color:var(--brass);font-family:var(--body);font-size:.95rem;cursor:pointer;display:flex;align-items:center;gap:10px;min-width:0} .map-steps span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap} .map-steps .fw{justify-content:flex-end;border-left:1px solid var(--rule)}
+.map-steps .bk::before,.map-steps .fw::after{content:"";flex:none;width:7px;height:7px;border:solid currentColor;border-width:0 0 1.8px 1.8px;transform:rotate(45deg)} .map-steps .fw::after{transform:rotate(-135deg)}
+.map-steps button:focus-visible{outline:2px solid var(--brass);outline-offset:-4px}
+.map-x{position:absolute;z-index:2;right:4px;top:4px;width:44px;height:44px;border-radius:12px;padding:0;border:0;background:none;color:var(--ink);font-size:1.5rem;line-height:1;cursor:pointer;text-shadow:0 0 4px #000,0 0 8px #000}
+.map-say{padding:16px 16px 14px;display:grid;gap:5px}
 .map-say h3{font-family:var(--display);font-size:1.4rem;line-height:1.15;padding-right:28px}
 .map-say .m{color:var(--brass);font-size:.9rem} .map-say p:not(.lbl):not(.m){font-size:.96rem;line-height:1.5}
-.map-links{display:flex;flex-direction:column;align-items:flex-start;gap:2px;margin-top:4px}
-.map-links a{display:inline-flex;align-items:center;min-height:34px}
-@container map (max-width:519px){.map-card{left:8px;right:8px;top:auto;bottom:8px;width:auto;max-height:54%}.map-pic{aspect-ratio:5/2}}
+.map-links{display:flex;flex-direction:column;align-items:flex-start;gap:0;margin-top:2px}
+.map-links a{display:inline-flex;align-items:center;min-height:42px}
+@container map (min-width:520px){
+  .map-card{left:12px;right:auto;top:12px;bottom:auto;width:min(310px,46%);max-height:calc(100% - 24px)} .map-grip{display:none} .map-pic{aspect-ratio:16/9;touch-action:auto}
+  .map-stage .map-ctl{display:flex;flex-direction:row;border-radius:10px} .map-stage .map-ctl button{width:44px;height:44px} .map-stage .map-ctl button+button{border-top:0;border-left:1px solid var(--rule)}
+  .map-hours{--one:0;display:flex;top:10px;bottom:auto;border-radius:10px} .map-hours button{display:grid;width:42px;height:42px;color:var(--dim)} .map-hours button[aria-pressed=true]{background:rgba(207,166,95,.18)}
+  .map-grow{right:110px;width:46px;height:46px;padding:0;justify-content:center;border-color:var(--rule);border-radius:10px;background:rgba(13,17,24,.86)} .map-grow span{display:none} .map-grow svg{color:var(--ink)}
+}
 /* the road so far, to walk again */
 .map-bar{grid-area:2/1;display:grid;gap:0;padding:8px 16px 4px;background:var(--night)}
 .map-line{display:flex;align-items:center;gap:16px}
@@ -600,12 +636,16 @@ html.map-open{overflow:hidden}
 .map-sec .map-view.whole{position:fixed;inset:0;z-index:45;width:auto;margin:0;grid-template-rows:minmax(0,1fr) auto;border:0}
 .map-view.whole>.map{display:none}
 .map-sec .map-view.whole .map-stage{aspect-ratio:auto;border:0;touch-action:none}
-.map-view.whole .map-hours{top:calc(10px + env(safe-area-inset-top))} .map-view.whole .map-rose{top:calc(10px + env(safe-area-inset-top))}
+.map-view.whole .map-rose{top:calc(10px + env(safe-area-inset-top))}
 .map-view.whole .map-bar{padding-bottom:calc(10px + env(safe-area-inset-bottom))}
+@container map (min-width:520px){.map-view.whole .map-grow{right:10px;width:46px;height:46px} .map-view.whole .map-hours{right:68px;top:calc(10px + env(safe-area-inset-top))} .map-view.whole .map-stage .map-ctl{bottom:10px}}
+/* a phone on its side */
+@media (max-width:759px) and (orientation:landscape){.map-stage{aspect-ratio:2/1} .map-sec .map-view>.map{aspect-ratio:2/1;width:auto;margin-left:0}}
 @media (min-width:760px){
   .map-sec{--mw:max(640px,min(1120px,100vw - 56px,(100vh - 170px)*1.5))}
   .map-sec .map-view{width:var(--mw);margin-inline:calc((100% - var(--mw))/2)}
-  .map-sec .map-view>.map,.map-stage{aspect-ratio:3/2;border-width:1px;border-radius:8px}
+  .map-sec .map-view>.map{width:auto;margin-left:0} .map-sec .map-view>.map,.map-stage{aspect-ratio:3/2;border-width:1px;border-radius:8px}
+  .map-view:not(.close):not(.whole) .map-rose{opacity:1;visibility:visible}
   .map-sec .mp-lbl{font-size:5.2px;stroke-width:1.7px} .map-sec .mp-lbl.region.big{font-size:5.4px} .map-sec .mp-pt.current .mp-lbl{font-size:5.6px}
   .map-sec .mp-dot{transform-box:fill-box;transform-origin:center;transform:scale(.55)}
 }

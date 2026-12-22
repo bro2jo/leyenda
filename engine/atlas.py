@@ -271,7 +271,8 @@ CRESTS = [
 
 
 def rivers(places, sights):
-    """Each river: its points, its half width and its water's level at each, source to mouth."""
+    """Each river: its points, its half width and its water's level at each, source to mouth. Like the houses they are drawn
+    larger than life, so that a phone shows them from the height of the whole country."""
     pins = [(p["x"], p["y"]) for p in places + sights if p["kind"] not in ("river", "region", "forest", "mountains")] + [(369, 90), (371, 118), (368, 124)] + VILLAGES
 
     def run(course, amp, seed, bends=0):
@@ -279,7 +280,7 @@ def rivers(places, sights):
     wend = run(WEND, .3, 5, 1.5)
     s = np.linspace(0, 1, len(wend))
     fall = lambda t: 4.6 * (1 - t) ** 1.55 + .16
-    out = {"wend": (wend, 1.15 + 1.35 * np.sqrt(s), fall(s).astype(np.float32))}
+    out = {"wend": (wend, 1.75 + 1.75 * np.sqrt(s), fall(s).astype(np.float32))}
 
     def level_at(p, of="wend"):
         pts, _, lv = out[of]
@@ -289,14 +290,14 @@ def rivers(places, sights):
         pts = run(course, amp, seed, bends)
         t = np.linspace(0, 1, len(pts))
         out[name] = (pts, w0 + (w1 - w0) * t, mix(top, level_at(pts[-1]) if mouth is None else mouth, t ** bend))
-    join("west", WEST_ARM, .6, 9, 6.0, .4, 1.0, bends=2.4)
-    join("mill", MILL_RIVER, .08, 11, 7.4, .35, .95, .85)
-    join("brook", BROOK, .3, 13, 7.0, .25, .5, .8, TARN)
-    join("beck", BECK, .45, 15, TARN, .45, .7, 1.0)
-    join("north", NORTH_STREAM, .3, 17, 5.6, .25, .45, bends=1.0)
-    join("thorn", THORN_STREAM, .25, 19, 7.6, .4, .8)
-    join("hunt", HUNT_STREAM, .15, 21, 6.4, .25, .4, bends=1.0)
-    join("calden", CALDEN_WATER, .7, 23, 3.0, .8, 1.5, 1.0, .1, bends=1.5)
+    join("west", WEST_ARM, .6, 9, 6.0, .75, 1.45, bends=2.4)
+    join("mill", MILL_RIVER, .08, 11, 7.4, .62, 1.35, .85)
+    join("brook", BROOK, .3, 13, 7.0, .45, .75, .8, TARN)
+    join("beck", BECK, .45, 15, TARN, .72, 1.0, 1.0)
+    join("north", NORTH_STREAM, .3, 17, 5.6, .45, .72, bends=1.0)
+    join("thorn", THORN_STREAM, .25, 19, 7.6, .72, 1.15)
+    join("hunt", HUNT_STREAM, .15, 21, 6.4, .42, .65, bends=1.0)
+    join("calden", CALDEN_WATER, .7, 23, 3.0, 1.3, 2.2, 1.0, .1, bends=1.5)
     for i, (name, (pts, half, level)) in enumerate(out.items()):  # nowhere the same width for long
         q = np.arange(len(pts), dtype=np.float32)
         out[name] = (pts, half * (1 + .5 * fbm(q / 9, q * 0 + 11.5 + i, 3, 41)), level)
@@ -490,7 +491,7 @@ def cut_water(h, X, Y, riv, m):
         t = np.linspace(0, 1, len(pts))
         hw, lv = np.interp(s, t, half), np.interp(s, t, level)
         out = d - hw + (.42 if big else .16) * fbm(X / 2.6, Y / 2.6, 3, 233)  # a bank is bitten and silted, never a line
-        reach = 17 if big else 8
+        reach = 18 if big else 9
         bed = lv - (.85 if big else .40) * np.sqrt(np.clip(1 - (d / hw) ** 2, 0, 1)) - .06
         bank = lv + .16 + np.maximum(out, 0) * (.16 if big else .20) + (np.maximum(out, 0) / (6 if big else 4.2)) ** 2
         low = lv + .16 + np.maximum(out, 0) * .02
@@ -674,8 +675,13 @@ def paint(h, X, Y, m, flow, riv, places, sights):
     for x, y, r in trod:  # trodden ground round the houses
         if r:
             col = lay(col, C(134, 118, 90), smooth(r, r * .5, np.hypot(X - x, Y - y) + 1.0 * n2) * .7)
-    for x, y, r in ((403, 91, 1.5), (371.6, 91.4, 1.4)):  # the burned clearing (Ch 8) and the burn-ground in the river's bend (Ch 9)
+    for x, y, r in ((403, 91, 2.5), (371.6, 91.4, 1.4)):  # the burned clearing (Ch 8) and the burn-ground in the river's bend (Ch 9)
         col = lay(col, C(20, 18, 18), smooth(r, r * .55, np.hypot(X - x, Y - y) + .4 * n3) * .95)
+    for p in sights:  # the turnip field: a long brown slope, in rows (Ch 5)
+        if p["kind"] == "field":
+            u, v = (X - p["x"]) * .94 + (Y - p["y"]) * .34, (Y - p["y"]) * .94 - (X - p["x"]) * .34
+            k = smooth(1.05, .82, np.maximum(np.abs(u) / 5.6, np.abs(v) / 3.3) + .10 * n3)
+            col = lay(col, mix(C(58, 42, 29), C(92, 70, 46), (.5 + .5 * np.sin(v * 2 * np.pi / .62))[..., None]), k * .94)
     # the shade that lies in hollows whatever the sun does
     ao = np.ones(h.shape, np.float32)
     for r, k in ((2, .55), (7, .10), (20, .035)):
@@ -695,7 +701,7 @@ def plant(h, X, Y, m, slope, riv, places, sights):
         dry *= dd > np.interp(s, np.linspace(0, 1, len(pts)), half) + (.9 if name == "wend" else .45)
     dry *= poly_dist(X, Y, TARN_SHORE) > 1.2
     clear = [(p["x"], p["y"], {"city": 9.5, "village": 6.4, "house": 5.5 if p["id"] == "saint-ysoldes" else 3, "mill": 4, "landing": 4, "ford": 2.4, "marsh": 3}.get(p["kind"], 0)) for p in places]
-    clear += [(p["x"], p["y"], {"holdfast": 5.4, "hamlet": 3.6, "town": 5, "fold": 2, "inn": 2.4, "watermill": 2.2, "stone": 1.8, "burned": 2.6, "ring": 5, "lamp": 1.2, "bridge": 1.4, "weir": 1.6, "gibbet": 1}.get(p["kind"], 0) * (.7 if p.get("small") else 1)) for p in sights]
+    clear += [(p["x"], p["y"], {"holdfast": 5.4, "hamlet": 3.6, "town": 5, "fold": 2, "inn": 2.4, "watermill": 2.2, "stone": 2.6, "burned": 4.6, "ring": 5, "lamp": 3.4, "lampline": 4.4, "bridge": 2.2, "weir": 2.6, "gibbet": 2.4, "slab": 2.2, "field": 5, "bend": 2.4, "elbow": 2, "meadow": 3}.get(p["kind"], 0) * (.7 if p.get("small") else 1)) for p in sights]
     clear += [(x, y, 4) for x, y in VILLAGES] + [(x, y, 2) for x, y in FARMS] + [(371.6, 91.4, 2.4), (195, 146, 3)]  # the burn-ground, Coldmere's fair-ground
     for x, y, r in clear:
         if r:
