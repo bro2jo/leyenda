@@ -69,7 +69,7 @@ Real effort sets the **tone** of each day's scene and the **outcome** of each we
 
 ## The site
 
-`docs/` is a reader-facing site: what's going on now (with a map), the Chronicle by book, chapter and scene, a character sheet for everyone on the page, Darrow's full Reckoning, and a Codex. Claude rebuilds it (`python3 engine/build_site.py`) whenever a scene is written, and the build refuses to run if anything real-world or unrevealed would leak onto it.
+`docs/` is a reader-facing site: what's going on now (with a map you can fly over: come close, turn it, tap a place, walk the road so far), the Chronicle by book, chapter and scene, a character sheet for everyone on the page, Darrow's full Reckoning, and a Codex. Claude rebuilds it (`python3 engine/build_site.py`) whenever a scene is written, and the build refuses to run if anything real-world or unrevealed would leak onto it.
 
 - **Locally:** `python3 -m http.server -d docs 8000`, then open http://localhost:8000/ (or open `docs/index.html` straight from the folder).
 - **The side game:** `game/` is played on a phone at the site's `/play/` (https://bro2jo.github.io/leyenda/play/); nothing on the Chronicle's pages links to it. `game/README.md` has the rest.
@@ -81,7 +81,7 @@ Real effort sets the **tone** of each day's scene and the **outcome** of each we
 real/      the Ledger: NOW.md (what stands now), plan/ (the source documents; real/README.md says what each file is for),
            state/ (the one current program; archive/ for old ones), checkpoints/ (one archive file per week),
            visits/ (pt_notes.md: every PT and surgeon note, word for word), logs/ (CSVs, incl. measurements.csv)
-engine/    darrow.py (the real math) + rules.json (the exchange rates; tweak freely) + saga.py and records.py (the story's bookkeeping and records) + build_site.py (the site) + report.py (the Ledger's trends page, real/trends.html)
+engine/    darrow.py (the real math) + rules.json (the exchange rates; tweak freely) + saga.py and records.py (the story's bookkeeping and records) + build_site.py (the site) + atlas.py (sculpts the map's country) + report.py (the Ledger's trends page, real/trends.html)
 saga/      the Chronicle: NOW.md (story right now), bible/ (style, cast, mechanics), state/ (events/: one record per block of the page,
            from which world.json, the cast's pages, the Codex and the Now page are rebuilt; bearing, places, factions), characters/ (the cast),
            chronicle/ (the chapters)

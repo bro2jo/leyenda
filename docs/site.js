@@ -292,8 +292,8 @@ Array.prototype.forEach.call(document.querySelectorAll(".map-view"), function(vi
     bIn.disabled = vb.s >= maxS() - 0.001;
   };
   var toMap = function(cx, cy){  /* a point on the screen, in the map's units */
-    var b = svg.getBoundingClientRect();
-    return {x: vb.x + (cx - b.left) / b.width * W / vb.s, y: vb.y + (cy - b.top) / b.height * H / vb.s};
+    var m = svg.getScreenCTM().inverse();
+    return {x: m.a * cx + m.e, y: m.d * cy + m.f};
   };
   var zoomAt = function(s, m){  /* to scale s, the map point m staying where it is on the screen */
     var k = vb.s / s;

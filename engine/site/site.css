@@ -500,6 +500,7 @@ a.art-pic{cursor:zoom-in}
 .mp-a{cursor:pointer}
 .mp-hit{fill:transparent}
 .map-places{margin-top:6px}
+.map-sights summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:8px} .map-sights summary .num{color:var(--faint);font-size:.82rem} .map-sights summary::after{content:"";width:7px;height:7px;border:solid var(--dim);border-width:0 1.5px 1.5px 0;transform:rotate(45deg) translate(-2px,-2px)} .map-sights[open] summary::after{transform:rotate(-135deg)} .map-sights .chips{margin:0 0 6px}
 /* the map, closer (site.js): its buttons in the bottom corner. At the whole map a drag scrolls the page and two fingers
    pinch the map; close up, a drag moves it. A place reached with Tab rings its marker. */
 .map-view{position:relative}
@@ -514,6 +515,100 @@ a.art-pic{cursor:zoom-in}
 @media (hover:hover){.map-ctl button:not(:disabled):hover{color:var(--brass)}}
 .map-ctl button:focus-visible{outline:2px solid var(--brass);outline-offset:-4px;border-radius:8px}
 .mp-a:focus-visible .mp-hit{stroke:var(--brass);stroke-width:1.5}
+/* the sculpted country (map.js): the live map lies over its own photograph and fades in when it is ready. Edge to edge on a
+   phone, wider than the column on a wide screen, and the whole screen when it is opened (.whole) */
+.map-sec{grid-template-columns:minmax(0,1fr);min-width:0}
+.map-sec .map-view{display:grid;grid-template-columns:minmax(0,1fr);margin-inline:-16px;background:#141a27}
+.map-sec .map-view>.map,.map-stage{grid-area:1/1;min-width:0;aspect-ratio:4/3;border-radius:0;border-width:1px 0}
+.map-sec .map-view:not(.live)>.map-ctl{bottom:8px}
+.map-stage{position:relative;overflow:hidden;opacity:0;transition:opacity .9s ease;container:map/size;outline:none;touch-action:pan-y;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent;cursor:grab}
+.map-view.live .map-stage{opacity:1}
+.map-view.live>.map{pointer-events:none} .map-view>.map-ctl[hidden]{display:none}
+.map-view.live+.legend{display:none}
+.map-view.close .map-stage{touch-action:none}
+.map-view.dragging .map-stage{cursor:grabbing}
+.map-stage:focus-visible{outline:2px solid var(--brass);outline-offset:-3px}
+.map-gl{position:absolute;inset:0;width:100%;height:100%;display:block}
+.map-names{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+/* a name over the country: a place stands on its marker, a region lies across its ground, a point of interest is quieter */
+.mk{position:absolute;left:0;top:0;display:flex;flex-direction:column;align-items:center;margin:0;padding:0;border:0;background:none;color:var(--ink);font-family:var(--label);font-size:.94rem;line-height:1.1;letter-spacing:.03em;white-space:nowrap;will-change:transform;transition:opacity .28s ease;text-shadow:0 0 2px #0b0f18,0 0 3px #0b0f18,0 0 6px #0b0f18,0 1px 9px rgba(11,15,24,.9)}
+button.mk{pointer-events:auto;cursor:pointer}
+button.mk::before{content:"";position:absolute;inset:-9px -8px}
+.mk b{font-weight:500}
+.mk.out{opacity:0;visibility:hidden;pointer-events:none;transition:opacity .2s ease,visibility 0s .2s}
+.mk.pt::after{content:"";width:7px;height:7px;margin-top:3px;border-radius:50%;background:var(--faint);box-shadow:0 0 0 1.5px #0e1116,0 0 6px rgba(11,15,24,.9)}
+.mk.pt.been::after{background:var(--brass)}
+.mk.sight{font-family:var(--body);font-size:.84rem;letter-spacing:.01em;color:#D5D3CC}
+.mk.sight::after{width:5px;height:5px;border-radius:0;transform:rotate(45deg);background:#D9C79E}
+.mk.region{font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:#C3CAD6}
+.mk.region.big{font-size:.88rem;letter-spacing:.34em}
+.mk.water{font-family:var(--body);font-style:italic;font-size:.86rem;letter-spacing:.12em;color:#B4D8F4}
+.mk.way{font-family:var(--body);font-style:italic;font-size:.88rem;color:#EACB96}
+.mk.faint{color:#8E96A3}
+.mk.sel,button.mk:focus-visible{color:var(--metal-hi);outline:none}
+button.mk:focus-visible b{text-decoration:underline;text-underline-offset:3px}
+@media (hover:hover){button.mk:hover{color:var(--metal-hi)}}
+.mk.me{width:42px;z-index:2}
+.mk.me img{width:38px;height:38px;border-radius:50%;object-fit:cover;border:2px solid var(--ember);background:var(--plate);box-shadow:0 2px 8px rgba(0,0,0,.6)}
+.mk.me b{position:absolute;left:46px;top:11px;font-weight:700;font-size:.98rem;color:#FFC79E}
+.mk.me.left b{left:auto;right:46px}
+.mk.me::after{content:"";width:0;height:0;border:5px solid transparent;border-top:8px solid var(--ember);border-bottom:0;margin-top:-1px}
+/* the distance the story gives, as a rule in the corner */
+.map-scale{position:absolute;left:14px;bottom:13px;height:6px;border:1px solid rgba(232,226,212,.75);border-top:0;pointer-events:none;transition:opacity .25s,width .12s;filter:drop-shadow(0 0 2px #0b0f18)}
+.map-scale b{position:absolute;left:0;bottom:7px;font-family:var(--body);font-style:italic;font-weight:400;font-size:.76rem;line-height:1;white-space:nowrap;color:#D5D3CC;text-shadow:0 0 3px #0b0f18,0 0 6px #0b0f18}
+.map-scale.out{opacity:0}
+.map-stage .map-ctl{right:10px;bottom:10px}
+.map-hours{position:absolute;right:10px;top:10px;display:flex;border:1px solid var(--rule);border-radius:8px;background:rgba(15,18,23,.72)}
+.map-hours button{width:38px;height:38px;padding:0;border:0;border-radius:7px;background:transparent;color:var(--dim);cursor:pointer;display:grid;place-items:center}
+.map-hours button[aria-pressed=true]{color:var(--brass);background:rgba(207,166,95,.16)}
+.map-hours svg,.map-stage .map-ctl svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.map-rose{position:absolute;left:10px;top:10px;width:44px;height:44px;padding:0;border:0;background:none;cursor:pointer}
+.map-rose svg{width:42px;height:42px;display:block;overflow:visible}
+.map-rose circle{fill:rgba(15,18,23,.66);stroke:var(--rule)} .map-rose .d{fill:#7A6A4A} .map-rose .l{fill:#D9C79E} .map-rose .n{fill:var(--ember)}
+.map-hours button:focus-visible,.map-rose:focus-visible,.map-play:focus-visible,.map-x:focus-visible{outline:2px solid var(--brass);outline-offset:1px}
+@media (hover:hover){.map-hours button:hover{color:var(--ink)}}
+/* a place's card: beside the country on a wide frame, a sheet at its foot on a phone */
+.map-card{position:absolute;z-index:3;left:12px;top:12px;width:min(310px,46%);max-height:calc(100% - 24px);overflow:auto;overscroll-behavior:contain;background:rgba(18,22,30,.975);border:1px solid var(--brass-dim);border-radius:10px;box-shadow:0 10px 34px rgba(0,0,0,.5);cursor:auto;-webkit-user-select:text;user-select:text;touch-action:pan-y;animation:map-card .28s ease-out}
+.map-card[hidden]{display:none}
+@keyframes map-card{from{opacity:0;transform:translateY(10px)}}
+.map-pic{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.map-x{position:absolute;right:4px;top:4px;width:44px;height:44px;padding:0;border:0;background:none;color:var(--ink);font-size:1.5rem;line-height:1;cursor:pointer;text-shadow:0 0 4px #000,0 0 8px #000}
+.map-say{padding:13px 16px 15px;display:grid;gap:5px}
+.map-say h3{font-family:var(--display);font-size:1.4rem;line-height:1.15;padding-right:28px}
+.map-say .m{color:var(--brass);font-size:.9rem} .map-say p:not(.lbl):not(.m){font-size:.96rem;line-height:1.5}
+.map-links{display:flex;flex-direction:column;align-items:flex-start;gap:2px;margin-top:4px}
+.map-links a{display:inline-flex;align-items:center;min-height:34px}
+@container map (max-width:519px){.map-card{left:8px;right:8px;top:auto;bottom:8px;width:auto;max-height:54%}.map-pic{aspect-ratio:5/2}}
+/* the road so far, to walk again */
+.map-bar{grid-area:2/1;display:grid;gap:0;padding:8px 16px 4px;background:var(--night)}
+.map-line{display:flex;align-items:center;gap:16px}
+.map-play{flex:none;width:44px;height:44px;padding:0;border:1px solid var(--brass-dim);border-radius:50%;background:var(--plate);color:var(--brass);cursor:pointer;display:grid;place-items:center}
+.map-play svg{width:16px;height:16px;fill:currentColor}
+.map-track{position:relative;flex:1;height:44px;margin-right:9px}
+.map-track i{position:absolute;top:20px;height:4px;border-radius:2px;box-shadow:0 0 0 1px var(--night)}
+.map-track::after{content:"";position:absolute;left:var(--t,100%);right:0;top:19px;height:6px;background:rgba(15,18,23,.68);pointer-events:none}
+.map-track u{position:absolute;top:18px;width:8px;height:8px;margin-left:-4px;border-radius:50%;background:var(--night);border:2px solid #D9C79E}
+.map-track input{position:absolute;z-index:1;left:-10px;top:0;width:calc(100% + 20px);height:44px;margin:0;background:none;-webkit-appearance:none;appearance:none;cursor:pointer}
+.map-track input::-webkit-slider-runnable-track{height:44px;background:none}
+.map-track input::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;margin-top:12px;border-radius:50%;background:var(--ember);border:3px solid var(--night);box-shadow:0 0 0 1px var(--ember)}
+.map-track input::-moz-range-track{background:none}
+.map-track input::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:var(--ember);border:3px solid var(--night);box-shadow:0 0 0 1px var(--ember)}
+.map-track input:focus-visible{outline:2px solid var(--brass);outline-offset:-6px;border-radius:12px}
+.map-told{display:flex;gap:4px 12px;flex-wrap:wrap;font-size:.86rem;color:var(--ink);min-height:1.5em} .map-told b{font-weight:500} .map-told i{margin-left:auto;color:var(--dim)}
+/* the whole screen */
+html.map-open{overflow:hidden}
+.map-sec .map-view.whole{position:fixed;inset:0;z-index:45;width:auto;margin:0;grid-template-rows:minmax(0,1fr) auto;border:0}
+.map-view.whole>.map{display:none}
+.map-sec .map-view.whole .map-stage{aspect-ratio:auto;border:0;touch-action:none}
+.map-view.whole .map-hours{top:calc(10px + env(safe-area-inset-top))} .map-view.whole .map-rose{top:calc(10px + env(safe-area-inset-top))}
+.map-view.whole .map-bar{padding-bottom:calc(10px + env(safe-area-inset-bottom))}
+@media (min-width:760px){
+  .map-sec{--mw:max(640px,min(1120px,100vw - 56px,(100vh - 170px)*1.5))}
+  .map-sec .map-view{width:var(--mw);margin-inline:calc((100% - var(--mw))/2)}
+  .map-sec .map-view>.map,.map-stage{aspect-ratio:3/2;border-width:1px;border-radius:8px}
+  .map-sec .mp-lbl{font-size:5.2px;stroke-width:1.7px} .map-sec .mp-lbl.region.big{font-size:5.4px} .map-sec .mp-pt.current .mp-lbl{font-size:5.6px}
+  .map-sec .mp-dot{transform-box:fill-box;transform-origin:center;transform:scale(.55)}
+}
 .mp-a:hover .mp-lbl,.mp-a:focus-visible .mp-lbl{fill:var(--brass)}
 .mp-a:focus-visible{outline:none}
 .mp-a:focus-visible .mp-lbl{text-decoration:underline}
@@ -570,7 +665,7 @@ a.art-pic{cursor:zoom-in}
 @keyframes flicker{0%{opacity:.84;transform:scale(.97)}100%{opacity:1;transform:scale(1)}}
 .rolls{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .roll{display:grid;gap:5px;border-bottom:1px dotted var(--rule);padding-bottom:8px}
-.roll-top{display:flex;align-items:center;gap:10px}
+.roll-top{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px}
 .roll-top .state{margin-left:auto}
 .roll-where{font-size:.84rem;color:var(--faint)}
 .roll-where a{color:var(--dim)} .roll-where a:hover{color:var(--brass)}
@@ -762,7 +857,7 @@ ol.choice li s{color:var(--faint)}
 .tally{vertical-align:-2px;margin-left:3px}
 .works-chip{display:inline-flex;align-items:center;gap:2px}
 .mood{vertical-align:-3px;margin-right:4px}
-.roll-top .d20{margin-right:2px}
+.roll-top .d20{flex:none;margin-right:2px}
 .shelf{list-style:none;margin:0;padding:0 6px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
 .slot{display:grid;gap:5px;justify-items:center;align-content:start;text-align:center;border:1px solid var(--rule);border-radius:6px 6px 2px 2px;padding:12px 8px 10px;min-height:124px;background:linear-gradient(180deg,var(--plate-hi),var(--plate))}
 .slot.kept{border-color:var(--brass-dim);box-shadow:inset 0 0 18px rgba(207,166,95,.07)}

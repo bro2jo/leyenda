@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-15",
+  "asof": "2026-12-21",
   "name": "Ser Darrow of Edgemoor",
   "level": 11,
   "rank": "Tempered",
@@ -52,9 +52,9 @@
     }
   },
   "ember": {
-    "value": 88,
-    "tier": "Bright",
-    "effect": "+1 to Vigor checks"
+    "value": 53,
+    "tier": "Low",
+    "effect": "none; the cold gets in"
   },
   "inspiration": 3,
   "inspiration_cap": 4,
@@ -597,10 +597,10 @@
     "late": 1
   },
   "chapter_now": {
-    "week_start": "2026-12-13",
-    "through": "2026-12-15",
-    "tier_so_far": "Costly",
-    "chapter": 11
+    "week_start": "2026-12-20",
+    "through": "2026-12-21",
+    "tier_so_far": "Setback",
+    "chapter": 12
   },
   "fell": {
     "might": 15,

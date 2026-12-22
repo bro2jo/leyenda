@@ -8,7 +8,10 @@ Reads (and nothing else):
   looks.json                               (his finished looks, for the Wardrobe; world.json → tether: the Tether stages
                                            the page has paid, which open the Wardrobe's pieces for the two of them)
   engine/rules.json                        game data (knots, arts, ranks)
-  engine/site/                             the stylesheet and the scripts (site.css, site.js, forge.js), published as they are
+  engine/site/                             the stylesheet and the scripts (site.css, site.js, forge.js, map.js), published as they are
+  saga/art/maps/                           the map's country, sculpted by engine/atlas.py: a still, and what the live map (map.js)
+                                           draws. The names, the road, the points of interest (places.json → sights) and Darrow
+                                           are laid over both from places.json. Without scripts or WebGL the still and its links stay
   engine/wardrobe.json                     the Wardrobe's pieces, what opens each, the references and the image prompt
                                            (engine/wardrobe.md says how each field works),
                                            the sets and the Collection's ranks (darrow/collection.html)
@@ -88,6 +91,9 @@ import re
 import shutil
 import sys
 import tempfile
+import math
+import struct
+import zlib
 from collections import defaultdict
 from pathlib import Path
 
@@ -104,7 +110,7 @@ SITE_ART = ART / "site"   # the favicon's bitmaps (the SVG is FAVICON below), pu
 RULES = ROOT / "engine" / "rules.json"
 WARDROBE = ROOT / "engine" / "wardrobe.json"   # the Wardrobe's pieces and what opens each; the finished looks are saga/state/looks.json
 SITE_SRC = ROOT / "engine" / "site"   # the stylesheet and the scripts, published as they are (site.css, site.js, forge.js)
-CSS, JS, FORGE_JS = ((SITE_SRC / n).read_text(encoding="utf-8") for n in ("site.css", "site.js", "forge.js"))
+CSS, JS, FORGE_JS, MAP_JS = ((SITE_SRC / n).read_text(encoding="utf-8") for n in ("site.css", "site.js", "forge.js", "map.js"))
 IMAGE_TYPES = {".webp", ".png", ".jpg", ".jpeg"}
 IMAGE_MAX_BYTES = 3 * 1024 * 1024
 AUDIO_TYPES = {".mp3", ".m4a", ".ogg", ".opus"}
@@ -1309,20 +1315,76 @@ def map_label(p, text, cls):
             f'<text class="{cls}"><textPath href="#{pid}" startOffset="50%" text-anchor="middle">{text}</textPath></text>')
 
 
-def svg_map(places, route, current_id, rel, base=None, tints=()):
+class Atlas:
+    """The sculpted country (engine/atlas.py): the heights and the opening camera, so the build can put a name, a marker or
+    a road on the still map exactly where the live map (engine/site/map.js) will draw it."""
+
+    def __init__(self, folder):
+        self.data = json.loads((folder / "atlas.json").read_text(encoding="utf-8"))
+        raw = zlib.decompress((folder / "country.bin").read_bytes())
+        if raw[:4] != b"UNKN":
+            raise ValueError("country.bin is not engine/atlas.py's")
+        self.w, self.h, _, self.lo, self.hi = struct.unpack_from("<HHHff", raw, 4)
+        n = self.w * self.h
+        self.low, self.high = raw[18:18 + n], raw[18 + n:18 + 2 * n]
+        self.rows = {}
+        c = self.data["camera"]
+        p, y = math.radians(c["pitch"]), math.radians(c["yaw"])
+        at = (c["at"][0], 3.0, c["at"][1])  # map.js: the whole country is looked at 3 up from the sea
+        self.eye = tuple(a + c["dist"] * k for a, k in zip(at, (math.sin(y) * math.cos(p), math.sin(p), math.cos(y) * math.cos(p))))
+        self.fwd = tuple((a - e) / c["dist"] for a, e in zip(at, self.eye))
+        self.right = (math.cos(y), 0.0, -math.sin(y))
+        r, f = self.right, self.fwd
+        self.up = (r[1] * f[2] - r[2] * f[1], r[2] * f[0] - r[0] * f[2], r[0] * f[1] - r[1] * f[0])
+        self.t = math.tan(math.radians(c["fov"]) / 2)
+
+    def row(self, j):
+        if j not in self.rows:  # each row holds its differences from the left, zigzagged
+            v, out = 0, []
+            for i in range(j * self.w, (j + 1) * self.w):
+                q = self.low[i] | self.high[i] << 8
+                v = (v + ((q >> 1) ^ -(q & 1))) & 65535
+                out.append(self.lo + (self.hi - self.lo) * v / 65535)
+            self.rows[j] = out
+        return self.rows[j]
+
+    def ground(self, x, y):
+        x0, y0, x1, y1 = self.data["extent"]
+        u = min(max((x - x0) / (x1 - x0) * self.w - .5, 0), self.w - 1.001)
+        v = min(max((y - y0) / (y1 - y0) * self.h - .5, 0), self.h - 1.001)
+        i, j = int(u), int(v)
+        a, b = u - i, v - j
+        p, q = self.row(j), self.row(j + 1)
+        return (p[i] * (1 - a) + p[i + 1] * a) * (1 - b) + (q[i] * (1 - a) + q[i + 1] * a) * b
+
+    def put(self, x, y, lift=.5):
+        """A point of the country, on the still map's 400 x 300."""
+        d = tuple(p - e for p, e in zip((x, max(0.0, self.ground(x, y)) + lift, y), self.eye))
+        dot = lambda a: sum(p * q for p, q in zip(d, a))
+        w = dot(self.fwd) * self.t
+        return round(200 + 150 * dot(self.right) / w, 1), round(150 - 150 * dot(self.up) / w, 1)
+
+
+def svg_map(places, route, current_id, rel, base=None, tints=(), atlas=None):
     """An original map of the story's country. Terrain is drawn here (map_terrain); places and the route come from
     places.json. The route's last leg is the road he is on now (bright; the legs before it fainter) and Darrow stands at
     its end; tints: a colour per leg (its Book's), ember without one. A place the page has named is a link to its Codex entry."""
+    if atlas:  # the still of the sculpted country: every point goes where its camera sees it; a label needs no bow
+        flat = {p["id"]: p for p in places}
+        put = lambda p: (lambda x, y: {"x": min(x, 352) if p.get("kind") in MAP_TERRAIN else x, "y": y, **({"label_right": False} if x > 290 else {})})(*atlas.put(p["x"], p["y"]))  # a name at the frame's edge stays inside it
+        places = [{**{k: v for k, v in p.items() if k != "arc"}, **put(p)} for p in places]
+        route = [r if r is None or isinstance(r, str) and r in flat else list(atlas.put(*r)) for r in thick_route(route, flat)]
     P = {p["id"]: p for p in places}
     cur = P.get(current_id)
     title = "Map of Darrow's country" + (f". Darrow: {cur.get('label') or cur['name']}" if cur else "")
-    out = [f'<svg class="map" viewBox="0 0 400 300" aria-labelledby="map-t"><title id="map-t">{esc(title)}</title>',
-           map_painted(base) if base else map_terrain(places)]
+    fit = ' preserveAspectRatio="xMidYMid slice"' if atlas else ""  # a wider frame shows the same breadth of country, as map.js does
+    out = [f'<svg class="map" viewBox="0 0 400 300"{fit} aria-labelledby="map-t"><title id="map-t">{esc(title)}</title>',
+           (f'<image href="{base}" width="400" height="300" preserveAspectRatio="none"/>' if atlas else map_painted(base)) if base else map_terrain(places)]
 
     def linked(p, inner):
         if not p.get("on_page"):
             return inner
-        return f'<a href="{rel}codex/index.html#place-{esc(p["id"])}" class="mp-a">{inner}</a>'
+        return f'<a id="map-{esc(p["id"])}" href="{rel}codex/index.html#place-{esc(p["id"])}" class="mp-a">{inner}</a>'
 
     # the road so far, by legs: the one he is on is bright
     legs = route_legs(route, P)
@@ -1332,7 +1394,8 @@ def svg_map(places, route, current_id, rel, base=None, tints=()):
             tint = tints[i] if i < len(tints) and tints[i] else ""
             out.append(f'<path d="{d}" class="mp-route{"" if i == len(legs) - 1 else " past"}" fill="none" stroke="{tint or "#E2713B"}"'
                        + (f' style="--book:{tint}"' if tint else "") + "/>")
-    out.append(map_frame())
+    if not atlas:
+        out.append(map_frame())
     # terrain labels, by kind: regions in spaced capitals, water in italic blue, roads in italic
     for p in places:
         kind = p.get("kind")
@@ -1382,13 +1445,31 @@ def svg_map(places, route, current_id, rel, base=None, tints=()):
     return "".join(out)
 
 
+def thick_route(route, P):
+    """The route with a waypoint every few units between its own, so a road laid over the still map follows the ground."""
+    out, last = [], None
+    for r in route:
+        xy = None if r is None else (P[r]["x"], P[r]["y"]) if isinstance(r, str) and r in P else tuple(r) if isinstance(r, (list, tuple)) else None
+        if xy and last:
+            n = max(1, round(((xy[0] - last[0]) ** 2 + (xy[1] - last[1]) ** 2) ** .5 / 4))
+            out += [[last[0] + (xy[0] - last[0]) * k / n, last[1] + (xy[1] - last[1]) * k / n] for k in range(1, n)]
+        out.append(r)
+        last = xy
+    return out
+
+
+def on_map_id(p):
+    """A place without a marker of its own answers to #map-<id> from its link under the map."""
+    return f'id="map-{esc(p["id"])}" ' if p.get("draw") is False else ""
+
+
 def map_places(places, route, current_id, rel):
     """The places he has been, as links under the map (a thumb's target where the map's labels are small, and the map in
     words): in the order the road first reached them, then the rest he has crossed; where he is now in ember."""
     order = list(dict.fromkeys(r for r in route if isinstance(r, str)))
     been = sorted((p for p in places if p.get("visited") and p.get("on_page")),
                   key=lambda p: order.index(p["id"]) if p["id"] in order else len(order))
-    links = "".join(f'<a class="chip{" ember" if p["id"] == current_id else ""}" href="{rel}codex/index.html#place-{esc(p["id"])}">'
+    links = "".join(f'<a class="chip{" ember" if p["id"] == current_id else ""}" {on_map_id(p)}data-place="{esc(p["id"])}" href="{rel}codex/index.html#place-{esc(p["id"])}">'
                     f'{esc(p.get("label") or p["name"])}</a>' for p in been)
     return f'<p class="lbl">Where he has been</p><div class="chips map-places">{links}</div>' if links else ""
 
@@ -1692,7 +1773,7 @@ def asset_v(name):
     """A short hash of the stylesheet or the script: its link changes whenever its content does, so a browser never pairs a new
     page with a stylesheet it cached before the change."""
     if name not in ASSET_V:
-        ASSET_V[name] = hashlib.sha1({"css": CSS, "js": JS, "forge": FORGE_JS}[name].encode("utf-8")).hexdigest()[:10]
+        ASSET_V[name] = hashlib.sha1({"css": CSS, "js": JS, "forge": FORGE_JS, "map": MAP_JS}[name].encode("utf-8")).hexdigest()[:10]
     return ASSET_V[name]
 
 
@@ -1746,7 +1827,15 @@ class Site:
         self.places = pl["places"]
         self.place_by_id = {p["id"]: p for p in self.places}
         self.route = pl.get("route", [])
+        self.sights = pl.get("sights") or []  # the points of interest the live map shows close to (map.js)
         self.map_base = pl.get("base_image") or None  # {"image", "alt"}: a painted base under the map's names and roads
+        self.seasons = pl.get("seasons") or [[1, 0, 0, ""]]  # the year along the route: [leg, how far along it, the cold 0-1, its word]
+        self.atlas = None  # the sculpted country, when base_image is its still ("sculpted": true): the map goes live over it (map.js)
+        if (self.map_base or {}).get("sculpted"):
+            try:
+                self.atlas = Atlas(ART / "maps")
+            except (OSError, ValueError, KeyError, struct.error, zlib.error) as e:
+                problem(f"saga/art/maps: the sculpted country cannot be read ({e}); run python3 engine/atlas.py, then engine/atlas.py --still")
         self.factions = {f["id"]: f for f in load_json(STATE / "factions.json")["factions"]}
         self.chapters_csv = load_csv(STATE / "chapters.csv") if (STATE / "chapters.csv").exists() else []
         self.rolls = load_csv(STATE / "rolls.csv") if (STATE / "rolls.csv").exists() else []
@@ -1808,6 +1897,7 @@ class Site:
                 problem(f"places.json: {p.get('id')} is on the page but has no description")
             if p.get("image"):
                 self.codex_image("places.json", p)
+        self.check_sights()
         for f in self.factions.values():
             if f.get("image"):
                 self.codex_image("factions.json", f)
@@ -1898,6 +1988,120 @@ class Site:
                 self.thumb_missing.discard(Path(str(mb.get("image"))).as_posix())
             self._map_picture = reg[0] if reg else None
         return self._map_picture
+
+    def check_sights(self):
+        """A point of interest stands on the page: its scene is in the chronicle and carries its evidence word for word."""
+        seen = set(self.place_by_id)
+        for s in self.sights:
+            who = f"places.json: sight {s.get('id', '?')}"
+            missing = [k for k in ("id", "name", "kind", "x", "y", "line", "chapter", "scene", "evidence") if not s.get(k) and s.get(k) != 0]
+            if missing:
+                problem(f"{who} is missing {', '.join(missing)}")
+                continue
+            if s["id"] in seen:
+                problem(f"{who}: that id is taken")
+            seen.add(s["id"])
+            key = (str(s["chapter"]), str(s["scene"]))
+            if key not in self.registry:
+                problem(f"{who} is told in chapter {key[0]} scene {key[1]}, which is not in the chronicle")
+            elif len(norm(s["evidence"])) < 12 or norm(s["evidence"]) not in scene_text(self.registry[key]["scene"]):
+                problem(f"{who} cites evidence that chapter {key[0]} scene {key[1]} does not carry: {s['evidence']!r}")
+
+    def map_sights(self, rel):
+        """The points of interest, folded under the map: each flies the live map there (map.js), or, without it, opens its scene."""
+        if not self.sights or not self.atlas:
+            return ""
+        out = []
+        for s in self.sights:
+            r = self.registry.get((str(s.get("chapter")), str(s.get("scene"))))
+            if r:
+                out.append(f'<a class="chip" id="map-{esc(s["id"])}" data-place="{esc(s["id"])}" href="{rel}{r["href"]}">{esc(s["name"])}</a>')
+        return (f'<details class="map-sights"><summary><span class="lbl">Points of interest</span> <span class="num">{len(out)}</span></summary>'
+                f'<div class="chips map-places">{"".join(out)}</div></details>')
+
+    def on_map(self, rel, pid):
+        """A Codex entry's way back to the map: its place there, when it has one."""
+        p = self.place_by_id.get(pid)
+        there = self.atlas and (p.get("draw") is not False or p.get("visited") if p else any(s["id"] == pid for s in self.sights))
+        return f'<a href="{rel}index.html#map-{esc(pid)}">On the map</a>' if there else ""
+
+    def map_data(self, rel, tints):
+        """What the live map (engine/site/map.js) reads: the places as the Codex tells them, the road by legs (a leg is a
+        Book's), the seasons along it, where Darrow is, the atlas and its files. Everything here is on the site already."""
+        files = {}
+        for key, name in (("land", "country.bin"), ("ground", "ground.webp"), ("grain", "grain.webp")):
+            src = ART / "maps" / name
+            if not src.is_file():
+                problem(f"saga/art/maps/{name} is missing: run python3 engine/atlas.py")
+                continue
+            self.assets[f"art/maps/{name}"] = src
+            files[key] = f"{rel}art/maps/{name}?v={file_sha1(src)[:10]}"
+        say = lambda s: curl(str(s or ""))[0]
+        places = []
+        for p in self.places:
+            on, kind = bool(p.get("on_page")), p.get("kind")
+            q = {"id": p["id"], "name": say(p["name"]), "label": say(p.get("label") or p["name"]), "kind": kind, "x": p["x"], "y": p["y"]}
+            if p.get("draw") is False:
+                q["draw"] = 0
+            if p.get("lies"):
+                q["lies"] = p["lies"]
+            if kind in MAP_TERRAIN:
+                q["style"] = "water" if kind == "river" else "way" if kind in ("road", "stair") else "region"
+            else:
+                q["marker"] = 1
+            if p.get("big"):
+                q["big"] = 1
+            if on:
+                q.update(on=1, sub=say(p.get("subtitle")), desc=say(p["description"]), links=[{"t": "In the Codex", "href": f"{rel}codex/index.html#place-{p['id']}"}])
+                r = self.registry.get((str((p.get("first_seen") or {}).get("chapter")), str((p.get("first_seen") or {}).get("scene"))))
+                if r:
+                    q["links"].append({"t": "First on the page: " + say(r["label"]), "href": rel + r["href"]})
+                if p.get("visited"):
+                    q["been"] = 1
+                if p.get("_image_path"):
+                    q.update(img=rel + p["_image_md"], alt=say(p.get("image_alt")))
+                    if p.get("image_focus"):
+                        q["focus"] = p["image_focus"]
+            places.append(q)
+        sights, entries = [], {e["name"]: aid for _, _, e, aid in self.codex_things()}
+        for s in self.sights:
+            q = {k: s[k] for k in ("id", "kind", "x", "y", "near", "small") if k in s}
+            q.update(name=say(s["name"]), desc=say(s["line"]), links=[])
+            r = self.registry.get((str(s["chapter"]), str(s["scene"])))
+            if r:
+                q["links"].append({"t": say(r["label"]), "href": rel + r["href"]})
+            if s.get("codex") in entries:
+                q["links"].append({"t": "In the Codex", "href": f"{rel}codex/index.html#{entries[s['codex']]}"})
+            elif s.get("codex"):
+                problem(f"places.json: sight {s['id']}: the Codex has no entry named {s['codex']!r}")
+            sights.append(q)
+        P, legs, leg, stops = self.place_by_id, [], [], []
+        first = (as_int(self.world.get("book")) or 1) - sum(r is None for r in self.route)
+        named = {c["book_n"]: c["book"] for c in self.chapters if c["book"]}
+        for r in list(self.route) + [None]:
+            if r is None:
+                if len(leg) > 1:
+                    n = first + len(legs)
+                    title = re.sub(r"^book [ivxlcdm]+\W+", "", named.get(n, ""), flags=re.I)
+                    legs.append({"name": f"Book {roman(n)}" + (f" · {say(title)}" if title else ""), "tint": tints[len(legs)] if len(legs) < len(tints) and tints[len(legs)] else "#CFA65F",
+                                 "p": leg, "stops": stops})
+                leg, stops = [], []
+            elif isinstance(r, str) and r in P:
+                leg.append([P[r]["x"], P[r]["y"]])
+                stops.append(r)
+            elif isinstance(r, (list, tuple)) and len(r) == 2:
+                leg.append(list(r))
+        here, cur, d = None, P.get(self.current_place) or {}, self.chars.get("darrow")
+        if legs:
+            loc = self.world.get("location") or {}
+            where = say(loc.get("detail") or cur.get("name"))
+            here = {"x": legs[-1]["p"][-1][0], "y": legs[-1]["p"][-1][1], "place": self.current_place, "place_name": say(cur.get("label") or cur.get("name")),
+                    "where": where[:1].upper() + where[1:], "now": say(self.world.get("last_beat")), "links": [{"t": "His page", "href": f"{rel}darrow/index.html"}]}
+            m = re.search(r'src="([^"]+)"', self.avatar(d, rel, 42) or "")
+            if m:
+                here["face"] = m.group(1)
+        return json.dumps({"files": files, "atlas": {k: v for k, v in self.atlas.data.items() if k != "_about"}, "places": places, "sights": sights, "legs": legs,
+                           "seasons": self.seasons, "here": here}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 
     def page(self, path, title, body, rel, current, cls="", desc="", image=None):
         """Put a page in the site. image: its own picture for a shared link (a character's portrait); the painted map without one."""
@@ -4166,10 +4370,12 @@ class Site:
         legs = sum(r is None for r in self.route) + 1  # a leg is a Book's road: the last is this Book's, the ones before it the Books before
         tints = [book_colour(b) for b in range(book - legs + 1, book + 1)]
         # the map in a frame that site.js brings closer (pinch, its buttons, a drag); without it, the whole country
-        map_html = sec("The map", "", '<div class="map-view">' + svg_map(self.places, self.route, self.current_place, rel, rel + base if base else None, tints) + "</div>"
+        live = (f'<script type="application/json" id="map-data">{self.map_data(rel, tints)}</script><script src="{rel}map.js?v={asset_v("map")}" defer></script>'
+                if self.atlas and base else "")
+        map_html = sec("The map", "", '<div class="map-view">' + svg_map(self.places, self.route, self.current_place, rel, rel + base if base else None, tints, self.atlas if base else None) + "</div>"
                        + '<p class="legend"><span><span class="lg ember">●</span> Darrow</span> <span><span class="lg brass">●</span> visited</span> <span><span class="lg faint">●</span> not yet</span> '
                        '<span><svg class="lg-route" width="22" height="6" aria-hidden="true"' + book_tint(book) + '><path d="M1 3 H21"/></svg> the road so far</span></p>'
-                       + map_places(self.places, self.route, self.current_place, rel))
+                       + map_places(self.places, self.route, self.current_place, rel) + self.map_sights(rel) + live, cls="map-sec", hid="map")
         dice = sec("The dice", "", self.dice_html(rel))
         story = plate + open_html + map_html + quest + companions + answered_html + tales_html  # the story first
         game = self.level_news(rel) + self.wardrobe_news(rel) + reck + dice  # then the game's news and numbers
@@ -4427,7 +4633,7 @@ class Site:
             if not p.get("on_page"):
                 continue
             fs = p.get("first_seen") or {}
-            src = self.scene_ref(fs, rel) if fs else ""
+            src = " · ".join(filter(None, [self.scene_ref(fs, rel) if fs else "", self.on_map(rel, p["id"])]))
             name = p["name"] + (f" · {p['subtitle']}" if p.get("subtitle") else "")
             (been if p.get("visited") else named).append({
                 "name": name, "id": f"place-{p['id']}", "tag": self.codex_thumb(p, rel),
@@ -4453,9 +4659,11 @@ class Site:
         sayings = [{"name": s["name"].strip('"“”'), "tag": "", "html": f"<p>{inline(s['text'])}</p>"} for s in self.codex.get("Sayings", [])]
         add("Sayings", "sayings", len(sayings), rows(sayings), kind="saying")
         things, beasts, extra = [], [], {}
+        spots = {s["codex"]: s["id"] for s in self.sights if s.get("codex")}
         for key, bucket, e, anchor in self.codex_things():
             item = {"name": e["name"], "id": anchor, "tag": self.codex_thumb(e, rel),
-                    "html": self.codex_figure(e, rel) + self.codex_song(e, rel) + f"<p>{inline(e['text'])}</p>"}
+                    "html": self.codex_figure(e, rel) + self.codex_song(e, rel) + f"<p>{inline(e['text'])}</p>"
+                    + (f'<p class="m">{self.on_map(rel, spots[e["name"]])}</p>' if e["name"] in spots and self.atlas else "")}
             (things if bucket == "things" else beasts if bucket == "beasts" else extra.setdefault(key, [])).append(item)
         add("Things", "things", len(things), rows(things) if things else '<p class="empty">Nothing yet.</p>', kind="thing")
         if beasts:
@@ -4498,6 +4706,7 @@ class Site:
         self.pages["site.css"] = CSS
         self.pages["site.js"] = JS
         self.pages["forge.js"] = FORGE_JS
+        self.pages["map.js"] = MAP_JS
         self.pages["favicon.svg"] = FAVICON
         for name in ("favicon-32.png", "apple-touch-icon.png"):  # the favicon as bitmaps, for browsers that take no SVG
             if (SITE_ART / name).is_file():

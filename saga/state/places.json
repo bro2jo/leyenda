@@ -1,9 +1,48 @@
 {
-  "_about": "Reader-facing places. Claude-owned. x/y are map coordinates in the site's 400x300 map; on_page means the name has appeared in saga/chronicle/. Descriptions must be supported by the chronicle. Map-only places (on_page false) show as names on the map and nothing else. Optional per place: label (map text, defaults to name), anchor (start|middle|end for region labels), label_below (true puts a marker's label under it), label_right (true puts it to the right), draw:false (no marker). For a terrain label (a region, river, road or the like): arc (a number: it bows along a gentle curve, + up, - down) big (true: the wide-spaced capitals of a broad country) and lines (2: the first word over the rest). route is a list of place ids or [x, y] waypoints, and null starts a new leg (the legs before the last are drawn fainter); the map draws Darrow at the route's end, so extend it whenever he moves (the build refuses a route that does not end at his place when that place has a marker). Optional picture (only for a place already on the page): image (a path under saga/art/, e.g. places/<id>.webp), image_alt (what it shows, for screen readers), image_caption, and image_focus (\"50% 50%\": the centre of the 16:9 crop); the site shows it in the codex entry, tap to enlarge. Optional aliases: other words the Chronicle uses for the place (\"the Steps\"); the story's first mention of any of them in a scene links to the place's Codex entry with a preview. Optional base_image ({image: a path under saga/art/, alt}): a painted picture of the country laid under the map's names, roads, route and markers in place of the drawn terrain, filling a 450 x 300 frame from x = -25 (the layout guide's); remove it to go back to the drawn map.",
+  "_about": "Reader-facing places. Claude-owned. x/y are the map's own units, x east and y south; 62 of them are a day by ox-cart (engine/atlas.py DAY), and that is the scale the whole country is laid out to, from the travel times the chapters give (the landing to the Steps a day, the landing to Calden a day and a half): a new place goes where its journey puts it. on_page means the name has appeared in saga/chronicle/. Descriptions must be supported by the chronicle. Map-only places (on_page false) show as names on the map and nothing else. Optional per place: label (map text, defaults to name), anchor (start|middle|end for region labels), label_below (true puts a marker's label under it), label_right (true puts it to the right), draw:false (no marker on the still map; on the live map its name comes up close to). For a terrain label (a region, river, road or the like): arc (a number: it bows along a gentle curve, + up, - down; the drawn map only) big (true: the wide-spaced capitals of a broad country) and lines (2: the first word over the rest). route is a list of place ids or [x, y] waypoints, and null starts a new leg (the legs before the last are drawn fainter); the map draws Darrow at the route's end, so extend it whenever he moves (the build refuses a route that does not end at his place when that place has a marker). sights are the points of interest that come up as the reader comes closer on the live map: id, name, kind (its model in engine/site/map.js -> KINDS; spot has none), x, y, line (one or two sentences the page supports), chapter and scene (where it is told: the card's link), evidence (a few words of that scene, verbatim: the build refuses a sight the page does not carry), and optionally codex (the Codex entry it opens), near (how close the eye must be for its name, 250 without it) and small. seasons is the year along the route: [leg, how far along that leg 0-1, the cold 0-1, its word]; when the last one changes, take the still again (python3 engine/atlas.py --still). Optional picture (only for a place already on the page): image (a path under saga/art/, e.g. places/<id>.webp), image_alt (what it shows, for screen readers), image_caption, and image_focus (\"50% 50%\": the centre of the 16:9 crop); the site shows it in the codex entry, tap to enlarge. Optional aliases: other words the Chronicle uses for the place (\"the Steps\"); the story's first mention of any of them in a scene links to the place's Codex entry with a preview. base_image ({image: a path under saga/art/, alt}) is the picture under the map's names. With sculpted: true it is the photograph of the live map's opening view, and the build places every name and road on it with the same camera; without sculpted it is a painted picture filling a 450 x 300 frame from x = -25; without base_image the terrain is drawn.",
   "base_image": {
-    "image": "maps/painted.webp",
-    "alt": "A painted map: a dark sea and coast in the west, snow mountains across the north, a river looping round a moor with a small lake, a dark forest in the east and a grey waste in the south-east."
+    "image": "maps/country.webp",
+    "sculpted": true,
+    "alt": "The country in relief at dusk, in deep winter: snow mountains across the north with a lit house on a shoulder of rock above cloud, a frozen tarn and its village below, a long sunken road running south past the river to a white town with a black spire, hedged fields to every side, a frozen river coming down out of the north along the edge of a dark forest and bending west to a grey sea."
   },
+  "seasons": [
+    [
+      1,
+      0,
+      0.0,
+      "Midsummer"
+    ],
+    [
+      1,
+      0.75,
+      0.3,
+      "Autumn"
+    ],
+    [
+      1,
+      1,
+      0.52,
+      "First snow"
+    ],
+    [
+      2,
+      0,
+      0.66,
+      "Winter"
+    ],
+    [
+      2,
+      1,
+      0.86,
+      "Deep winter"
+    ],
+    [
+      3,
+      1,
+      1.0,
+      "Deep winter"
+    ]
+  ],
   "places": [
     {
       "id": "saint-ysoldes",
@@ -11,8 +50,8 @@
       "subtitle": "the House of Menders",
       "region": "greywater-peaks",
       "kind": "house",
-      "x": 200,
-      "y": 64,
+      "x": 166,
+      "y": 66,
       "on_page": true,
       "visited": true,
       "first_seen": {
@@ -33,8 +72,8 @@
       "subtitle": "",
       "region": "greywater-peaks",
       "kind": "stair",
-      "x": 220,
-      "y": 84,
+      "x": 187,
+      "y": 86,
       "on_page": true,
       "visited": true,
       "first_seen": {
@@ -53,8 +92,8 @@
       "subtitle": "below the gate of Saint Ysolde's",
       "region": "greywater-peaks",
       "kind": "terrace",
-      "x": 196,
-      "y": 74,
+      "x": 163.5,
+      "y": 75,
       "on_page": true,
       "visited": true,
       "draw": false,
@@ -70,8 +109,8 @@
       "subtitle": "at the foot of the Steps",
       "region": "greywater-peaks",
       "kind": "house",
-      "x": 214,
-      "y": 118,
+      "x": 176,
+      "y": 104,
       "on_page": true,
       "visited": true,
       "draw": false,
@@ -90,8 +129,8 @@
       "subtitle": "",
       "region": "the-lowmarch",
       "kind": "village",
-      "x": 211,
-      "y": 158,
+      "x": 176.5,
+      "y": 135.5,
       "on_page": true,
       "visited": true,
       "first_seen": {
@@ -110,8 +149,8 @@
       "subtitle": "the road",
       "region": "the-lowmarch",
       "kind": "road",
-      "x": 205,
-      "y": 186,
+      "x": 170,
+      "y": 196,
       "on_page": true,
       "visited": true,
       "first_seen": {
@@ -127,8 +166,8 @@
       "subtitle": "",
       "region": "the-lowmarch",
       "kind": "road",
-      "x": 250,
-      "y": 98,
+      "x": 205,
+      "y": 113,
       "on_page": true,
       "visited": true,
       "first_seen": {
@@ -143,8 +182,8 @@
       "subtitle": "",
       "region": "the-lowmarch",
       "kind": "mill",
-      "x": 278,
-      "y": 108,
+      "x": 312.5,
+      "y": 93,
       "on_page": true,
       "visited": true,
       "first_seen": {
@@ -164,8 +203,8 @@
       "subtitle": "",
       "region": "the-lowmarch",
       "kind": "marsh",
-      "x": 299,
-      "y": 69,
+      "x": 338,
+      "y": 50,
       "on_page": true,
       "visited": true,
       "first_seen": {
@@ -189,8 +228,8 @@
       "subtitle": "where the Holloway meets the river",
       "region": "the-lowmarch",
       "kind": "landing",
-      "x": 211,
-      "y": 212,
+      "x": 176,
+      "y": 168,
       "label_below": true,
       "on_page": true,
       "visited": true,
@@ -206,8 +245,8 @@
       "subtitle": "",
       "region": "the-lowmarch",
       "kind": "region",
-      "x": 134,
-      "y": 150,
+      "x": 112,
+      "y": 134,
       "on_page": true,
       "visited": true,
       "first_seen": {
@@ -226,8 +265,8 @@
       "subtitle": "",
       "region": "the-lowmarch",
       "kind": "river",
-      "x": 140,
-      "y": 228,
+      "x": 284,
+      "y": 190,
       "on_page": true,
       "visited": true,
       "first_seen": {
@@ -244,8 +283,8 @@
       "subtitle": "",
       "region": "the-wend",
       "kind": "ford",
-      "x": 307,
-      "y": 104,
+      "x": 354,
+      "y": 160,
       "on_page": true,
       "visited": true,
       "first_seen": {
@@ -264,8 +303,8 @@
       "subtitle": "",
       "region": "the-thornwild",
       "kind": "forest",
-      "x": 360,
-      "y": 150,
+      "x": 404,
+      "y": 128,
       "on_page": true,
       "visited": true,
       "first_seen": {
@@ -281,8 +320,8 @@
       "subtitle": "",
       "region": "the-lowmarch",
       "kind": "city",
-      "x": 214,
-      "y": 272,
+      "x": 180,
+      "y": 257,
       "on_page": true,
       "visited": false,
       "first_seen": {
@@ -297,8 +336,8 @@
       "subtitle": "in Calden",
       "region": "calden",
       "kind": "tower",
-      "x": 214,
-      "y": 272,
+      "x": 180,
+      "y": 257,
       "on_page": true,
       "visited": false,
       "draw": false,
@@ -314,11 +353,10 @@
       "subtitle": "",
       "region": "the-lowmarch",
       "kind": "region",
-      "x": 72,
-      "y": 98,
+      "x": 52,
+      "y": 96,
       "on_page": true,
       "visited": false,
-      "draw": false,
       "first_seen": {
         "chapter": "01",
         "scene": "1"
@@ -331,8 +369,8 @@
       "subtitle": "",
       "region": "greywater-peaks",
       "kind": "mountains",
-      "x": 200,
-      "y": 18,
+      "x": 214,
+      "y": 30,
       "on_page": true,
       "visited": true,
       "first_seen": {
@@ -344,265 +382,690 @@
       "arc": 3
     }
   ],
+  "sights": [
+    {
+      "id": "old-mercy",
+      "name": "Old Mercy",
+      "kind": "bell",
+      "x": 169,
+      "y": 62,
+      "line": "The House's sanctuary bell, in the tower a hundred and twelve paces from the gatehouse stair. It rings at dawn and dusk while the House is keeping somebody, and the whole valley knows its voice.",
+      "chapter": "02",
+      "scene": "between-1",
+      "codex": "Old Mercy",
+      "evidence": "A hundred and twelve paces from the gatehouse stair to the tower door"
+    },
+    {
+      "id": "the-elbow",
+      "name": "The Elbow of the Steps",
+      "kind": "spot",
+      "x": 169.5,
+      "y": 90,
+      "line": "Where the stair goes into the cloud. Below it are the Shins, steep from the winch-house; above it the Long Reach, and last the Last Hundred.",
+      "chapter": "02",
+      "scene": "4",
+      "codex": "The stretches of the Steps",
+      "evidence": "came up out of the cloud at the Elbow"
+    },
+    {
+      "id": "the-gibbet",
+      "name": "The empty gibbet",
+      "kind": "gibbet",
+      "x": 177.5,
+      "y": 112,
+      "line": "Wren counted it on the way down from the winch-house, with the milestones, the gates and a dead crow.",
+      "chapter": "05",
+      "scene": "1",
+      "evidence": "milestones, gates, a dead crow, an empty gibbet"
+    },
+    {
+      "id": "crossroads-stone",
+      "name": "The crossroads stone",
+      "kind": "stone",
+      "x": 175,
+      "y": 121,
+      "line": "A field-stone above Coldmere, where the Holloway crosses the drove road. Ser Oswin knelt at it at first light, and the frost went off it under his palms. Darrow did not kneel.",
+      "chapter": "05",
+      "scene": "7",
+      "codex": "The crossroads stone",
+      "evidence": "the frost had gone off the stone under his palms in two hand-shaped patches"
+    },
+    {
+      "id": "the-inn",
+      "name": "The inn with the yellow door",
+      "kind": "inn",
+      "x": 170.6,
+      "y": 135,
+      "line": "The only inn in Coldmere and the best on the Holloway. Across the tarn at night its door let out a long bar of yellow light and took it back.",
+      "chapter": "05",
+      "scene": "between-1",
+      "evidence": "He keeps the only inn in Coldmere, and the best on the Holloway"
+    },
+    {
+      "id": "coldmere-mill",
+      "name": "The mill on the outflow",
+      "kind": "watermill",
+      "x": 209,
+      "y": 144.5,
+      "line": "Coldmere's own mill, below the tarn. The horse dealer's yard is a quarter-mile of frozen ruts past it, on the far side of the fair-ground.",
+      "chapter": "05",
+      "scene": "4",
+      "evidence": "past the mill on the outflow, and the way to it was a quarter-mile of frozen ruts"
+    },
+    {
+      "id": "the-fold",
+      "name": "The shepherds' fold",
+      "kind": "fold",
+      "x": 195,
+      "y": 116.8,
+      "line": "A stone hut and a fold on the north shore, across the water from the bell-house. The company slept here, and hid here the day the list was read again, hearing the names come over the still water.",
+      "chapter": "05",
+      "scene": "1",
+      "codex": "The shepherds' fold on the tarn",
+      "evidence": "a sheepfold on the north shore, a stone hut for the shepherds and nobody in it"
+    },
+    {
+      "id": "the-hamlet",
+      "name": "The six houses",
+      "kind": "hamlet",
+      "x": 212.5,
+      "y": 103,
+      "line": "Six houses round a well, a byre, a pound for strays, and a bell-post where the tracks cross, with one small bell under a roof of its own.",
+      "chapter": "05",
+      "scene": "2",
+      "evidence": "six of them round a well, a byre, a pound for strays, and a bell-post where the tracks crossed"
+    },
+    {
+      "id": "turnip-field",
+      "name": "The turnip field",
+      "kind": "spot",
+      "x": 208.5,
+      "y": 94.5,
+      "line": "A long brown slope along the drove road. A knight with nobody behind his eyes came up across the rows here, walking east.",
+      "chapter": "05",
+      "scene": "3",
+      "evidence": "ran along the top of a turnip field, a long brown slope of it"
+    },
+    {
+      "id": "the-ford-and-slab",
+      "name": "The brook",
+      "kind": "slab",
+      "x": 222.5,
+      "y": 107.5,
+      "line": "Where the mill tracks come down at noon to a brook off the hills: a slab for feet and a ford for wheels.",
+      "chapter": "06",
+      "scene": "1",
+      "evidence": "with a slab laid across for feet and a ford beside it for wheels"
+    },
+    {
+      "id": "hill-inn",
+      "name": "The inn at the top of the tracks",
+      "kind": "inn",
+      "x": 254,
+      "y": 74.6,
+      "line": "One low room for everything, brown with smoke, and a yard with a trough. A drover was telling it about a rider who asked after a captain with a stick.",
+      "chapter": "06",
+      "scene": "3",
+      "codex": "The inn at the top of the mill tracks",
+      "evidence": "A farm cart stood by the trough"
+    },
+    {
+      "id": "mill-bridge",
+      "name": "The mill bridge",
+      "kind": "bridge",
+      "x": 307.6,
+      "y": 88.5,
+      "line": "One span of old timber, wide enough for one cart. The people off the carts came over it in the dark, and the walkers came to the end of it after them.",
+      "chapter": "07",
+      "scene": "1",
+      "codex": "The mill bridge",
+      "evidence": "one span of old timber, wide enough for one cart"
+    },
+    {
+      "id": "the-weir",
+      "name": "The weir",
+      "kind": "weir",
+      "x": 310.1,
+      "y": 99.4,
+      "line": "A road of dressed stones a stride wide, bank to bank, glazed by the spray, all but the keeper's stone halfway across.",
+      "chapter": "06",
+      "scene": "6",
+      "codex": "The keeper's stone",
+      "evidence": "a road of dressed stones a stride wide, bank to bank"
+    },
+    {
+      "id": "frosted-stone",
+      "name": "The frosted stone",
+      "kind": "stone",
+      "x": 264,
+      "y": 91,
+      "line": "A field-stone at a crossroads west of the mill, white with frost at noon in full sun. The walkers' road runs up to it from the east as one road, and west of it comes apart into a dozen.",
+      "chapter": "07",
+      "scene": "4",
+      "codex": "The frosted stone at the crossroads",
+      "evidence": "the black face of the stone was white with frost, thick as a winter morning, at noon"
+    },
+    {
+      "id": "the-ring",
+      "name": "The ring in the marsh",
+      "kind": "ring",
+      "x": 345,
+      "y": 49,
+      "line": "Black stones out on the ice, some taller than a man on a horse, some leaning, some sunk. Older than Calden, they say; mill-folk do not go near it.",
+      "chapter": "07",
+      "scene": "7",
+      "codex": "The ring in the marsh",
+      "evidence": "a circle of black stones, some upright and taller than a man on a horse, some leaning, some down and half sunk"
+    },
+    {
+      "id": "cold-lamp",
+      "name": "The cold lamp",
+      "kind": "lamp",
+      "x": 363.6,
+      "y": 48,
+      "line": "An iron lamp on a post at the tree line, shuttered on three sides and open to the river, with a scorched black chip tied under it. A lamp at every door, Rae's grandmother said.",
+      "chapter": "08",
+      "scene": "1",
+      "codex": "The clans' lamps",
+      "evidence": "shuttered on three sides and open toward the river"
+    },
+    {
+      "id": "lamp-line",
+      "name": "The lamp line",
+      "kind": "lampline",
+      "x": 405.5,
+      "y": 60.5,
+      "line": "The clans' watch set their lamps across the frozen stream from bank to bank at night, and hold the line, spears outward, until the trees are quiet.",
+      "chapter": "08",
+      "scene": "4",
+      "codex": "The watch at the lamp line",
+      "evidence": "iron posts driven into the snow of both banks and out across the ice"
+    },
+    {
+      "id": "burned-clearing",
+      "name": "The burned clearing",
+      "kind": "burned",
+      "x": 403,
+      "y": 91,
+      "line": "As wide as a threshing floor, black at the middle and ringed with charred stakes. The watch go round it the long way, with their eyes down.",
+      "chapter": "08",
+      "scene": "5",
+      "codex": "The burned clearing",
+      "evidence": "a ring of charred stakes round it at the height of a man's chest"
+    },
+    {
+      "id": "corrach",
+      "name": "Corrach",
+      "kind": "holdfast",
+      "x": 387,
+      "y": 93,
+      "line": "Ilse's clan, in a clearing at the valley's head: a wall of whole trunks set upright and sharpened, a lamp beside every door, smoke from every roof, and one long low hall.",
+      "chapter": "08",
+      "scene": "6",
+      "codex": "The holdfast at the valley's head",
+      "near": 430,
+      "evidence": "set upright in the earth and sharpened at the top, higher than a mounted man"
+    },
+    {
+      "id": "new-stakes",
+      "name": "The new stakes",
+      "kind": "stakes",
+      "x": 373.5,
+      "y": 97.5,
+      "line": "Corrach's second wall, across the throat of the valley, with a gate one cart wide. Between it and the river are four hundred paces of flat beaten snow.",
+      "chapter": "10",
+      "scene": "6",
+      "codex": "The new stakes",
+      "evidence": "the gate in the new stakes, one cart wide"
+    },
+    {
+      "id": "river-line",
+      "name": "The river line",
+      "kind": "riverline",
+      "x": 366.5,
+      "y": 103.5,
+      "line": "A palisade along the east bank of the Wend, with a lamp on a post every ten paces, and the clans' watch asleep on their spears beneath them, one in three awake.",
+      "chapter": "09",
+      "scene": "3",
+      "codex": "The river line",
+      "near": 300,
+      "evidence": "Every ten paces a lamp stood on a post above the stakes"
+    },
+    {
+      "id": "north-bend",
+      "name": "The north bend",
+      "kind": "spot",
+      "x": 372.4,
+      "y": 84,
+      "line": "Past the bend nobody had swept the walk, and every lamp was cold. From the landing the bend hid them, and every watchman had thought it was somebody else's.",
+      "chapter": "10",
+      "scene": "4",
+      "evidence": "From the landing the bend hid them, and every watchman on the walk had thought it was somebody else's"
+    },
+    {
+      "id": "haskel",
+      "name": "Haskel's hold",
+      "kind": "holdfast",
+      "x": 372.5,
+      "y": 133,
+      "line": "Under a stand of black pines on the east bank, three bends below Corrach: Oddny's people. Darrow ran the word there alone, the night the river line went.",
+      "chapter": "10",
+      "scene": "choice",
+      "codex": "Haskel's hold",
+      "near": 430,
+      "small": 1,
+      "evidence": "on the east bank under a stand of black pines, with a lamp at the door like anybody"
+    },
+    {
+      "id": "market-town",
+      "name": "The market town",
+      "kind": "town",
+      "x": 74,
+      "y": 136,
+      "line": "At the foot of the Edgemoor hills, where the Calden road goes through. The levy boys drilled on its green with billhooks, and the Ninth came through to buy horses.",
+      "chapter": "tale01",
+      "scene": "p2",
+      "evidence": "the market town at the bottom, where the Calden road went through"
+    },
+    {
+      "id": "holloway-elbow",
+      "name": "The Holloway's Elbow",
+      "kind": "spot",
+      "x": 176,
+      "y": 147.8,
+      "line": "Below the seventh milestone the road runs deep between its banks, and here it turns back on itself with room for one cart. By the carters' law nobody passes a cart in it.",
+      "chapter": "tale02",
+      "scene": "p1",
+      "codex": "The Holloway's Elbow",
+      "evidence": "where the Holloway turned back on itself between banks higher than a man on a horse"
+    },
+    {
+      "id": "water-meadows",
+      "name": "The water-meadows",
+      "kind": "spot",
+      "x": 206,
+      "y": 271.6,
+      "line": "Below the town, where the river road runs along the bank. The longest goes from a stand of willows to a lone thorn tree, with a cut across the middle that a horse can clear in one stride.",
+      "chapter": "tale03",
+      "scene": "p2",
+      "evidence": "from a stand of willows by the road to a lone thorn tree at its far end"
+    }
+  ],
   "route": [
     "harrow-ford",
     [
-      300,
-      106
+      350,
+      158
     ],
     [
-      302,
-      126
-    ],
-    [
-      304,
-      150
-    ],
-    [
-      303,
-      172
-    ],
-    [
-      298,
-      190
-    ],
-    [
-      288,
-      200
-    ],
-    [
-      292,
-      206
-    ],
-    [
-      272,
-      212
-    ],
-    [
-      250,
-      208
-    ],
-    [
-      230,
-      212
-    ],
-    "wend-landing",
-    [
-      211,
-      196
-    ],
-    [
-      209,
-      180
-    ],
-    [
-      207,
-      164
-    ],
-    [
-      206,
-      153
-    ],
-    [
-      209,
-      146
-    ],
-    [
-      204,
-      142
-    ],
-    [
-      209,
-      136
-    ],
-    [
-      212,
-      127
-    ],
-    "winch-house",
-    [
-      207,
-      90
-    ],
-    "saint-ysoldes",
-    null,
-    "saint-ysoldes",
-    [
-      207,
-      90
-    ],
-    "winch-house",
-    [
-      212,
-      127
-    ],
-    [
-      209,
-      136
-    ],
-    [
-      216,
-      132
-    ],
-    [
-      227,
-      131
-    ],
-    [
-      238,
-      135
-    ],
-    [
-      248,
-      128
-    ],
-    [
-      256,
-      121
-    ],
-    [
-      263,
-      118
-    ],
-    [
-      272,
-      121
-    ],
-    [
-      281,
-      126
-    ],
-    [
-      280,
-      114
-    ],
-    [
-      270,
-      106
-    ],
-    [
-      256,
-      102
-    ],
-    [
-      242,
-      105
-    ],
-    [
-      230,
-      112
-    ],
-    [
-      220,
-      121
-    ],
-    [
-      212,
-      128
-    ],
-    [
-      209,
-      136
-    ],
-    [
-      204,
-      142
-    ],
-    [
-      209,
-      146
-    ],
-    [
-      206,
-      153
-    ],
-    "coldmere",
-    [
-      209,
-      146
-    ],
-    [
-      213,
-      133
-    ],
-    [
-      224,
-      120
-    ],
-    [
-      238,
-      102
-    ],
-    [
-      250,
-      90
-    ],
-    [
-      262,
-      89
-    ],
-    [
-      271,
-      96
-    ],
-    "river-mill",
-    [
-      286,
-      98
-    ],
-    [
-      292,
-      86
-    ],
-    [
-      296,
-      76
-    ],
-    "the-marsh",
-    [
-      306,
-      74
-    ],
-    [
-      314,
-      80
-    ],
-    [
-      323,
-      88
-    ],
-    null,
-    [
-      323,
-      88
+      339,
+      168
     ],
     [
       326,
-      85
+      171
     ],
     [
-      331,
+      310,
+      171
+    ],
+    [
+      288,
+      175
+    ],
+    [
+      262,
+      173
+    ],
+    [
+      246,
+      170.5
+    ],
+    [
+      238,
+      174
+    ],
+    [
+      216,
+      176
+    ],
+    [
+      196,
+      171
+    ],
+    "wend-landing",
+    [
+      176.5,
+      156
+    ],
+    [
+      174,
+      151
+    ],
+    [
+      176,
+      147.5
+    ],
+    [
+      173,
+      143
+    ],
+    [
+      172.5,
+      136
+    ],
+    [
+      174,
+      130.5
+    ],
+    [
+      172.5,
+      126
+    ],
+    [
+      175,
+      121
+    ],
+    [
+      175,
+      117
+    ],
+    [
+      177.5,
+      111
+    ],
+    "winch-house",
+    [
+      175,
+      99.5
+    ],
+    [
+      170,
+      96.5
+    ],
+    [
+      177,
+      93
+    ],
+    [
+      169,
+      89.5
+    ],
+    [
+      177,
+      86
+    ],
+    [
+      170,
+      82.5
+    ],
+    [
+      175,
+      79.5
+    ],
+    [
+      169,
+      76.5
+    ],
+    "saint-ysoldes",
+    null,
+    "saint-ysoldes",
+    [
+      169,
+      76.5
+    ],
+    [
+      175,
+      79.5
+    ],
+    [
+      170,
+      82.5
+    ],
+    [
+      177,
+      86
+    ],
+    [
+      169,
+      89.5
+    ],
+    [
+      177,
+      93
+    ],
+    [
+      170,
+      96.5
+    ],
+    [
+      175,
+      99.5
+    ],
+    "winch-house",
+    [
+      177.5,
+      111
+    ],
+    [
+      175,
+      117
+    ],
+    [
+      175,
+      121
+    ],
+    [
+      181,
+      116.5
+    ],
+    [
+      188,
+      114
+    ],
+    [
+      195,
+      113.6
+    ],
+    [
+      202,
+      111.5
+    ],
+    [
+      208,
+      107.5
+    ],
+    [
+      212,
+      103
+    ],
+    [
+      211,
+      96.5
+    ],
+    [
+      204,
+      91.5
+    ],
+    [
+      195,
+      90
+    ],
+    [
+      187,
       95
     ],
     [
-      337,
-      106
+      185,
+      104
     ],
     [
-      341,
-      118
+      182,
+      113
     ],
     [
-      343,
-      130
+      175,
+      121
     ],
     [
-      335,
-      139
+      172.5,
+      126
     ],
     [
-      324,
-      143
+      174,
+      130.5
+    ],
+    "coldmere",
+    [
+      174,
+      130.5
+    ],
+    [
+      179,
+      124.2
+    ],
+    [
+      187,
+      120.6
+    ],
+    [
+      196,
+      120
+    ],
+    [
+      205,
+      120.4
+    ],
+    [
+      212,
+      121.5
+    ],
+    [
+      219,
+      115.5
+    ],
+    [
+      222.5,
+      107.5
+    ],
+    [
+      229,
+      99
+    ],
+    [
+      238,
+      90
+    ],
+    [
+      247,
+      81
+    ],
+    [
+      254,
+      75.5
+    ],
+    [
+      264,
+      70.5
+    ],
+    [
+      274,
+      72.5
+    ],
+    [
+      284,
+      74
+    ],
+    [
+      292,
+      76
+    ],
+    [
+      302,
+      79.5
+    ],
+    [
+      310,
+      82.5
+    ],
+    [
+      313,
+      88
+    ],
+    "river-mill",
+    [
+      313,
+      88
+    ],
+    [
+      319,
+      86
+    ],
+    [
+      325.5,
+      79
+    ],
+    [
+      331,
+      68
+    ],
+    [
+      336,
+      58
+    ],
+    "the-marsh",
+    [
+      344,
+      51.5
+    ],
+    [
+      354,
+      50
+    ],
+    [
+      363,
+      48
+    ],
+    null,
+    [
+      363,
+      48
+    ],
+    [
+      367,
+      42
+    ],
+    [
+      378,
+      43
+    ],
+    [
+      392,
+      49
+    ],
+    [
+      404,
+      58
+    ],
+    [
+      412,
+      71
+    ],
+    [
+      411,
+      82
+    ],
+    [
+      403,
+      89
+    ],
+    [
+      394,
+      94
+    ],
+    [
+      387,
+      93
     ]
   ]
 }
