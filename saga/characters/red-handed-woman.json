@@ -26,12 +26,12 @@
   },
   "last_seen": {
     "chapter": "11",
-    "scene": "climax",
+    "scene": "choice",
     "place": "the-thornwild",
-    "anchor": "chronicle/11-tal.html#climax"
+    "anchor": "chronicle/11-tal.html#choice"
   },
-  "last_seen_doing": "Told Darrow how the holds give a verdict; said what theirs would cost him; stood him on the bare place by the post again to ask his one thing.",
-  "now": "In Corrach's hall, waiting with the rest for what Darrow asks.",
+  "last_seen_doing": "Stopped Wren writing the names down.",
+  "now": "In Corrach's hall, at the hearth.",
   "story_so_far": "Ilse stood Darrow on the cold side of the hall, where he could see the high hold's dead, and put him back when he drifted. She told him how the holds give a verdict, and what theirs would cost him: his sword stays on the wall, and he gives no orders. Then she stood him in the same place to ask his one thing of them.",
   "quote": {
     "text": "Look at it. Look. Remember it.",
@@ -263,6 +263,12 @@
       "chapter": "11",
       "scene": "climax",
       "evidence": "\"Four is not none,\" said Ilse."
+    },
+    {
+      "fact": "She would not have the holds' dead written in a book.",
+      "chapter": "11",
+      "scene": "choice",
+      "evidence": "\"Names in books, they take away on a cart.\""
     }
   ],
   "relationships": [
@@ -392,6 +398,10 @@
     {
       "chapter": "11",
       "scene": "climax"
+    },
+    {
+      "chapter": "11",
+      "scene": "choice"
     }
   ]
 }

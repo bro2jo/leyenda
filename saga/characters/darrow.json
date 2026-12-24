@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "11",
-    "scene": "climax",
+    "scene": "choice",
     "place": "the-thornwild",
-    "anchor": "chronicle/11-tal.html#climax"
+    "anchor": "chronicle/11-tal.html#choice"
   },
-  "last_seen_doing": "Told four holds he loved the charge at the ford until the knee twisted, and hated it from then on; heard the verdict given in lamps; swore not to go in at a line again until he has seen what is behind it; carried the seven dark lamps and his own up the hold on a water-yoke.",
-  "now": "In Corrach's hall by the third post, his sword still on the wall and an unlit lamp of his own by his boot, with one thing he may ask of four holds.",
+  "last_seen_doing": "Asked four holds for the names of their dead at the ford; was given thirty-three and a dog, and said each back until it was right; said the Ninth's dead aloud for the first time, and stopped before the last.",
+  "now": "In Corrach's hall, with the holds' dead by heart behind the Ninth's, one name of his own he can't say, and one he is owed for it.",
   "story_so_far": "Darrow walked Haskel's hold up the river ice to Corrach, and found a lamp on his step: a gift before an ask. Four holds asked him what he was sent to do at the ford, and whether he went as you'd go to your wedding. On the third night he told them he had loved it, until his knee twisted, and that then he hated it. They left seven lamps of eleven dark. He swore not to go in at a line again until he has seen what is behind it, and carried the dark lamps home on a yoke.",
   "quote": {
     "text": "I was never much good at it anyway.",
@@ -2938,6 +2938,30 @@
       "evidence": "But you'll not eat at her fire, and nobody of hers will eat at yours."
     },
     {
+      "fact": "He asked the holds for the names of their dead at Harrow Ford, to say wherever he says the Ninth's.",
+      "chapter": "11",
+      "scene": "choice",
+      "evidence": "I'd put yours in with them, if you'd let me, and say them wherever I say mine."
+    },
+    {
+      "fact": "He keeps the holds' dead as he keeps the Ninth's, riding in line behind the last file.",
+      "chapter": "11",
+      "scene": "choice",
+      "evidence": "He put them in behind the last file of the Ninth, as they came to him"
+    },
+    {
+      "fact": "He said the names of the Ninth's dead aloud for the first time in Corrach's hall, all but the last, who was nineteen and sang.",
+      "chapter": "11",
+      "scene": "choice",
+      "evidence": "\"There's one more,\" said Darrow. \"I can't do that one.\""
+    },
+    {
+      "fact": "A man of the high hold gave him one son's name, Eskil, and will keep the other's until Darrow can say the last of his own.",
+      "chapter": "11",
+      "scene": "choice",
+      "evidence": "\"He says he'll keep that one by him,\" said Rae, \"till you've got yours.\""
+    },
+    {
       "fact": "As a boy of eleven he had walked at a horse's head since before he could argue, the way a horse-breeder's son is raised in the Edgemoor hills.",
       "chapter": "tale01",
       "scene": "p1",
@@ -3741,6 +3765,10 @@
     {
       "chapter": "11",
       "scene": "climax"
+    },
+    {
+      "chapter": "11",
+      "scene": "choice"
     },
     {
       "chapter": "tale01",

@@ -85,7 +85,7 @@
         "kind": "spine",
         "beat": "b3.4",
         "float": false,
-        "plan": "The night in the byre (thread 18, `rae_calling_known`, `rae_brief_known`; `r.rae.ledger`). Rae takes the salt sacks off the cart-bed one at a time and brings up from under them a thin black-bound book in oilcloth, and puts it on the straw between them, shut. She tells him all of it, plainly, in the order it happened: the lamp at Coldmere, six winters, the rope and the cage and the oxen paid for and owed; what a wick is; what she was sent up the mountain to find out about since midsummer; that he was never the errand. The old clerk's crate came down the Steps the week the cage was cut, and she had the book out of it before the lid was nailed, because it was the wrong weight for letters. She should have left it at the mill. She did not, and has never opened it. Then the girl stood in the yard and said she wanted it, and that was eight nights ago, and Rae has not slept properly since. If Ilse has not named the knowing yet (slot 3), she does it here in a line Rae repeats.",
+        "plan": "The night in the byre (thread 18, `rae_calling_known`, `rae_brief_known`; `r.rae.ledger`). Rae takes the salt sacks off the cart-bed one at a time and brings up from under them a thin black-bound book in oilcloth, and puts it on the straw between them, shut. She tells him all of it, plainly, in the order it happened: the lamp at Coldmere, six winters, the rope and the cage and the oxen paid for and owed; what a wick is; what she was sent up the mountain to find out about since midsummer; that he was never the errand. The old clerk's crate came down the Steps the week the cage was cut, and she had the book out of it before the lid was nailed, because it was the wrong weight for letters. She should have left it at the mill. She did not, and has never opened it. Then the girl stood in the yard and said she wanted it, and that was more than a week ago, and Ilse has since told her what a book of names is for, and Rae has not slept properly since. If Ilse has not named the knowing yet (slot 3), she does it here in a line Rae repeats.",
         "turn": "Rae tells Darrow what she is and shows him the book she has kept from Wren; Darrow has it in front of him, and Wren asleep across the yard, and must say what happens next.",
         "tone": "low-voiced, plain",
         "micro": {
@@ -491,7 +491,7 @@
     "confessors": -30,
     "menders": 30,
     "faithless": 20,
-    "thornwild": 0,
+    "thornwild": 5,
     "lantern_market": 0
   },
   "companions": {
@@ -538,7 +538,7 @@
         "flint",
         "banner"
       ],
-      "approval_pending": 18
+      "approval_pending": 23
     }
   },
   "quest_summary": "Confessor Ivo Marrant is coming up the Holloway with five grey cloaks (six in all), a cart, a censer, and a writ naming the Faithless at Saint Ysolde's. Darrow's name is first; Hollis is second. Rae Thorne, the carter who heard the list read, is in the House; her cart and oxen wait at the winch-house below, where one of the six will stay; the rest camp on the lower terrace under the gate.",
@@ -589,19 +589,7 @@
       "bound": "2026-11-10"
     }
   ],
-  "open_choice": {
-    "chapter": 11,
-    "scene": "climax",
-    "ask": "What does Darrow do?",
-    "options": [
-      "Ask the holds for the names of their dead at Harrow Ford, to say beside the Ninth's wherever he says those.",
-      "Ask for a spear and a post on the wall for the next time the Tide comes, sworn to Ilse for it.",
-      "Ask for nothing: give the asking back the guest's way, and eat at their fire."
-    ],
-    "default": 3,
-    "opened": "2026-12-24",
-    "carries": 2
-  },
+  "open_choice": null,
   "saga": {
     "finale_book": 6,
     "chapters_per_book": 4

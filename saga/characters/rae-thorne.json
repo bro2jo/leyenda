@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "11",
-    "scene": "climax",
+    "scene": "choice",
     "place": "the-thornwild",
-    "anchor": "chronicle/11-tal.html#climax"
+    "anchor": "chronicle/11-tal.html#choice"
   },
-  "last_seen_doing": "Put Darrow's answer over unmended, *stupid* and all; put over the grey man, and the old woman at her door; hung his own lamp on the short side of the yoke and lit him up the hill.",
-  "now": "At Darrow's side in Corrach's hall.",
+  "last_seen_doing": "Put his ask over to four holds; sat beside him while the names came; looked round at him when he stopped one short.",
+  "now": "On the bench beside Darrow in Corrach's hall.",
   "story_so_far": "Rae told Darrow what a gift before an ask means, and stood at his shoulder to put it all into the clans' tongue and back. She put over his answer without mending it. When Wren said she wanted the book of names, Rae's hands stopped on the trace, and Darrow let it be.",
   "quote": {
     "text": "There's a lamp for every road, they say down there. I carry for the one on this road.",
@@ -1355,6 +1355,12 @@
       "evidence": "she gave them the one for an ox that walks out on thin ice because it has seen hay on the other side"
     },
     {
+      "fact": "When Darrow stopped before the last of the Ninth's names, she looked at him as if he had stopped one stair short.",
+      "chapter": "11",
+      "scene": "choice",
+      "evidence": "She was looking at him as if he had stopped one stair short of the bottom."
+    },
+    {
       "fact": "As a girl she rode the box of her grandmother's cart on the Holloway, and was let hold the lines on the straight.",
       "chapter": "tale02",
       "scene": "p1",
@@ -1896,6 +1902,10 @@
     {
       "chapter": "11",
       "scene": "climax"
+    },
+    {
+      "chapter": "11",
+      "scene": "choice"
     },
     {
       "chapter": "tale02",

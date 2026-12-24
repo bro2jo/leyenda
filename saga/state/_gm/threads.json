@@ -214,7 +214,8 @@
         "10:s5",
         "10:climax",
         "11:s2",
-        "11:climax"
+        "11:climax",
+        "11:choice"
       ]
     },
     {
@@ -223,13 +224,14 @@
       "truth": null,
       "feeds": "Darrow's guilt",
       "status": "open",
-      "who_knows": "Darrow; the reader; Marrant (read it) and Aldric (when it reaches him), from Darrow's letter, that he turned toward Tobin. Rae carted his bundle (GM; not on the page).",
-      "note": "11:climax: he told four holds he turned for one of his own going under; still no name said aloud.",
+      "who_knows": "Darrow; the reader; Marrant (read it) and Aldric (when it reaches him), from Darrow's letter, that he turned toward Tobin. Four holds and the company have heard him say every name of the Ninth's dead but one, and that he cannot say that one. Rae carted his bundle and knows which name was left out (GM; the page has only her look).",
+      "note": "11:choice: forty said aloud in Corrach's hall, the last one not: nineteen, sang, at his left knee.",
       "on_page": [
         "00:I",
         "03:s2",
         "03:s3",
         "11:climax",
+        "11:choice",
         "tale01:p2",
         "tale01:p3"
       ]

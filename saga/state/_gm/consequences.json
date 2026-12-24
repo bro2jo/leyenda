@@ -3043,6 +3043,72 @@
         "\"I was sent.\"",
         "Say the names of the Ninth's dead, one after another, all of them, and nothing of himself."
       ]
+    },
+    {
+      "id": "c11.3",
+      "made": {
+        "chapter": 11,
+        "scene": "climax",
+        "date": "2026-12-24"
+      },
+      "chose": "By the law of asking, asked four holds for the names of their dead at Harrow Ford, to say beside the Ninth's wherever he says those.",
+      "now": {
+        "approval": {
+          "rae": 6,
+          "maelis": 8,
+          "ilse": 5,
+          "hollis": -6,
+          "wren": -2
+        },
+        "bearing": {
+          "sworn": 2
+        },
+        "factions": {
+          "thornwild": 5
+        }
+      },
+      "due": [
+        {
+          "id": "c11.3a",
+          "when": "book5:beat2",
+          "at": "book5:beat2",
+          "weight": "scene",
+          "what": "At Harrow Ford he has the clans' dead to say beside the Ninth's, and says them. The bereaved man of the high hold gave him one son's name and kept the other until Darrow has said the last of his own (Tobin Marsh): when that name is said, the second son's is owed to him, by the man himself or by whoever carries it.",
+          "status": "pending"
+        },
+        {
+          "id": "c11.3b",
+          "when": "later",
+          "at": "later",
+          "weight": "color",
+          "what": "Someone hears him at the names, on his feet, in daylight, as Maelis ordered: the holds' dead after the Ninth's, all in one breath with no seam between, and stopping one short.",
+          "fits": "present.maelis",
+          "priority": 2,
+          "status": "pending",
+          "offered": 1,
+          "offered_at": [
+            "ch11:choice"
+          ]
+        },
+        {
+          "id": "c11.3c",
+          "when": "later",
+          "at": "later",
+          "weight": "scene",
+          "what": "Hollis has the Sixth's dead by heart too, and nobody has asked him for them. He said so once, badly. One day he gives them, or Darrow asks properly.",
+          "fits": "present.hollis",
+          "priority": 3,
+          "status": "pending",
+          "offered": 1,
+          "offered_at": [
+            "ch11:choice"
+          ]
+        }
+      ],
+      "declined": [
+        "Ask for a spear and a post on the wall for the next time the Tide comes, sworn to Ilse for it.",
+        "Ask for nothing: give the asking back the guest's way, and eat at their fire."
+      ]
     }
   ],
   "rules": [

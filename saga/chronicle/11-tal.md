@@ -704,3 +704,137 @@ Somebody put that into the clans' tongue without being told to, and the slow lau
 1. **Ask the holds for the names of their dead at Harrow Ford, to say beside the Ninth's wherever he says those.** *(Maelis and Rae approve; Hollis does not.)*
 2. **Ask for a spear and a post on the wall for the next time the Tide comes, sworn to Ilse for it.** *(Ilse and Rae approve; Wren and Hollis do not.)*
 3. **Ask for nothing: give the asking back the guest's way, and eat at their fire.** *(Hollis and Wren approve; Ilse does not.)*
+
+### Choice — Said Back
+
+"I'm not thirsty," said Darrow, over his shoulder.
+
+Then he turned round to them again.
+
+"The people you lost at the ford," he said. "I'd like to have their names."
+
+Rae looked at him before she put it over.
+
+"I've forty-one of my own. I say them. I'd put yours in with them, if you'd let me, and say them wherever I say mine. I'd want to get them right." He tried to think how a thing like that was meant to finish. "That's it. That's the one thing."
+
+The laugh had died off somewhere about the middle benches. Over by the wall the long grey man put his hat back on, and went out, and the whole of the high hold went out after him.
+
+"Was that a no?" said Darrow.
+
+"It was the night," said Rae. "Nobody answers on the night."
+
+---
+
+"I said a *drink*," said Hollis.
+
+He was on the edge of the bench at the guests' end with the leg off, rubbing the stump with both thumbs, and there was no laughing in him.
+
+"You're a greedy bastard, do you know that? You've forty-one already. I can hear you at them. You go quiet about the middle of the night and I lie there and listen to you not sleeping, and it's an hour, and then it's another bloody hour. And now you want theirs."
+
+"I put them there."
+
+"And I was where? I went in a hundred yards down from you, with the whole Sixth behind me. Nobody's ever asked me for mine."
+
+Darrow had shared a hall, a road and a cart with him since the summer, and it was true.
+
+"Would you give me them?" he said.
+
+"No," said Hollis. "Go to sleep." He lay down and got the blanket up over his ears. It was some time before he spoke again, from under it. "They'd have given us one, too."
+
+---
+
+"When do you say them?" said Maelis.
+
+She had his coat off him and her thumb in his back, in what light there was at that hour.
+
+"At night."
+
+"Lying down."
+
+"Yes."
+
+"Stop it. Once a day, on your feet, in daylight, out loud. All of them, and then you've finished until tomorrow."
+
+"What does it matter if it's out loud?"
+
+"You grind your teeth," said Maelis. "You can't do both."
+
+---
+
+They came on the third night, and they came singly, because it turned out nobody could answer for anybody else's.
+
+Somebody had put a bench by the third post. He supposed that was for him. Rae sat down on one side of him, and Wren on the other, with the ledger open on a clean page and the pencil licked, and Ilse came past on her way to the hearth and closed one red hand round the pencil.
+
+"Not in book," said Ilse.
+
+"It's only so he'll have it right."
+
+"Names in books, they take away on a cart."
+
+Wren looked at the clean page for a while. She shut the ledger on it.
+
+"How's he going to remember them, then?" she said.
+
+"How does he keep the others?" said Ilse, and gave her back the pencil.
+
+The first was the woman who had hit him. She sat straight down on the boards in front of him, close, with her knees against his boots, and said a name; and he had it already. He had had it since the day he came. It had been in the middle of the rest of what she said to him, out there on the path, with her fist going back.
+
+"Torrin," said Darrow.
+
+She waited, to see if there was any more wrong with it than that. Then she took him by the chin and turned his face to the lamp and had a look at the small white mark on his lip. It seemed to have healed to her liking. She got up and went and sat with her man.
+
+He got hardly any of the others at the first try. They leaned in and said them to him slowly, with a great deal of lip, as if to an idiot or a horse, and he said them back, and they winced; and the children up on the shelves, who had every one of them by heart, began putting him right in chorus. Haskel's grandmother gave him five, off her fingers. When he had all five of them back to her she cackled, and told Rae something behind her hand.
+
+"One of those is a dog," said Rae.
+
+"Which?"
+
+"She'd sooner not say. She says he was in the water with the rest of them."
+
+"Then he's in," said Darrow.
+
+A big man of Corrach's watch sat down, and could not do it, and went away to the end of the line. He did that twice more. The fourth time he said it so low that Rae had to ask him for it again. The far hold's elder gave him a brother. The old woman of the high hold stayed on her feet, and said hers to the lamp by his boot, one short word, and stood there afterwards with her jaw working. Some stayed where they were. Corrach's old man sat through the whole of it across the fire with his arms folded, and looked at Darrow, and let him see that he was not coming.
+
+He knew only one way to keep a name, and that was where it rode. So he put them in the line. He put them in behind the last file of the Ninth, as they came to him: a smith, and two sisters, and a boy of eleven, and an old man who had been sitting on the bedding, and the dog; and he looked back down it, and there they all were, coming on behind at the walk.
+
+"Thirty-two," said Wren, very quietly, as if it had got out by itself. "And the dog."
+
+The long grey man was last. He took his hat off, and lowered himself down on to the floor a joint at a time, and got comfortable, and said something short.
+
+"He says, you first," said Rae.
+
+"Me first what?"
+
+"Yours. He says you've sat there and heard everybody's. He'll hear yours."
+
+Forty-one was a great many, for a man who had not said one of them aloud since the river. He started because he could not think of a way not to. "Dunstan Rooke," he said. "Wat Amery. Hew Amery. They were cousins." He had meant to keep it to the names. He went on back through the line at the pace it rode, file by file, and there was the one who had owed him money, and the one who had been married at lambing, and the one nobody could stand; and it took as long as it took, and the hall let it. Rae had her hands in her lap; names went over by themselves. The man on the floor listened to every one of them with his head bent, and his lips moved a little after each, trying it.
+
+Then there was only the last. It was the near file, at the front, next to his own left knee: nineteen years old, and he sang all the time, and he could not sing. Darrow breathed in for it. He had his mouth open.
+
+"That's them," he said.
+
+Rae's head had come round. She was looking at him as if he had stopped one stair short of the bottom.
+
+The man on the floor waited a bit longer. Then he said a few words, mildly.
+
+"He says you took a breath," said Rae.
+
+A log settled in the hearth, and somebody got up and saw to it.
+
+"There's one more," said Darrow. "I can't do that one."
+
+It was not long, in the clans' tongue. The man heard it, and nodded, and looked down at his own hands. He held one of them up between the two of them, with two fingers out of it, and nobody on the shelves took it for the ox. He folded down the first.
+
+"*Eskil*," he said.
+
+"Eskil," said Darrow.
+
+It was wrong. The man took hold of his jaw, not gently, and shifted it, and said it again. They went at it for some while, the pair of them, nose to nose, the one shaking his head and the other starting over, until all at once it stopped being a noise and was somebody's name. He had been twenty-two, Rae said. He was good with beasts. He was the one of them who talked.
+
+The man let go of him. He got himself up off the boards by way of the bench, and found his hat.
+
+"There were two," said Darrow.
+
+The man looked at the finger he still had up, and said something to it, and Rae took her time.
+
+"He says he'll keep that one by him," said Rae, "till you've got yours."

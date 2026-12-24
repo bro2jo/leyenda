@@ -4,15 +4,15 @@
 
 **BOOK III — THE RUNNING DARK · Chapter 12 — The Book of Names**
 
-- **Where:** The Thornwild; Corrach's hall, on the bare place by the third post, with four holds waiting for what he asks.
+- **Where:** The Thornwild; Corrach's hall, on the bench by the third post.
 - **The quest:** *Over the River.* Over the frozen Wend, household at a hearth in the Thornwild, with his sword on the door-warden's pegs. Four holds have asked him by their law whether he went gladly into the ford; he told them, and they have given him four lamps lit and seven dark. The grey ones stand on the river ice below, more of them every dusk, and the holds that must face them have still to hear what he will ask.
 - **What Darrow is fighting right now:** A verdict more dark than lit, and four holds that will hear him ask for one thing.
-- **With him:** Maelis Vorne (In Corrach's hall.) · Ser Hollis Garrow (In the hearth chair in Corrach's hall, wanting a drink.) · Wren Ashdown (In Corrach's hall with her ledger shut, and a count she will not tell him.) · Rae Thorne (At Darrow's side in Corrach's hall.) · Ash (At Corrach's gate with Rae.)
-- **Also here:** Garret (Stopped dead in the hall door with the night's wood in his arms when Darrow gave the hold sign, until he was told to carry on.) · Ilse (Told Darrow how the holds give a verdict; said what theirs would cost him; stood him on the bare place by the post again to ask his one thi…)
+- **With him:** Maelis Vorne (In Corrach.) · Ser Hollis Garrow (At the guests' end of Corrach's hall, out of temper with Darrow.) · Wren Ashdown (On the bench beside Darrow, with her ledger shut.) · Rae Thorne (On the bench beside Darrow in Corrach's hall.) · Ash (At Corrach's gate with Rae.)
+- **Also here:** Garret (Stopped dead in the hall door with the night's wood in his arms when Darrow gave the hold sign, until he was told to carry on.) · Ilse (Stopped Wren writing the names down.)
 - **The tales:** Tale 1 — Where Not to Stand (told in full) · Tale 2 — Road's the Road (told in full) · Tale 3 — Two Boys Holding Horses (2 of 3 told)
-- **Against him:** A verdict more dark than lit, and more grey ones on the ice every dusk.
-- **Next:** What Darrow asks of four holds.
-- **Open choice (the climax of Chapter 11):** What does Darrow do? 1. Ask the holds for the names of their dead at Harrow Ford, to say beside the Ninth's wherever he says those. / 2. Ask for a spear and a post on the wall for the next time the Tide comes, sworn to Ilse for it. / 3. Ask for nothing: give the asking back the guest's way, and eat at their fire.
+- **Against him:** A verdict more dark than lit, more grey ones on the ice every dusk, and one name he can't say.
+- **Next:** A book of names, and whose name Wren is looking for.
+- **Open choice:** none.
 
 *The records behind this page: `saga.py history`, `saga.py threads` (GM), `saga.py brief` before writing. Open threads and the GM's plan live under `saga/state/_gm/` and never appear here.*
 

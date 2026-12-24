@@ -14,6 +14,9 @@ Anything named in the Chronicle that isn't already in `bible/` goes here the fir
 - **Brother Cobb** — The House's farrier: a lay brother, short and wide, who shoes nothing and makes everything else at the forge under the cloister wall, from the cage's pins to the bell clappers to Hollis's beech leg. He held the branding iron at the fairs for twenty years before the mountain and keeps the lance brands chalked by his door. He has never been bitten by anything in his life; the half-ring of marks on his right hand is a burn (Ch 4 Between).
 - **Oddny of Haskel** — Rae Thorne's grandmother, Thornwild-born, who came over the Wend behind a Lowmarch drover; Rae named herself to the clans' watch as hers, in the clans' way: Rae, of Oddny, of Haskel (Ch 8 Sc 5).
 - **Corrach** — Ilse's clan, one of the holds that ran for the ford at midsummer; the long hall said the name with her when she gave it at the fire (Ch 9 Climax).
+- **Dunstan Rooke, Wat Amery and Hew Amery** — Three of the Ninth's forty-one, the first Darrow says aloud; the Amerys were cousins (Ch 11 Choice).
+- **Torrin** — One of the clans' dead at Harrow Ford: the name the woman of Corrach said to Darrow in the yard the day she hit him (Ch 11 Choice).
+- **Eskil** — One of the clans' dead at Harrow Ford, twenty-two, a son of the long grey man of the high hold. He was good with beasts, and he was the one who talked (Ch 11 Choice).
 
 ## Places and things
 - **Field-stones** — slabs of black Oathstone in iron frames, one per lance, hauled on ox-carts; knights kneel and touch them before battle to be filled with Grace (Prologue).

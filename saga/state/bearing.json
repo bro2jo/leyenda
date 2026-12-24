@@ -47,16 +47,16 @@
       }
     },
     "sworn_unsworn": {
-      "value": -6,
+      "value": -8,
       "left": "Sworn",
       "right": "Unsworn",
       "moved": {
-        "left": 8,
+        "left": 10,
         "right": 2
       },
       "rungs": {
         "lean": "Sworn",
-        "named": null,
+        "named": "Sworn",
         "mixed": false
       }
     }
@@ -329,6 +329,12 @@
       "date": "2026-12-24",
       "axis": "candor_guile",
       "delta": 0
+    },
+    {
+      "why": "c11.3",
+      "date": "2026-12-24",
+      "axis": "sworn_unsworn",
+      "delta": -2
     }
   ],
   "ladder": {
@@ -361,9 +367,9 @@
     },
     {
       "axis": "sworn_unsworn",
-      "rung": "lean",
+      "rung": "named",
       "pole": "Sworn",
-      "name": "the Dutiful"
+      "name": "the Faithful"
     }
   ],
   "epithet_next": "Plainspoken",

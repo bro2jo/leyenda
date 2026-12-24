@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "11",
-    "scene": "climax",
+    "scene": "choice",
     "place": "the-thornwild",
-    "anchor": "chronicle/11-tal.html#climax"
+    "anchor": "chronicle/11-tal.html#choice"
   },
-  "last_seen_doing": "Tried the dead place on Darrow's back with her thumb and caught him in a lie about it; let him take the yoke up the hill at a walk.",
-  "now": "In Corrach's hall.",
+  "last_seen_doing": "Ordered Darrow to say his dead in daylight, standing and out loud, once a day, and then stop.",
+  "now": "In Corrach.",
   "story_so_far": "Maelis tried the grey hand's print on Darrow's back with a needle, and told him the holds had asked the wrong question: what did the going do to him? She listened to his answer with a cup going cold in her hands.",
   "quote": {
     "text": "The slow way, Captain. Every time. Or I'll have Wren count your steps and read me the number at every bell.",
@@ -901,6 +901,12 @@
       "chapter": "11",
       "scene": "climax",
       "evidence": "\"*Walk*,\" said Maelis."
+    },
+    {
+      "fact": "She told Darrow to say his dead once a day, on his feet, in daylight, out loud, and then be finished until tomorrow.",
+      "chapter": "11",
+      "scene": "choice",
+      "evidence": "Once a day, on your feet, in daylight, out loud."
     }
   ],
   "relationships": [
@@ -1402,6 +1408,10 @@
     {
       "chapter": "11",
       "scene": "climax"
+    },
+    {
+      "chapter": "11",
+      "scene": "choice"
     }
   ]
 }

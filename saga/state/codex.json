@@ -86,6 +86,27 @@
           "sources": [
             "ch09:climax"
           ]
+        },
+        {
+          "name": "Dunstan Rooke, Wat Amery and Hew Amery",
+          "text": "Three of the Ninth's forty-one, the first Darrow says aloud; the Amerys were cousins (Ch 11 Choice).",
+          "sources": [
+            "ch11:choice"
+          ]
+        },
+        {
+          "name": "Torrin",
+          "text": "One of the clans' dead at Harrow Ford: the name the woman of Corrach said to Darrow in the yard the day she hit him (Ch 11 Choice).",
+          "sources": [
+            "ch11:choice"
+          ]
+        },
+        {
+          "name": "Eskil",
+          "text": "One of the clans' dead at Harrow Ford, twenty-two, a son of the long grey man of the high hold. He was good with beasts, and he was the one who talked (Ch 11 Choice).",
+          "sources": [
+            "ch11:choice"
+          ]
         }
       ],
       "intro": ""
