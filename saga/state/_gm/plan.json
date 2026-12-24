@@ -2,111 +2,99 @@
   "_about": "GM plan and position. Never rendered. Prose for beats, quests and roads lives in saga/bible/_gm/arc.md (saga.py arc <id>); this file holds state. Edit through saga.py plan where a command exists; otherwise with Edit, keeping the canonical format (saga.py fmt).",
   "position": {
     "book": 3,
-    "chapter": 11,
+    "chapter": 12,
     "beat": "b3.4",
-    "next_scene": 5,
-    "stage": "climax",
+    "next_scene": 1,
+    "stage": "scene",
     "last_written": "ch11:s4",
     "rank_on_page": "Tempered"
   },
   "book_question": "What is the Grace, really? (Book II; Darrow fights on his feet but cannot run: every fight held, not chased)",
   "chapter": {
-    "number": 11,
-    "week_start": "2026-12-13",
-    "question": "The holds have watched the Vaelmark captain carry their people over the flat; now, by their law of asking, they lay a gift at his door and ask him what he was sent to do at the ford, and whether he went gladly. What does he answer, and what will he swear?",
+    "number": 12,
+    "week_start": "2026-12-20",
+    "question": "Wren has said she wants the clerks' book of names, and has been seen looking for one. When a book comes into her hands, whose name is she looking for, what did they do to that person, and who is the name for once it is found?",
     "slots": [
       {
         "n": 1,
-        "day": "2026-12-13",
+        "day": "2026-12-20",
         "kind": "spine",
         "beat": "b3.4",
         "float": false,
-        "plan": "The day after the river line, at Haskel's hold: the Choice block left him at their gate at dawn with bread in his hand. Haskel loads its sledges and comes up the river by daylight, when the grey ones only stand, the whole hold on the ice, the old on the bedding, the children, the dogs; Darrow walks with them at the hold's pace, not ahead of it, with the old self wanting to run back first. No Rae to put anything over: the hold talks about him in front of him and laughs slowly, and a Haskel grandmother walks beside him asking him the same thing over and over in her tongue while he answers in Vaelish, and they get on. At dusk, Corrach's gate: Hollis in the chair, and Darrow comes in by the gate, as he promised; Rae sees her grandmother's people come up the river, and what she does then is hers. What the night cost at the landing is said in a line (whom Garret carried; who was not carried). Then the high hold's elder, the grandmother of the two children he carried, lays one of the high hold's lamps, unlit, on the byre's threshold where the company sleeps and goes without a word; Rae knows what it is, and goes quiet. Warden's Eye has turned in the blood: the Reckoning box carries it with its new line (it hears the word left out), and the scene shows it once, unexplained, when someone at Corrach's gate leaves the one word out of what they say to him and he hears the gap, never the word. Lore: folk.words (tal).",
-        "turn": "Darrow brings Haskel's hold in by the gate as he promised Hollis, and learns from Rae that the gift at his door means the holds will ask him a thing by their law, which he may not refuse, only answer.",
-        "tone": "wonder and comic on the ice; warm at the gate, then wary",
+        "plan": "Foldable into slot 2. The hold divides itself round the verdict: the high hold has made its own hearth in the empty byre and eats there, and the children go between. Garret comes to Darrow heels together: his first order is carried out, to the last of the hurt; he would be glad of the next. Darrow may say *go* to nobody here, by the holds' word, and Garret is not one of theirs.",
+        "turn": "Darrow has to find an order he is allowed to give a man who only wants to be given one, and gives it: tell Wren everything he ever heard read out on the burn-ground, name by name.",
+        "tone": "comic, then uneasy",
         "micro": null,
         "challenge": null,
-        "invite": {
-          "who": "hollis-garrow",
-          "kind": "opinion",
-          "want": "to have the Captain sit by his chair at the hall door, among the clan boys and the stick, and hear what he thought of last night",
-          "why_now": "he watched his captain run out of the lamplight alone from a chair he could not leave, with the horn in his hands, and has sat on it a whole day",
-          "if_ignored": "Hollis said it to the clan boys instead, at length and in language, and they learned a great many Vaelish words.",
-          "status": "passed"
-        },
+        "invite": null,
         "device_allowed": true,
-        "status": "written",
-        "wrote": "ch11:s1"
+        "status": "next",
+        "wrote": null
       },
       {
         "n": 2,
-        "day": "2026-12-14",
+        "day": "2026-12-21",
         "kind": "spine",
         "beat": "b3.4",
         "float": false,
-        "plan": "Wren and the book of names (b3.4's ground). Wren goes to Garret with her ledger and asks him, quick and flat, what became of the book the clerk read the chits into (his own words on the burn-ground): Garret tells it exactly, the Confessor's cart, the iron-bound boxes, the book sealed and carried east with the badges, and where east he never knew. Then she asks Maelis whether the far cots at the House were ever written down anywhere; Maelis answers with a question and goes back to her work. At the cart's tail Rae is mending a trace, and her hands stop, and go on. Darrow is there for all of it, and Wren does not bring it to him.",
-        "turn": "Wren says aloud, before the company, that she wants that book; Rae hears it and says nothing; Darrow sees Rae's hands stop and lets it be.",
-        "tone": "quiet, eerie at the edges",
+        "plan": "The chapter's first scene if slot 1 folds. At the forge Garret obeys: standing, eyes front, he says over every name he can remember being read off a chit, a village at a time, and Wren writes; it takes a morning, hold people stop to listen, and somebody lights a lamp. None is the one she wants. Then the exact thing: the Houses' people were never in his clerk's book. They went in another, thinner, that an older clerk kept, a man in grey who took it up to the Houses himself and brought it down again. The company has heard of that man (thread 20: the winch-house, the desk on two kegs). Rae, loading by the cart with her back to them, puts down what she is holding.",
+        "turn": "Wren learns that a book for the Houses' people exists and who kept it, and asks Garret aloud whether a woman's name was ever read; Darrow sees Rae go to the cart and stand with her hand flat on the salt, and this time he follows her.",
+        "tone": "wry, then eerie",
         "micro": null,
         "challenge": null,
         "invite": null,
         "device_allowed": false,
-        "status": "written",
-        "wrote": "ch11:s2"
+        "status": "planned",
+        "wrote": null
       },
       {
         "n": 3,
-        "day": "2026-12-15",
-        "kind": "quest",
-        "quest": "q3.hearing",
-        "stage": 1,
-        "float": true,
-        "plan": "The asking (q3.hearing stage 1). Corrach's hall at night, four holds on its benches now, Haskel's among them (Rae's grandmother's people, and Rae sitting with them), the lamps lit for the dead along the wall; Rae puts it over a line behind. Ilse has him stand where he can see the right thing: the high hold's dead under their lamps, and the two children he carried asleep against their aunt. The holds argue about him among themselves before anyone asks him anything, funny and hard (the far hold's one-legged elder for him; a high hold man who lost his sons at Harrow Ford against him; a woman who wants to know if it is true he talks to oxen), and nobody lectures. Then the question, by the law of asking: what he was sent to do at the ford, and whether he went gladly. By their law the asked answers on the third night. Lore: folk.clans.",
-        "turn": "The holds put the question to him before every hearth they have; he cannot refuse it, and he has two days to find what is true in it.",
-        "tone": "comic, then hard",
+        "day": "2026-12-22",
+        "kind": "spine",
+        "beat": "b3.4",
+        "float": false,
+        "plan": "Foldable. Rae counts Corrach's winter stores for four holds with Ilse in the store-barn, by the look of how the sacks sit, and gets a number Ilse's people had wrong by nine days. Ilse looks at her a long time and names what she is looking at: a Saltreach knowing, in a carter. She asks nothing after it. Darrow carries sacks and hears it said.",
+        "turn": "Ilse has said aloud what Rae is, or near it, and Rae asks Darrow for one more night before he asks her.",
+        "tone": "dry, wary",
         "micro": null,
         "challenge": null,
         "invite": null,
         "device_allowed": true,
-        "status": "written",
-        "wrote": "ch11:s3"
+        "status": "planned",
+        "wrote": null
       },
       {
         "n": 4,
-        "day": "2026-12-16",
+        "day": "2026-12-23",
         "kind": "spine",
         "beat": "b3.4",
         "float": false,
-        "plan": "The night between, at the menders' table after the hall is asleep. Maelis looks at the cold the grey hand printed across his back (the frost in its shape gone, the skin under it coming back slowly and in part) and gives her verdict in a word, and then puts the hall's question in her own form (\"Wrong question. What did the going do to you?\"); he does not answer her either. She gives him one thing she has kept about the far cots at the House, which is not her own story: the lamp over them was a novice's to trim, and the novice who asked for it, at nine, and kept it every night for years, was Wren. Rae comes in late from the byre and sits on the floor by the brazier, and the three of them keep a silence a while.",
-        "turn": "Darrow sees what the hall's question is really asking before he has to answer it; Maelis has given him a thing about Wren she never said aloud, and he does not yet know what it is for.",
-        "tone": "tender, low-voiced",
+        "plan": "Foldable. Hollis's class of clan boys has taken up the two-finger sign and will not stop giving it, at dogs, at oxen, at Ilse; Hollis drills them in what it is for, with Darrow made to run at them on the flat and be stopped. The bereaved man watches from the fence. On the river the grey ones stand two deep.",
+        "turn": "Darrow is stopped dead by a line of children and finds he can do it without being angry; the bereaved man says one thing to Hollis, who will not say what.",
+        "tone": "rowdy, warm",
         "micro": null,
         "challenge": null,
         "invite": null,
         "device_allowed": false,
-        "status": "skipped",
-        "wrote": null,
-        "world_move": "Snow for a day and a night; the holds brought the high hold's sledges in through the gate and built the great fire's pile higher, and nobody lit it.",
-        "world_move_used": true
+        "status": "planned",
+        "wrote": null
       },
       {
         "n": 5,
-        "day": "2026-12-17",
-        "kind": "quest",
-        "quest": "q3.hearing",
-        "stage": 2,
-        "last": true,
-        "float": true,
-        "plan": "His answer (q3.hearing stage 2). The third night, the hall full again, the high hold's gift-lamp set on the floor before him. He stands, as their law has the asked stand, and Rae puts it over a line behind him. He tells what he was sent to do: clear the ford, the Sixth and the Ninth, the Second in reserve; what the order meant; what he did, as a man who has said it once already at a meal-fire and finds it no easier. Then the second half of the question, gladly, and the hall waits, and the scene ends on the small choice. The verdict and the vow are the climax's.",
-        "turn": "Darrow must say before the holds whether he went gladly into the water at Harrow Ford, the thing he has never said to anyone.",
-        "tone": "hard, exact",
+        "day": "2026-12-24",
+        "kind": "spine",
+        "beat": "b3.4",
+        "float": false,
+        "plan": "The night in the byre (thread 18, `rae_calling_known`, `rae_brief_known`; `r.rae.ledger`). Rae takes the salt sacks off the cart-bed one at a time and brings up from under them a thin black-bound book in oilcloth, and puts it on the straw between them, shut. She tells him all of it, plainly, in the order it happened: the lamp at Coldmere, six winters, the rope and the cage and the oxen paid for and owed; what a wick is; what she was sent up the mountain to find out about since midsummer; that he was never the errand. The old clerk's crate came down the Steps the week the cage was cut, and she had the book out of it before the lid was nailed, because it was the wrong weight for letters. She should have left it at the mill. She did not, and has never opened it. Then the girl stood in the yard and said she wanted it, and that was eight nights ago, and Rae has not slept properly since. If Ilse has not named the knowing yet (slot 3), she does it here in a line Rae repeats.",
+        "turn": "Rae tells Darrow what she is and shows him the book she has kept from Wren; Darrow has it in front of him, and Wren asleep across the yard, and must say what happens next.",
+        "tone": "low-voiced, plain",
         "micro": {
           "axis": "candor_guile",
-          "ask": "The holds have asked the Vaelmark captain whether he went gladly into the water at the ford. What does Darrow say?",
+          "ask": "Rae has had the book under the salt since the mountain, and Wren does not know. What does Darrow say to her?",
           "options": [
-            "The true thing: he loved it. The water, the line, going in first. He loved it.",
-            "\"I was sent.\"",
-            "Say the names of the Ninth's dead, one after another, all of them, and nothing of himself."
+            "\"Wake her. Now. You tell her, all of it, and I'll stand there.\"",
+            "\"Give her the book tomorrow. The rest of it stays in this byre.\"",
+            "\"What would they give you for me?\""
           ],
           "bearing": [
             {
@@ -117,80 +105,69 @@
             },
             null
           ],
-          "default": 1,
-          "answer": {
-            "option": 1,
-            "by": "darrow"
-          }
+          "default": 1
         },
         "challenge": null,
         "invite": null,
         "device_allowed": true,
-        "status": "written",
-        "wrote": "ch11:s4"
+        "status": "planned",
+        "wrote": null
       },
       {
         "n": 6,
-        "day": "2026-12-18",
+        "day": "2026-12-25",
         "kind": "spine",
         "beat": "b3.4",
         "float": false,
-        "plan": "Opens on his answer, played. While the holds sit on it (their law gives a night and a day), the women carry the high hold's dead's lamps at dusk to the post by the hold's water, inside the stakes, where the clans light for their dead; Wren goes with them with her ledger and asks a clan woman, through Rae, whose lamp is whose. The woman shows her: the clans cut their dead's names into the post, so the dark can read who is being lit for (b3.4's lamp-post, planted). Wren reads the cut names with her finger, one after another, and writes nothing down. Lore: folk.lamps.",
-        "turn": "Wren learns the clans write their dead where the dark can read them; she stands at the post too long, and Darrow, on the bank above, sees that she is reading for one name and does not know whose.",
-        "tone": "grief, plain; then warm",
+        "plan": "Opens on his answer, played. Wren gets the book. The quarrel is the scene, between the two women, and it is a real one, each with a point: Wren was told second again, by the one person she never counted against anybody; Rae kept a thing for the first time in her life and kept it from the wrong person. Then Wren opens it on the forge bench, and it is the Houses' people, in an old careful hand, a line each: the name, the day, the House, and a last column with one word in it, the same word for nearly everyone (*wounds*). She goes down it quick. She turns a page. She stops, and shuts it on her finger, and asks for nobody to come with her.",
+        "turn": "Wren finds the line she was looking for and shows it to no one; Darrow, who could follow her, holds.",
+        "tone": "hard, then very quiet",
         "micro": null,
         "challenge": null,
         "invite": null,
         "device_allowed": false,
-        "status": "skipped",
-        "wrote": null,
-        "world_move": "The grey ones stood on the river ice all day where the landing had been, facing the new stakes, and at dusk the watch counted more of them than the night before.",
-        "world_move_used": true
+        "status": "planned",
+        "wrote": null
       },
       {
         "n": 7,
-        "day": "2026-12-19",
+        "day": "2026-12-26",
         "kind": "spine",
         "beat": "b3.4",
         "float": false,
-        "plan": "The day the holds give their verdict. The hall swept and its benches set in a ring, each elder's lamp carried in from each hearth: Ilse tells him through Rae that the holds give a verdict by lamps, lit or left dark, and that he will see it and not hear it. Hollis has his clan boys drilled and shows them off to the Captain whether he likes it or not. Garret comes to him heels together and reports his first order carried out, exactly, to the last of the hurt, and asks for the next one, for the next time the Tide comes to the wall; Darrow must decide what a swordless captain orders a sworn man to do there. At dusk, Wren's invitation.",
-        "turn": "Darrow knows the holds will judge him by light and not by word; Garret, who carried his first order to the letter, asks for the next, and Darrow gives it.",
-        "tone": "wary, then warm",
+        "plan": "Nobody has heard Wren count since. Maelis, scrubbing her table, tells Darrow the thing she has kept, unasked and as a report: the lamp over the far cots at the House was a novice's to trim, and the one who asked for it, at nine, and had it every night for years, was Wren; and there was one cot she always did last. Hollis has heard enough to guess and has a kind lie ready for the girl, and asks Darrow whether to tell it. At dusk Wren sends word by Ash's collar, a scrap from the ledger: the post, before dark, all of them.",
+        "turn": "Darrow understands whose cot it was before she tells him, and decides with Hollis that she will be told no kind lie; then Wren calls them.",
+        "tone": "tender, dry-eyed",
         "micro": null,
         "challenge": null,
-        "invite": {
-          "who": "wren-ashdown",
-          "kind": "opinion",
-          "want": "to give him her count of the night the line went, all of it, and have him hear it from her",
-          "why_now": "since the telling she has brought her counts to Ilse and Hollis, and the count of the night the line went has a gap in it she cannot carry alone: the hours after he ran out of the light, which she did not count",
-          "if_ignored": "Wren gave the night's count to Hollis instead, and wrote at the foot of the page whom she had meant it for.",
-          "status": "void"
-        },
+        "invite": null,
         "device_allowed": true,
-        "status": "skipped",
-        "wrote": null,
-        "world_move": "The rider's fire on the west bank went out one night and was lit again the next, farther north, nearer the marsh.",
-        "world_move_used": true
+        "status": "planned",
+        "wrote": null
       }
     ],
-    "world_moves": [],
+    "world_moves": [
+      "The rider's fire was seen from the gate two nights running, and on the second it was burning on the clans' side of the marsh.",
+      "The high hold built itself a hearth in the empty byre and ate there, and its children were caught giving the captain's sign to an ox, which ignored it.",
+      "The grey ones stood two deep on the river ice at dusk, and the watch moved its lamps closer together and had to leave the far end dark to do it."
+    ],
     "climax": {
-      "plan": "The verdict, by lamps, and the vow (q3.hearing's verdict, priced by the week's tier; never a death, never the knee: a cost on standing). Corrach's hall at dusk, swept, the holds' elders in a ring, Haskel's among them, with an unlit lamp before each, the high hold's gift-lamp at his feet, his answer of the third night on every face. One by one each elder lights the lamp before them or leaves it dark, and the hall watches the count go round (Wren counting under her breath, and stopping herself). The tier sets the count and the cost: Triumph, the ring lit but for one, and the high hold's elder lights the gift-lamp herself and gives it him to carry the next time the Tide comes; Hard-won, more lit than dark, and he carries the high hold's dead's lamps to the water with the women at dawn, a lowlander among them, which the holds will talk about all winter; Costly, half and half, and he is barred from the wall's lamps (he may run, never stand a post); Setback, more dark than lit, his sword stays at the door for the Book as it already does, and the high hold will not eat at his fire. The man who lost his sons at the ford leaves his lamp dark in every tier, and says why, to his face. Then the vow, standing (`vow_hold`; `saga.py plan flag vow_hold=true` with the record): in his own words and never explained, no charge at a line he has not looked at, and the two-finger fist held up before the hall as its form, the fist he gave himself at the dawn after the river line, now given to them. It ends on what the law of asking gives the answered: one ask of the hall in return, with his own tal laid down first.",
-      "tone": "grave, then warm",
+      "plan": "The Far Cot's Name (T6; thread 10 paid; `elspeth_named`). Dusk at the name-post by the stream in Corrach, the holds' women hanging lamps for their dead, the company come down the bank because Wren sent for them, the grey ones two deep on the river beyond the stakes. She has the book. `r.rae.ledger` holds, so the page is whole; `r.b3.wren_tells` does not, so the reveal is the paper's and not a confidence made to him. The line, in the old clerk's hand: Dame Elspeth Ashdown, the day, Saint Ysolde's; and where the others have *wounds*, the word *refused*. She was a knight who would not kneel again, and it was done to her on purpose, by order, in a House of Menders; she had taught her daughter the old script before it took all of her, a stroke at a time. Wren was nine and asked for the lamp. Tier: Triumph, she reads it aloud, all of it, and then counts Corrach's lamps until she can speak again; Hard-won, she reads it alone and gives it to Darrow to read after, and tells the rest at dawn; Costly, the witness's name is at the foot of the page, Mother Ione, and Maelis has to say whose hand that is; Setback, frost and damp have had the foot of the page, the reason is gone, and what *refused* means she must take on Ilse's word. The Book's one held silence belongs here: the count stops. As the name is said the nearest of the grey faces turn toward the post, as they turn to a lamp. Never: the Kindling's true making, the first king, what Maelis did before the House; nobody promises her that her mother can be given back. It ends with the woman who cuts the names holding out the knife to whoever will take it.",
+      "tone": "grief, exact and quiet",
       "checks": [
-        "resolve (Warden's Eye: reading the ring before the lamps are lit, who in it is for him and what the high hold's elder wants of him)",
-        "resolve (the Mender's Patience: standing still while the man who lost his sons at the ford leaves his lamp dark and tells him why, to his face)",
-        "might (what the verdict gives him to carry: the dead's lamps on a yoke to the water, the gift-lamp lit, or the dark lamps back to their hearths, the slope walked)"
+        "resolve (Warden's Eye: reading Wren, who has stopped counting, for what she needs of him and has not said)",
+        "resolve (the Mender's Patience: standing still beside her while she reads, and keeping his hands off the book)",
+        "vigor (holding the post's highest lamp up on its pole against the cold that comes off the river when the grey faces turn)"
       ],
       "options": [
-        "Ask the holds for the names of their dead at Harrow Ford, to say beside the Ninth's wherever he says those.",
-        "Ask for a spear and a post on the wall for the next time the Tide comes, sworn to Ilse for it.",
-        "Ask for nothing: give the asking back the guest's way, and eat at their fire."
+        "Take the knife and cut the name into the post himself, now, where the lamps are lit for the dead, before she has got to the end of the page.",
+        "Say that it's hers: who hears the name, and when, and whether; and wait.",
+        "Ask her for the book, to carry it west whole, every name in it, and lay it before the Houses against the men who filled it."
       ],
-      "default": 3
+      "default": 1
     },
     "previous_devices": [
-      "challenge"
+      "invite"
     ]
   },
   "core_beats": {
@@ -422,7 +399,8 @@
         8,
         9,
         10,
-        11
+        11,
+        12
       ],
       "road": null,
       "override": null,

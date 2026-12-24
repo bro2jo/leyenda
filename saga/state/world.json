@@ -2,49 +2,10 @@
   "_about": "Story state, reader-safe. Claude-owned. Update after every scene and climax. Never put real-world numbers here; GM-only state (plan, flags, factions, companions to come) lives in saga/state/_gm/plan.json and approval moves only through saga.py add. covers lists the days a scene drew on; whether a day is closed lives in the Ledger, not here. The site's Now page gives each field one job, so a fact belongs in one of them: last_beat is the latest scene or Between, current_quest.on_the_page the quest, current_struggle what he is fighting (a sentence or two), location.detail where he is (a phrase); a companion's line there is their character file's last_seen_doing. tether is projected from the records: the Tether stages the page has paid, each with the block that paid it (the Wardrobe opens its pieces for the two of them by it).",
   "book": 3,
   "book_title": "The Running Dark",
-  "chapter": 11,
-  "chapter_title": "Tal",
-  "chapter_file": "saga/chronicle/11-tal.md",
-  "scenes": [
-    {
-      "scene": 1,
-      "title": "Brann",
-      "covers": [
-        "2026-12-13"
-      ],
-      "written": "2026-12-13"
-    },
-    {
-      "scene": 2,
-      "title": "Three Columns",
-      "covers": [
-        "2026-12-14"
-      ],
-      "written": "2026-12-14"
-    },
-    {
-      "scene": 3,
-      "title": "As to a Wedding",
-      "covers": [
-        "2026-12-15"
-      ],
-      "written": "2026-12-24"
-    },
-    {
-      "scene": 4,
-      "title": "The Other Half",
-      "covers": [
-        "2026-12-17"
-      ],
-      "written": "2026-12-24"
-    },
-    {
-      "scene": "climax",
-      "title": "Eleven Lamps",
-      "covers": [],
-      "written": "2026-12-24"
-    }
-  ],
+  "chapter": 12,
+  "chapter_title": "The Book of Names",
+  "chapter_file": "saga/chronicle/12-the-book-of-names.md",
+  "scenes": [],
   "location": {
     "place": "the-thornwild",
     "detail": "Corrach's hall, on the bare place by the third post, with four holds waiting for what he asks",
