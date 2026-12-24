@@ -120,6 +120,7 @@ Anything named in the Chronicle that isn't already in `bible/` goes here the fir
 - **Haskel's hold** — A clan holdfast under a stand of black pines on the east bank of the river, three bends below Corrach: Oddny's people. Darrow ran the word there alone the night the river line went, and the whole hold came up the river to Corrach by daylight (Ch 10, the Choice; Ch 11 Sc 1).
 - **The clerk's book** — On an emptying detail a clerk reads each name off its chit into a black-bound ledger: the name, the day, the place they came from, and the House if there was one. Full, it goes sealed in a box with the unpicked badges onto the Confessor's cart, east (Ch 10 Sc 5; Ch 11 Sc 2).
 - **The asking** — The clans' law of asking: the gift is laid down first, unexplained; the asked may not refuse the question; and nobody answers on the night. The asked takes it away and comes back on the third night to stand and say it (Ch 11 Sc 1; Ch 11 Sc 3).
+- **The post of names** — A thick grey post by the stream in Corrach, inside the stakes, cut from top to bottom with names. The clans hang lamps round it for their dead and cut the names there, because, as Rae had it, the dark can read (Ch 11 Climax).
 
 ## Songs and verses
 

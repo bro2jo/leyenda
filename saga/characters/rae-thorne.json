@@ -35,13 +35,13 @@
   },
   "last_seen": {
     "chapter": "11",
-    "scene": "4",
+    "scene": "climax",
     "place": "the-thornwild",
-    "anchor": "chronicle/11-tal.html#scene-4"
+    "anchor": "chronicle/11-tal.html#climax"
   },
-  "last_seen_doing": "Stood at Darrow's shoulder and put his answer into the clans' tongue, unmended.",
-  "now": "At Darrow's shoulder in Corrach's hall.",
-  "story_so_far": "Rae carried the company's words to Ilse and back in the clans' tongue. In Corrach's byre she told Darrow she keeps him, on purpose, and kissed him. She kept the name of the hold below from him, knowing he had heard it. On the night the line went she hauled the last sledge in with Hob, and said the name aloud at last.",
+  "last_seen_doing": "Put Darrow's answer over unmended, *stupid* and all; put over the grey man, and the old woman at her door; hung his own lamp on the short side of the yoke and lit him up the hill.",
+  "now": "At Darrow's side in Corrach's hall.",
+  "story_so_far": "Rae told Darrow what a gift before an ask means, and stood at his shoulder to put it all into the clans' tongue and back. She put over his answer without mending it. When Wren said she wanted the book of names, Rae's hands stopped on the trace, and Darrow let it be.",
   "quote": {
     "text": "There's a lamp for every road, they say down there. I carry for the one on this road.",
     "chapter": "06",
@@ -1349,6 +1349,12 @@
       "evidence": "\"I'll put over what you say,\" she told him, low. \"I'll not mend it.\""
     },
     {
+      "fact": "She gave the holds their own word for *stupid* when Darrow asked her to: the one for an ox that walks out on thin ice.",
+      "chapter": "11",
+      "scene": "climax",
+      "evidence": "she gave them the one for an ox that walks out on thin ice because it has seen hay on the other side"
+    },
+    {
       "fact": "As a girl she rode the box of her grandmother's cart on the Holloway, and was let hold the lines on the straight.",
       "chapter": "tale02",
       "scene": "p1",
@@ -1886,6 +1892,10 @@
     {
       "chapter": "11",
       "scene": "4"
+    },
+    {
+      "chapter": "11",
+      "scene": "climax"
     },
     {
       "chapter": "tale02",

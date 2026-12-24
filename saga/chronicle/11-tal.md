@@ -428,3 +428,279 @@ At his shoulder he heard Rae breathe in, ready to say it after him, whatever it 
 1. **"I loved it. The water, the line, going in first. I loved it."**
 2. **"I was sent."**
 3. **Say the names of the Ninth's dead, one after another, all of them, and nothing of himself.**
+
+## Climax — Eleven Lamps
+
+"I loved it," said Darrow.
+
+Rae had the breath ready, and for a moment she only had the breath.
+
+"The water, the line, going in first. I loved it."
+
+She had one word to put it in, and it was the old woman's. He heard it go by in the middle of what she said, the word for how you go to your wedding, and the high hold's elder, who had been leaning toward the lamp, sat back.
+
+"I was laughing," he said. "I'm told you could hear it a long way off. I'd sixty horses behind me and nobody in front, and the sun in the spray, and if it had been left to me that river would never have had another side." He waited for Rae to catch up. He found that he was saying it to the long grey man, and he went on saying it to him. "Then my horse went down. I was on my feet on the stones, and there was one of mine going under, and I turned for him, and the knee twisted. And as soon as it twisted, I hated it. All of it. As quick as that."
+
+Rae said it.
+
+"How stupid was I?" said Darrow.
+
+She turned her head and looked at him. "You want that put over?"
+
+"Yes."
+
+They had four words for stupid, she told him afterwards, and she gave them the one for an ox that walks out on thin ice because it has seen hay on the other side. Up on the shelves a child laughed, and was sat on.
+
+By the hearth Hollis had the strap all the way undone and the cup half off. Darrow shook his head at him. Hollis looked at him a good while longer. Then he pushed the cup home and did up the buckle, and it took him two tries to find the hole.
+
+"She says that's both halves," said Rae. "They'll go off and sit with it now. A night and a day." She let go the rest of the breath. "Come by the fire. Your teeth are going."
+
+He came by the fire. Maelis had held the same cup through the whole of it, and now she drank it off, stone cold, and put her thumb into the middle of his back, hard, through the coat, on the place where there had been nothing.
+
+"Feel that?"
+
+"Yes," said Darrow.
+
+"Liar," said Maelis, and moved over so that he could get at the warm.
+
+---
+
+"You had to put *stupid* in," said Hollis.
+
+He had waited until the benches were emptying, and he said it to the leg.
+
+"It was true."
+
+"It was true of you. I'd the whole Sixth sat there in the wet with their guts turning to water. And I heard you go in laughing, and I thought, well, that's all right, then. And I took them in after it." He gave the strap another tug it had no need of. "So what does that make me?"
+
+Darrow thought about it.
+
+"Sent," he said.
+
+Hollis opened his mouth and shut it again. He went a slow dark red from the collar up, and it might have been going to be anything. Then a noise got out of him by way of the nose.
+
+"You're a bastard, Captain," said Hollis, and put up an arm to be hauled out of the chair.
+
+---
+
+"Each old one brings a lamp," said Ilse.
+
+She was splitting kindling in the yard, the next noon, and she went on splitting it.
+
+"They put it down. They want you at the fire, they light it. They do not, they leave it. Nobody says. You look."
+
+"And if it's more dark than lit?"
+
+She stood the next billet on the block and considered him over it, in case it was a joke.
+
+"Then it is more dark than lit," said Ilse, and hit it.
+
+It was a long day to be looked at in. The grey ones had been out on the river ice since morning, where the landing used to be, all of them facing the new stakes, and when the watch counted them at the first of the dusk there were more than there had been the night before. They counted again, and there still were. Rae came down off the gate and said the rider's fire was gone from the west bank. It had been out one night, and now it was lit again a good way north, up toward the marsh, and she would have liked to know what had been wrong with where it was.
+
+With an hour of light left the high hold's women took the lamps down off the sleeping-shelf, the five and then all the others, and lit them, and carried them out and down to the stream. There was a post there, inside the stakes, grey and as thick as a man. He had walked past it since the day he came and taken it for something you tied a boat to. He came as far as the top of the bank with an armful of Ilse's kindling, and from there, with the lamps going up round it on their hooks, he saw that it was cut all over, in small close rows, from as low as a child could reach to as high as a man could.
+
+"It's names," said Rae, beside him. "Whoever's being lit for. So it can read who they are."
+
+"So what can?"
+
+"The dark," said Rae, as if he had asked her what hay was for.
+
+One of the women had got out a knife and was starting on a new row. Another had taken Wren by the finger, and put the finger in the cuts, and was walking it along and saying them for her; and somewhere in the third name Wren got the trick of the letters, and took her finger back, and went on by herself. She had the ledger shut under her arm. The women finished, and stood a while, and climbed up past Darrow to the hall, and Wren was still down there. She had gone round to the side with no light on it. She was going fast, a row at a touch, as she went down a page of somebody else's figures when there was only one of them she wanted.
+
+He did not know whose it would be.
+
+When she came up the bank at last she had a splinter in the finger and was working at it with her teeth.
+
+"Technically," said Wren, round it, "you could have had nine."
+
+"Nine what?"
+
+"Lamps. There's eleven. I did it last night, before you opened your mouth. If you'd said *sent*, seven. If you'd stood there and said all your dead men, nine. Nobody leaves a lamp dark on a list of dead men." She got the splinter, and looked at it, and flicked it away down the bank.
+
+"And for what I did say?"
+
+"I'm not telling you," said Wren. "You'd only say it out loud to somebody."
+
+---
+
+They had put out every light in the hall but the hearth.
+
+The boards had been swept until they squeaked. In the middle of them stood eleven stools, in a ring, with eleven old people on them, or whoever each hold had that would do for one; and on the floor before each a lamp, wiped clean and unlit. There was a dish of pine splints by the fire. Four holds stood behind the stools, packed to the walls, and the children hung off the shelves to see. Darrow had the middle, with the high hold's lamp by his boot, and Rae to put over whatever was said to him, and so far that was nothing.
+
+He looked round the ring.
+
+`[RESOLVE · DC 22]` d20 **6** +1 resolve +4 proficiency +5 Warden's Eye V -2 chapter 11 Setback = **14** — *Failure*
+`[INSPIRATION]` 3 → 2 · cast again
+`[RESOLVE · DC 22]` d20 **12** +1 resolve +4 proficiency +5 Warden's Eye V -2 chapter 11 Setback = **20** — *Partial: success at a cost*
+
+He went at it from the saddle. Who was solid, who would give, where it was thin. By the time he had come round to the high hold's three, side by side with their hands shut in their laps, he had his chin down, and he gave the old woman in the felt boots a look he used to keep for the man he meant to ride at. She saw it. He watched her see it, and it was too late to take it off his face.
+
+So he looked again, at her this time, and at what was in front of her. The others had wiped their glasses. She had filled hers. There was oil in it to the very brim, so that it shook whenever anybody trod on the boards, and a new wick, and she had taken the stool next to the splints. She had come here meaning to light it. She had walked down that hall to him with her word about weddings and wanted him to tell her no.
+
+Corrach's old woman got up, with a hand on her neighbour's head to do it, and took a splint to the fire, and lit her lamp.
+
+"One," said Wren, behind him somewhere, under her breath.
+
+It went round with the sun. Corrach's old man, who had told the hall about the bear, looked down at his lamp and folded his arms, and it took Darrow a moment to see that he had just been told. Next to him was the woman who had hit Darrow in the mouth the day he came. She was up and back with the splint before he had finished bracing for it. She lit the thing much as she had hit him, and then looked up to make sure he had got it.
+
+"Two," said Wren. "And one."
+
+Haskel's watch-leader lit his, and touched it on the top, twice, as he touched everybody he counted. Haskel's grandmother had walked up a river beside Darrow for half a day, asking him the same question, and been delighted with his answers. She beamed at him. Then she bent and moved her lamp back a little, so that nobody should kick it, and left it dark. So did the man beside her, whom he had never spoken to in his life.
+
+The far hold's elder got down on the floor to do his. He had his peg off, and would not be helped, and it took him three splints. The grandmother next to him said something to Darrow out of her furs.
+
+"She says you're a good horse," said Rae.
+
+Her lamp stayed as it was.
+
+That left the high hold. The first of its three was a girl of twenty or so with a baby's sick on her shoulder, and she was on that stool because the man whose hand they could not get open had been going to sit there. She never lifted her head.
+
+"Four," said Wren. "Five." Then he heard her stop.
+
+The long grey man had stood up.
+
+He came across the ring with his hands hanging and stopped very close, as you would to look at a horse's teeth, and he talked to Darrow quietly, and to nobody else. When Rae began to put it over he did not wait for her. The two voices went on together, the low one and the lower.
+
+`[RESOLVE · DC 22]` d20 **12** +1 resolve +4 proficiency +5 The Mender's Patience V -2 chapter 11 Setback = **20** — *Partial: success at a cost*
+
+"He wants to know how long," said Rae.
+
+"How long what?"
+
+"You loved it till your knee went. That's what you told them. He says, how long was that? From the bank."
+
+He knew it to the stride.
+
+"Half the river," said Darrow.
+
+She told him, and the man nodded. He seemed to have worked it out already and only wanted it checked.
+
+"He says his boys were in that half." Rae had stopped looking at either of them. "They'd gone out on the stones to bring the carts over. He says, you hated it when it was your leg."
+
+Darrow stood there. He kept his feet where they were, and his hands open, and his eyes on the man's face, which was a mild face, tired round the eyes, with a nick on the chin where he had shaved for tonight. It went in, and went on going in, and he let it. That was all that was wanted of him. He very nearly managed it.
+
+"What were they called?" he said.
+
+He felt Rae not want to. Then she said it, and the whole hall hissed at him, down to the children, with their fingers up; and the man looked at him as if he had found a hand in his coat.
+
+"He says you don't ask him that," said Rae. "Not with your hands empty."
+
+The man went back to his stool. He set his lamp straight in front of him, and left it.
+
+There was only the one after that, and it could not have changed anything. The old woman took her time. The girl was at her shoulder, the one Darrow had carried. She had got a splint out of the dish at the very beginning and had it ready in her fist, and now she held it out. The old woman took hold of the small wrist, and brought it down into her lap, splint and all, and kept it there. She looked across at Darrow until everyone had seen. The oil shook in the glass.
+
+Four of them were lit. It was enough to see the other seven by.
+
+"More dark than lit," said Darrow.
+
+"Yes," said Ilse, from the edge of the ring. "So the sword stays on the wall. You come when the watch says come. You carry what they give you. You do not say *go* to anybody, here." She thought it over. "Four is not none," said Ilse.
+
+People were beginning to shift about. Somebody at the back was already asking who had the bowls. It was finished, and he was still standing in the middle of it.
+
+"I've something to say," he told Rae. "It's not an answer. Nobody asked me."
+
+"Say it, then."
+
+"I can't do anything about that half of the river." He said it to the ring, the lit ones and the dark ones as they came. "But I won't go in at a line again till I've seen what's behind it. Not for an order. Not if there's one of mine in the water. Not if it's you, on that wall, shouting for me. I'll look first."
+
+It took Rae two goes. When she had done, the big spearman of Haskel's wanted to know something, over the heads.
+
+"He says, what if there's no time to look?"
+
+"Then somebody else can go in first," said Darrow.
+
+He put up his right hand and shut it, the two slow fingers last, and put the other two out, and held it at the height of his shoulder, where a man at the back of a line could see it over the men in front.
+
+The hall studied it.
+
+Up on the shelves a small voice said one word, with great confidence.
+
+"He says that's the ox," said Rae.
+
+"It means stop." Darrow kept it where it was. "Stop where you are, don't go in. It's a captain's sign. I never gave it."
+
+And down by the door, Garret of the Third Lance had stopped. He had been bringing in the night's wood. He had one foot over the sill, and split logs up to his chin, and the snow blowing in past him on both sides, and he stood there eyes front like a gatepost while a dozen people shouted at him about the draught. In the hearth chair Hollis had his own fist up at his shoulder with the two fingers out of it, passing it back, as a sergeant does, to whoever was behind. There was water running down into his beard, and he let it run.
+
+"Carry on, Garret," said Darrow.
+
+"Ser," said Garret, and brought in the wood.
+
+---
+
+"What happens to those?"
+
+The four had been carried off to their hooks. The seven were still on the boards where they had been left.
+
+"They go home," said Rae. "There's to be one at every door by full dark. They'll light them off their own hearths."
+
+"Who takes them?"
+
+"Whoever brought them, I'd think. What are you doing?"
+
+There was a water-yoke on the wall by the door. He had to reach past his own sword to get it. He went round the ring and picked them up, one after another, and the old people watched him do it; and when he came to the one with the nick on his chin, and stopped, the man looked at the yoke for a time and then moved his foot out of the way. Four on one side, three on the other. It swung. Rae looked at it with her head tilted, and went back for the lamp he had left standing in the middle of the floor, the gift, his own, and hung it on the short side.
+
+"There," she said. "Now it'll ride."
+
+Maelis was in the doorway. She looked at the yoke, and then past him at the path, which went uphill and shone.
+
+"*Walk*," said Maelis.
+
+`[MIGHT · DC 14]` d20 **19** +2 might -2 chapter 11 Setback = **19** — *Success*
+
+They had lodged the guests at the top of the hold, up under the stakes, and the path had been swept so often that it had turned to glass. He took it flat-footed, with the yoke across the back of his neck and both hands up on it. The lamps chinked on either side of him. Rae walked ahead with a brand to show him the bad places. "Don't you dare, you bastard," he told the knee at the first of them, and at the second, and all the way from there to the top, and it went up that hill like a sour old mule and never put a foot wrong. The high hold's lamp, full to the brim, did not leave a drop on the snow.
+
+At each door somebody came out and lifted one off, and he turned to give them the right side and stood waiting; and in a minute the light would come up inside, and be brought out, and hung. Corrach's old man wished him to know that it had had nothing to do with the bear. Haskel's grandmother asked him what she always asked him.
+
+"Very cold," said Darrow. "Yes. Mind the step."
+
+She patted his face.
+
+The long grey man lifted his down for himself. He stood with it held against his coat and looked at the ones that were left, and at the hill. Then he went in. He came out with it lit, and hung it, and went in again, and he had not looked at Darrow either time.
+
+The high hold's elder had the last house. There was a pot on the fire behind her, and the woman was there with the two children on a bench, and it smelled so good that his mouth ran. She unhooked her lamp with both hands, on account of the oil. Then she stood in the middle of the doorway and talked for longer than he had ever heard her.
+
+"She says she'd have lit it for *sent*," said Rae. "She'd filled it ready. She says you could have come in and sat down. And she'd have been sat there across from you, knowing." The old woman was not done. "She says this is worse, and she'd sooner have it. But you'll not eat at her fire, and nobody of hers will eat at yours. Not the little ones either." Rae rubbed her nose with her wrist. "She's not angry. She wants me to be sure and say."
+
+"Tell her it was fairly asked."
+
+Rae told her. The old woman nodded to him, civilly, just as she had the first night, and took the light inside.
+
+The girl put her head round the doorpost. She looked up at him, and made a fist, and stuck two fingers out of it, and somebody pulled her in by the collar. He could not tell if it had been *stop*, or the ox.
+
+He went back down with one lamp on the yoke, and it dragged to the left the whole way.
+
+---
+
+They had put the benches back, and the bowls were going round.
+
+He hung up the yoke. When he turned from the wall the high hold was coming in at the door behind him, all that was left of it, in their coats and hats. They had left their pot on the fire. They went along the wall by the door and stood there, with their backs to the food.
+
+"What have they come for?"
+
+"You," said Rae. "You carried their lamps up."
+
+"They'd have had to go up anyway."
+
+"*Tal*," said Ilse. She had come down the hall to him. She took him by the arm, as she had on the first night, and walked him back to the bare place by the third post, on the cold side, and stood him on it. "You put down first. So. Now you ask."
+
+He looked at Rae.
+
+"One thing," said Rae. "Of all of them. It's the same law, it runs both ways. They can't refuse you the asking."
+
+"And the answer's theirs."
+
+"Aye," said Rae.
+
+He put his lamp down by his boot. It had got quiet again. Along the wall the long grey man had taken off his hat, and was holding it in front of him in both hands.
+
+"Ask them for a drink," said Hollis, from the hearth, not very low.
+
+Somebody put that into the clans' tongue without being told to, and the slow laugh started at the fire end and came down the benches, one after another, as far as the people standing by the door.
+
+> ⟦ THE RECKONING ⟧
+> Inspiration 3 → 2
+
+**What does Darrow do?**
+1. **Ask the holds for the names of their dead at Harrow Ford, to say beside the Ninth's wherever he says those.** *(Maelis and Rae approve; Hollis does not.)*
+2. **Ask for a spear and a post on the wall for the next time the Tide comes, sworn to Ilse for it.** *(Ilse and Rae approve; Wren and Hollis do not.)*
+3. **Ask for nothing: give the asking back the guest's way, and eat at their fire.** *(Hollis and Wren approve; Ilse does not.)*

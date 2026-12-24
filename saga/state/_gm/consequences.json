@@ -2995,6 +2995,54 @@
       },
       "due": [],
       "auto": true
+    },
+    {
+      "id": "c11.2",
+      "made": {
+        "chapter": 11,
+        "scene": "4",
+        "date": "2026-12-24"
+      },
+      "chose": "Before four holds, on the third night, said he loved it, the water, the line, going in first; and that as soon as the knee went he hated it, and how stupid was he.",
+      "now": {
+        "approval": {
+          "rae": 4,
+          "maelis": 4,
+          "ilse": 1,
+          "hollis": -1,
+          "wren": -4
+        },
+        "bearing": {
+          "candor": 1
+        },
+        "flags": {
+          "ford_owned": true
+        }
+      },
+      "due": [
+        {
+          "id": "c11.2a",
+          "when": "next",
+          "at": "ch11:s5",
+          "weight": "scene",
+          "what": "The climax opens on his answer, played in his own words: he loved it, the water, the line, going in first; and as soon as the knee went he hated it; how stupid was he. Rae puts it over unmended. The holds hear exactly when the hating began.",
+          "status": "fired@ch11:climax",
+          "evidence": "And as soon as it twisted, I hated it. All of it. As quick as that."
+        },
+        {
+          "id": "c11.2b",
+          "when": "next",
+          "at": "ch11:s5",
+          "weight": "scene",
+          "what": "Downstream of `ford_owned` (b3.4): open what follows the way the arc's Downstream line for this choice says (`saga.py arc b3.4`); fire where it is honoured, void with a reason if the story made it moot",
+          "status": "fired@ch11:climax",
+          "evidence": "He says, you hated it when it was your leg."
+        }
+      ],
+      "declined": [
+        "\"I was sent.\"",
+        "Say the names of the Ninth's dead, one after another, all of them, and nothing of himself."
+      ]
     }
   ],
   "rules": [

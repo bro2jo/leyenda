@@ -5,7 +5,7 @@
     "chapter": 11,
     "beat": "b3.4",
     "next_scene": 5,
-    "stage": "scene",
+    "stage": "climax",
     "last_written": "ch11:s4",
     "rank_on_page": "Tempered"
   },
@@ -117,7 +117,11 @@
             },
             null
           ],
-          "default": 1
+          "default": 1,
+          "answer": {
+            "option": 1,
+            "by": "darrow"
+          }
         },
         "challenge": null,
         "invite": null,
@@ -138,8 +142,10 @@
         "challenge": null,
         "invite": null,
         "device_allowed": false,
-        "status": "next",
-        "wrote": null
+        "status": "skipped",
+        "wrote": null,
+        "world_move": "The grey ones stood on the river ice all day where the landing had been, facing the new stakes, and at dusk the watch counted more of them than the night before.",
+        "world_move_used": true
       },
       {
         "n": 7,
@@ -158,17 +164,16 @@
           "want": "to give him her count of the night the line went, all of it, and have him hear it from her",
           "why_now": "since the telling she has brought her counts to Ilse and Hollis, and the count of the night the line went has a gap in it she cannot carry alone: the hours after he ran out of the light, which she did not count",
           "if_ignored": "Wren gave the night's count to Hollis instead, and wrote at the foot of the page whom she had meant it for.",
-          "status": "waiting"
+          "status": "void"
         },
         "device_allowed": true,
-        "status": "planned",
-        "wrote": null
+        "status": "skipped",
+        "wrote": null,
+        "world_move": "The rider's fire on the west bank went out one night and was lit again the next, farther north, nearer the marsh.",
+        "world_move_used": true
       }
     ],
-    "world_moves": [
-      "The grey ones stood on the river ice all day where the landing had been, facing the new stakes, and at dusk the watch counted more of them than the night before.",
-      "The rider's fire on the west bank went out one night and was lit again the next, farther north, nearer the marsh."
-    ],
+    "world_moves": [],
     "climax": {
       "plan": "The verdict, by lamps, and the vow (q3.hearing's verdict, priced by the week's tier; never a death, never the knee: a cost on standing). Corrach's hall at dusk, swept, the holds' elders in a ring, Haskel's among them, with an unlit lamp before each, the high hold's gift-lamp at his feet, his answer of the third night on every face. One by one each elder lights the lamp before them or leaves it dark, and the hall watches the count go round (Wren counting under her breath, and stopping herself). The tier sets the count and the cost: Triumph, the ring lit but for one, and the high hold's elder lights the gift-lamp herself and gives it him to carry the next time the Tide comes; Hard-won, more lit than dark, and he carries the high hold's dead's lamps to the water with the women at dawn, a lowlander among them, which the holds will talk about all winter; Costly, half and half, and he is barred from the wall's lamps (he may run, never stand a post); Setback, more dark than lit, his sword stays at the door for the Book as it already does, and the high hold will not eat at his fire. The man who lost his sons at the ford leaves his lamp dark in every tier, and says why, to his face. Then the vow, standing (`vow_hold`; `saga.py plan flag vow_hold=true` with the record): in his own words and never explained, no charge at a line he has not looked at, and the two-finger fist held up before the hall as its form, the fist he gave himself at the dawn after the river line, now given to them. It ends on what the law of asking gives the answered: one ask of the hall in return, with his own tal laid down first.",
       "tone": "grave, then warm",
@@ -499,8 +504,8 @@
     "false_colours": false,
     "frames_thrown": false,
     "sworn_knelt": false,
-    "ford_owned": false,
-    "vow_hold": false,
+    "ford_owned": true,
+    "vow_hold": true,
     "vow_broken": false
   },
   "factions": {
@@ -555,33 +560,11 @@
         "flint",
         "banner"
       ],
-      "approval_pending": 17
+      "approval_pending": 18
     }
   },
   "quest_summary": "Confessor Ivo Marrant is coming up the Holloway with five grey cloaks (six in all), a cart, a censer, and a writ naming the Faithless at Saint Ysolde's. Darrow's name is first; Hollis is second. Rae Thorne, the carter who heard the list read, is in the House; her cart and oxen wait at the winch-house below, where one of the six will stay; the rest camp on the lower terrace under the gate.",
-  "open_micro": {
-    "slot": 5,
-    "chapter": 11,
-    "scene": "4",
-    "opened": "2026-12-24",
-    "axis": "candor_guile",
-    "ask": "The holds have asked the Vaelmark captain whether he went gladly into the water at the ford. What does Darrow say?",
-    "options": [
-      "The true thing: he loved it. The water, the line, going in first. He loved it.",
-      "\"I was sent.\"",
-      "Say the names of the Ninth's dead, one after another, all of them, and nothing of himself."
-    ],
-    "bearing": [
-      {
-        "candor": 1
-      },
-      {
-        "guile": 1
-      },
-      null
-    ],
-    "default": 1
-  },
+  "open_micro": null,
   "temptation": {
     "planted": [
       {
@@ -628,7 +611,19 @@
       "bound": "2026-11-10"
     }
   ],
-  "open_choice": null,
+  "open_choice": {
+    "chapter": 11,
+    "scene": "climax",
+    "ask": "What does Darrow do?",
+    "options": [
+      "Ask the holds for the names of their dead at Harrow Ford, to say beside the Ninth's wherever he says those.",
+      "Ask for a spear and a post on the wall for the next time the Tide comes, sworn to Ilse for it.",
+      "Ask for nothing: give the asking back the guest's way, and eat at their fire."
+    ],
+    "default": 3,
+    "opened": "2026-12-24",
+    "carries": 2
+  },
   "saga": {
     "finale_book": 6,
     "chapters_per_book": 4

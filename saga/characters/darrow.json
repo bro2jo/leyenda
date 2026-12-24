@@ -35,13 +35,13 @@
   },
   "last_seen": {
     "chapter": "11",
-    "scene": "4",
+    "scene": "climax",
     "place": "the-thornwild",
-    "anchor": "chronicle/11-tal.html#scene-4"
+    "anchor": "chronicle/11-tal.html#climax"
   },
-  "last_seen_doing": "Had the grey hand's print on his back tried with a needle, and dodged Maelis's question; sat with Hollis at the gate chair; stood before four holds on the third night and told them the order, how a Lance goes in, and that he never looked down.",
-  "now": "In Corrach's hall behind the high hold's lamp, with the second half of the question still to answer.",
-  "story_so_far": "In Corrach's valley Darrow hauled the far hold in off the river, ran the flat between the old line and the new stakes, and took Garret of the Third Lance as his own until the thaw. In Corrach's byre Rae said she keeps him, and they kissed. At the meal-fire he told the far hold's elder the whole of it: the stones empty them, and in twelve years he never asked where they went. On the night the river line went he ran the four hundred paces between two walls, swordless, and held neither.",
+  "last_seen_doing": "Told four holds he loved the charge at the ford until the knee twisted, and hated it from then on; heard the verdict given in lamps; swore not to go in at a line again until he has seen what is behind it; carried the seven dark lamps and his own up the hold on a water-yoke.",
+  "now": "In Corrach's hall by the third post, his sword still on the wall and an unlit lamp of his own by his boot, with one thing he may ask of four holds.",
+  "story_so_far": "Darrow walked Haskel's hold up the river ice to Corrach, and found a lamp on his step: a gift before an ask. Four holds asked him what he was sent to do at the ford, and whether he went as you'd go to your wedding. On the third night he told them he had loved it, until his knee twisted, and that then he hated it. They left seven lamps of eleven dark. He swore not to go in at a line again until he has seen what is behind it, and carried the dark lamps home on a yoke.",
   "quote": {
     "text": "I was never much good at it anyway.",
     "chapter": "00",
@@ -2914,6 +2914,30 @@
       "evidence": "He had them by heart, all of them, in the order they used to ride."
     },
     {
+      "fact": "He told the holds he loved the ford, the water and the line and going in first, until his knee twisted, and that he hated it from that moment.",
+      "chapter": "11",
+      "scene": "climax",
+      "evidence": "And as soon as it twisted, I hated it. All of it. As quick as that."
+    },
+    {
+      "fact": "He swore before four holds not to go in at a line again until he has seen what is behind it, not for an order, nor for one of his own in the water.",
+      "chapter": "11",
+      "scene": "climax",
+      "evidence": "But I won't go in at a line again till I've seen what's behind it."
+    },
+    {
+      "fact": "The holds' verdict on him was four lamps lit and seven dark; his sword stays on Corrach's wall, and he may give no orders there.",
+      "chapter": "11",
+      "scene": "climax",
+      "evidence": "Four of them were lit. It was enough to see the other seven by."
+    },
+    {
+      "fact": "The high hold will not eat at his fire, nor have him at theirs.",
+      "chapter": "11",
+      "scene": "climax",
+      "evidence": "But you'll not eat at her fire, and nobody of hers will eat at yours."
+    },
+    {
       "fact": "As a boy of eleven he had walked at a horse's head since before he could argue, the way a horse-breeder's son is raised in the Edgemoor hills.",
       "chapter": "tale01",
       "scene": "p1",
@@ -3713,6 +3737,10 @@
     {
       "chapter": "11",
       "scene": "4"
+    },
+    {
+      "chapter": "11",
+      "scene": "climax"
     },
     {
       "chapter": "tale01",

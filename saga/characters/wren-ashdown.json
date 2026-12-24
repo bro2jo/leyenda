@@ -33,13 +33,13 @@
   },
   "last_seen": {
     "chapter": "11",
-    "scene": "3",
+    "scene": "climax",
     "place": "the-thornwild",
-    "anchor": "chronicle/11-tal.html#scene-3"
+    "anchor": "chronicle/11-tal.html#climax"
   },
-  "last_seen_doing": "Kept the hall's count for and against Darrow in her ledger, with a third column for the ox.",
-  "now": "In Corrach's hall with her ledger.",
-  "story_so_far": "Wren gave her count of the grey ones to Ilse rather than to Darrow. For three nights she counted every lamp on the line, and found the lamp over Garret goes out first wherever he stands; she wrote down that she does not know why. On the night the line went she counted the lamps going dark from the gate.",
+  "last_seen_doing": "Reckoned the holds' lamps for each thing Darrow might have said, before he said it; read down the names on the post by the stream; counted the verdict under her breath as far as five dark, and stopped.",
+  "now": "In Corrach's hall with her ledger shut, and a count she will not tell him.",
+  "story_so_far": "Wren asked Garret about the black book the clerks write the names in, and told the company she wants it. She kept the hall's count for and against Darrow. At the post by the stream, where the clans cut their dead's names, she learned the letters and read down the rows alone. She had reckoned what each answer would win him, and will not tell him the count for the one he gave.",
   "quote": {
     "text": "Next time you mean to be brave, tell me first. So I don't run.",
     "chapter": "02",
@@ -1057,6 +1057,18 @@
       "chapter": "11",
       "scene": "3",
       "evidence": "\"Nineteen against. I've had to rule a third column for the ox.\""
+    },
+    {
+      "fact": "She had counted what each answer would have won him, and would not tell him the count for the one he gave.",
+      "chapter": "11",
+      "scene": "climax",
+      "evidence": "\"I'm not telling you,\" said Wren. \"You'd only say it out loud to somebody.\""
+    },
+    {
+      "fact": "She got the trick of the clans' letters at the post by the stream, and went down the rows of names alone after the women had gone.",
+      "chapter": "11",
+      "scene": "climax",
+      "evidence": "somewhere in the third name Wren got the trick of the letters, and took her finger back, and went on by herself"
     }
   ],
   "relationships": [
@@ -1566,6 +1578,10 @@
     {
       "chapter": "11",
       "scene": "3"
+    },
+    {
+      "chapter": "11",
+      "scene": "climax"
     }
   ]
 }

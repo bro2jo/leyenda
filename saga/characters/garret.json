@@ -21,13 +21,13 @@
   },
   "last_seen": {
     "chapter": "11",
-    "scene": "2",
+    "scene": "climax",
     "place": "the-thornwild",
-    "anchor": "chronicle/11-tal.html#scene-2"
+    "anchor": "chronicle/11-tal.html#climax"
   },
-  "last_seen_doing": "Shoed a Haskel pony at the hold's forge; told Wren exactly what the clerk wrote in the book and where it went.",
-  "now": "At Corrach's forge, shoeing Haskel's ponies.",
-  "story_so_far": "Garret was seen kneeling on the river ice at sunrise, and at the cold lamps he named himself, a knight of the Third Lance two winters with the high holds, and asked Darrow for an order. On the burn-ground he told how his Lance had the detail for its emptied. Wren's count found his lamp goes out first wherever he stands, and on the night the line went every grey face on the ice turned toward it at once.",
+  "last_seen_doing": "Stopped dead in the hall door with the night's wood in his arms when Darrow gave the hold sign, until he was told to carry on.",
+  "now": "In Corrach's hall.",
+  "story_so_far": "Garret shod the holds' ponies, and told Wren exactly what the clerk wrote in the black book and where it went: east, on the Confessor's cart. He brought in the wood the night of the verdict, and stopped dead in the door when Darrow gave the hold sign.",
   "quote": {
     "text": "I've not had an order in two winters, Ser. I'd be glad of one. I'm good at them.",
     "chapter": "10",
@@ -87,6 +87,12 @@
       "chapter": "11",
       "scene": "2",
       "evidence": "The box goes on the Confessor's cart."
+    },
+    {
+      "fact": "He stopped in the doorway at Darrow's hold sign and stood there until he was told to carry on.",
+      "chapter": "11",
+      "scene": "climax",
+      "evidence": "he stood there eyes front like a gatepost while a dozen people shouted at him about the draught"
     }
   ],
   "relationships": [
@@ -145,6 +151,10 @@
     {
       "chapter": "11",
       "scene": "2"
+    },
+    {
+      "chapter": "11",
+      "scene": "climax"
     }
   ]
 }

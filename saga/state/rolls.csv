@@ -66,3 +66,7 @@ when,label,stat,dc,d20,d20_b,mode,mods,total,result,note
 2026-12-13T17:08:32,ch10-the-landing#reroll,resolve,19,15,,,+1 resolve +4 proficiency +5 The Mender's Patience V +1 chapter 10 Hard-won,26,PARTIAL (success at a cost),Inspiration spent on a failed climax check
 2026-12-13T17:08:38,ch10-the-carry,might,18,17,,,+2 might +4 proficiency +3 Groundbreaker III +1 chapter 10 Hard-won,27,SUCCESS,
 2026-12-13T17:08:40,ch10-edge-of-the-light,resolve,19,18,,,+1 resolve +4 proficiency +5 Warden's Eye V +1 chapter 10 Hard-won,29,SUCCESS,
+2026-12-24T16:13:30,ch11-the-ring,resolve,22,6,,,+1 resolve +4 proficiency +5 Warden's Eye V -2 chapter 11 Setback,14,FAILURE,
+2026-12-24T16:13:30,ch11-the-ring#reroll,resolve,22,12,,,+1 resolve +4 proficiency +5 Warden's Eye V -2 chapter 11 Setback,20,PARTIAL (success at a cost),Inspiration spent on a failed climax check
+2026-12-24T16:13:30,ch11-the-dark-lamp,resolve,22,12,,,+1 resolve +4 proficiency +5 The Mender's Patience V -2 chapter 11 Setback,20,PARTIAL (success at a cost),
+2026-12-24T16:14:25,ch11-the-yoke,might,14,19,,,+2 might -2 chapter 11 Setback,19,SUCCESS,

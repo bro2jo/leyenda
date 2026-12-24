@@ -35,13 +35,13 @@
   },
   "last_seen": {
     "chapter": "11",
-    "scene": "4",
+    "scene": "climax",
     "place": "the-thornwild",
-    "anchor": "chronicle/11-tal.html#scene-4"
+    "anchor": "chronicle/11-tal.html#climax"
   },
-  "last_seen_doing": "Tried the print on Darrow's back with a needle and turned the holds' question round on him.",
-  "now": "By the hearth in Corrach's hall, watching Darrow.",
-  "story_so_far": "Maelis worked beside the hold's mender because there were too many hurt. At the burn-ground she said the far cots are the ones somebody paid for, and the rest went on the cart. On the night the line went she called Darrow back off the ice by name, and stood on the planks over the grey ones breathing in the lead.",
+  "last_seen_doing": "Tried the dead place on Darrow's back with her thumb and caught him in a lie about it; let him take the yoke up the hill at a walk.",
+  "now": "In Corrach's hall.",
+  "story_so_far": "Maelis tried the grey hand's print on Darrow's back with a needle, and told him the holds had asked the wrong question: what did the going do to him? She listened to his answer with a cup going cold in her hands.",
   "quote": {
     "text": "The slow way, Captain. Every time. Or I'll have Wren count your steps and read me the number at every bell.",
     "chapter": "02",
@@ -895,6 +895,12 @@
       "chapter": "11",
       "scene": "4",
       "evidence": "\"Wrong question.\" She tied it off. \"What did the going do to you?\""
+    },
+    {
+      "fact": "She let Darrow carry the lamps up the hold on one word: *Walk*.",
+      "chapter": "11",
+      "scene": "climax",
+      "evidence": "\"*Walk*,\" said Maelis."
     }
   ],
   "relationships": [
@@ -1392,6 +1398,10 @@
     {
       "chapter": "11",
       "scene": "4"
+    },
+    {
+      "chapter": "11",
+      "scene": "climax"
     }
   ]
 }

@@ -204,7 +204,7 @@
       "feeds": "T6",
       "status": "open",
       "who_knows": "The page has only 'the far cots'; Wren, Maelis and the Prior know whose (GM); Darrow and the reader do not. 03:s4: Darrow and Maelis saw Wren read the old hand over the undercroft's inner door. 07:climax: the whole company saw Wren read the ring's last line, in an older hand than the script could give Darrow; nobody asked her how.",
-      "note": "10:s5: Wren carried the lamp for the far cots at nine and hummed the far-cot lullaby leading the twelve; whose cot was hers is not on the page.",
+      "note": "11:climax: Darrow saw Wren go down the clans' name-post alone, quickly, looking for one name; he does not know whose.",
       "on_page": [
         "00:III",
         "01:s1",
@@ -213,7 +213,8 @@
         "07:climax",
         "10:s5",
         "10:climax",
-        "11:s2"
+        "11:s2",
+        "11:climax"
       ]
     },
     {
@@ -223,11 +224,12 @@
       "feeds": "Darrow's guilt",
       "status": "open",
       "who_knows": "Darrow; the reader; Marrant (read it) and Aldric (when it reaches him), from Darrow's letter, that he turned toward Tobin. Rae carted his bundle (GM; not on the page).",
-      "note": "Darrow hasn't said his name aloud; he wrote it in his answer to Aldric (03:s3), with Thistle's.",
+      "note": "11:climax: he told four holds he turned for one of his own going under; still no name said aloud.",
       "on_page": [
         "00:I",
         "03:s2",
         "03:s3",
+        "11:climax",
         "tale01:p2",
         "tale01:p3"
       ]
@@ -503,7 +505,8 @@
         "06:s4",
         "06:s5",
         "06:choice",
-        "07:choice"
+        "07:choice",
+        "11:climax"
       ]
     },
     {
@@ -522,7 +525,8 @@
         "10:s7",
         "10:climax",
         "10:choice",
-        "11:s1"
+        "11:s1",
+        "11:climax"
       ]
     }
   ]

@@ -34,13 +34,13 @@
   },
   "last_seen": {
     "chapter": "11",
-    "scene": "4",
+    "scene": "climax",
     "place": "the-thornwild",
-    "anchor": "chronicle/11-tal.html#scene-4"
+    "anchor": "chronicle/11-tal.html#climax"
   },
-  "last_seen_doing": "Told Darrow, once, what it was to sit in the gate chair the night he ran to Haskel's; told him nobody in the hall could call him a liar for saying he was sent.",
-  "now": "In the hearth chair in Corrach's hall, one hand on the buckle of the beech leg, ready to hold up the order.",
-  "story_so_far": "Hollis rode a sledge into Corrach's valley and read the Vaelmark's mail on the burn-ground by its issue. He had himself hauled down to the old line, could swear to none of the grey faces across the river, and asked whether whoever sealed the writ knew. He showed Darrow the hold signal the Ninth's captain never gave, and asked Ilse for a chair at the new gate and the horn. On the night the line went he sat in the gate and blew it.",
+  "last_seen_doing": "Had the order ready to hold up and was shaken off; asked Darrow what *stupid* made of him; passed the hold sign back from his chair, weeping.",
+  "now": "In the hearth chair in Corrach's hall, wanting a drink.",
+  "story_so_far": "Hollis told Darrow, once, about the night he sat in the gate chair listening to the firepot's chain go down the ice. He offered to hold up the written order so that Darrow could say he was sent, and Darrow shook his head. When Darrow swore his oath and gave the hold sign, Hollis passed it back from his chair.",
   "quote": {
     "text": "I'm right about most things. Nobody pays me for it.",
     "chapter": "06",
@@ -1132,6 +1132,12 @@
       "chapter": "11",
       "scene": "4",
       "evidence": "I sat here with this on my knees till it got light"
+    },
+    {
+      "fact": "At the ford he heard Darrow go in laughing, thought all was well, and took the Sixth in after it.",
+      "chapter": "11",
+      "scene": "climax",
+      "evidence": "And I heard you go in laughing, and I thought, well, that's all right, then."
     }
   ],
   "relationships": [
@@ -1705,6 +1711,10 @@
     {
       "chapter": "11",
       "scene": "4"
+    },
+    {
+      "chapter": "11",
+      "scene": "climax"
     }
   ]
 }

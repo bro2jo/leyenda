@@ -323,6 +323,12 @@
       "date": "2026-12-13",
       "axis": "hearth_banner",
       "delta": 2
+    },
+    {
+      "why": "c11.2",
+      "date": "2026-12-24",
+      "axis": "candor_guile",
+      "delta": 0
     }
   ],
   "ladder": {
