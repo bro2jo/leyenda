@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "11",
-    "scene": "2",
+    "scene": "4",
     "place": "the-thornwild",
-    "anchor": "chronicle/11-tal.html#scene-2"
+    "anchor": "chronicle/11-tal.html#scene-4"
   },
-  "last_seen_doing": "Held a Haskel pony's feet for Garret at the forge while Wren asked Garret and then Maelis about the book of names; saw Rae's hands stop on the trace when Wren said she wanted it, and let it be.",
-  "now": "In Corrach's yard at the forge with Garret and a Haskel pony.",
+  "last_seen_doing": "Had the grey hand's print on his back tried with a needle, and dodged Maelis's question; sat with Hollis at the gate chair; stood before four holds on the third night and told them the order, how a Lance goes in, and that he never looked down.",
+  "now": "In Corrach's hall behind the high hold's lamp, with the second half of the question still to answer.",
   "story_so_far": "In Corrach's valley Darrow hauled the far hold in off the river, ran the flat between the old line and the new stakes, and took Garret of the Third Lance as his own until the thaw. In Corrach's byre Rae said she keeps him, and they kissed. At the meal-fire he told the far hold's elder the whole of it: the stones empty them, and in twelve years he never asked where they went. On the night the river line went he ran the four hundred paces between two walls, swordless, and held neither.",
   "quote": {
     "text": "I was never much good at it anyway.",
@@ -2878,6 +2878,42 @@
       "evidence": "knew he had seen it twice now"
     },
     {
+      "fact": "The holds have asked him what he was sent to do at the ford, and whether he went to it as a man goes to his wedding.",
+      "chapter": "11",
+      "scene": "3",
+      "evidence": "It's how you'd go to your wedding. She says, did you go like that?"
+    },
+    {
+      "fact": "By the holds' law he may not answer until the third night.",
+      "chapter": "11",
+      "scene": "3",
+      "evidence": "you come back the third night and stand there and say it"
+    },
+    {
+      "fact": "What he said at Haskel's gate, near as Rae has it: a good evening, that her grandmother had sat down on the river, and that Corrach would like it back.",
+      "chapter": "11",
+      "scene": "3",
+      "evidence": "You said my gran had sat down on the river, and Corrach would like it back."
+    },
+    {
+      "fact": "The palm of the grey hand's print on his back has no feeling in it yet; Maelis says some will come back.",
+      "chapter": "11",
+      "scene": "4",
+      "evidence": "in the middle of the palm nothing yet"
+    },
+    {
+      "fact": "He told the holds he does not know how many went under the horses at the ford: he was looking at the far bank and never looked down.",
+      "chapter": "11",
+      "scene": "4",
+      "evidence": "The water was brown and I was looking at the far bank. I never looked down."
+    },
+    {
+      "fact": "He has the Ninth's forty-one dead by heart, in the order they used to ride, and has never said them out loud.",
+      "chapter": "11",
+      "scene": "4",
+      "evidence": "He had them by heart, all of them, in the order they used to ride."
+    },
+    {
       "fact": "As a boy of eleven he had walked at a horse's head since before he could argue, the way a horse-breeder's son is raised in the Edgemoor hills.",
       "chapter": "tale01",
       "scene": "p1",
@@ -3669,6 +3705,14 @@
     {
       "chapter": "11",
       "scene": "2"
+    },
+    {
+      "chapter": "11",
+      "scene": "3"
+    },
+    {
+      "chapter": "11",
+      "scene": "4"
     },
     {
       "chapter": "tale01",

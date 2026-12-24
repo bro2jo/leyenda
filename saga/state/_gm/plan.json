@@ -4,9 +4,9 @@
     "book": 3,
     "chapter": 11,
     "beat": "b3.4",
-    "next_scene": 3,
+    "next_scene": 5,
     "stage": "scene",
-    "last_written": "ch11:s2",
+    "last_written": "ch11:s4",
     "rank_on_page": "Tempered"
   },
   "book_question": "What is the Grace, really? (Book II; Darrow fights on his feet but cannot run: every fight held, not chased)",
@@ -68,8 +68,8 @@
         "challenge": null,
         "invite": null,
         "device_allowed": true,
-        "status": "next",
-        "wrote": null
+        "status": "written",
+        "wrote": "ch11:s3"
       },
       {
         "n": 4,
@@ -84,8 +84,10 @@
         "challenge": null,
         "invite": null,
         "device_allowed": false,
-        "status": "planned",
-        "wrote": null
+        "status": "skipped",
+        "wrote": null,
+        "world_move": "Snow for a day and a night; the holds brought the high hold's sledges in through the gate and built the great fire's pile higher, and nobody lit it.",
+        "world_move_used": true
       },
       {
         "n": 5,
@@ -120,8 +122,8 @@
         "challenge": null,
         "invite": null,
         "device_allowed": true,
-        "status": "planned",
-        "wrote": null
+        "status": "written",
+        "wrote": "ch11:s4"
       },
       {
         "n": 6,
@@ -136,7 +138,7 @@
         "challenge": null,
         "invite": null,
         "device_allowed": false,
-        "status": "planned",
+        "status": "next",
         "wrote": null
       },
       {
@@ -164,7 +166,6 @@
       }
     ],
     "world_moves": [
-      "Snow for a day and a night; the holds brought the high hold's sledges in through the gate and built the great fire's pile higher, and nobody lit it.",
       "The grey ones stood on the river ice all day where the landing had been, facing the new stakes, and at dusk the watch counted more of them than the night before.",
       "The rider's fire on the west bank went out one night and was lit again the next, farther north, nearer the marsh."
     ],
@@ -369,8 +370,8 @@
       "priority": "optional"
     },
     "q3.hearing": {
-      "status": "available",
-      "stage": 0,
+      "status": "done",
+      "stage": 2,
       "priority": "optional"
     },
     "q3.needle": {
@@ -558,7 +559,29 @@
     }
   },
   "quest_summary": "Confessor Ivo Marrant is coming up the Holloway with five grey cloaks (six in all), a cart, a censer, and a writ naming the Faithless at Saint Ysolde's. Darrow's name is first; Hollis is second. Rae Thorne, the carter who heard the list read, is in the House; her cart and oxen wait at the winch-house below, where one of the six will stay; the rest camp on the lower terrace under the gate.",
-  "open_micro": null,
+  "open_micro": {
+    "slot": 5,
+    "chapter": 11,
+    "scene": "4",
+    "opened": "2026-12-24",
+    "axis": "candor_guile",
+    "ask": "The holds have asked the Vaelmark captain whether he went gladly into the water at the ford. What does Darrow say?",
+    "options": [
+      "The true thing: he loved it. The water, the line, going in first. He loved it.",
+      "\"I was sent.\"",
+      "Say the names of the Ninth's dead, one after another, all of them, and nothing of himself."
+    ],
+    "bearing": [
+      {
+        "candor": 1
+      },
+      {
+        "guile": 1
+      },
+      null
+    ],
+    "default": 1
+  },
   "temptation": {
     "planted": [
       {

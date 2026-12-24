@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "11",
-    "scene": "2",
+    "scene": "4",
     "place": "the-thornwild",
-    "anchor": "chronicle/11-tal.html#scene-2"
+    "anchor": "chronicle/11-tal.html#scene-4"
   },
-  "last_seen_doing": "Answered Wren's question about the far cots' names with a question of her own, and went back into the mender's house.",
-  "now": "In the hold mender's house at Corrach, at work.",
+  "last_seen_doing": "Tried the print on Darrow's back with a needle and turned the holds' question round on him.",
+  "now": "By the hearth in Corrach's hall, watching Darrow.",
   "story_so_far": "Maelis worked beside the hold's mender because there were too many hurt. At the burn-ground she said the far cots are the ones somebody paid for, and the rest went on the cart. On the night the line went she called Darrow back off the ice by name, and stood on the planks over the grey ones breathing in the lead.",
   "quote": {
     "text": "The slow way, Captain. Every time. Or I'll have Wren count your steps and read me the number at every bell.",
@@ -889,6 +889,12 @@
       "chapter": "11",
       "scene": "2",
       "evidence": "\"Who's asking?\" she said. \"The ledger, or you?\""
+    },
+    {
+      "fact": "She told Darrow the holds had asked the wrong question, and asked him what the going did to him.",
+      "chapter": "11",
+      "scene": "4",
+      "evidence": "\"Wrong question.\" She tied it off. \"What did the going do to you?\""
     }
   ],
   "relationships": [
@@ -1382,6 +1388,10 @@
     {
       "chapter": "11",
       "scene": "2"
+    },
+    {
+      "chapter": "11",
+      "scene": "4"
     }
   ]
 }

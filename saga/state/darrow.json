@@ -4,7 +4,7 @@
   "level": 11,
   "rank": "Tempered",
   "level_reached": "2026-12-05",
-  "xp": 6310,
+  "xp": 6380,
   "xp_this_level": 5500,
   "xp_next_level": 6600,
   "proficiency": 4,
@@ -15,7 +15,7 @@
       "raw": 14,
       "cap": null,
       "mod": 2,
-      "temper": 76,
+      "temper": 78,
       "next_at": 108,
       "fell": 15,
       "banked": false
@@ -35,7 +35,7 @@
       "raw": 12,
       "cap": 14,
       "mod": 1,
-      "temper": 53,
+      "temper": 55,
       "next_at": 72,
       "fell": 18,
       "banked": false

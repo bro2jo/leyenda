@@ -26,12 +26,12 @@
   },
   "last_seen": {
     "chapter": "11",
-    "scene": "1",
+    "scene": "4",
     "place": "the-thornwild",
-    "anchor": "chronicle/11-tal.html#scene-1"
+    "anchor": "chronicle/11-tal.html#scene-4"
   },
-  "last_seen_doing": "Came down with the watch to take in Haskel's elders; looked Darrow over and said one word.",
-  "now": "At Corrach with four holds behind her stakes.",
+  "last_seen_doing": "Half rose to put Darrow in his place by the post, and sat down when he took it himself.",
+  "now": "On her bench in Corrach's hall.",
   "story_so_far": "Ilse took the far hold in and shortened the river line to new stakes across the valley's throat, four hundred paces back. She had two holds, one line, and no runner to spare for the hold below. She gave Hollis her hearth chair and the horn for the gate. On the night the line went she refused Darrow a post on either wall and gave up the landing at first light.",
   "quote": {
     "text": "Look at it. Look. Remember it.",
@@ -251,6 +251,12 @@
       "chapter": "11",
       "scene": "1",
       "evidence": "\"Fast,\" she said."
+    },
+    {
+      "fact": "She stood Darrow where he could see the high hold's dead, and put him back when he moved.",
+      "chapter": "11",
+      "scene": "3",
+      "evidence": "took him by the arm and put him back"
     }
   ],
   "relationships": [
@@ -368,6 +374,14 @@
     {
       "chapter": "11",
       "scene": "1"
+    },
+    {
+      "chapter": "11",
+      "scene": "3"
+    },
+    {
+      "chapter": "11",
+      "scene": "4"
     }
   ]
 }

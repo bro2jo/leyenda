@@ -33,12 +33,12 @@
   },
   "last_seen": {
     "chapter": "11",
-    "scene": "2",
+    "scene": "3",
     "place": "the-thornwild",
-    "anchor": "chronicle/11-tal.html#scene-2"
+    "anchor": "chronicle/11-tal.html#scene-3"
   },
-  "last_seen_doing": "Asked Garret at the forge what the clerk's book held and where it went; asked Maelis whether the far cots were ever written down; said before the yard that she wants the book.",
-  "now": "In Corrach's yard by the cart, looking at the gate and the river, her ledger against her chest.",
+  "last_seen_doing": "Kept the hall's count for and against Darrow in her ledger, with a third column for the ox.",
+  "now": "In Corrach's hall with her ledger.",
   "story_so_far": "Wren gave her count of the grey ones to Ilse rather than to Darrow. For three nights she counted every lamp on the line, and found the lamp over Garret goes out first wherever he stands; she wrote down that she does not know why. On the night the line went she counted the lamps going dark from the gate.",
   "quote": {
     "text": "Next time you mean to be brave, tell me first. So I don't run.",
@@ -1051,6 +1051,12 @@
       "chapter": "11",
       "scene": "2",
       "evidence": "\"I want that book.\""
+    },
+    {
+      "fact": "She counted twenty-six for Darrow and nineteen against, and ruled a third column for the ox.",
+      "chapter": "11",
+      "scene": "3",
+      "evidence": "\"Nineteen against. I've had to rule a third column for the ox.\""
     }
   ],
   "relationships": [
@@ -1556,6 +1562,10 @@
     {
       "chapter": "11",
       "scene": "2"
+    },
+    {
+      "chapter": "11",
+      "scene": "3"
     }
   ]
 }

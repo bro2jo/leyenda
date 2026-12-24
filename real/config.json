@@ -851,6 +851,65 @@
       ],
       "source": "his word, Sun 12/13: the clinic visits are Mon 12/14 and Thu 12/17; the week's shape from the 12/13 checkpoint (State §6, the week of 12/13); the trainer's week, 11/19 (real/visits/2026-11-19_trainer_instruction.md)",
       "why": "The home high day: Session B (not next to a clinic day); it may run on another day that holds, never beside a clinic day"
+    },
+    {
+      "date": "2026-12-20",
+      "drop": [
+        "knee"
+      ],
+      "source": "his word, Thu 12/24: the clinic visits were Mon 12/21 and Thu 12/24; the standing shape of the week (State §6: high days and low days); no checkpoint was held on 12/20, so the days already past only have the old template corrected, nothing added to them",
+      "why": "Sunday rest (from 11/15)"
+    },
+    {
+      "date": "2026-12-21",
+      "add": [
+        "pt"
+      ],
+      "source": "his word, Thu 12/24: the clinic visits were Mon 12/21 and Thu 12/24; the standing shape of the week (State §6: high days and low days); no checkpoint was held on 12/20, so the days already past only have the old template corrected, nothing added to them",
+      "why": "High day: the clinic"
+    },
+    {
+      "date": "2026-12-22",
+      "drop": [
+        "knee"
+      ],
+      "source": "his word, Thu 12/24: the clinic visits were Mon 12/21 and Thu 12/24; the standing shape of the week (State §6: high days and low days); no checkpoint was held on 12/20, so the days already past only have the old template corrected, nothing added to them",
+      "why": "Between two clinic days: the home knee session is Saturday's"
+    },
+    {
+      "date": "2026-12-24",
+      "drop": [
+        "sport"
+      ],
+      "add": [
+        "pt"
+      ],
+      "source": "his word, Thu 12/24: the clinic visits were Mon 12/21 and Thu 12/24; the standing shape of the week (State §6: high days and low days); no checkpoint was held on 12/20, so the days already past only have the old template corrected, nothing added to them",
+      "why": "High day: the clinic"
+    },
+    {
+      "date": "2026-12-25",
+      "drop": [
+        "pt"
+      ],
+      "add": [
+        "cond",
+        "sport"
+      ],
+      "source": "his word, Thu 12/24: the clinic visits were Mon 12/21 and Thu 12/24; the standing shape of the week (State §6: high days and low days); no checkpoint was held on 12/20, so the days already past only have the old template corrected, nothing added to them",
+      "why": "Low day (Christmas): zone 2 or the throwing if he wants it, his to leave"
+    },
+    {
+      "date": "2026-12-26",
+      "drop": [
+        "cond",
+        "sport"
+      ],
+      "add": [
+        "knee"
+      ],
+      "source": "his word, Thu 12/24: the clinic visits were Mon 12/21 and Thu 12/24; the standing shape of the week (State §6: high days and low days); no checkpoint was held on 12/20, so the days already past only have the old template corrected, nothing added to them",
+      "why": "The home high day: Session B, if the morning is clean and the 12/24 clinic note says nothing against it"
     }
   ],
   "plan_changes_about": "A session a PT, surgeon or trainer moved or cancelled, by date: drop removes one planned code from that day (upperB, knee, cond, pt, sport, ...), add puts one in. A plan-directed change is never a miss. cond_min (optional) is the ride length that day's instruction prescribes, when it is longer than conditioning.cap_min: that day pays to it. Log it the day the instruction comes (the /log and /ingest skills), with its source.",

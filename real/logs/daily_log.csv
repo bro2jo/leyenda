@@ -95,4 +95,8 @@ date,dow,pod,post_op_week,dash_week_start,light,am_swelling,am_trend,am_pain,am_
 2026-12-12,Sat,110,16,2026-12-06,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,522,,Y,
 2026-12-13,Sun,111,16,2026-12-13,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,496,,Y,
 2026-12-14,Mon,112,16,2026-12-13,,0,,,,,,,,,,,,,,1,,Y,,,,,,,,,,,sauna 20 min,495,,Y,"PT 23: real/visits/pt_notes.md, 2026-12-14. Visit 45 min, RPE 7. The clinic ran him (cord decel, sprint to a hard stop over 35 ft): the day run. New: BFR on a closed-chain TKE (65% LOP, 30-15-15-15), a 4 in single-leg drop on the left, retro treadmill."
-2026-12-15,Tue,113,17,2026-12-13,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,425,,,
+2026-12-15,Tue,113,17,2026-12-13,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,sauna 20 min,425,,Y,"sauna day approximate: about 4 x 20 min between 12/15 and 12/24, days not remembered, placed here with his OK (his word, 12/24)"
+2026-12-17,Thu,115,17,2026-12-13,,,,,,,,,,,,,,,,,,missed,,,,,,,,,,,sauna 20 min,,,Y,"the booked PT visit missed (his word, 12/24); sauna day approximate: about 4 x 20 min between 12/15 and 12/24, days not remembered, placed here with his OK (his word, 12/24)"
+2026-12-20,Sun,118,17,2026-12-20,,,,,,,,,,,,,,,,,,,,,,,,,,,,,sauna 20 min,,,,"sauna day approximate: about 4 x 20 min between 12/15 and 12/24, days not remembered, placed here with his OK (his word, 12/24)"
+2026-12-21,Mon,119,17,2026-12-20,,,,,,,,,,,,,,,,,,Y,,,,,,,,,,,sauna 20 min,,,,"PT visit (his word, 12/24); the clinic's note not in yet; sauna day approximate: about 4 x 20 min between 12/15 and 12/24, days not remembered, placed here with his OK (his word, 12/24)"
+2026-12-24,Thu,122,18,2026-12-20,,,,,,,,,,,,,,,,,,Y,,,,,,,,,,,,,,,"PT visit (his word, 12/24); the clinic's note not in yet"

@@ -34,12 +34,12 @@
   },
   "last_seen": {
     "chapter": "11",
-    "scene": "1",
+    "scene": "4",
     "place": "the-thornwild",
-    "anchor": "chronicle/11-tal.html#scene-1"
+    "anchor": "chronicle/11-tal.html#scene-4"
   },
-  "last_seen_doing": "Sat in the gate chair all day with the horn; when Darrow came in by the gate, told him he took his bloody time.",
-  "now": "In the gate chair at Corrach's new stakes.",
+  "last_seen_doing": "Told Darrow, once, what it was to sit in the gate chair the night he ran to Haskel's; told him nobody in the hall could call him a liar for saying he was sent.",
+  "now": "In the hearth chair in Corrach's hall, one hand on the buckle of the beech leg, ready to hold up the order.",
   "story_so_far": "Hollis rode a sledge into Corrach's valley and read the Vaelmark's mail on the burn-ground by its issue. He had himself hauled down to the old line, could swear to none of the grey faces across the river, and asked whether whoever sealed the writ knew. He showed Darrow the hold signal the Ninth's captain never gave, and asked Ilse for a chair at the new gate and the horn. On the night the line went he sat in the gate and blew it.",
   "quote": {
     "text": "I'm right about most things. Nobody pays me for it.",
@@ -1114,6 +1114,24 @@
       "chapter": "11",
       "scene": "1",
       "evidence": "Hollis had sat in it all day"
+    },
+    {
+      "fact": "His Sixth went into the water at Harrow Ford a hundred yards below the Ninth.",
+      "chapter": "11",
+      "scene": "3",
+      "evidence": "The Sixth had gone into the water that morning a hundred yards below the Ninth"
+    },
+    {
+      "fact": "For twelve years he has known the Ninth was going in by Darrow's laugh, and he heard it at the ford.",
+      "chapter": "11",
+      "scene": "4",
+      "evidence": "They could've heard you in Calden"
+    },
+    {
+      "fact": "The night Darrow ran to Haskel's he sat in the gate chair until it got light, listening to the chain go.",
+      "chapter": "11",
+      "scene": "4",
+      "evidence": "I sat here with this on my knees till it got light"
     }
   ],
   "relationships": [
@@ -1679,6 +1697,14 @@
       "chapter": "11",
       "scene": "2",
       "mention": true
+    },
+    {
+      "chapter": "11",
+      "scene": "3"
+    },
+    {
+      "chapter": "11",
+      "scene": "4"
     }
   ]
 }

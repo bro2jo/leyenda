@@ -35,12 +35,12 @@
   },
   "last_seen": {
     "chapter": "11",
-    "scene": "2",
+    "scene": "4",
     "place": "the-thornwild",
-    "anchor": "chronicle/11-tal.html#scene-2"
+    "anchor": "chronicle/11-tal.html#scene-4"
   },
-  "last_seen_doing": "Mended a trace on the cart's tailboard; her hands stopped when Wren said she wanted the book, and went on.",
-  "now": "On the cart's tailboard in Corrach's yard, mending a trace.",
+  "last_seen_doing": "Stood at Darrow's shoulder and put his answer into the clans' tongue, unmended.",
+  "now": "At Darrow's shoulder in Corrach's hall.",
   "story_so_far": "Rae carried the company's words to Ilse and back in the clans' tongue. In Corrach's byre she told Darrow she keeps him, on purpose, and kissed him. She kept the name of the hold below from him, knowing he had heard it. On the night the line went she hauled the last sledge in with Hob, and said the name aloud at last.",
   "quote": {
     "text": "There's a lamp for every road, they say down there. I carry for the one on this road.",
@@ -1337,6 +1337,18 @@
       "evidence": "On the tailboard Rae's hands stopped on the trace."
     },
     {
+      "fact": "She had been keeping from him, for the thaw, what he really said at Haskel's gate.",
+      "chapter": "11",
+      "scene": "3",
+      "evidence": "\"I was keeping it for the thaw.\""
+    },
+    {
+      "fact": "She told Darrow she would put over what he said to the holds and not mend it.",
+      "chapter": "11",
+      "scene": "4",
+      "evidence": "\"I'll put over what you say,\" she told him, low. \"I'll not mend it.\""
+    },
+    {
       "fact": "As a girl she rode the box of her grandmother's cart on the Holloway, and was let hold the lines on the straight.",
       "chapter": "tale02",
       "scene": "p1",
@@ -1866,6 +1878,14 @@
     {
       "chapter": "11",
       "scene": "2"
+    },
+    {
+      "chapter": "11",
+      "scene": "3"
+    },
+    {
+      "chapter": "11",
+      "scene": "4"
     },
     {
       "chapter": "tale02",
