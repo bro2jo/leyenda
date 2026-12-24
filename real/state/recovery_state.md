@@ -5,10 +5,10 @@
 - **Program set:** Thu 2026-11-19, a mid-week rewrite on his request, after **Knot IV (Mon 11/16: the surgeon and the PT cleared the running gate, PT 15)** and the trainer's new week (11/19). **Phase 5, Return to Running:** the walk-jog progression on the high days · the knee sessions at the master plan's running-phase doses · the upper sessions merged with the trainer's exercises and moved onto the high days · zone 2 and throwing on the low days.
 - **What this rewrite moved:** §1 (calendar, the trainer) · §3 (the Phase 5 exit is the gate) · §5 (PT 15; the trainer's part) · §6 (the week's shape, next week, the calendar, running, Session A's Phase 5 doses, conditioning) · §7 (placement, the merged upper sessions) · §9–10. The checks were simplified on 11/16 and 11/17 (Working Rules): the morning check is the swelling grade, the full check on Sundays.
 - **Supersedes:** `real/state/archive/recovery_state_2026-10-18.md` (Phase 4: its gate tables, its week-by-week revisions).
-- **Last reviewed:** Sun 12/13 checkpoint (`real/checkpoints/2026-12-13.md`): the program stands; PT 21 (12/7) and PT 22 (12/10) folded into §5; **the calorie target holds at 2,850** for a second week (the guide's two-week rule decides on 12/20). §6's week is the week of 12/13: **the clinic Mon 12/14 and Thu 12/17** (his word, 12/13) with the walk-jog and the uppers (A, then B), Session B Sat 12/19, zone 2 Tue and Wed, the intervals Fri, throwing Tue and Fri, the pool Wed. Last week the home sessions did not run (Session B the sixth Saturday since 10/30, the walk-jog session 1, Upper A, the conditioning, the throwing, the pool).
+- **Last reviewed:** the Sun 12/20 checkpoint, held Thu 12/24 (`real/checkpoints/2026-12-20.md`): **the program stands**; PT 23, 24 and 25 folded into §5. **The walk-jog holds at session 1: PT 25 saw quad avoidance and a forefoot/toe landing when he jogs.** The calorie target holds at 2,850 (one weigh-in that week). Nothing was logged from 12/16 to 12/23 and it is not reconstructed: by his word the knee was quiet, he slept about 7 h a night and ate less than usual, and hardly trained outside the clinic.
 - **Updated Sun 12/6 (PT 20, Nick 12/3, patient-reported; `pt_notes.md`, 2026-12-06):** **progression goes as far as comfortable** on every lift, the home impact ladder, the walk-jog and the throwing pivots: the one-variable rule, the load steps and the left knee extension's one-plate cap are gone (Working Rules, load rule 5). The session tables' doses are where each exercise starts. Stale lines removed (§5, §6's running, progression rules, impact, Sessions A and B, §7, §9).
 - **Updated Sun 11/29 (his call, after the week's review):** the upper sessions run as written (~80 min at his measured pace) in three tiers he tailors to the day, must / recommended / less critical (§7; Add-On rule 10), and the 45-minute cap is gone · the deload counts only weeks with an upper session (Add-On rule 9; the next is the week of 12/20 at the earliest) · the trainer's intervals are paced by his Morpheus strap's green zone (§6, Conditioning) · stale lines cleaned up (§1, §2, §5 with its list regrouped by visit, §6's running table, session headers, depths and impact status, §7, §9, §10).
-- **Next:** the Sun 12/20 checkpoint (the weight rule with two weeks at 2,850; the deload week if this week runs an upper; the sport plan's month check is still owed).
+- **Next:** the Sun 12/27 checkpoint (the weight, with three weigh-ins if he gets them; what the clinic says about the jogging; the sport plan's month check is still owed).
 - **Source priority:** latest PT/surgeon instruction (`pt_notes.md`) → rehab master plan → this file and the Working Rules → Whole-Athlete Add-On → sport plan → logs → general ACL knowledge.
 
 ---
@@ -22,7 +22,7 @@
 - **PT:** Cleveland Clinic Rehabilitation & Sports Therapy.
   - Nick Immel PT oversees (treated 10/8; ran the quad test 10/17, his account). Cody Rardon PTA treats (10/15). Who treated 10/1: not recorded.
   - Twice a week since 11/16, from his appointment list: Cody (PTA) on most visits, Nick (PT) on some.
-  - **Last visit: Thu 12/3, PT 20** (the quad and hamstring retest). Next: Mon 12/7 and Thu 12/10 (his word, 12/6; §6, the calendar).
+  - **Last visit: Thu 12/24, PT 25** (the last retest: PT 20, 12/3). Thu 12/17 missed. Next: not known yet (§6, the calendar).
   - **Nick (10/9): progression is up to the master plan; his approval isn't needed; don't push through pain. Nick (10/28): the plan's criteria and minimum times decide, impact included; the drop vertical jump is cleared once its criteria are met.**
 - **Trainer:** programs the upper and whole-body sessions and the low days from 11/17 (his instructions: `real/visits/`, patient-reported). Add-on work only; what touches the left knee stays with the plan and the clinic (§5).
 - **Strength references:**
@@ -57,8 +57,8 @@
 
 | Criterion | Status | Evidence / next step |
 |---|---|---|
-| Running progression well tolerated | **In progress** | Five clinic runs (11/19, 11/23, 11/25, 11/30's decel run, 12/3's cone weave on the cord), each next morning 0 so far; the home walk-jog held at session 1 while the clinic runs him; the step rule is the master plan's (Cody 11/30); ten sessions, then continuous easy running (§6, Running) |
-| No pain or effusion after running | **Clean so far: 0 the morning after each of the clinic's five runs** | Each run is judged by the next morning |
+| Running progression well tolerated | **In progress; not normal-looking yet (PT 25, 12/24: quad avoidance, forefoot/toe landing when jogging)** | Seven clinic runs (11/19, 11/23, 11/25, 11/30's decel run, 12/3's cone weave, 12/14's sprints, 12/24's treadmill jog/walk, 10 min at 5–6 mph), 0 the morning after each of the first six; the home walk-jog held at session 1 while the clinic runs him; the step rule is the master plan's (Cody 11/30); ten sessions, then continuous easy running (§6, Running) |
+| No pain or effusion after running | **Clean so far: 0 the morning after each of the clinic's first six runs** | 12/24's is judged by Fri 12/25's morning |
 | Full ROM maintained | **Holding** | Extension matches the right, flexion 149° (11/10); the Sunday check watches it |
 | Quad LSI ~≥85% | **Not met on the latest number: 83.3% (12/3, PT 20)** | L 75 / R 90 lb. The left gained (+5.2 lb since 10/17), the right more (+12.8, now above its pre-op), so 10/17's 90.4% was flattered; the left is 89.6% of the right's pre-op number. Still to ask: the device and angle, a body-weight-normalized number, and what the clinic wants from the home sessions for the quad (§5) |
 | Basic hop and landing work tolerated | **In progress: tolerated at the clinic** | The clinic now runs it twice a week (PT 17–20: 12" box jumps 2 × 10, 12" single-leg decel drops, a 6" single-leg drop on the left, Bulgarian split-squat jumps 2 × 10, big pogos, 12" sprinter jumps off the left, drop decels and drop jumps with a mirror), every next morning 0; the home impact block (§6, Impact) has not started (Session B not run since 10/30) |
@@ -76,6 +76,9 @@
 
 ## 5. PT and surgeon instructions in force
 
+- **PT 25, Thu 12/24 (who treated not given; `pt_notes.md`; his account not in yet):** **gait when jogging: quad avoidance and forefoot/toe landing; the cues: strike with the heel or a flat foot, bend the knee** · the clinic's first treadmill jog/walk, 10 min in all, 1–2 min jog with 1 min walk, 5–6 mph (the day's run) · BFR at 61% of occlusion pressure, 16 min: the TKE 8 plates × 20, 15, 15, 15; the knee extension machine 10 lb × 10, 10, 5, 5; the single-leg calf raise × 20, then 2 × 20 with 15 lb · hamstring and quad stretches after · no measurements; no program change.
+- **PT 24, Mon 12/21 (who treated not given; `pt_notes.md`; his account not in yet):** BFR up to 140 mmHg and 10 min 47 s: the TKE 6, then 8 plates, and new, the knee extension machine on the left alone, 10 lb × 12, 8, 8, 8 · new: the sprinter drive at the bar on the cord, two-point starts × 3 each leg (the first two steps), a spring-ankle hold on the left 2 × 30 s · held: sprinter knee drives 2 × 12, the 12" drop decels 2 × 8 · no measurements, no continuous run; no program change.
+- **PT 23, Mon 12/14 (who treated not given; `pt_notes.md`, with his account):** the first BFR (a closed-chain TKE at 65% of occlusion pressure, the left only) · the clinic's first sprint, to a hard stop over 35 ft, 2 × 5, with the cord decel 2 × 8 (the day's run) · a 4" drop to a single-leg landing on the left 2 × 10 · his account: 45 min, about 7/10, very little pain · no measurements; no program change.
 - **PT 22, Thu 12/10 (who treated not given; `pt_notes.md`, with his account):** no measurements; no impact and no run (a strength-and-control visit) · new at the clinic: the Bulgarian split squat with 15 lb DBs 2 × 7 each, 3 s hold; a kickstand RDL 15 lb 2 × 10 each; a 12" lateral step-down with a slow lowering × 10 · held: the wobble board on the left, Shuttle kickbacks, the leg curl 65 lb · his account: 43 min, about 9/10, no energy that day · no program change; the clinic's 12" step-down is the clinic's item (home's step-down stays as §6 has it).
 - **PT 21, Mon 12/7 (Nick, by his word; `pt_notes.md`, with his account):** no measurements; no run · **hopping in the pool is fine** ("pool work is fine") · new at the clinic: jump rope 3 × 30 s; a wobble board on the left (forward with a 6 lb med-ball toss, lateral without); single-leg stance on an Airex pad with black-band hip abduction 3 × 10 each; the leg curl machine 65 lb 3 × 10, both legs · the single-leg leg press and the calf press (7 plates, 3 × 10) on the left only · held: the 12" drop decels and drop jumps with the mirror · his account: 45 min, 9/10 · no program change.
 - **PT 20, Thu 12/3 (`pt_notes.md`; one instruction relayed 12/6, the rest of his account not in yet):** **progress as far as comfortable** (Nick, relayed 12/6): any variables together, any step size, the knee extension's one-plate cap gone; the pain rule, the effort rule, the next morning and the gates stand (Working Rules, load rule 5) · **the retest: quad R 90, L 75 lb, LSI 83.3%; hamstring R 84, L 86 lb, LSI 102.4%** (§1, §3) · no change to the program in the note · new at the clinic: the elliptical 6 min, the single-leg leg press 7 plates 3 × 10 each leg, a calf press on the leg press 7 then 9 plates × 12, a resisted 3-cone weave on the cord, forward, backward and lateral (the day's run) · held: the 12" drop decels 2 × 10 and drop jumps 2 × 5 with the mirror.
@@ -117,24 +120,27 @@
 | 12/3 | The elliptical 6 min · single-leg leg press, 7 plates, 3 × 10 each leg · calf press on the leg press, 7 plates × 12, then 9 plates 2 × 12 · a resisted 3-cone weave on the cord, 3 laps forward, backward and lateral each way |
 | 12/7 | Jump rope 3 × 30 s · wobble board, left only, forward with a 6 lb med-ball toss and lateral without · single-leg stance on an Airex pad with black-band hip abduction 3 × 10 each · leg curl machine 65 lb 3 × 10, both legs · the single-leg leg press and calf press on the left only |
 | 12/10 | Bulgarian split squat, 15 lb DBs, 2 × 7 each with a 3 s hold · kickstand RDL 15 lb 2 × 10 each · lateral step-down from 12" with a slow lowering × 10 |
+| 12/14 | BFR on a closed-chain TKE, left · sprint to a hard stop over 35 ft, 2 × 5 · sprinter drive step on the cord · 4" drop to a single-leg landing, left, 2 × 10 · retro walking on the manual treadmill |
+| 12/21 | BFR on the knee extension machine, the left alone, 10 lb · sprinter drive at the bar on the cord 3 × 3 · two-point starts, both legs, the first two steps · spring-ankle hold, left, 2 × 30 s |
+| 12/24 | Treadmill jog/walk, 10 min, 1–2 min jog with 1 min walk, 5–6 mph · single-leg calf raise with 15 lb, 2 × 20 · hamstring and prone quad stretches after the session |
 
 **Still through the PT / clinic:**
-- running: **cleared 11/16**; the step rule and the home doses for the decels and drop-downs are the master plan's (Cody 11/30); what a normal landing looks like is still open (Cody: keep working on it); the form drills are not named
+- running: **cleared 11/16**; the step rule and the home doses for the decels and drop-downs are the master plan's (Cody 11/30); what a normal landing looks like: a heel or flat-foot strike and a bent knee (PT 25's cues), not there yet; the form drills are not named
 - the trainer's knee-touching exercises: **kneeling on the left and the all-fours hold answered 11/19 (to comfort)**; anything else of his that crawls, lunges, jumps or rotates on a planted foot still goes to the clinic first
 - the glute strength test and a hop test (the clinic's equipment); the quad and the hamstring were retested 12/3 (83.3% and 102.4%)
 - step-out throws, throwing on the move, marking
-- Spanish squat, seated rotational throws (not in the plan); BFR runs at the clinic (PT 23, 12/14), never at home
+- Spanish squat, seated rotational throws (not in the plan); BFR runs at the clinic (PT 23 to 25), never at home
 
 **No longer through the PT (Nick 10/28):** impact prep (the plan's Phase 4 sequence, at home) · the single-leg squat test (at home, filmed) · the drop vertical jump, once the rungs before it are clean · the left knee extension's range and load (the plan's Phase 4 dose).
 
 ### For the next visits
 
-**Next visit: Thu 12/17** (his word). None of these was in the notes of PT 20–23 (12/3, 12/7, 12/10, 12/14); his accounts answered two (the knee extension's one-plate cap: gone; hopping in the pool: fine); the rest carry.
-- **The home knee session (added 11/29):** Session B has not run on a Saturday since 10/30 (six times, with 12/12), while the clinic runs the impact work twice a week (12" box jumps, single-leg decel drops, split-squat jumps). Does the home session still need its full impact block, or should it be the strength parts (the RDL, the hip thrust, the calf, the curl, the isometrics) on a day that holds?
+**Next visit: not known yet.** PT 25's cues answered part of the landing question; the notes of PT 20–24 answered none of the rest.
+- **Jogging (first; from PT 25, 12/24):** quad avoidance and a forefoot/toe landing. Should he jog at home at all before it looks right, or only at the clinic under their eye? If at home: what should he watch for, and how does he tell when it is off?
+- **The home knee session (added 11/29):** Session B has not run on a Saturday since 10/30 (seven times, with 12/19), while the clinic runs the impact work twice a week (12" box jumps, single-leg decel drops, split-squat jumps). Does the home session still need its full impact block, or should it be the strength parts (the RDL, the hip thrust, the calf, the curl, the isometrics) on a day that holds?
 - **Throwing:** does the pivot foot matter (right-handed: the conventional pivot is the left, the surgical knee; on 11/18 he planted the right and stepped with the left), and are step-out throws OK yet?
 - **Front-of-knee (graft-site) pain after impact days:** record it separately in the morning check? What next-day response means hold, and what means a rung back.
-- **What a normal landing looks like** before the walk-jog moves past session 1 (PT 16: stiff on the left; Cody 11/30: keep working on it), and how he judges it when he runs at home.
-- **The quad (retested 12/3: LSI 83.3%, L 75 / R 90 lb):** the device and knee angle, a body-weight-normalized number, and what the clinic wants from the home sessions for the left's quad before the next test. **The glute test: when.** A hop test's date (Knot V).
+- **The quad (retested 12/3: LSI 83.3%, L 75 / R 90 lb):** the device and knee angle, a body-weight-normalized number, and what the clinic wants from the home sessions for the left's quad before the next test, now that it runs BFR on it every visit. **The glute test: when.** A hop test's date (Knot V).
 - **The trainer's exercises:** which kinds should come to the clinic first as his program grows (crawling, lunging, jumping, rotation on a planted foot).
 
 **When it fits:** the running-form drills for home (approved 11/10, never named) · the tidal-tank items at home: what to hold instead (a DB, the med ball) · the Spanish squat, seated rotational med-ball throws (not in the plan; if wanted) · the right knee's hyperextension measured on a heel prop (the extension target until the clinic measures it) · who treated 10/1.
@@ -154,47 +160,41 @@
 - **Upper A and B alternate regardless of day, at least 2 days apart.** On the home knee session's day the upper session is optional and comes later in the day, after the knee work.
 - **A short high day is cut from the upper session first**, from its less-critical tier up (§7); the clinic, the knee session's minimum and a due walk-jog are never the cut.
 
-### This week (Sun 12/13 → Sat 12/19) · Block 1 repeats, week 3 · the clinic Mon and Thu
+### This week (Sun 12/20 → Sat 12/26) · Block 1 repeats · the clinic Mon and Thu, both done
 
-Last week in one line: PT 2 of 2 with mornings 0 after both (the first jump rope on Mon; strength and control on Thu); **Session B not logged** (the sixth Saturday since 10/30); walk-jog session 1 due after both visits, not logged (no run all week); upper 1 of 2 (B Mon); conditioning 0 of 3; throwing 0 of 2; the pool 0 of 1; swim home 0 of 3; weight 166.8 avg, +0.1, so **2,850 kcal holds a second week** (`real/checkpoints/2026-12-13.md`).
-
-**The clinic days: Mon 12/14 and Thu 12/17** (his word, Sun 12/13; `config.json → plan_changes`). If a visit moves, the high days move with it.
+Written Thu 12/24, with four days gone; missed sessions are not repaid (load rule 10). Last week in one line: PT 1 of 2 (12/17 missed), Tuesday's morning 0 after the first; no home session, upper, conditioning, throwing or pool; one weigh-in, 166.0 (`real/checkpoints/2026-12-20.md`).
 
 | Day | Plan |
 |---|---|
-| Sun 12/13 | **Rest** · the full check · checkpoint · swim home (1 of 3) |
-| **Mon 12/14** (high) | **The clinic** → **walk-jog session 1** after it only if the clinic does not run him and the morning is clean → **Upper A** (§7, by its tiers) |
-| Tue 12/15 (low) | **Zone 2, 50 min** · **throwing, short** (the first back in four weeks: feet planted or slight pivots; his to cut) |
-| Wed 12/16 (low) | **Zone 2, 50 min** · **the pool** (`swim next`: going under without pinching his nose; ears under; about 35 min), his to move to another low day or Sunday, never a high day |
-| **Thu 12/17** (high) | **The clinic** → the walk-jog on the same terms → **Upper B** (3 days after A) |
-| Fri 12/18 (low) | **The trainer's intervals, 4 × 3 min** · **throwing, long** |
-| **Sat 12/19** (high) | **Session B** (its doses and the impact block; the single-leg pogos assisted, a hand on the rack: Cody 11/30). An earlier day if it holds better, never next to a clinic day |
+| Mon 12/21 (high) | **The clinic** (PT 24), done |
+| **Thu 12/24** (high) | **The clinic** (PT 25), done; it ran him, so no walk-jog. Upper A if the day has room (§7, by its tiers) |
+| Fri 12/25 (low) | **The morning check judges Thursday's run:** swelling grade, and pain or extension if off. Zone 2 or a short throw (feet planted or slight pivots), his to leave |
+| **Sat 12/26** (high) | **Session B** if both mornings are clean. After eight weeks without it, its minimum session (~30 min) is enough |
 
-- **High days: three** (two clinic days and Session B), never back to back. **Runs** on the clinic days only, each waiting on a clean morning.
-- **The uppers** as written, ~80 min at his pace, cut to the day by their tiers (§7). The pull-up stops each set at ~2 left.
-- **Food:** 2,850 kcal, 150–160 g protein; the checkpoint's two fixes (a short day gets a shake and a rice or potato side; fish twice and a fruit a day) and creatine daily.
-- **The week is judged by:** high days 3 · morning grades 7 · conditioning 3 + runs · upper 2 · throwing 2 · swim home 3 · the pool 1.
+- **No walk-jog at home this week.** The next is due after a clinic visit that does not run him, at session 1, with PT 25's cues.
+- **Uppers:** A is next. This week is not a deload (last week ran no upper, so it does not count).
+- **Food:** 2,850 kcal, 150–160 g protein, by the clock and not by appetite; a weigh-in on Friday's morning and two more next week.
 
-### Next week (Sun 12/20 → Sat 12/26)
+### Next week (Sun 12/27 → Sat 1/2)
 
-The 12/20 checkpoint writes it out (the deload week for the uppers if this week runs one).
+The 12/27 checkpoint writes it out, once the clinic dates are known.
 
 ### The calendar from Sun 12/6 (the visits by his word; the shape from 11/19)
 
-Visits: Mon 12/7 and Thu 12/10 (his word, Sun 12/6); **Mon 12/14 and Thu 12/17** (his word, Sun 12/13). **From 12/20: not on his list yet.** Each week's doses come from that Sunday's checkpoint; this sets the days (`config.json → plan_changes`). The weeks to 12/5 are in `real/checkpoints/`.
+Visits: Mon 12/7 and Thu 12/10 (his word, Sun 12/6); Mon 12/14, and Thu 12/17 missed; Mon 12/21 and Thu 12/24 (his word, 12/24). **From 12/27: not known yet.** Each week's doses come from that Sunday's checkpoint; this sets the days (`config.json → plan_changes`). The weeks to 12/5 are in `real/checkpoints/`.
 
 | Week | Sun | Mon | Tue | Wed | Thu | Fri | Sat |
 |---|---|---|---|---|---|---|---|
 | 12/6 · weeks 15–16 · Block 1 repeats | Rest · full check + squat test · checkpoint | **Clinic** · walk-jog · **Upper B** | Zone 2, 50 · short throw | Zone 2, 50 · the pool | **Clinic** · walk-jog · **Upper A** | Intervals 4 × 3 min · long throw | **Session B** |
 
-- **High days are never back to back.** The home knee session runs once a week while the visits run twice: **B next, on the week's third high day** (it has not run since 10/30, six Saturdays; the last home session was A, 11/8) → A after it (A and B alternate regardless of day).
-- **Upper:** B ran Mon 12/7; A Thu 12/10 was not logged, so **A Mon 12/14 → B Thu 12/17**. At least 2 days apart; on the clinic days (his plan of 11/22).
+- **High days are never back to back.** The home knee session runs once a week while the visits run twice: **B next, on the week's third high day** (it has not run since 10/30, seven Saturdays; the last home session was A, 11/8) → A after it (A and B alternate regardless of day).
+- **Upper:** B ran Mon 12/7; none since, so **A is next, then B**. At least 2 days apart; on the clinic days (his plan of 11/22).
 - **Runs** on the high days only, never on consecutive days; each waits on a clean morning.
 - **Low days:** zone 2 (or the trainer's intervals) and the throwing. Sunday: rest, or an easy hour's walk or ride (from 11/22).
 
 ### Swim program (added Fri 11/27; from Sun 11/29)
 
-The plan: `real/plan/swim_plan.md` (`doc swim`); the ladder and the next session: `python3 engine/darrow.py swim`, `swim next`. One pool visit a week of 45 to 60 minutes on a **low day or Sunday, never a high day**, plus the home routine three times a week (Still open in `today` until the week has its three). **Status: started.** The pool is cleared (his PT, relayed 11/27: "anything in water is okay"; §5). **Stage 1 (Underwater confidence), 0 of 4; 0 of 20 milestones.** First visit Mon 11/30 (20 min, the YMCA, with a buddy and the lifeguard: water walking, skips and pogo hops on the floor, flutter kicks at the wall; not yet under), on a clinic day; Tuesday's morning 0. The home routine 2 of 3 that week. The week of 12/6: the pool 0 of 1 (placed Wed 12/9), the home routine 0 of 3. The week of 12/13's visit is placed on Wed 12/16, a low day (his to move). A standing pool day is still his to name (a low day or Sunday); then the visit joins the weekly template as `swim`. Hopping in the pool is fine (Nick, PT 21, his account: "pool work is fine"); jumping or stepping in from the deck into water he can stand in is still out (the swim plan). The home routine: `swim home`. The first three visits are a new load: the morning after each gets the usual check.
+The plan: `real/plan/swim_plan.md` (`doc swim`); the ladder and the next session: `python3 engine/darrow.py swim`, `swim next`. One pool visit a week of 45 to 60 minutes on a **low day or Sunday, never a high day**, plus the home routine three times a week (Still open in `today` until the week has its three). **Status: started.** The pool is cleared (his PT, relayed 11/27: "anything in water is okay"; §5). **Stage 1 (Underwater confidence), 0 of 4; 0 of 20 milestones.** First visit Mon 11/30 (20 min, the YMCA, with a buddy and the lifeguard: water walking, skips and pogo hops on the floor, flutter kicks at the wall; not yet under), on a clinic day; Tuesday's morning 0. The home routine 2 of 3 that week. The week of 12/6: the pool 0 of 1 (placed Wed 12/9), the home routine 0 of 3. The week of 12/13: the pool 0 of 1, the home routine 0 of 3. A standing pool day is still his to name (a low day or Sunday); then the visit joins the weekly template as `swim`. Hopping in the pool is fine (Nick, PT 21, his account: "pool work is fine"); jumping or stepping in from the deck into water he can stand in is still out (the swim plan). The home routine: `swim home`. The first three visits are a new load: the morning after each gets the usual check.
 
 ### Daily minimum and weekly checks
 
@@ -206,8 +206,8 @@ The plan: `real/plan/swim_plan.md` (`doc swim`); the ladder and the next session
 
 | Session | Main work | Status |
 |---|---|---|
-| 1 | Walk 5 min / jog 1 min × 5 | **Not yet run at home:** the clinic ran him on 11/19 (50 ft and back × 5; the note: stiff landing on the left), 11/23 (the cord run, 3 × 50 ft), 11/25 (6 laps of ~50 m) 11/30 (decel runs on the cord, 2 × 10) and 12/3 (a resisted cone weave on the cord), each the day's run, every next morning 0. Due after PT 21 and PT 22 (12/7, 12/10: no run at the clinic), not logged. **Next: Mon 12/14 after the clinic**, unless the clinic runs him |
-| 2 | Walk 5 / jog 1 × 5 | After session 1 with a clean next morning **and the left landing normally** (stiff at PT 16; Cody 11/30: keep working on it; what normal looks like is Nick's question, §5); else session 1 repeats |
+| 1 | Walk 5 min / jog 1 min × 5 | **Not yet run at home:** the clinic ran him on 11/19 (50 ft and back × 5; the note: stiff landing on the left), 11/23 (the cord run, 3 × 50 ft), 11/25 (6 laps of ~50 m) 11/30 (decel runs on the cord, 2 × 10) 12/3 (a resisted cone weave on the cord), 12/14 (sprints to a hard stop) and 12/24 (a treadmill jog/walk, 10 min, 5–6 mph; the note: quad avoidance, forefoot/toe landing), each the day's run, every graded next morning 0. Due after PT 21 and PT 22 (12/7, 12/10), not logged. **Next: after the first clinic visit that does not run him**, unless the clinic says to keep the jogging there (§5, the list) |
+| 2 | Walk 5 / jog 1 × 5 | After session 1 with a clean next morning **and the running looking normal**: a heel or flat-foot strike with the knee bending (PT 25's cues), no stiff left (PT 16); else session 1 repeats |
 | 3–4 | Walk 4 / jog 2 × 5 | — |
 | 5–6 | Walk 3 / jog 3 × 5 | — |
 | 7–8 | Walk 2 / jog 4 × 5 | — |
@@ -308,11 +308,11 @@ Full text: Working Rules, load rules 3–7.
 - Judged on the plan's checklist: knee tracks over the foot · pelvis stays controlled · no major trunk compensation · no obvious unloading of the surgical leg · smooth depth and tempo. **Pass = all 10 with every item.**
 - Logged as `sl_squat_reps` in `measurements.csv` (controlled reps out of 10, one row per side; method `home video`).
 
-### Session B — last ran Fri 10/30 (clean on 10/31); not run since (11/6, 11/14, 11/21, 11/28, 12/5, 12/12), its doses stand; **next: Sat 12/19, the home high day** (~95 min with the RDL's bar, the hip thrust, the seated calf, the curl, the isometrics and the short decels: measured, B ran 69 min on 10/30 without the curl and the bridge, A 86 and 85)
+### Session B — last ran Fri 10/30 (clean on 10/31); not run since (11/6, 11/14, 11/21, 11/28, 12/5, 12/12, 12/19), its doses stand; **next: Sat 12/26, the home high day** (~95 min with the RDL's bar, the hip thrust, the seated calf, the curl, the isometrics and the short decels: measured, B ran 69 min on 10/30 without the curl and the bridge, A 86 and 85)
 
 Baseline = 10/18, then 10/23, then 10/30 (each clean the next morning). **Next is where each exercise starts; it goes on from there as far as comfortable** (PT 20), any number of exercises the same day. Trimmed in the 10/21 review (below Session A).
 
-| # | Exercise | Last (Fri 10/30) | Next (Sat 12/12) | Ladder [plan Phase 4 target] |
+| # | Exercise | Last (Fri 10/30) | Next (Sat 12/26) | Ladder [plan Phase 4 target] |
 |---|---|---|---|---|
 | WU | Bike · BOSU SL balance + ball toss (L) · impact | Bike 8 (2.13 mi) · ball toss 3 × 45 s · pogos 3 × 15 · snap-down 2 × 5 · single-leg hops L 2 × 5 (ahead of the ladder) | Bike 8 · ball toss 3 × 45 s · **box drop-down 12" × 2 × 8 + single-leg pogos 2 × 5 each leg, assisted: a hand on the rack (Cody 11/30) + short decels 2 × 5 (Level 1)** (PT 15, 11/16; the drop-down in the low vertical jump's place), if the mornings since the last knee day are clean | Ball toss + perturbation · impact per its ladder (above) |
 | 1 | Forward step-down, 6.5", **left only** — pair with 8 | L 3 × 10 (R too); challenging; the left's last half-inch less smooth | **L 6.5" 3 × 10** (hold); each set ends at the first hip drop | 7.5" → 8" once 3 × 10 is level [3 × 8–12] |
@@ -392,10 +392,10 @@ Swelling **graded** and not up vs the previous morning · nothing reported off (
 
 | | |
 |---|---|
-| **Placement** | **From Thu 11/19 (the trainer): Upper A and B on the high days** (the clinic days; optional on the home knee session's day, later in the day), A → B alternating regardless of day, at least 2 days apart, after the clinic and any walk-jog. **A ran Mon 11/30** (the must-do tier, 31 min, after PT 19 and the pool); **B ran Mon 12/7** (after PT 21); **A Thu 12/10 not logged** → **A Mon 12/14**, B Thu 12/17. Weeks of 10/11, 10/18 and 10/25: 2 of 2; 11/1 and 11/8: 1 of 2; 11/15 (the deload) and 11/22: none logged; 11/29 and 12/6: 1 of 2 |
+| **Placement** | **From Thu 11/19 (the trainer): Upper A and B on the high days** (the clinic days; optional on the home knee session's day, later in the day), A → B alternating regardless of day, at least 2 days apart, after the clinic and any walk-jog. **A ran Mon 11/30** (the must-do tier, 31 min, after PT 19 and the pool); **B ran Mon 12/7** (after PT 21); A Thu 12/10 and the week of 12/13 not run → **A next**, then B. Weeks of 10/11, 10/18 and 10/25: 2 of 2; 11/1 and 11/8: 1 of 2; 11/15 (the deload) and 11/22: none logged; 11/29 and 12/6: 1 of 2; 12/13: none |
 | **Time** | **As written, about 80 min at his measured pace, in three tiers he tailors to the day** (his call, 11/29; Add-On rule 10): the must-do tier ~30, with the recommended ~60 (below). Measured: Upper B's core and finisher 65 and 73 min (11/2, 11/9). A clinic day in full: the clinic ~60 (untimed) + a walk-jog ~35–40 + the upper ~80, about 3 h |
 | **Sessions run** | 11 since 9/20: A 10/9, B 10/12, A 10/17, B 10/19, A 10/22 (vacation gym, substitutes), B 10/27, **A 10/31 (session 7, the last A)**, B 11/2 (session 8), **B 11/9 (session 9: incline 95 × 2 × 8, pulldown 110 × 4 × 6, row 35s, press 30s, Copenhagen 2 × 30; 73 min)**, A 11/30 (session 10, the must-do tier: bench 115 × 7, 6, 6, pull-up 6, 5, 5, Copenhagen 3 × 30; 31 min, RPE 7), **B 12/7 (session 11: the warm-up, face pull 50 × 2 × 15, incline 95 × 9, 10 at ~1–2 left, one-arm pulldown 110 × 3 × 8/side, Copenhagen)** |
-| **Block** | **Block 1 repeats from Sun 11/29** on the anchor lifts: main lifts 4 × 6–8 at RPE 7–8; the speed bench 5 × 3 at 45–55%; the incline 2 × 8–10. It advances once two of its weeks run 2 of 2 (Add-On §4). **The deload: three weeks up, one down, counting only weeks with an upper session** (Add-On rule 9, his call 11/29). The last was the week of 11/15; the weeks of 11/29 and 12/6 are weeks 1 and 2 (each 1 of 2), so **the deload is the week of 12/20 if the week of 12/13 runs an upper**. Block 1 has no 2-of-2 week yet, so it runs on past the deload until two of its weeks run 2 of 2. Load goes up when every rep is clean with 2+ in reserve, as far as comfortable (PT 20) |
+| **Block** | **Block 1 repeats from Sun 11/29** on the anchor lifts: main lifts 4 × 6–8 at RPE 7–8; the speed bench 5 × 3 at 45–55%; the incline 2 × 8–10. It advances once two of its weeks run 2 of 2 (Add-On §4). **The deload: three weeks up, one down, counting only weeks with an upper session** (Add-On rule 9, his call 11/29). The last was the week of 11/15; the weeks of 11/29 and 12/6 are weeks 1 and 2 (each 1 of 2), and the week of 12/13 ran no upper, so it does not count: **the deload comes after the next week that runs one**. Block 1 has no 2-of-2 week yet, so it runs on past the deload until two of its weeks run 2 of 2. Load goes up when every rep is clean with 2+ in reserve, as far as comfortable (PT 20) |
 | **Unlocks** | Standing options and the chest pass: unlocked (session 3); the Pallof press runs standing (or half-kneeling, right knee down). **Power & mobility:** unlocked, never run (optional, below). Seated throws still need the PT. The suitcase carry replaces the accessory day's seated DB hold; the first one is judged by the next morning |
 | **Optional items** | Accessory day (no slot left this week) and the Saturday session. **They no longer depend on the daily minimum** (Add-On rule 1's penalty dropped 10/21): `config.json → optional_from` has the accessory day from 10/21 and power & mobility from 10/24 |
 | **Copenhagen** | Both sides, short lever (Nick 10/17). **The week's only adductor work, so it is in the must-do tier.** Ladder: 2 × 20 → 3 × 30 s, as far as comfortable after a clean morning. Last: **3 × 30 s/side, Mon 11/30**, the ladder's top: it holds there. The long lever on the left waits for Phase 6 |
@@ -404,7 +404,7 @@ Swelling **graded** and not up vs the previous morning · nothing reported off (
 
 **The merged upper sessions (from Thu 11/19, his call with the trainer; in tiers from 11/29, his call).** As written: the posture warm-up → the power item → **two anchor lifts**, alternated, on the block's doses (the lifts with a progression history; the bench and the pull-up are two of his own standards) → **the trainer's block** (Upper B: its own accessories until the trainer gives one) → the Copenhagen → the ankle items. **About 80 minutes at his measured pace** (Upper B's core and finisher ran 65 and 73 min on 11/2 and 11/9 for about as many sets). **He tailors each day by three tiers** (Add-On rule 10): the must-do tier every time, then the recommended, then the less critical. A short day cuts from the bottom up: the ankle items → the power item → the third sets of the trainer's block → the anchors' fourth set → the rest of the trainer's block. Whatever is cut, the order stays as written.
 
-**Upper A** · ran Mon 11/30 (the must-do tier) · next: Mon 12/14 (Thu 12/10 not logged)
+**Upper A** · ran Mon 11/30 (the must-do tier) · next: the first high day with room for it
 
 | Tier | Item | Dose | Rest | Last done |
 |---|---|---|---|---|
@@ -453,14 +453,14 @@ Swelling **graded** and not up vs the previous morning · nothing reported off (
 ## 9. Patterns and concerns
 
 1. **Joint tolerance stays high.** Every graded morning of the weeks of 11/15, 11/22, 11/29 and 12/6 was 0, through the first jump rope (12/7) and the clinic's impact stepping up twice a week (box jumps, single-leg drops, split-squat jumps, sprinter jumps) and five clinic runs. The last trace: Mon 11/9, the morning after Session A. No flare since 9/11–12.
-2. **Strength:** quad LSI **83.3%** (12/3: L 75, R 90), down from 90.4% on 10/17 because the right came back past its pre-op number (+17% since 10/17) while the left gained 7%; hamstring LSI 102.4% (12/3). The quad is the gap now, and the test most tied to reinjury: the right's mirrored work keeps progressing on its own terms, and the left's quad work is where the Phase 5 exit waits.
+2. **Strength (and the stride shows it, 12/24: quad avoidance when jogging):** quad LSI **83.3%** (12/3: L 75, R 90), down from 90.4% on 10/17 because the right came back past its pre-op number (+17% since 10/17) while the left gained 7%; hamstring LSI 102.4% (12/3). The quad is the gap now, and the test most tied to reinjury: the right's mirrored work keeps progressing on its own terms, and the left's quad work is where the Phase 5 exit waits.
 3. **Extension is done:** it matched the right at the clinic (11/10); the heel prop, the photo, the SLR lag and the heel slide retired 11/16, each back if a morning shows its problem.
-4. **The home days are the ones lost; the clinic days hold.** Every planned visit since 11/16 ran, while Session B has not run since 10/30 (six Saturdays), the uppers have run twice since 11/9 (A Mon 11/30, B Mon 12/7, both on clinic days), the home walk-jog has never run, and the last throwing session was Wed 11/18. Last week: conditioning 0 of 3, upper 1 of 2, throwing 0 of 2, the pool 0 of 1. Session length is part of it: a clinic day in full is about 3 h (§7). The tools are the upper's tiers (§7) and the knee sessions' minimums (§6); the home session's shape is on the PT list (§5; not in PT 20's note).
+4. **The home days are the ones lost; the clinic days mostly hold.** Every planned visit since 11/16 ran but one (12/17), while Session B has not run since 10/30 (seven Saturdays), the uppers have run twice since 11/9 (A Mon 11/30, B Mon 12/7, both on clinic days), the home walk-jog has never run, and the last throwing session was Wed 11/18. The week of 12/13: none of them. Session length is part of it: a clinic day in full is about 3 h (§7). The tools are the upper's tiers (§7) and the knee sessions' minimums (§6); the home session's shape is on the PT list (§5; not in PT 20's note).
 5. **More when it feels good.** Loads go past the plan when a set feels easy: the 10/21 recalibration; impact past the dose 10/30; the back squat's first day at 45/65/75 past the empty bar (11/8); the incline at 95 for 90 (11/9). The knee tolerated all of it, and since PT 20 (Nick 12/3) that is the rule: as far as comfortable, with the next morning as the verdict.
 6. **Single-leg control is the soft spot:** the slight left hip drop at the bottom of the step-down; the left very tough on the 18" sit-to-stand (10/30); the squat test 10 of 10 (11/8) with the left's ascent not yet smooth; PT 18 saw symmetry improve with cues; PT 19 (11/30): the hip shifted onto the right on the landings, evened out with a mirror. The impact ladder and the Sunday squat test watch it.
 7. **Disc throwing:** pivots load the planted knee in rotation. On 10/22 the pivot was the left; on 11/18 he planted the right and stepped with the left. Whether it matters is Nick's question (§5). Elbow and wrist volume build gradually: one dial a week.
 8. **Past the graft's weakest window (through ~11/16), the gates still govern.** Running, impact and pivoting at speed move on the plan's criteria and the clinic's word, not on a quiet knee.
-9. **Nutrition:** protein lands near target (148 g last week, 155 the week before); fat, sodium and sugar run high (last week: fat 137 g, sodium 4,827 mg, sugar 114 g), carbs land under the range (304 g), fish is rare (omega-3 in range 1 of 7 days), and the days swing (two over 3,500, two under 2,450). The target is 2,850 kcal from 12/6, held a second week at 12/13: NOW (Flags).
+9. **Nutrition:** protein lands near target (148 g the week of 12/6, 155 the week before; the week of 12/13 has two full days logged); fat, sodium and sugar run high (the week of 12/6: fat 137 g, sodium 4,827 mg, sugar 114 g), carbs land under the range (304 g), fish is rare (omega-3 in range 1 of 7 days), and the days swing (two over 3,500, two under 2,450). The target is 2,850 kcal from 12/6, held at 12/13 and 12/20: NOW (Flags).
 10. **Posterior-knee tightness** (9/30) not reported since. If it ever becomes calf pain or calf swelling: the surgeon, not Claude.
 11. **The session tail gets cut:** the finisher and the cooldown are what goes when time runs out. The Copenhagen sits in the upper's must-do tier for that reason (the week's only adductor work); the 3-minute cooldown is part of each minimum knee session.
 12. **Two programmers: the plan and the clinic for the knee, the trainer for the rest.** His whole-body exercises are where the two meet; his knee-touching exercises go to the clinic first (§5; Add-On §7).
@@ -473,9 +473,10 @@ Swelling **graded** and not up vs the previous morning · nothing reported off (
 - [x] **Phase 4 complete; Knot IV tied Mon 11/16** (the surgeon and the PT cleared the running gate)
 - [x] **Mon 11/30, Cody (PT 19):** the decel run on the cord was the day's run · the step rule and the home impact doses are the master plan's; single-leg pogos at home assisted; no force-plate numbers to be had · the first merged Upper A ran at its must-do tier (31 min); a full one not yet timed
 - [x] **Thu 12/3, PT 20:** the quad and hamstring retest (quad LSI 83.3%, hamstring 102.4%) · the clinic's cone weave was the day's run · [ ] the rest of the list (§5): not in the note
-- [ ] **Mon 12/7 and Thu 12/10:** the clinic (the walk-jog if it does not run him; Upper B, then A); the list (§5) and his account of PT 20
-- [ ] **Sat 12/12:** Session B (the barbell RDL 105, the hip thrust, the seated calf; the box drop-down, the short decels; single-leg pogos assisted)
-- [ ] **Upper:** Block 1's weeks from 11/29 → the deload the week of 12/20 at the earliest → Block 2 once two of its weeks run 2 of 2
+- [x] **12/7 to 12/24:** PT 21 to PT 25 (12/17 missed); BFR started 12/14; the first treadmill jog/walk 12/24
+- [ ] **The jogging looks normal to the clinic** (heel or flat-foot strike, the knee bending): what moves the walk-jog past session 1
+- [ ] **Sat 12/26:** Session B (the barbell RDL 105, the hip thrust, the seated calf; the box drop-down, the short decels; single-leg pogos assisted)
+- [ ] **Upper:** Block 1's weeks from 11/29 → the deload after three weeks with an upper (two so far) → Block 2 once two of its weeks run 2 of 2
 - [ ] The walk-jog progression through session 10, then continuous easy running
 - [ ] Single-leg pogos to 3 × 8 repeated; short decels to Level 2
 - [ ] The trainer's exercises for Upper B

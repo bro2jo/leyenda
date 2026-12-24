@@ -1144,3 +1144,79 @@ Reading:
 What it answers from the list (State §5): BFR (the clinic runs it). Nothing else.
 
 What it changes: no change to the home program in the note.
+
+## 2026-12-21 (POD 119) — Visit 24 — (the note names no one; who treated not given)
+
+Pasted by him on Thu 12/24. The visit booked for Thu 12/17 was missed (his word, 12/24), so this is the first since 12/14.
+
+### Progress note
+
+```text
+Therapeutic Exercise: 
+1: Retro TM walking Manual x5' for muscle strength and endurance
+2: BFR work LOP 140 mmHg CC old TKE 6pl x30 8pl x15 x15 x15
+3: BFR CKE 10# left SL LOP 140 mmHg x12 x8 x8 x8
+4: Sprinter knee drive w/ band at feet 2x12 B
+5: BJC Sprinter drive at bar 3x3 B
+6: BJC sprinter drive step at bar w/ switch 3x3
+7: Two point starts x3 B first two steps
+8: 12" drop decel 2x8
+9: Spring ankle position #4 2x30"ct left
+12: BFR Max LOP 201 mmHg Working LOP 140 mmHg Total time under pressure 10' 47"
+Skilled Intervention: Patient was educated in proper exercise technique and purpose for exercises.
+Skilled judgment was used in selection of appropriate interventions.
+```
+
+### Patient's account of the same visit
+
+None yet (effort, pain, who treated, how long). The knee "quiet" from 12/15 to 12/24, his general account; no grade for Tuesday's morning.
+
+Reading:
+- **No strength or ROM measurements.**
+- **BFR moved up:** the closed-chain terminal knee extension at 6 plates × 30, then 8 plates × 15, 15, 15 (its load not in the 12/14 note), at 140 mmHg (12/14: 131; about 70% of the 201 mmHg occlusion pressure), 10 min 47 s under pressure (12/14: 4 min 09 s).
+- **New: the knee extension machine under BFR, the left alone, 10 lb × 12, 8, 8, 8.**
+- **Also new:** the sprinter drive at the bar on the cord, 3 × 3, and the drive step with a switch, 3 × 3 (12/14: the drive step with a 3 s count) · two-point starts × 3 each leg, the first two steps only (11/16: the left × 8) · "Spring ankle position #4", 2 × 30 s on the left (not decoded; read as a calf and ankle hold).
+- **Held:** retro walking on the manual treadmill 5 min · sprinter knee drives 2 × 12 · the 12" drop decels 2 × 8.
+- **No continuous run.** Landings: 16 (the drop decels), plus the starts.
+- The note's numbering runs 1–9, then 12.
+- Abbreviations: as on 12/14; CKE the knee extension machine; pl plates.
+
+What it answers from the list (State §5): nothing. What it changes: no change to the home program in the note.
+
+## 2026-12-24 (POD 122) — Visit 25 — (the note names no one; who treated not given)
+
+Pasted by him the same day.
+
+### Progress note
+
+```text
+Therapeutic Exercise: 
+1: Retro TM walking Manual x5' for muscle strength and endurance
+2: TM jog/walk for endurance training- 1-2 min jog, walk 1 min- 10 min total (speed adjusted as needed- 5-6MPH. Cues for heel/flat foot striking and knee bend during jog.
+3: supine HS stretching- 15" x3 post session
+4: prone quad stretch- 15" x3 post session
+9: (S) BFR Max LOP 229 mmHg. Working LOP 140 mmHg, (61%) Continuous Total time under pressure 16'
+10: CC(o) TKE- 8pl- 20x, 3x15
+11: SL calf raise- 20x, 2x20 w/15# DB
+12: CKE(4/3) 10# - 10x, 10x, 5x, 5x
+
+Gait Observation: Quad avoidance and forefoot/toe landing when jogging.
+```
+
+### Patient's account of the same visit
+
+None yet (effort, pain, who treated, how long).
+
+Reading:
+- **No strength or ROM measurements.**
+- **The gait observation is the visit's news: "Quad avoidance and forefoot/toe landing when jogging."** Quad avoidance is the usual name for a stride that keeps the knee straighter at landing so the quad takes less load. The PT's cues were a heel or flat-foot strike and a bent knee. It is the second written note on his jogging, after 11/19's stiff landing on the left. The side is not in the note. The 12/3 quad number (LSI 83.3%) fits with it, but the note does not draw that link.
+- **The clinic's first jog/walk intervals: 10 min in all, 1–2 min jogging with 1 min walking, 5–6 mph, on the treadmill: the day's run.** The home walk-jog holds at session 1.
+- **BFR:** occlusion pressure measured at 229 mmHg (12/14 and 12/21: 201), worked at 140 (61%), continuous, 16 min under pressure (12/21: 10 min 47 s) · the terminal knee extension 8 plates × 20, then 3 × 15 · the knee extension machine 10 lb × 10, 10, 5, 5 (side not stated) · read as under the cuff too: the single-leg calf raise × 20, then 2 × 20 with a 15 lb dumbbell (side not stated).
+- **Stretching after the session:** hamstrings on his back and quads face down, 3 × 15 s each. The first stretching in a clinic note in weeks.
+- No landings or jumps.
+- The note's numbering runs 1–4, then 9–12. "(S)" is not decoded.
+- Abbreviations: HS hamstring; otherwise as on 12/14 and 12/21.
+
+What it answers from the list (State §5): **what a normal landing looks like, in part:** a heel or flat-foot strike with the knee bending. Still open: how he judges it when he runs at home, and whether he should run at home before it looks right.
+
+What it changes: no change to the home program in the note. The State's rule already holds the walk-jog at session 1 until the running looks normal, and this note says it does not yet.
