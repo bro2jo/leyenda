@@ -5,10 +5,19 @@
   "chapter": 12,
   "chapter_title": "The Book of Names",
   "chapter_file": "saga/chronicle/12-the-book-of-names.md",
-  "scenes": [],
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Here",
+      "covers": [
+        "2026-12-21"
+      ],
+      "written": "2026-12-24"
+    }
+  ],
   "location": {
     "place": "the-thornwild",
-    "detail": "Corrach's hall, on the bench by the third post",
+    "detail": "the forge yard at Corrach, by the cart",
     "_about": "place is an id from saga/state/places.json; detail is a short phrase, where in the place he is (the site prints it after the place's name). Weather is season's, events are last_beat's"
   },
   "season": "deep winter at the Wend: snow over the river ice, and old forest beyond it",
@@ -18,7 +27,7 @@
     "_about": "on_the_page is what the site shows and must be supported by the chronicle; the GM's own summary lives in saga/state/_gm/plan.json (quest_summary). One job: the quest itself (who wants what, what stands in the way, the price), not the latest scene (last_beat) or what he is fighting (current_struggle)"
   },
   "current_struggle": "A verdict more dark than lit, and four holds that will hear him ask for one thing.",
-  "last_beat": "One by one the holds gave Darrow the names of their dead at the ford. The long grey man gave him one son's name, Eskil, and kept back the other until Darrow can say the last of his own.",
+  "last_beat": "There was a book for the Houses' people alone, and an older clerk in grey kept it. Rae has her hand on the bottom sack of salt. She asked Darrow not to ask her yet: tomorrow night, in the byre, and bring a lamp.",
   "companions": {
     "maelis": {
       "approval": 86,

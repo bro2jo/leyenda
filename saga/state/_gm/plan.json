@@ -4,9 +4,9 @@
     "book": 3,
     "chapter": 12,
     "beat": "b3.4",
-    "next_scene": 1,
+    "next_scene": 2,
     "stage": "scene",
-    "last_written": "ch11:s4",
+    "last_written": "ch12:s1",
     "rank_on_page": "Tempered"
   },
   "book_question": "What is the Grace, really? (Book II; Darrow fights on his feet but cannot run: every fight held, not chased)",
@@ -28,8 +28,8 @@
         "challenge": null,
         "invite": null,
         "device_allowed": true,
-        "status": "next",
-        "wrote": null
+        "status": "written",
+        "wrote": "ch12:s1"
       },
       {
         "n": 2,
@@ -44,8 +44,8 @@
         "challenge": null,
         "invite": null,
         "device_allowed": false,
-        "status": "planned",
-        "wrote": null
+        "status": "written",
+        "wrote": "ch12:s1"
       },
       {
         "n": 3,
@@ -60,7 +60,7 @@
         "challenge": null,
         "invite": null,
         "device_allowed": true,
-        "status": "planned",
+        "status": "next",
         "wrote": null
       },
       {
@@ -85,7 +85,7 @@
         "kind": "spine",
         "beat": "b3.4",
         "float": false,
-        "plan": "The night in the byre (thread 18, `rae_calling_known`, `rae_brief_known`; `r.rae.ledger`). Rae takes the salt sacks off the cart-bed one at a time and brings up from under them a thin black-bound book in oilcloth, and puts it on the straw between them, shut. She tells him all of it, plainly, in the order it happened: the lamp at Coldmere, six winters, the rope and the cage and the oxen paid for and owed; what a wick is; what she was sent up the mountain to find out about since midsummer; that he was never the errand. The old clerk's crate came down the Steps the week the cage was cut, and she had the book out of it before the lid was nailed, because it was the wrong weight for letters. She should have left it at the mill. She did not, and has never opened it. Then the girl stood in the yard and said she wanted it, and that was more than a week ago, and Ilse has since told her what a book of names is for, and Rae has not slept properly since. If Ilse has not named the knowing yet (slot 3), she does it here in a line Rae repeats.",
+        "plan": "The night in the byre (thread 18, `rae_calling_known`, `rae_brief_known`; `r.rae.ledger`). Rae takes the salt sacks off the cart-bed one at a time and brings up from under them a thin black-bound book in oilcloth, and puts it on the straw between them, shut. She tells him all of it, plainly, in the order it happened: the lamp at Coldmere, six winters, the rope and the cage and the oxen paid for and owed; what a wick is; what she was sent up the mountain to find out about since midsummer; that he was never the errand. The old clerk's crate came down the Steps the week the cage was cut, and she had the book out of it before the lid was nailed, because it was the wrong weight for letters. She should have left it at the mill. She did not, and has never opened it. Then the girl stood in the yard and said she wanted it, and that was more than a week ago, and Ilse has since told her what a book of names is for, and Rae has not slept properly since. If Ilse has not named the knowing yet (slot 3), she does it here in a line Rae repeats. (After 12:s1: this is the night she named, and he brings the high hold's gift-lamp, dark since the verdict; she lights it, the first anyone has, to read by. Hollis answered for his corporal, so slot 6 or 7 may have him speak to Darrow again.)",
         "turn": "Rae tells Darrow what she is and shows him the book she has kept from Wren; Darrow has it in front of him, and Wren asleep across the yard, and must say what happens next.",
         "tone": "low-voiced, plain",
         "micro": {
@@ -147,7 +147,6 @@
       }
     ],
     "world_moves": [
-      "The rider's fire was seen from the gate two nights running, and on the second it was burning on the clans' side of the marsh.",
       "The high hold built itself a hearth in the empty byre and ate there, and its children were caught giving the captain's sign to an ox, which ignored it.",
       "The grey ones stood two deep on the river ice at dusk, and the watch moved its lamps closer together and had to leave the far end dark to do it."
     ],

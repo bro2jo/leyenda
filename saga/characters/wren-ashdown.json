@@ -32,13 +32,13 @@
     "anchor": "chronicle/00-prologue-the-three-heartbeats.html#part-ii"
   },
   "last_seen": {
-    "chapter": "11",
-    "scene": "choice",
+    "chapter": "12",
+    "scene": "1",
     "place": "the-thornwild",
-    "anchor": "chronicle/11-tal.html#choice"
+    "anchor": "chronicle/12-the-book-of-names.html#scene-1"
   },
-  "last_seen_doing": "Opened her ledger to take the names down and was stopped; kept the count in her head and said it aloud in spite of herself.",
-  "now": "On the bench beside Darrow, with her ledger shut.",
+  "last_seen_doing": "Took down sixty-three names from Garret; learned that the Houses' people went in a book of their own, and asked whether there was ever a woman in it.",
+  "now": "On the cart's box in the forge yard, with sixty-three names in her ledger and none of them the one she wants.",
   "story_so_far": "Wren asked Garret about the black book the clerks write the names in, and told the company she wants it. She kept the hall's count for and against Darrow. At the post by the stream, where the clans cut their dead's names, she learned the letters and read down the rows alone. She had reckoned what each answer would win him, and will not tell him the count for the one he gave.",
   "quote": {
     "text": "Next time you mean to be brave, tell me first. So I don't run.",
@@ -1075,6 +1075,18 @@
       "chapter": "11",
       "scene": "choice",
       "evidence": "Wren looked at the clean page for a while. She shut the ledger on it."
+    },
+    {
+      "fact": "She asked Garret whether there was ever a woman in the Houses' book, and he could not tell her.",
+      "chapter": "12",
+      "scene": "1",
+      "evidence": "\"The Houses' one. Was there ever a woman?\""
+    },
+    {
+      "fact": "The clerk with the Houses' book sat at the foot of the Steps while she ran them every day.",
+      "chapter": "12",
+      "scene": "1",
+      "evidence": "I went up and down those Steps every single day."
     }
   ],
   "relationships": [
@@ -1592,6 +1604,10 @@
     {
       "chapter": "11",
       "scene": "choice"
+    },
+    {
+      "chapter": "12",
+      "scene": "1"
     }
   ]
 }

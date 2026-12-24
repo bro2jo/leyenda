@@ -33,13 +33,13 @@
     "anchor": "chronicle/00-prologue-the-three-heartbeats.html#part-i"
   },
   "last_seen": {
-    "chapter": "11",
-    "scene": "choice",
+    "chapter": "12",
+    "scene": "1",
     "place": "the-thornwild",
-    "anchor": "chronicle/11-tal.html#choice"
+    "anchor": "chronicle/12-the-book-of-names.html#scene-1"
   },
-  "last_seen_doing": "Called Darrow greedy for asking after more dead than his own; told him nobody has ever asked for the Sixth's, and would not give them.",
-  "now": "At the guests' end of Corrach's hall, out of temper with Darrow.",
+  "last_seen_doing": "Answered *here* for a corporal of his own when Garret read the name.",
+  "now": "On the sledge by the forge wall with his clan boys, still not speaking to Darrow.",
   "story_so_far": "Hollis told Darrow, once, about the night he sat in the gate chair listening to the firepot's chain go down the ice. He offered to hold up the written order so that Darrow could say he was sent, and Darrow shook his head. When Darrow swore his oath and gave the hold sign, Hollis passed it back from his chair.",
   "quote": {
     "text": "I'm right about most things. Nobody pays me for it.",
@@ -1144,6 +1144,12 @@
       "chapter": "11",
       "scene": "choice",
       "evidence": "Nobody's ever asked me for mine."
+    },
+    {
+      "fact": "One of the names on Garret's carts was Ned Garside, a corporal he had had, with a bad hip.",
+      "chapter": "12",
+      "scene": "1",
+      "evidence": "\"Ned Garside. He walked like a gate.\""
     }
   ],
   "relationships": [
@@ -1725,6 +1731,10 @@
     {
       "chapter": "11",
       "scene": "choice"
+    },
+    {
+      "chapter": "12",
+      "scene": "1"
     }
   ]
 }

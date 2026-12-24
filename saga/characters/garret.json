@@ -20,13 +20,13 @@
     "anchor": "chronicle/10-water-is-a-wall.html#scene-4"
   },
   "last_seen": {
-    "chapter": "11",
-    "scene": "climax",
+    "chapter": "12",
+    "scene": "1",
     "place": "the-thornwild",
-    "anchor": "chronicle/11-tal.html#climax"
+    "anchor": "chronicle/12-the-book-of-names.html#scene-1"
   },
-  "last_seen_doing": "Stopped dead in the hall door with the night's wood in his arms when Darrow gave the hold sign, until he was told to carry on.",
-  "now": "In Corrach's hall.",
+  "last_seen_doing": "Reported his first order carried out, a fortnight late; said over sixty-three names, and *here* for each, from two carts; told of the older clerk and his thin book.",
+  "now": "In the forge yard at Corrach, his second order carried out.",
   "story_so_far": "Garret shod the holds' ponies, and told Wren exactly what the clerk wrote in the black book and where it went: east, on the Confessor's cart. He brought in the wood the night of the verdict, and stopped dead in the door when Darrow gave the hold sign.",
   "quote": {
     "text": "I've not had an order in two winters, Ser. I'd be glad of one. I'm good at them.",
@@ -93,6 +93,18 @@
       "chapter": "11",
       "scene": "climax",
       "evidence": "he stood there eyes front like a gatepost while a dozen people shouted at him about the draught"
+    },
+    {
+      "fact": "He answered *here* for every name the clerk read out, and remembers all sixty-three.",
+      "chapter": "12",
+      "scene": "1",
+      "evidence": "He'd say the name and I'd say *here*."
+    },
+    {
+      "fact": "He told them an older clerk, who never knelt at the dawn bell, kept a thin book for the Houses' people alone.",
+      "chapter": "12",
+      "scene": "1",
+      "evidence": "He'd a book just for the Houses, a thin one."
     }
   ],
   "relationships": [
@@ -155,6 +167,10 @@
     {
       "chapter": "11",
       "scene": "climax"
+    },
+    {
+      "chapter": "12",
+      "scene": "1"
     }
   ]
 }

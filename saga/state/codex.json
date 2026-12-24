@@ -107,6 +107,20 @@
           "sources": [
             "ch11:choice"
           ]
+        },
+        {
+          "name": "Ned Garside",
+          "text": "Edmund Garside, a corporal of the Sixth under Hollis, with a bad hip; one of the sixty-three whose names Garret answered *here* for (Ch 12 Sc 1).",
+          "sources": [
+            "ch12:s1"
+          ]
+        },
+        {
+          "name": "Adam Stell, Piers Stell, Robin Oakes, William Tranter and John Pask",
+          "text": "Five of the sixty-three emptied whose names were read off their chits on the two carts Garret rode with (Ch 12 Sc 1).",
+          "sources": [
+            "ch12:s1"
+          ]
         }
       ],
       "intro": ""
@@ -852,6 +866,13 @@
           "text": "A thick grey post by the stream in Corrach, inside the stakes, cut from top to bottom with names. The clans hang lamps round it for their dead and cut the names there, because, as Rae had it, the dark can read (Ch 11 Climax).",
           "sources": [
             "ch11:climax"
+          ]
+        },
+        {
+          "name": "The Houses' book",
+          "text": "A thin book kept by an older clerk in grey for the emptied of the Houses alone; he took it round to them himself before the snow, and shut it if anyone came by (Ch 12 Sc 1).",
+          "sources": [
+            "ch12:s1"
           ]
         }
       ],

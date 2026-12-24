@@ -34,13 +34,13 @@
     "anchor": "chronicle/00-prologue-the-three-heartbeats.html#part-ii"
   },
   "last_seen": {
-    "chapter": "11",
-    "scene": "choice",
+    "chapter": "12",
+    "scene": "1",
     "place": "the-thornwild",
-    "anchor": "chronicle/11-tal.html#choice"
+    "anchor": "chronicle/12-the-book-of-names.html#scene-1"
   },
-  "last_seen_doing": "Put his ask over to four holds; sat beside him while the names came; looked round at him when he stopped one short.",
-  "now": "On the bench beside Darrow in Corrach's hall.",
+  "last_seen_doing": "Dropped the scoop when Wren reckoned the book had been at the foot of the Steps; asked Darrow not to ask her until tomorrow night.",
+  "now": "At the cart in the forge yard, with something under the salt she has not told Wren about.",
   "story_so_far": "Rae told Darrow what a gift before an ask means, and stood at his shoulder to put it all into the clans' tongue and back. She put over his answer without mending it. When Wren said she wanted the book of names, Rae's hands stopped on the trace, and Darrow let it be.",
   "quote": {
     "text": "There's a lamp for every road, they say down there. I carry for the one on this road.",
@@ -1361,6 +1361,12 @@
       "evidence": "She was looking at him as if he had stopped one stair short of the bottom."
     },
     {
+      "fact": "There is something under the bottom sack of her salt, light for its size, and she knew by that it wasn't letters.",
+      "chapter": "12",
+      "scene": "1",
+      "evidence": "\"Not for its size,\" said Rae. \"That's how I knew it wasn't letters.\""
+    },
+    {
       "fact": "As a girl she rode the box of her grandmother's cart on the Holloway, and was let hold the lines on the straight.",
       "chapter": "tale02",
       "scene": "p1",
@@ -1906,6 +1912,10 @@
     {
       "chapter": "11",
       "scene": "choice"
+    },
+    {
+      "chapter": "12",
+      "scene": "1"
     },
     {
       "chapter": "tale02",

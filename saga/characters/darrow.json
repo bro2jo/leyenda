@@ -34,13 +34,13 @@
     "anchor": "chronicle/00-prologue-the-three-heartbeats.html#part-i"
   },
   "last_seen": {
-    "chapter": "11",
-    "scene": "choice",
+    "chapter": "12",
+    "scene": "1",
     "place": "the-thornwild",
-    "anchor": "chronicle/11-tal.html#choice"
+    "anchor": "chronicle/12-the-book-of-names.html#scene-1"
   },
-  "last_seen_doing": "Asked four holds for the names of their dead at the ford; was given thirty-three and a dog, and said each back until it was right; said the Ninth's dead aloud for the first time, and stopped before the last.",
-  "now": "In Corrach's hall, with the holds' dead by heart behind the Ninth's, one name of his own he can't say, and one he is owed for it.",
+  "last_seen_doing": "Gave Garret his next order: say every name he had heard read off the chits, to Wren; saw Rae stop a third time at the word *book*, and went over to her, and held off asking.",
+  "now": "In the forge yard at Corrach, with a night to wait and an unlit lamp to bring.",
   "story_so_far": "Darrow walked Haskel's hold up the river ice to Corrach, and found a lamp on his step: a gift before an ask. Four holds asked him what he was sent to do at the ford, and whether he went as you'd go to your wedding. On the third night he told them he had loved it, until his knee twisted, and that then he hated it. They left seven lamps of eleven dark. He swore not to go in at a line again until he has seen what is behind it, and carried the dark lamps home on a yoke.",
   "quote": {
     "text": "I was never much good at it anyway.",
@@ -2962,6 +2962,12 @@
       "evidence": "\"He says he'll keep that one by him,\" said Rae, \"till you've got yours.\""
     },
     {
+      "fact": "He saw Rae stop at the word *book* a third time, and this time he went to her.",
+      "chapter": "12",
+      "scene": "1",
+      "evidence": "Three times now, at the word *book*. He had let it go by twice."
+    },
+    {
       "fact": "As a boy of eleven he had walked at a horse's head since before he could argue, the way a horse-breeder's son is raised in the Edgemoor hills.",
       "chapter": "tale01",
       "scene": "p1",
@@ -3769,6 +3775,10 @@
     {
       "chapter": "11",
       "scene": "choice"
+    },
+    {
+      "chapter": "12",
+      "scene": "1"
     },
     {
       "chapter": "tale01",

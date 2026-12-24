@@ -215,7 +215,8 @@
         "10:climax",
         "11:s2",
         "11:climax",
-        "11:choice"
+        "11:choice",
+        "12:s1"
       ]
     },
     {
@@ -430,7 +431,7 @@
       "feeds": "q1.cart, q2.lantern, b3.4, q4.censer, q5.second, q6.market, r.b6.rae_door",
       "status": "open",
       "who_knows": "Rae; her uncle Hale, the lamp at Coldmere; Darrow now knows the corner (06:between-4): the sack goes to the mill and down the road to people on the coast who pay for what the road knows, and she carried for them up the mountain; nobody else in the company; the reader.",
-      "note": "06:s6: the drop at the river mill: Rae took the salt sack in after dark and came back with flour and a sealed letter for Darrow; he keeps it unopened till after the weir.",
+      "note": "12:s1: Darrow has seen where it lies (the bottom sack) and waits a night at her asking.",
       "on_page": [
         "04:between-1",
         "05:between-1",
@@ -442,7 +443,8 @@
         "06:between-4",
         "06:s6",
         "10:s2",
-        "11:s2"
+        "11:s2",
+        "12:s1"
       ]
     },
     {
@@ -464,12 +466,13 @@
       "truth": "T1",
       "feeds": "T1, b1.5 (Marrant's method), b2.4",
       "status": "open",
-      "who_knows": "Anselm (he saw him); Darrow, Hollis, Maelis, Wren and the Prior have it from Anselm's confession (04:s1); the reader. Marrant knows his own clerk. The clerk's name is not on the page. At the burn-ground Garret told that a clerk rides with each detail of the emptied and reads each name off its chit into a book (10:s5); Wren wants that book.",
-      "note": "The clerk in grey at the winch-house. Planted on the page at 04:s1 (Anselm's confession, recorded under the duplicate thread 22) and 04:s2 (his hand on Mirren's letter): two plants. Threads 21 and 22 were this one, recorded twice, and are closed.",
+      "who_knows": "The company knows the clerk at the winch-house kept the Houses' book and never knelt (12:s1).",
+      "note": "12:s1: Garret describes him: a covered cart, a desk on kegs, a thin book.",
       "on_page": [
         "04:s1",
         "04:s2",
-        "10:s5"
+        "10:s5",
+        "12:s1"
       ]
     },
     {
@@ -508,7 +511,8 @@
         "06:s5",
         "06:choice",
         "07:choice",
-        "11:climax"
+        "11:climax",
+        "12:s1"
       ]
     },
     {
@@ -528,7 +532,8 @@
         "10:climax",
         "10:choice",
         "11:s1",
-        "11:climax"
+        "11:climax",
+        "12:s1"
       ]
     }
   ]

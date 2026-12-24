@@ -17,6 +17,8 @@ Anything named in the Chronicle that isn't already in `bible/` goes here the fir
 - **Dunstan Rooke, Wat Amery and Hew Amery** — Three of the Ninth's forty-one, the first Darrow says aloud; the Amerys were cousins (Ch 11 Choice).
 - **Torrin** — One of the clans' dead at Harrow Ford: the name the woman of Corrach said to Darrow in the yard the day she hit him (Ch 11 Choice).
 - **Eskil** — One of the clans' dead at Harrow Ford, twenty-two, a son of the long grey man of the high hold. He was good with beasts, and he was the one who talked (Ch 11 Choice).
+- **Ned Garside** — Edmund Garside, a corporal of the Sixth under Hollis, with a bad hip; one of the sixty-three whose names Garret answered *here* for (Ch 12 Sc 1).
+- **Adam Stell, Piers Stell, Robin Oakes, William Tranter and John Pask** — Five of the sixty-three emptied whose names were read off their chits on the two carts Garret rode with (Ch 12 Sc 1).
 
 ## Places and things
 - **Field-stones** — slabs of black Oathstone in iron frames, one per lance, hauled on ox-carts; knights kneel and touch them before battle to be filled with Grace (Prologue).
@@ -124,6 +126,7 @@ Anything named in the Chronicle that isn't already in `bible/` goes here the fir
 - **The clerk's book** — On an emptying detail a clerk reads each name off its chit into a black-bound ledger: the name, the day, the place they came from, and the House if there was one. Full, it goes sealed in a box with the unpicked badges onto the Confessor's cart, east (Ch 10 Sc 5; Ch 11 Sc 2).
 - **The asking** — The clans' law of asking: the gift is laid down first, unexplained; the asked may not refuse the question; and nobody answers on the night. The asked takes it away and comes back on the third night to stand and say it (Ch 11 Sc 1; Ch 11 Sc 3).
 - **The post of names** — A thick grey post by the stream in Corrach, inside the stakes, cut from top to bottom with names. The clans hang lamps round it for their dead and cut the names there, because, as Rae had it, the dark can read (Ch 11 Climax).
+- **The Houses' book** — A thin book kept by an older clerk in grey for the emptied of the Houses alone; he took it round to them himself before the snow, and shut it if anyone came by (Ch 12 Sc 1).
 
 ## Songs and verses
 
